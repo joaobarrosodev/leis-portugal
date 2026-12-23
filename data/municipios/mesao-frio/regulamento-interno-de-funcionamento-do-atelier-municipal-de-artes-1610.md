@@ -323,7 +323,7 @@ Desistência
 2. A desistência é formalizada mediante o preenchimento de impresso próprio disponível no
 Balcão Único de Atendimento, ou através de comunicação dirigida ao Presidente da Câmara Municipal
 
-de Mesão Frio, para o email catarina.barros cm-mesaofrio.pt
+de Mesão Frio, para o email [nome] cm-mesaofrio.pt
 
 Artigo 14.º
 Material

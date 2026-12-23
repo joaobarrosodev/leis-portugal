@@ -343,7 +343,7 @@ Alterações ou cancelamento definitivo da inscrição inicial do serviço de re
 alteração ou cancelamento definitivo do serviço de refeições inicialmente solicitado, até ao último dia útil do
 mês anterior aquele para o qual pretende cancelar o citado serviço.
 2. Para tal deverá formular por escrito essa pretensão, dirigindo-a ao Presidente da Câmara e enviando-a para
-o email: isaias.nazarioO cm-mesagfrio.pt ou solicitando o formulário próprio no Balcão Único de Atendimento
+o email: [nome]O cm-mesagfrio.pt ou solicitando o formulário próprio no Balcão Único de Atendimento
 (BUA).
 3. Na eventualidade do cancelamento definitivo do serviço de refeições ser processado no próprio mês,
 caberá ao encarregado de educação o pagamento integral dos valores considerados para o período em
@@ -365,7 +365,7 @@ Cancelamento pontual do serviço de refeições
 1. O encarregado de educação ou pessoa responsável pelo pagamento das refeições, poderá proceder ao
 cancelamento pontual das refeições dos alunos de que figuram como responsáveis.
 2. O cancelamento deverá ser comunicado aos serviços competentes até às 10H do próprio dia ou do dia
-anterior à data da previsível ausência do aluno, através do email: isaias.nazariomcm-mesaofrio.pt ou
+anterior à data da previsível ausência do aluno, através do email: [nome]mcm-mesaofrio.pt ou
 solicitando presencialmente no BUA formulário próprio para o efeito.
 
 Artigo 14.º
@@ -387,7 +387,7 @@ horário de expediente (9H-12h30 e 14H às 16H30), de segunda a sexta-feira, ou 
 Câmara Municipal.
 
 3. O encarregado de educação ou pessoa responsável pelo pagamento das refeições poderá requerer,
-mediante solicitação de impresso próprio no BUA ou através do mail isaias.nazario crm-mesaofrio.pt, o não
+mediante solicitação de impresso próprio no BUA ou através do mail [nome] crm-mesaofrio.pt, o não
 pagamento dos dias em que cancelou o serviço de refeição. De salientar que para efeito de desconto na
 mensalidade não é considerado o dia do aviso do cancelamento pontual da refeição.
 
