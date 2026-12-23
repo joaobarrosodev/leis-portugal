@@ -267,7 +267,7 @@ WWW. À luz do que antecede, requer-se a Vossas Excelências se dignem revogar o
 
 1.º
 
-Nos presentes autos de recurso de fiscalização concreta da constitucionalidade, “vindos do Juízo do Trabalho do Funchal da Comarca da Madeira, em que é recorrente A., S.A. e recorrido Carlos B., foi interposto recurso, ao abrigo da alínea b) do n.º 1 do artigo 70.º da Lei do Tribunal Constitucional (doravante, «LTC»), da decisão proferida em 3 de março de 2024 que declarou amnistiadas as infrações disciplinares imputadas ao aqui recorrido e, em consequência, julgou extinta a instância por inutilidade superveniente da lide”, que mereceu deste Tribunal Constitucional a prolação do douto Acórdão n.º 330/2025, datado de 30 de Abril de 2025.
+Nos presentes autos de recurso de fiscalização concreta da constitucionalidade, “vindos do Juízo do Trabalho do Funchal da Comarca da Madeira, em que é recorrente A., S.A. e recorrido [nome]., foi interposto recurso, ao abrigo da alínea b) do n.º 1 do artigo 70.º da Lei do Tribunal Constitucional (doravante, «LTC»), da decisão proferida em 3 de março de 2024 que declarou amnistiadas as infrações disciplinares imputadas ao aqui recorrido e, em consequência, julgou extinta a instância por inutilidade superveniente da lide”, que mereceu deste Tribunal Constitucional a prolação do douto Acórdão n.º 330/2025, datado de 30 de Abril de 2025.
 
 2.º
 

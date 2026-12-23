@@ -91,7 +91,7 @@ Considerou o relator, em fundamento, que o recorrente não observou, pela forma 
 
 O recorrente reclama da decisão sumária, alegando que na reclamação deduzida ao abrigo do citado artigo 688.º do CPC suscitou perante o Tribunal recorrido a inconstitucionalidade do artigo 721.º-A do CPC, interpretado «por forma a impor que o recorrente tenha o dever fundamentar a revista excecional, sob pena de rejeição do recurso», pelo que deve o recurso prosseguir os seus ulteriores termos e, a final, ser proferida decisão que se pronuncie sobre tal questão de inconstitucionalidade.
 
-A recorrida Ivone do Vale respondeu, pugnando pelo indeferimento da reclamação.
+A recorrida [nome] respondeu, pugnando pelo indeferimento da reclamação.
 
 2. Cumpre apreciar e decidir.
 

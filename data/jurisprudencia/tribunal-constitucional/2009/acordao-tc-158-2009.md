@@ -105,7 +105,7 @@ A isto acresce que, mesmo que se entendesse que tal questão constitui uma quest
 
 2. Relativamente à segunda questão de constitucionalidade (referenciada no n.º 2 da resposta ao despacho de aperfeiçoamento), é também evidente que dela não pode conhecer-se, pelas razões antes apontadas.
 
-Não consubstancia, com efeito, qualquer interpretação normativa a realidade que o recorrente descreve do seguinte modo: “quando, perante o Tribunal da Relação de Lisboa fez operar a reapreciação da prova, ainda que devidamente documentada através da gravação da audiência e demais documentação junta, daí extraiu factos inexistentes do depoimento da testemunha Ricardo Tavares, nomeadamente que este confirma a entrega ao recorrente da quantia indicada pelo assistente num envelope A4”.
+Não consubstancia, com efeito, qualquer interpretação normativa a realidade que o recorrente descreve do seguinte modo: “quando, perante o Tribunal da Relação de Lisboa fez operar a reapreciação da prova, ainda que devidamente documentada através da gravação da audiência e demais documentação junta, daí extraiu factos inexistentes do depoimento da testemunha [nome], nomeadamente que este confirma a entrega ao recorrente da quantia indicada pelo assistente num envelope A4”.
 
 Por outro lado, é também manifesto que, perante o tribunal recorrido, o recorrente não imputou qualquer inconstitucionalidade aos artigos 410º, n.º 2, e 379º, n.º 1, alínea c), ambos do Código de Processo Penal (os preceitos que, na sua óptica, alicerçaram a alegada interpretação normativa, a que acabou de fazer-se referência), pelo que não cumpriu o ónus de suscitação a que aludem os artigos 70º, n.º 1, alínea b), e 72º, n.º 2, da Lei do Tribunal Constitucional.
 

@@ -417,7 +417,7 @@ ii. inconstitucionalidade da norma resultante da conjugação da alínea b) do n
 
 Mas não tem razão.
 
-Desde logo porque a ilustre advogada, defensor deste reclamante é também a defensora igualmente constituído pelos seus coarguidos nestes autos, os também reclamantes A. e Vasco A. Dantas. Exma. Advogada que foi notificada do despacho de não admissão do recurso que estes pretendem interpor para o Supremo Tribunal de Justiça e que, no que na parte mais relevante, tem o seguinte texto: (com realce nossos):
+Desde logo porque a ilustre advogada, defensor deste reclamante é também a defensora igualmente constituído pelos seus coarguidos nestes autos, os também reclamantes A. e [nome]. Exma. Advogada que foi notificada do despacho de não admissão do recurso que estes pretendem interpor para o Supremo Tribunal de Justiça e que, no que na parte mais relevante, tem o seguinte texto: (com realce nossos):
 
 “Nos termos previstos no artigo 432º, nº 1, alínea b) do Código de Processo Penal, recorre-se para o Supremo Tribunal de Justiça; b) de acórdãos condenatórios proferidos, em recurso, pelas relações, que confirmem decisão de 1ª instância e apliquem pena de prisão não superior a 8 anos.
 

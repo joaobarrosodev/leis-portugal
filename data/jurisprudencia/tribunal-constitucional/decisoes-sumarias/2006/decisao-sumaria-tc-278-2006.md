@@ -164,7 +164,7 @@ Importa pôr em relevo, desde já, que o recorrente A. erigiu a questão da aleg
 
 Os recursos, como se sabe, são remédios jurídicos para decisões proferidas pelos tribunais recorridos e não instrumentos de decisão sobre questões que não tenham já sido decididas.
 
-Por isso, a questão da pretensa nulidade/inconstitucionalidade das escutas telefónicas está, quanto a este recorrente, ao abrigo da força de res judicata, sem prejuízo do benefício que lhe pode ser extensivo nos termos do disposto no artigo 402.°, n.º 2, do Código de Processo Penal, da solução que tal questão possa receber no âmbito do recurso dos co-arguidos, nomeadamente do recorrente Pinto Garcia.
+Por isso, a questão da pretensa nulidade/inconstitucionalidade das escutas telefónicas está, quanto a este recorrente, ao abrigo da força de res judicata, sem prejuízo do benefício que lhe pode ser extensivo nos termos do disposto no artigo 402.°, n.º 2, do Código de Processo Penal, da solução que tal questão possa receber no âmbito do recurso dos co-arguidos, nomeadamente do recorrente [nome].
 
 [...]
 
@@ -414,7 +414,7 @@ A verdade, porém, é que, para concluir no sentido da improcedência do recurso
 
 Os recursos, como se sabe são remédios jurídicos para decisões proferidas pelos tribunais recorridos e não instrumentos de decisão sobre questões que não tenham já sido decididas.
 
-Por isso, a questão da pretensa nulidade/inconstitucionalidade das escutas telefónicas está, quanto a este recorrente, ao abrigo da força de res judicata, sem prejuízo do benefício que lhe pode ser extensivo nos termos do disposto no artigo 402.°, n.° 2, do Código de Processo Penal, da solução que tal questão possa receber no âmbito do recurso dos coarguidos, nomeadamente do recorrente Pinto Garcia”. (Negrito aditado).
+Por isso, a questão da pretensa nulidade/inconstitucionalidade das escutas telefónicas está, quanto a este recorrente, ao abrigo da força de res judicata, sem prejuízo do benefício que lhe pode ser extensivo nos termos do disposto no artigo 402.°, n.° 2, do Código de Processo Penal, da solução que tal questão possa receber no âmbito do recurso dos coarguidos, nomeadamente do recorrente [nome]”. (Negrito aditado).
 
 6.2. Dessa forma, e sem necessidade de maiores considerações, inteiramente inúteis no presente contexto, torna-se evidente que se não pode conhecer do objecto do recurso de constitucionalidade que o recorrente interpôs, por falta de, pelo menos, um dos seus pressupostos legais de admissibilidade, a saber: ter a decisão recorrida efectivamente aplicado, como ratio decidendi, para concluir pela improcedência do recurso por si interposto no tribunal ora recorrido, as normas cuja constitucionalidade o recorrente pretendia ver apreciadas.
 

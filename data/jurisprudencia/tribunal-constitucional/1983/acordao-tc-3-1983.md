@@ -211,7 +211,7 @@ A sua conjugação exprimirá afinal uma situação de conflito: entre a parte q
 
 É esse conflito que a lei quer ver resolvido por via de recurso para o Tribunal Constitucional. Inexistindo o conflito, injustificado será o re­curso.
 
-2 — O capitão Úlpio Napoleão Fernandes recorreu para o Tribunal Constitucional no quadro dos artigos 280.º, n.º 1, alínea b), da Consti­tuição, e 70.º, n.º 1, alínea b), da Lei n.º 28/82, de dois acórdãos do Supremo Tribunal Militar (STM): um de 24 de Março de 1983 (primeiro acórdão) e outro de 13 de Abril de 1983 (segundo acórdão), e porque o duplo recurso não foi recebido, reclamou de tal despacho para o Tri­bunal Constitucional, que se pronunciou por maioria em sentido favorá­vel à admissão dos recursos.
+2 — O capitão [nome] recorreu para o Tribunal Constitucional no quadro dos artigos 280.º, n.º 1, alínea b), da Consti­tuição, e 70.º, n.º 1, alínea b), da Lei n.º 28/82, de dois acórdãos do Supremo Tribunal Militar (STM): um de 24 de Março de 1983 (primeiro acórdão) e outro de 13 de Abril de 1983 (segundo acórdão), e porque o duplo recurso não foi recebido, reclamou de tal despacho para o Tri­bunal Constitucional, que se pronunciou por maioria em sentido favorá­vel à admissão dos recursos.
 
 Desta decisão discordei e já se dirá porquê.
 

@@ -311,7 +311,7 @@ Ao Reclamante, deveria ter sido permitida a discussão de tais argumentos, atrav
 
 1.º
 
-Pela douta Decisão Sumária n.º 773/2022 não se tomou conhecimento do objeto do recurso interposto para o Tribunal Constitucional pelo arguido, ora recorrente, Filipe Morais Sarmento Pinto Gonçalves, ao abrigo do artigo 70.º, n. º 1, alínea b) da Lei de Organização Funcionamento e Processo do Tribunal Constitucional (LTC).
+Pela douta Decisão Sumária n.º 773/2022 não se tomou conhecimento do objeto do recurso interposto para o Tribunal Constitucional pelo arguido, ora recorrente, [nome], ao abrigo do artigo 70.º, n. º 1, alínea b) da Lei de Organização Funcionamento e Processo do Tribunal Constitucional (LTC).
 
 2.º
 

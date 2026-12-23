@@ -99,7 +99,7 @@ Houve pois uma incorrecta interpretação e aplicação do princípio «in dubio
 
 3. Face a estes esclarecimentos, o Juiz-Relator junto do tribunal recorrido proferiu o despacho de não admissão, cujos excertos mais significativos ora se transcrevem:
 
-“Ora, entre o mais que se poderia dizer, é manifesto que nem a sentença da 1.ª instância nem o acórdão desta Relação recusaram a aplicação de qualquer norma, com fundamento em inconstitucionalidade (al. a) do mencionado artigo 70.º) nomeadamente não recusaram a aplicação dos normativos (artigos 71.º e 40.º, ambos do Código Penal) indicados pelo recorrente Joaquim do Carmo.
+“Ora, entre o mais que se poderia dizer, é manifesto que nem a sentença da 1.ª instância nem o acórdão desta Relação recusaram a aplicação de qualquer norma, com fundamento em inconstitucionalidade (al. a) do mencionado artigo 70.º) nomeadamente não recusaram a aplicação dos normativos (artigos 71.º e 40.º, ambos do Código Penal) indicados pelo recorrente [nome].
 
 E, como vezes sem conta tem sido dito pelo Tribunal Constitucional, um dos pressupostos do recurso previsto na al. b) do mesmo preceito, uma vez que não está consagrado no nosso direito um recurso de amparo ou de queixa constitucional contra actos judiciais, consiste na previsão de que o mesmo tenha sempre por objecto «normas», incidindo necessariamente sobre a apreciação da (in)constitucionalidade ou da ilegalidade de normas identificadas e especificadas, em termos oportunos e processualmente adequados, pelo recorrente.
 

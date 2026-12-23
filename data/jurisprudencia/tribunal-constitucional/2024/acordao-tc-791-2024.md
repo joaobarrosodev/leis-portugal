@@ -137,7 +137,7 @@ Ora,
 
 Compulsada a Sentença de 1ª instância vd., pág., 11, em parágrafo advindo da página precedente.
 
-“Nada impede que o reconhecimento efetuado em sede de audiência de discussão e julgamento efetuado pela testemunha Fábio Saraiva, possa ser atendido pelo tribunal, conjuntamente com o seu depoimento.
+“Nada impede que o reconhecimento efetuado em sede de audiência de discussão e julgamento efetuado pela testemunha [nome], possa ser atendido pelo tribunal, conjuntamente com o seu depoimento.
 
 4.º
 

@@ -93,7 +93,7 @@ Inconformados, interpuseram recurso para o Tribunal da Relação de Coimbra que,
 
 2. Vieram então os recorrentes interpor recurso para o Tribunal Constitucional, ao abrigo da alínea b) do n.º 1 do artigo 70.º da LTC, em requerimento do seguinte teor:
 
-“1 – A decisão de que ora se recorre decidiu, entre outros aspetos, julgar improcedente o recurso apresentado pelos arguidos (...) no que concerne à nulidade e inconstitucionalidade dos despachos de admissão de leitura das declarações prestadas pela testemunha Ricardo Frota perante o Magistrado do Ministério Público, ao abrigo do disposto na alínea b) do n.º 3 do artigo 356.º do CPP.
+“1 – A decisão de que ora se recorre decidiu, entre outros aspetos, julgar improcedente o recurso apresentado pelos arguidos (...) no que concerne à nulidade e inconstitucionalidade dos despachos de admissão de leitura das declarações prestadas pela testemunha [nome] perante o Magistrado do Ministério Público, ao abrigo do disposto na alínea b) do n.º 3 do artigo 356.º do CPP.
 
 (...)
 
@@ -113,7 +113,7 @@ Inconformados, interpuseram recurso para o Tribunal da Relação de Coimbra que,
 
 5. Recurso interposto pelos recorrentes A. e B.
 
-5.1. Também o recurso interposto pelos recorrentes A. e B. não pode ser conhecido pelo Tribunal Constitucional. E assim é porque, como decorre da mera leitura do requerimento de interposição do recurso, aqui parcialmente transcrito, o mesmo também não possui um objeto idóneo de um recurso de fiscalização da constitucionalidade. De facto, daí resulta inequivocamente que o recorrente não pretende sindicar a constitucionalidade de uma norma ou de uma interpretação normativa, mas sim a decisão concreta que foi tomada pelo tribunal recorrido, a qual “decidiu, entre outros aspetos, julgar improcedente o recurso apresentado pelos arguidos (...) no que concerne à nulidade e inconstitucionalidade dos despachos de admissão de leitura das declarações prestadas pela testemunha Ricardo Frota perante o Magistrado do Ministério Público, ao abrigo do disposto na alínea b) do n.º 3 do artigo 356.º do CPP”. Acrescentam, ainda que “decisão com a qual não se conformam, por entenderem que viola preceitos constitucionais”.
+5.1. Também o recurso interposto pelos recorrentes A. e B. não pode ser conhecido pelo Tribunal Constitucional. E assim é porque, como decorre da mera leitura do requerimento de interposição do recurso, aqui parcialmente transcrito, o mesmo também não possui um objeto idóneo de um recurso de fiscalização da constitucionalidade. De facto, daí resulta inequivocamente que o recorrente não pretende sindicar a constitucionalidade de uma norma ou de uma interpretação normativa, mas sim a decisão concreta que foi tomada pelo tribunal recorrido, a qual “decidiu, entre outros aspetos, julgar improcedente o recurso apresentado pelos arguidos (...) no que concerne à nulidade e inconstitucionalidade dos despachos de admissão de leitura das declarações prestadas pela testemunha [nome] perante o Magistrado do Ministério Público, ao abrigo do disposto na alínea b) do n.º 3 do artigo 356.º do CPP”. Acrescentam, ainda que “decisão com a qual não se conformam, por entenderem que viola preceitos constitucionais”.
 
 Assim, o objeto de recurso foi delimitado de forma que a imputação de inconstitucionalidade se reporta à própria decisão recorrida, e não a uma norma pela mesma aplicada.
 
@@ -167,7 +167,7 @@ II – Fundamentação
 
 Desde logo, invocam que o requerimento de interposição de recurso continha todos os elementos exigidos pelo artigo 75-A da LTC. No entanto, a decisão sumária nada referiu quanto à falta de cumprimento dessa norma.
 
-Seguidamente, limitam-se os reclamantes a invocar que pretendem sindicar a inconstitucionalidade de uma norma (a contida no artigo 356.º, n.º 3, b) do CPP), e que um eventual juízo de inconstitucionalidade produzirá efeitos na mencionada norma. No entanto, como decorre da transcrição do requerimento de interposição de recurso acima feita, os recorrentes imputaram a inconstitucionalidade não à referida norma, mas sim aos “despachos de admissão de leitura das declarações prestadas pela testemunha Ricardo Frota perante o Magistrado do Ministério Público, ao abrigo do disposto na alínea b) do n.º 3 do artigo 356.º do CPP”. Assim, bem esteve a decisão reclamada ao decidir que o objeto do recurso não constituía uma questão de constitucionalidade normativa.
+Seguidamente, limitam-se os reclamantes a invocar que pretendem sindicar a inconstitucionalidade de uma norma (a contida no artigo 356.º, n.º 3, b) do CPP), e que um eventual juízo de inconstitucionalidade produzirá efeitos na mencionada norma. No entanto, como decorre da transcrição do requerimento de interposição de recurso acima feita, os recorrentes imputaram a inconstitucionalidade não à referida norma, mas sim aos “despachos de admissão de leitura das declarações prestadas pela testemunha [nome] perante o Magistrado do Ministério Público, ao abrigo do disposto na alínea b) do n.º 3 do artigo 356.º do CPP”. Assim, bem esteve a decisão reclamada ao decidir que o objeto do recurso não constituía uma questão de constitucionalidade normativa.
 
 Tanto bastaria para se confirmar o que decidiu na decisão reclamada.
 

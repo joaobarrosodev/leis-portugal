@@ -103,7 +103,7 @@ II. Constitui objeto do presente recurso de constitucionalidade as normas consta
 
 III. Volvendo ao circunstancialismo dos autos, verifica-se que inexistem arguidos sujeitos a medida de coação de prisão preventiva e/ou OPH, desde 06/10/2023.
 
-IV. O único arguido outrora sujeito a medida de coação de prisão preventiva e, posteriormente, a OPH foi o arguido Taher Ali, no período compreendido entre 08/07/2020 e 06/10/2023.
+IV. O único arguido outrora sujeito a medida de coação de prisão preventiva e, posteriormente, a OPH foi o arguido [nome], no período compreendido entre 08/07/2020 e 06/10/2023.
 
 V. A medida de coação privativa da liberdade a que se encontrava sujeito cessou no dia 06/10/2023.
 
@@ -133,7 +133,7 @@ XVII. Na verdade, tal interpretação viola as garantias de defesa numa situaç�
 
 XVIII. Não é despiciendo referir ainda que, de acordo com o acórdão de fixação de jurisprudência nº 5/95, o disposto nos artigos 103.º, n.º 2, alínea a), e 104.º, n.º 2, do Código de Processo Penal não é aplicável ao recurso interposto em processo à ordem do qual inexistam arguidos presos.
 
-XIX. A exigência de celeridade na tomada da decisão de modo a encurtar o mais possível o processo até que se obtenha uma decisão definitiva sobre a necessidade (ou não) de privação de liberdade já não se verifica na vertente situação, na medida em já foi decidido de forma definitiva a privação da liberdade relativamente ao arguido Taher Ali.
+XIX. A exigência de celeridade na tomada da decisão de modo a encurtar o mais possível o processo até que se obtenha uma decisão definitiva sobre a necessidade (ou não) de privação de liberdade já não se verifica na vertente situação, na medida em já foi decidido de forma definitiva a privação da liberdade relativamente ao arguido [nome].
 
 XX. Razão pela qual, os incidentes processuais que, entretanto, venham a ocorrer relativamente a esse arguido, como de resto tem vindo a suceder, já seguirão a regra processual em matéria de contagem de prazos, consagrada no art.º 104.º, n.º 1, do CPP – com a exceção de atos relativos à concessão da liberdade condicional, ou indispensáveis à garantia da liberdade das pessoas (cf art.º 103º, n.º 2, al.s a) e e), do CPP), os quais são da exclusiva competência do Tribunal de Execução de Penas.
 

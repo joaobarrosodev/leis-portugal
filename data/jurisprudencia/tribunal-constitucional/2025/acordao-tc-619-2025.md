@@ -177,9 +177,9 @@ Com isto, o reclamante vem pedir a revogação da Decisão Sumária reclamada e,
 
 - A decisão recorrida não é definitiva.
 
-4. Alberto Soares reclamou dessa decisão.
+4. [nome] reclamou dessa decisão.
 
-5. Na sua reclamação, além de fazer um relato da sequência processual, Alberto Soares mostra discordância da decisão e enuncia, de forma abstrata, os pressupostos de admissibilidade dos recursos para o Tribunal Constitucional.
+5. Na sua reclamação, além de fazer um relato da sequência processual, [nome] mostra discordância da decisão e enuncia, de forma abstrata, os pressupostos de admissibilidade dos recursos para o Tribunal Constitucional.
 
 6. Entende o MP que, apesar da sua extensão, a reclamação não apresenta argumentos que, de alguma forma, invalidem os concretos fundamentos de decisão sumária.
 

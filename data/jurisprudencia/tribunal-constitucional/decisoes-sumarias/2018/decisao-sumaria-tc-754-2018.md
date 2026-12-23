@@ -196,7 +196,7 @@ Assim,
 
 3. Através da referida decisão de 16 de abril de 2018, o Tribunal da Relação do Porto considerou, no que respeita ao requerimento do reabertura da audiência para aplicação da lei nova mais favorável apresentado por A., que:
 
-«Sobre este ponto cumpre reiterar o entendimento já expresso nos autos a fls. 79.044 a propósito de idêntico requerimento feito pelo arguido Hugo Godinho.
+«Sobre este ponto cumpre reiterar o entendimento já expresso nos autos a fls. 79.044 a propósito de idêntico requerimento feito pelo arguido [nome].
 
 Não se vislumbra inconstitucionalidade na circunstância de o condenado ter de aguardar o trânsito em julgado da decisão condenatória para requerer a reabertura da audiência prevista no art. 371- A do CPP, já que até esse momento, - (do trânsito em julgado) -, a decisão condenatória pode ser modificada por via diversa da reabertura e para que esta possa operar, pressupõe-se que o dispositivo já não seja suscetível de alterações.
 

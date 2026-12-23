@@ -171,7 +171,7 @@ Mas entende-se que neste caso em concreto a interpretação dada pelo Tribunal d
 
 3 - A Douta Decisão sumária ora proferida, em suma a fls. 11, dando-se aqui por reproduzido o nº 1.º, 2.º e 3.º parágrafo da folha referida que, o prazo do acórdão devidamente corrigido não aproveita os co-arguidos, como é o caso do ora recorrente.
 
-4- O que o recorrente alega ser violador do artigo 13.º da CRP uma vez que o ora recorrente e co-arguido Sérgio Conceição, colocados ambos na mesma situação, enquanto o recurso interposto em data anterior pelo ora recorrente não foi aceite por extemporâneo o do co-arguido Sérgio Conceição, foi aceite e analisado pelo Venerando Tribunal da Relação de Lisboa e encontra-se ainda o recurso interposto pelo referido arguido no Supremo Tribunal de Justiça a ser analisado.
+4- O que o recorrente alega ser violador do artigo 13.º da CRP uma vez que o ora recorrente e co-arguido [nome], colocados ambos na mesma situação, enquanto o recurso interposto em data anterior pelo ora recorrente não foi aceite por extemporâneo o do co-arguido [nome], foi aceite e analisado pelo Venerando Tribunal da Relação de Lisboa e encontra-se ainda o recurso interposto pelo referido arguido no Supremo Tribunal de Justiça a ser analisado.
 
 5- É dos exemplos basilares do Direito que se ensina a qualquer estudante que casos iguais devem ter tratamento igual, sob pena de se violar o princípio da igualdade inserto no artigo 13.º da CRP, e no presente caso não sucedeu.
 

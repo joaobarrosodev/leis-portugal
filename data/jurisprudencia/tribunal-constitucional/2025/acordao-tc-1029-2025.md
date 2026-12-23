@@ -87,7 +87,7 @@ Acordam, em Conferência, na 1.ª Secção do Tribunal Constitucional:
 
 I - Relatório
 
-1. No âmbito dos autos com o n.º 54/22.9T8PRT, por decisão do Juízo Central Cível do Porto, do Tribunal Judicial da Comarca do Porto, a ora reclamante A., foi absolvida de todos os pedidos na ação declarativa de condenação contra si intentada pelo ora reclamado, Tomé Vieira Mendonça.
+1. No âmbito dos autos com o n.º 54/22.9T8PRT, por decisão do Juízo Central Cível do Porto, do Tribunal Judicial da Comarca do Porto, a ora reclamante A., foi absolvida de todos os pedidos na ação declarativa de condenação contra si intentada pelo ora reclamado, [nome].
 
 2. O Reclamado interpôs recurso de apelação para o Tribunal da Relação do Porto (“TRP”) que, por acórdão datado de 12‑09‑2024, julgou tal recurso parcialmente procedente.
 
