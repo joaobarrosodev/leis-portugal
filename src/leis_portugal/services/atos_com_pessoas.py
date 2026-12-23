@@ -56,7 +56,7 @@ _SIGNATURE_INSIDE = re.compile(rf"{_DATE}\s*\.?\s*[-–—―]\s*(?:(?:Por|Em)\s
 # «- O Conselho de Administração: Ana Costa, presidente - Rui Faria, vogal.»
 _BOARD_MEMBER = re.compile(rf"(?P<name>{_CAP}(?:\s+(?:{_LINK}\s+)?(?:{_CAP}|[A-ZÀ-Þ]\.))+)(?=,\s+(?:vice-)?(?:presidente|vogal|vogais|secret[áa]ri[oa]|administradora?)\b)")
 
-_FULL_NAME = rf"{_CAP}(?:\s+(?:{_LINK}\s+)?(?:{_CAP}|[A-ZÀ-Þ]\.))+"
+_FULL_NAME = rf"{_CAP}(?:[ \t]+(?:{_LINK}[ \t]+)?(?:{_CAP}|[A-ZÀ-Þ]\.))+"
 _PUBLISHES = r"(?=[^\n]{0,900}?\b(?i:tornam?|faz(?:em)?|manda|determina|declara|certifica|informa|notifica|submete|publica|avisa|dá|aprov(?:a|ou))\b)"
 # Quem abre o ato: «Ana Costa, Presidente da Câmara Municipal de Faro, torna público», «O Presidente da Junta de Faro, Ana Costa, faz saber».
 _AUTHOR = re.compile(
@@ -79,7 +79,8 @@ _HOLDER = re.compile(
 
 def _without_signatures(text: str) -> str:
     """Tira o nome de quem assina, só nas linhas que começam pela data e trazem o cargo antes do nome, e o de quem abre o ato."""
-    for name in {match["first"] or match["second"] for pattern in (_AUTHOR, _HOLDER) for match in pattern.finditer(text)}:
+    names = dict.fromkeys(match["first"] or match["second"] for pattern in (_AUTHOR, _HOLDER) for match in pattern.finditer(text))
+    for name in sorted(names, key=len, reverse=True):
         text = re.sub(rf"(?<![\w-]){re.escape(name)}(?![\w-])(?!\s+(?:{_LINK}\s+)?{_CAP})", "x" * len(name), text)
 
     def blank(line: str) -> str:
