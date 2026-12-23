@@ -60,7 +60,7 @@ Para o RAG fora do MCP, use o id de cada diploma como identificador e o `legal_s
 | | |
 |---|---|
 | Registos | ~538 mil: ~379 mil da legislação nacional (1.ª Série desde 1833, praticamente completa, e parte da 2.ª Série), ~32 mil regionais (Açores e Madeira, incluindo o catálogo do Jornal Oficial dos Açores) e ~127 mil atos da UE (incluindo 96 % dos que estão em vigor, e muitos que já não estão) |
-| Texto | ~502 mil com texto pesquisável (~49 mil da 1.ª Série de 1910 a 1959 lidos por OCR automático, que pode ter erros); ~20 mil só com o PDF oficial (sobretudo 1910–1959, digitalizações); ~15 mil só com metadados, porque a fonte não tem texto nem PDF |
+| Texto | ~502 mil com texto pesquisável; ~20 mil só com o PDF oficial (sobretudo 1910–1959, digitalizações); ~15 mil só com metadados, porque a fonte não tem texto nem PDF. Cerca de 49 mil textos da 1.ª Série de 1910 a 1959 vêm de OCR automático e podem ter erros |
 | Versões | ~10 mil diplomas e atos com o histórico de versões (`.versoes.json`) e consulta do texto numa data (`version-at`) |
 | Texto em vigor consolidado pelo leis-portugal | mais de 2,6 mil diplomas que o DRE dá como alterados mas não consolida: alterações aplicadas por regras ou por um LLM e verificadas às cegas por outro modelo; marcados como **sem valor oficial** (ver [`consolidacao/`](consolidacao/README.md)) |
 | Relações | ~1,58 milhões de relações registadas (alterações, revogações, retificações, citações, transposições), segundo a contagem em [`reports/COBERTURA.md`](reports/COBERTURA.md) |
