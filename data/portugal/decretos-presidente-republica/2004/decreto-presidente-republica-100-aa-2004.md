@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:292694:por
 title: Decreto do Presidente da República n.º 100-AA/2004
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Énio Paulo Victorino Pereira
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Énio Paulo Victorino Pereira, de 68 anos de idade, no processo n.º 28/02.6ADLSB, da 1.ª Secção da 4.ª Vara Criminal de Lisboa, é reduzida, por indulto, em 6 meses de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 68 anos de idade, no processo n.º [número], da 1.ª Secção da 4.ª Vara Criminal de Lisboa, é reduzida, por indulto, em 6 meses de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

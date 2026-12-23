@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:143729:por
 title: Decreto do Presidente da República n.º 7/85
 short_title: null
-summary: Reduz, por indulto, a pena residual que se encontra fixada para Manuel Maria Simões
+summary: Reduz, por indulto, a pena residual que se encontra fixada para [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 10 de Janeiro
 
 Ouvido o Governo, o Presidente da República decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-A pena residual que se encontra fixada para Manuel Maria Simões, de 45 anos de idade, no processo n.º 2620/82 da 1.ª Secção do 2.º Juízo do Tribunal judicial da Comarca do Seixal, é reduzida, por indulto, em 2 anos de prisão.
+A pena residual que se encontra fixada para [nome], de 45 anos de idade, no processo n.º [número] da 1.ª Secção do 2.º Juízo do Tribunal judicial da Comarca do Seixal, é reduzida, por indulto, em 2 anos de prisão.
 
 Assinado em 22 de Dezembro de 1984.
 

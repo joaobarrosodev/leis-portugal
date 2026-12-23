@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:380566:por
 title: Decreto do Presidente da República n.º 235-AB/99
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Vítor Manuel Pimenta Marques, por razões humanitárias
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome], por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Vítor Manuel Pimenta Marques, de 30 anos de idade, no processo n.º 85/99 do 2.º Juízo do Tribunal Judicial da Comarca de Albufeira, por razões humanitárias.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 30 anos de idade, no processo n.º [número] do 2.º Juízo do Tribunal Judicial da Comarca de Albufeira, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

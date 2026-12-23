@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:380571:por
 title: Decreto do Presidente da República n.º 235-AG/99
 short_title: null
-summary: Reduz, por indulto, em um ano de prisão a pena residual de prisão aplicada a João Pedro Teixeira Rodrigues
+summary: Reduz, por indulto, em um ano de prisão a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a João Pedro Teixeira Rodrigues, de 27 anos de idade, no processo n.º 47/98 da 3.ª Secção da 8.ª Vara Criminal do Círculo de Lisboa é reduzida, por indulto, em um ano de prisão.
+A pena residual de prisão aplicada a [nome], de 27 anos de idade, no processo n.º [número] da 3.ª Secção da 8.ª Vara Criminal do Círculo de Lisboa é reduzida, por indulto, em um ano de prisão.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

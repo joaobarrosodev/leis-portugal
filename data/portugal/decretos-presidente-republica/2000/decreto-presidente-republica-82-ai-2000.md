@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:516944:por
 title: Decreto do Presidente da República n.º 82-AI/2000
 short_title: null
-summary: Reduz, por indulto, em seis meses de prisão a pena residual de prisão aplicada a Fernando Miguel Batista Albuquerque
+summary: Reduz, por indulto, em seis meses de prisão a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Fernando Miguel Batista Albuquerque, de 28 anos de idade, no processo n.º 52/97 do 1.º Juízo Criminal de Cascais é reduzida, por indulto, em seis meses de prisão.
+A pena residual de prisão aplicada a [nome], de 28 anos de idade, no processo n.º [número] do 1.º Juízo Criminal de Cascais é reduzida, por indulto, em seis meses de prisão.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

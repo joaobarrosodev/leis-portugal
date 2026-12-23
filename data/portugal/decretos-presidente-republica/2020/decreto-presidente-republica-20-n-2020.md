@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:132636103:por
 title: Decreto do Presidente da República n.º 20-N/2020
 short_title: null
-summary: É indultado do remanescente da pena de doze anos de prisão aplicada a António Manuel Pires no âmbito do processo
-  n.º 211/13.9GBASL, por razões humanitárias
+summary: É indultado do remanescente da pena de doze anos de prisão aplicada a [nome] no âmbito do processo n.º [número],
+  por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -96,7 +96,7 @@ de 27 de abril
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição e do artigo 3.º da [Lei n.º 9/2020](https://diariodarepublica.pt/dr/detalhe/lei/9-2020-131338919), de 10 de abril, o seguinte:
 
-É indultado do remanescente da pena de doze anos de prisão aplicada a António Manuel Pires no âmbito do processo n.º 211/13.9GBASL, por razões humanitárias.
+É indultado do remanescente da pena de doze anos de prisão aplicada a [nome] no âmbito do processo n.º [número], por razões humanitárias.
 
 Assinado em 27 de abril de 2020.
 

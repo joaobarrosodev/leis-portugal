@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 93/2000 (2.ª série)
 
-Edital n.º 93/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por despacho do presidente do Conselho Distrital de Lisboa, nos termos do disposto nos artigos 144.º e 145.º do Estatuto da Ordem dos Advogados, foi suspensa a inscrição do advogado estagiário Dr. José Manuel Canelas, portador da cédula profissional n.º 9692 L, desde 30 de Junho de 1997, até cumprimento da pena aplicada nos autos do processo disciplinar n.º 268/D/96.
+Edital n.º 93/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por despacho do presidente do Conselho Distrital de Lisboa, nos termos do disposto nos artigos 144.º e 145.º do Estatuto da Ordem dos Advogados, foi suspensa a inscrição do advogado estagiário Dr. [nome], portador da cédula profissional n.º [número], desde 30 de Junho de 1997, até cumprimento da pena aplicada nos autos do processo disciplinar n.º [número].
 
 21 de Janeiro de 2000. - O Bastonário, António Pires de Lima.

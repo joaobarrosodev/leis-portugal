@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:159163:por
 title: Decreto do Presidente da República n.º 59-O/92
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Pedro Clávio Correia Varela no processo n.º
-  2826/91 da 1.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca do Seixal
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 1.ª Secção
+  do 1.º Juízo do Tribunal Judicial da Comarca do Seixal
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Pedro Clávio Correia Varela, de 24 anos de idade, no processo n.º 2826/91 da 1.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca do Seixal é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 24 anos de idade, no processo n.º [número] da 1.ª Secção do 1.º Juízo do Tribunal Judicial da Comarca do Seixal é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1992.
 

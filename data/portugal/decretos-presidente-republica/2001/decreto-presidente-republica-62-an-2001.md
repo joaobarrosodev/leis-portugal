@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:374029:por
 title: Decreto do Presidente da República n.º 62-AN/2001
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Maria José Pires
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País, aplicada a Maria José Pires, de 31 anos de idade, no processo n.º 83/99 da 2.ª Secção da 4.ª Vara Criminal de Lisboa é revogada, por indulto.
+A pena acessória de expulsão do País, aplicada a [nome], de 31 anos de idade, no processo n.º [número] da 2.ª Secção da 4.ª Vara Criminal de Lisboa é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

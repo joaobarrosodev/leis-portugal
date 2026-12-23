@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:444225:por
 title: Decreto do Presidente da República n.º 162/2008
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Paulo Alexandre da Silva de Moura
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 30 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Paulo Alexandre da Silva de Moura, de 40 anos de idade, no processo n.º 1522/05.2PCSTB, da Vara de Competência Mista do Tribunal Judicial de Setúbal, é reduzida, por indulto, em 2 anos de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 40 anos de idade, no processo n.º [número], da Vara de Competência Mista do Tribunal Judicial de Setúbal, é reduzida, por indulto, em 2 anos de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

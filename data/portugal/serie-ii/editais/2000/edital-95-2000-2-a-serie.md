@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 95/2000 (2.ª série)
 
-Edital n.º 95/2000 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 28 de Dezembro de 1999, é dada sem efeito a suspensão do Dr. Miguel Marques Bom, publicada no Diário da República, 2.ª série, n.º 146, de 27 de Junho de 1998, edital n.º 418/98, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 95/2000 (2.ª série). - Para os devidos e legais efeitos, torna-se público que, por despacho do bastonário da Ordem dos Advogados de 28 de Dezembro de 1999, é dada sem efeito a suspensão do Dr. [nome], publicada no Diário da República, 2.ª série, n.º 146, de 27 de Junho de 1998, edital n.º 418/98, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 24 de Janeiro de 2000. - O Bastonário, António Pires de Lima.

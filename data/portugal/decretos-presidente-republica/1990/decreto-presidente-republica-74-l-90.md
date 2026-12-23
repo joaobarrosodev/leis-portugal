@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:237861:por
 title: Decreto do Presidente da República n.º 74-L/90
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a António Marcos Muniz Pontes
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a António Marcos Muniz Pontes, de 42 anos de idade, no processo n.º 130/87 da 2.ª Secção do 2.º Juízo do Tribunal Criminal da Comarca do Porto é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 42 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo do Tribunal Criminal da Comarca do Porto é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1990.
 

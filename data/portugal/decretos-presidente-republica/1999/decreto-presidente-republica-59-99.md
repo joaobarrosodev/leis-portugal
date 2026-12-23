@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:493560:por
 title: Decreto do Presidente da República n.º 59/99
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Alberto Bendane
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 6 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Alberto Bendane, de 41 anos de idade, no processo n.º 133/93 do Tribunal de Círculo do Barreiro é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 41 anos de idade, no processo n.º [número] do Tribunal de Círculo do Barreiro é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

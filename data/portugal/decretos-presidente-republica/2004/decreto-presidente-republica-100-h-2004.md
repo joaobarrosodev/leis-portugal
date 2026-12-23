@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:292710:por
 title: Decreto do Presidente da República n.º 100-H/2004
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Carlos Miguel Pina de Fora Rosa Marques
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Carlos Miguel Pina de Fora Rosa Marques, de 37 anos de idade, no processo n.º 642/94.1GCLRS, da 1.ª Vara Mista do Tribunal Judicial da Comarca de Loures, é reduzida, por indulto, em 1 ano de prisão, pelo esforço desenvolvido na sua reinserção social por via do estudo e da recuperação da toxicodependência.
+A pena residual de prisão aplicada a [nome], de 37 anos de idade, no processo n.º [número], da 1.ª Vara Mista do Tribunal Judicial da Comarca de Loures, é reduzida, por indulto, em 1 ano de prisão, pelo esforço desenvolvido na sua reinserção social por via do estudo e da recuperação da toxicodependência.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

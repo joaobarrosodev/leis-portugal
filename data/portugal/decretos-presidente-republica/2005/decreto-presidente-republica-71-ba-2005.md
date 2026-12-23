@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597536:por
 title: Decreto do Presidente da República n.º 71-BA/2005
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a António Jorge Alves de Assunção Mateus
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a António Jorge Alves de Assunção Mateus, de 31 anos de idade, no processo n.º 12865/95, da 1.ª Secção da 2.ª Vara Criminal de Lisboa, é reduzida, por indulto, em 1 ano de prisão, atendendo ao esforço desenvolvido na ressocialização.
+A pena residual de prisão aplicada a [nome], de 31 anos de idade, no processo n.º [número], da 1.ª Secção da 2.ª Vara Criminal de Lisboa, é reduzida, por indulto, em 1 ano de prisão, atendendo ao esforço desenvolvido na ressocialização.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

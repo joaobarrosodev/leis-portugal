@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:152015963:por
 title: Decreto do Presidente da República n.º 66-H/2020
 short_title: null
-summary: É indultada da pena de dois anos de prisão, aplicada a Tânia Guia de Melo no processo n.º 152/08.1JAAVR, por razões
-  humanitárias
+summary: É indultada da pena de dois anos de prisão, aplicada a [nome] no processo n.º [número], por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 22 de dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada da pena de dois anos de prisão, aplicada a Tânia Guia de Melo no processo n.º 152/08.1JAAVR, por razões humanitárias.
+É indultada da pena de dois anos de prisão, aplicada a [nome] no processo n.º [número], por razões humanitárias.
 
 Assinado em 22 de dezembro de 2020.
 

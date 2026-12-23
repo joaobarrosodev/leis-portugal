@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:237871:por
 title: Decreto do Presidente da República n.º 74-Q/90
 short_title: null
-summary: Revoga, por indulto, a pena acessória expulsão do País aplicada a Cândido Mendonça Cabral
+summary: Revoga, por indulto, a pena acessória expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Cândido Mendonça Cabral, de 27 anos de idade, no processo n.º 182/89 da 4.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Loulé é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 27 anos de idade, no processo n.º [número] da 4.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Loulé é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1990.
 

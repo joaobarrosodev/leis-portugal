@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:237867:por
 title: Decreto do Presidente da República n.º 74-O/90
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a José Ullan Pereira
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a José Ullan Pereira, de 36 anos de idade, no processo n.º 666/87 da 2.ª Secção do 3.º Juízo do Tribunal Judicial da Comarca de Oeiras é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 36 anos de idade, no processo n.º [número] da 2.ª Secção do 3.º Juízo do Tribunal Judicial da Comarca de Oeiras é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1990.
 

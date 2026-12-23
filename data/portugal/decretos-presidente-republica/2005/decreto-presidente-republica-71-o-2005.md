@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:597557:por
 title: Decreto do Presidente da República n.º 71-O/2005
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Jorge Manuel Miranda Trigo
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Jorge Manuel Miranda Trigo, de 40 anos de idade, no processo n.º 694/91.6TCLSB, da 2.ª Secção da 1.ª Vara Criminal de Lisboa, por razões humanitárias.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 40 anos de idade, no processo n.º [número], da 2.ª Secção da 1.ª Vara Criminal de Lisboa, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

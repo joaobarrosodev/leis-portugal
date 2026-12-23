@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:386853:por
 title: Decreto do Presidente da República n.º 6/2008
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Bruno Miguel Jerónimo Arcanjo
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 9 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Bruno Miguel Jerónimo Arcanjo, de 30 anos de idade, no processo n.º 224/06.7PDAMD, da 3.ª Secção da 7.ª Vara Criminal do Tribunal da Comarca de Lisboa, é reduzida, por indulto, em 6 meses de prisão, pelo esforço desenvolvido na sua reinserção social por via do estudo e da recuperação da toxicodependência.
+A pena residual de prisão aplicada a [nome], de 30 anos de idade, no processo n.º [número], da 3.ª Secção da 7.ª Vara Criminal do Tribunal da Comarca de Lisboa, é reduzida, por indulto, em 6 meses de prisão, pelo esforço desenvolvido na sua reinserção social por via do estudo e da recuperação da toxicodependência.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

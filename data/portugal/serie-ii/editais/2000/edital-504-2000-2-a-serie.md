@@ -86,6 +86,6 @@ validation:
 
 # Edital n.º 504/2000 (2.ª série)
 
-Edital n.º 504/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por despacho de 3 de Julho de 2000, com efeitos a partir de 17 de Julho de 1999, foi suspensa a inscrição do Dr. Pedro Bettencourt, advogado na comarca de Lisboa, ao abrigo do artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e do artigo 11.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, tendo sido, nesta data, feitas as comunicações.
+Edital n.º 504/2000 (2.ª série). - António Pires de Lima, bastonário da Ordem dos Advogados, faz saber que, por despacho de 3 de Julho de 2000, com efeitos a partir de 17 de Julho de 1999, foi suspensa a inscrição do Dr. [nome], advogado na comarca de Lisboa, ao abrigo do artigo 37.º, alínea d), do Estatuto da Ordem dos Advogados, aprovado pelo [Decreto-Lei n.º 84/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-1984-661945), de 16 de Março, e do artigo 11.º, n.º 1, alínea d), do Regulamento de Inscrição de Advogados e Advogados Estagiários, aprovado em sessão do conselho geral de 7 de Julho de 1989, tendo sido, nesta data, feitas as comunicações.
 
 5 de Julho de 2000. - O Bastonário, António Pires de Lima.

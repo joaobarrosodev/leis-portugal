@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 732/2003 (2.ª série)
 
-Edital n.º 732/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido em sessão plenária do Conselho de Deontologia de Lisboa, no processo disciplinar n.º 03/D/2002, transitado em julgado, foi aplicada à Dr.ª Maria Graça Tavares Alves Rodrigues, que também usa Graça Rodrigues, titular da cédula profissional n.º 13341 L, a pena disciplinar de 24 meses de suspensão do exercício da advocacia, por violação do disposto nos artigos 69.º, n.º 1, alínea i), e 79.º, alíneas d) e e), ambos do Estatuto da Ordem dos Advogados.
+Edital n.º 732/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido em sessão plenária do Conselho de Deontologia de Lisboa, no processo disciplinar n.º [número], transitado em julgado, foi aplicada à Dr.ª [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de 24 meses de suspensão do exercício da advocacia, por violação do disposto nos artigos 69.º, n.º 1, alínea i), e 79.º, alíneas d) e e), ambos do Estatuto da Ordem dos Advogados.
 
 O cumprimento da presente pena de suspensão terá início no dia seguinte àquele que tiver lugar o levantamento da suspensão da inscrição, situação em que, presentemente, se encontra.
 

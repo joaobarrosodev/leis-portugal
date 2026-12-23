@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:157000:por
 title: Decreto n.º 153/79
 short_title: null
-summary: Comuta a pena de quatro anos de prisão maior imposta a João da Silva Rosa
+summary: Comuta a pena de quatro anos de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -88,7 +88,7 @@ de 29 de Dezembro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de quatro anos de prisão maior imposta a João da Silva Rosa por Acórdão do Supremo Tribunal de Justiça de 26 de Outubro de 1977, no processo n.º 329/77, do Tribunal Judicial da Comarca de Setúbal, que é reduzida para dois anos de prisão maior.
+É comutada a pena de quatro anos de prisão maior imposta a [nome] por Acórdão do Supremo Tribunal de Justiça de 26 de Outubro de 1977, no processo n.º [número], do Tribunal Judicial da Comarca de Setúbal, que é reduzida para dois anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1979.
 

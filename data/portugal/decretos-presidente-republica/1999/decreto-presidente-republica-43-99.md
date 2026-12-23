@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:493553:por
 title: Decreto do Presidente da República n.º 43/99
 short_title: null
-summary: Indulta, na parte não cumprida, por razões humanitárias, a pena de prisão aplicada a Iria Anjos Joaquim
+summary: Indulta, na parte não cumprida, por razões humanitárias, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 6 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-É indultada, na parte não cumprida, a pena de prisão aplicada a Iria Anjos Joaquim, de 60 anos de idade, no processo n.º 243/97 da 1.ª Secção da 6.ª Vara Criminal de Lisboa, por razões humanitárias.
+É indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 60 anos de idade, no processo n.º [número] da 1.ª Secção da 6.ª Vara Criminal de Lisboa, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

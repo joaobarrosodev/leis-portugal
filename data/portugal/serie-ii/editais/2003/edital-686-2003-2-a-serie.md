@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 686/2003 (2.ª série)
 
-Edital n.º 686/2003 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 14 de Maio de 2003, é dada sem efeito a suspensão da inscrição da Dr.ª Maria Helena Bruto da Costa que consta no edital n.º 152/97 (2.ª série), publicado no Diário da República, 2.ª série, n.º 143, de 24 de Junho de 1997, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
+Edital n.º 686/2003 (2.ª série). - Para os devidos efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 14 de Maio de 2003, é dada sem efeito a suspensão da inscrição da Dr.ª [nome] que consta no edital n.º 152/97 (2.ª série), publicado no Diário da República, 2.ª série, n.º 143, de 24 de Junho de 1997, tendo sido, nesta data, efectuados todos os averbamentos e comunicações.
 
 19 de Maio de 2003. - O Bastonário, José Miguel Júdice.

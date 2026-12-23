@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:226251:por
 title: Decreto do Presidente da República n.º 74-G/85
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a Antão Bravo Mendes
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Antão Bravo Mendes, de 35 anos de idade, no processo n.º 6/82 da 2.ª Secção do Tribunal Judicial da Comarca de Peso da Régua, é reduzida, por indulto, em 2 anos de prisão.
+A pena residual de prisão aplicada a [nome], de 35 anos de idade, no processo n.º [número] da 2.ª Secção do Tribunal Judicial da Comarca de Peso da Régua, é reduzida, por indulto, em 2 anos de prisão.
 
 Assinado em 21 de Dezembro de 1985.
 

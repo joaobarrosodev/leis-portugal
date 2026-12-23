@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:672846:por
 title: Decreto do Presidente da República n.º 88/88
 short_title: null
-summary: Reduz, por indulto, em dois anos de prisão a pena residual de prisão aplicada a Manuel Lourenço Candeias no processo
-  n.º 1565/84 da 3.ª Secção do Tribunal Judicial da Comarca de Beja
+summary: Reduz, por indulto, em dois anos de prisão a pena residual de prisão aplicada a [nome] no processo n.º [número] da
+  3.ª Secção do Tribunal Judicial da Comarca de Beja
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Manuel Lourenço Candeias, de 72 anos de idade, no processo n.º 1565/84 da 3.ª Secção do Tribunal Judicial da Comarca de Beja é reduzida, por indulto, em dois anos de prisão.
+A pena residual de prisão aplicada a [nome], de 72 anos de idade, no processo n.º [número] da 3.ª Secção do Tribunal Judicial da Comarca de Beja é reduzida, por indulto, em dois anos de prisão.
 
 Assinado em 22 de Dezembro de 1988.
 

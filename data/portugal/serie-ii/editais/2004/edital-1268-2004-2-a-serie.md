@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 1268/2004 (2.ª série)
 
-Edital n.º 1268/2004 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho de Deontologia de Lisboa no processo disciplinar n.º 691/D/2002, foi aplicada ao Dr. Luís Carlos do Espírito Santo Ferreira Antunes, que também usa Luís Espírito Santo, titular da cédula profissional n.º 3198-C, a pena disciplinar de um ano de suspensão do exercício da advocacia, por violação do disposto nos artigos 53.º, 76.º, n.º 3, 78.º, alínea b), 79.º, alíneas a), f) e h), e 83.º, alíneas d), h) e j), todos do Estatuto da Ordem dos Advogados.
+Edital n.º 1268/2004 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo Conselho de Deontologia de Lisboa no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de um ano de suspensão do exercício da advocacia, por violação do disposto nos artigos 53.º, 76.º, n.º 3, 78.º, alínea b), 79.º, alíneas a), f) e h), e 83.º, alíneas d), h) e j), todos do Estatuto da Ordem dos Advogados.
 
 O cumprimento da presente pena de suspensão terá início no dia seguinte àquele que tiver lugar o levantamento da suspensão da inscrição, situação em que presentemente se encontra.
 

@@ -4,7 +4,7 @@ id: pt:dre:143725:por
 title: Decreto do Presidente da República n.º 14/85
 short_title: null
 summary: Reduz, por indulto, a pena residual que, após o benefício do perdão concedido pela Lei n.º 3/81, de 13 de Março,
-  e pela Lei n.º 17/82, de 2 de Julho, se encontra fixada para Manuel António Martinho Serra
+  e pela Lei n.º 17/82, de 2 de Julho, se encontra fixada para [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -101,7 +101,7 @@ de 10 de Janeiro
 
 Ouvido o Governo, o Presidente da República decreta, nos termos da alínea e) do artigo 137.º da Constituição, o seguinte:
 
-A pena residual que, após o benefício do perdão concedido pela [Lei n.º 3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068), de 13 de Março, e pela [Lei n.º 17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho, se encontra fixada para Manuel António Martinho Serra, de 54 anos de idade, no processo n.º 2969/76 da 2.ª Secção do 1.º Juízo do Tribunal da Comarca de Loures, é reduzida, por indulto, em 1 ano e 6 meses de prisão.
+A pena residual que, após o benefício do perdão concedido pela [Lei n.º 3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068), de 13 de Março, e pela [Lei n.º 17/82](https://diariodarepublica.pt/dr/detalhe/lei/17-1982-394696), de 2 de Julho, se encontra fixada para [nome], de 54 anos de idade, no processo n.º [número] da 2.ª Secção do 1.º Juízo do Tribunal da Comarca de Loures, é reduzida, por indulto, em 1 ano e 6 meses de prisão.
 
 Assinado em 22 de Dezembro de 1984.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:668357:por
 title: Decreto do Presidente da República n.º 54-AH/2002
 short_title: null
-summary: Reduz, por indulto, em seis meses de prisão, a pena de prisão aplicada a Bruno Emanuel Rodrigues Pinto Branco, pelo
-  esforço desenvolvido na sua recuperação social por via do estudo e na recuperação da toxicodependência
+summary: Reduz, por indulto, em seis meses de prisão, a pena de prisão aplicada a [nome], pelo esforço desenvolvido na sua
+  recuperação social por via do estudo e na recuperação da toxicodependência
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Bruno Emanuel Rodrigues Pinto Branco, de 27 anos de idade, no processo n.º 144/00.9PBCHV do 1.º Juízo do Tribunal Judicial da Comarca de Chaves é reduzida, por indulto, em seis meses de prisão, pelo esforço desenvolvido na sua recuperação social por via do estudo e na recuperação da toxicodependência.
+A pena residual de prisão aplicada a [nome], de 27 anos de idade, no processo n.º [número] do 1.º Juízo do Tribunal Judicial da Comarca de Chaves é reduzida, por indulto, em seis meses de prisão, pelo esforço desenvolvido na sua recuperação social por via do estudo e na recuperação da toxicodependência.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:189899:por
 title: Decreto do Presidente da República n.º 76-BI/97
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a José Batista Quinteira de Sá
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a José Batista Quinteira de Sá, de 31 anos de idade, no processo n.º 3311/96 da 1.ª Secção do 2.º Juízo do Círculo Judicial de Setúbal é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 31 anos de idade, no processo n.º [número] da 1.ª Secção do 2.º Juízo do Círculo Judicial de Setúbal é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1997.
 

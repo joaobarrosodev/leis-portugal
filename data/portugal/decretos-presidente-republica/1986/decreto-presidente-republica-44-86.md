@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:172571:por
 title: Decreto do Presidente da República n.º 44/86
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Domenico Giangregorio nos processos n.os 112/79
-  e 2217/80 do 4.º Juízo Criminal de Lisboa
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] nos processos n.os [número] do 4.º Juízo
+  Criminal de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Domenico Giangregorio, nos processos n.os 112/79 e 2217/80 do 4.º Juízo Criminal de Lisboa é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], nos processos n.os [número] do 4.º Juízo Criminal de Lisboa é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1986.
 

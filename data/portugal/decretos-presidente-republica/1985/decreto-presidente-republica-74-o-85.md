@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:226258:por
 title: Decreto do Presidente da República n.º 74-O/85
 short_title: null
-summary: Converte, por indulto, em tempo de multa igual a pena residual de prisão aplicada a Dorindo Freire Sineiro
+summary: Converte, por indulto, em tempo de multa igual a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -92,7 +92,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Dorindo Freire Sineiro, de 58 anos de idade, no processo n.º 77/77 do Tribunal Judicial da Comarca de Vagos, é convertida, por indulto, em igual tempo de multa à razão de 1500$00 por cada dia, ou, em alternativa desta, na pena de 110 dias de prisão, desde que o réu prove ter pago a multa restante e a indemnização arbitradas no douto acórdão condenatório.
+A pena residual de prisão aplicada a [nome], de 58 anos de idade, no processo n.º [número] do Tribunal Judicial da Comarca de Vagos, é convertida, por indulto, em igual tempo de multa à razão de 1500$00 por cada dia, ou, em alternativa desta, na pena de 110 dias de prisão, desde que o réu prove ter pago a multa restante e a indemnização arbitradas no douto acórdão condenatório.
 
 Assinado em 21 de Dezembro de 1985.
 

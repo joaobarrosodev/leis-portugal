@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305430:por
 title: Decreto do Presidente da República n.º 51/87
 short_title: null
-summary: Revoga, por indulto, a pena de multa aplicada a Óscar Aníbal Judicis Perez no processo n.º 150/86 da 2.ª Secção do
-  2.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa
+summary: Revoga, por indulto, a pena de multa aplicada a [nome] no processo n.º [número] da 2.ª Secção do 2.º Juízo Criminal
+  do Tribunal Criminal da Comarca de Lisboa
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena de multa aplicada a Óscar Aníbal Judicis Perez, de 34 anos de idade, no processo n.º 150/86 da 2.ª Secção do 2.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa, é revogada por indulto.
+A pena de multa aplicada a [nome], de 34 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo Criminal do Tribunal Criminal da Comarca de Lisboa, é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1987.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:516967:por
 title: Decreto do Presidente da República n.º 82-S/2000
 short_title: null
-summary: Reduz, por indulto, em dois anos de prisão a pena residual de prisão aplicada a David Matos Soares Santos Marques
+summary: Reduz, por indulto, em dois anos de prisão a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a David Matos Soares Santos Marques, de 38 anos de idade, no processo n.º 17/98 do 2.º Juízo do Tribunal Judicial da Comarca do Montijo é reduzida, por indulto, em dois anos de prisão.
+A pena residual de prisão aplicada a [nome], de 38 anos de idade, no processo n.º [número] do 2.º Juízo do Tribunal Judicial da Comarca do Montijo é reduzida, por indulto, em dois anos de prisão.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:305403:por
 title: Decreto do Presidente da República n.º 59/87
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Carlos António da Costa no processo n.º 49/85
-  da 2.ª Secção do Tribunal Judicial de Loulé
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 2.ª Secção
+  do Tribunal Judicial de Loulé
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Carlos António da Costa, de 33 anos de idade, no processo n.º 49/85 da 2.ª Secção do Tribunal Judicial de Loulé é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 33 anos de idade, no processo n.º [número] da 2.ª Secção do Tribunal Judicial de Loulé é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1987.
 

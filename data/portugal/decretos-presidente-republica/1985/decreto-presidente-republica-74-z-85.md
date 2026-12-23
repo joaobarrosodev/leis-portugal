@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:226267:por
 title: Decreto do Presidente da República n.º 74-Z/85
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Elias Semedo Tavares
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 13 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Elias Semedo Tavares, de 30 anos de idade, no processo n.º 1537/81 da 2.ª Secção do 3.º Juízo do Tribunal Judicial da Comarca de Almada, é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 30 anos de idade, no processo n.º [número] da 2.ª Secção do 3.º Juízo do Tribunal Judicial da Comarca de Almada, é revogada por indulto.
 
 Assinado em 21 de Dezembro de 1985.
 

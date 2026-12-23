@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 661/2002 (2.ª série)
 
-Edital n.º 661/2002 (2.ª série). - Para os devidos e legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 27 de Fevereiro de 2002, é dada sem efeito a suspensão do Dr. Eduardo Ferreira, publicada no Diário da República, 2.ª série, n.º 101, de 2 de Maio de 2001, edital n.º 288/2001, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
+Edital n.º 661/2002 (2.ª série). - Para os devidos e legais efeitos torna-se público que, por despacho do bastonário da Ordem dos Advogados de 27 de Fevereiro de 2002, é dada sem efeito a suspensão do Dr. [nome], publicada no Diário da República, 2.ª série, n.º 101, de 2 de Maio de 2001, edital n.º 288/2001, tendo sido, nesta data, feitos todos os averbamentos e comunicações.
 
 11 de Março de 2002. - O Bastonário, José Miguel Júdice.

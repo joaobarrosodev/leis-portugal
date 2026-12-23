@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:668349:por
 title: Decreto do Presidente da República n.º 54-A/2002
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Joaquim Mendes
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Joaquim Mendes, de 48 anos de idade, no processo n.º 621/93.6GLLRS do 2.º Juízo dos Juízos Criminais de Loures é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 48 anos de idade, no processo n.º [número] do 2.º Juízo dos Juízos Criminais de Loures é revogada, por indulto.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

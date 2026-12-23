@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:189894:por
 title: Decreto do Presidente da República n.º 76-BD/97
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Emílio Vaz
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Emílio Vaz, de 41 anos de idade, no processo n.º 50/94 da 3.ª Secção da 4.ª Vara do Tribunal Criminal de Lisboa é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 41 anos de idade, no processo n.º [número] da 3.ª Secção da 4.ª Vara do Tribunal Criminal de Lisboa é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1997.
 

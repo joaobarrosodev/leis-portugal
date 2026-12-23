@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:172556:por
 title: Decreto do Presidente da República n.º 54/86
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Ana Maria Lopes Tavares no processo n.º 414/84
-  da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Oeiras
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome] no processo n.º [número] da 2.ª Secção
+  do 2.º Juízo do Tribunal Judicial da Comarca de Oeiras
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Ana Maria Lopes Tavares, de 28 anos de idade, no processo n.º 414/84 da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Oeiras é revogada por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 28 anos de idade, no processo n.º [número] da 2.ª Secção do 2.º Juízo do Tribunal Judicial da Comarca de Oeiras é revogada por indulto.
 
 Assinado em 22 de Dezembro de 1986.
 

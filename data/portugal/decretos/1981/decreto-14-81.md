@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:570346:por
 title: Decreto n.º 14/81
 short_title: null
-summary: Comuta a pena de dezassete anos de prisão maior imposta a Manuel Moreira Garcês
+summary: Comuta a pena de dezassete anos de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -88,7 +88,7 @@ de 9 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de dezassete anos de prisão maior imposta a Manuel Moreira Garcês pelo Acórdão de 10 de Outubro de 1978 do Tribunal da Relação do Porto (processo n.º 158/77, 2.ª Secção do Tribunal de Paredes) para a pena de quinze anos de prisão maior.
+É comutada a pena de dezassete anos de prisão maior imposta a [nome] pelo Acórdão de 10 de Outubro de 1978 do Tribunal da Relação do Porto (processo n.º [número], 2.ª Secção do Tribunal de Paredes) para a pena de quinze anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1980.
 

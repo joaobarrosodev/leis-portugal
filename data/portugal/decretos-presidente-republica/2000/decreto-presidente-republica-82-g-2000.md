@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:516956:por
 title: Decreto do Presidente da República n.º 82-G/2000
 short_title: null
-summary: Reduz, por indulto, em três anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a Serafim
-  Araújo da Silva Fernandes
+summary: Reduz, por indulto, em três anos de prisão, por razões humanitárias, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Serafim Araújo da Silva Fernandes, de 78 anos de idade, no processo n.º 108/98 do Tribunal Judicial de Monção é reduzida, por indulto, em três anos de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 78 anos de idade, no processo n.º [número] do Tribunal Judicial de Monção é reduzida, por indulto, em três anos de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

@@ -82,6 +82,6 @@ validation:
 
 # Edital n.º 733/2003 (2.ª série)
 
-Edital n.º 733/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por despacho de 30 de Maio de 2003, foi levantada a suspensão da inscrição do advogado Dr. Eduardo Brito, titular da cédula profissional n.º 5156, com efeitos a partir de 6 de Abril de 2003, por ter cumprido a pena aplicada no processo disciplinar n.º 02/D/2002.
+Edital n.º 733/2003 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por despacho de 30 de Maio de 2003, foi levantada a suspensão da inscrição do advogado Dr. [nome], titular da cédula profissional n.º [número], com efeitos a partir de 6 de Abril de 2003, por ter cumprido a pena aplicada no processo disciplinar n.º [número].
 
 30 de Maio de 2003. - O Bastonário, José Miguel Júdice.

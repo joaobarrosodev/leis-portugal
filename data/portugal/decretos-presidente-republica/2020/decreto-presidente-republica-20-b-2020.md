@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:132636091:por
 title: Decreto do Presidente da República n.º 20-B/2020
 short_title: null
-summary: É indultada do remanescente da pena de cinco anos e seis meses de prisão, aplicada a Maria Arminda Cardoso Miguéis
-  Silva no âmbito do processo n.º 112/14.3PSPRT, por razões humanitárias
+summary: É indultada do remanescente da pena de cinco anos e seis meses de prisão, aplicada a [nome] no âmbito do processo
+  n.º [número], por razões humanitárias
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -92,7 +92,7 @@ de 27 de abril
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição e do artigo 3.º da [Lei n.º 9/2020](https://diariodarepublica.pt/dr/detalhe/lei/9-2020-131338919), de 10 de abril, o seguinte:
 
-É indultado do remanescente da pena de cinco anos e seis meses de prisão, aplicada a Maria Arminda Cardoso Miguéis Silva no âmbito do processo n.º 112/14.3PSPRT, por razões humanitárias.
+É indultado do remanescente da pena de cinco anos e seis meses de prisão, aplicada a [nome] no âmbito do processo n.º [número], por razões humanitárias.
 
 Assinado em 27 de abril de 2020.
 

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:226249:por
 title: Decreto do Presidente da República n.º 74-E/85
 short_title: null
-summary: Reduz, por indulto, a pena de prisão aplicada a Alberto Edmundo Cardoso da Rocha Vale
+summary: Reduz, por indulto, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 23 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea e), da Constituição, o seguinte:
 
-A pena de prisão aplicada a Alberto Edmundo Cardoso da Rocha Vale, de 48 anos de idade, no processo n.º 548/82 do 2.º Juízo do Tribunal Judicial da Comarca de Espinho, é reduzida, por indulto, em 10 meses de prisão.
+A pena de prisão aplicada a [nome], de 48 anos de idade, no processo n.º [número] do 2.º Juízo do Tribunal Judicial da Comarca de Espinho, é reduzida, por indulto, em 10 meses de prisão.
 
 Assinado em 21 de Dezembro de 1985.
 

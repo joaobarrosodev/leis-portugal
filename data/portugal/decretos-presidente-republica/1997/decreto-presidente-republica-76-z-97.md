@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:189932:por
 title: Decreto do Presidente da República n.º 76-Z/97
 short_title: null
-summary: Reduz, por indulto, em um ano de prisão, por razões humanitárias, a pena residual de prisão aplicada a Daniel René
-  le Gal
+summary: Reduz, por indulto, em um ano de prisão, por razões humanitárias, a pena residual de prisão aplicada a [nome] le
+  [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +88,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a Daniel René le Gal, de 45 anos de idade, no processo n.º 84/95 do Tribunal de Círculo de Beja é reduzida, por indulto, em um ano de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome] le [nome], de 45 anos de idade, no processo n.º [número] do Tribunal de Círculo de Beja é reduzida, por indulto, em um ano de prisão, por razões humanitárias.
 
 Assinado em 22 de Dezembro de 1997.
 

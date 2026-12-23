@@ -82,7 +82,7 @@ validation:
 
 # Edital n.º 668/2002 (2.ª série)
 
-Edital n.º 668/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo plenário do conselho distrital de Lisboa no processo disciplinar n.º 322/D/1999, foi aplicada ao Dr. José Jorge Costa da Silva, que também usa Jorge Silva, titular da cédula profissional n.º 6504 L, a pena de 10 anos de suspensão, por violação do disposto nos artigos 76.º, 79.º, alínea a), e 83.º, n.º 1, alíneas c), d), f), g) e i) do Estatuto da Ordem dos Advogados.
+Edital n.º 668/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por acórdão proferido pelo plenário do conselho distrital de Lisboa no processo disciplinar n.º [número], foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena de 10 anos de suspensão, por violação do disposto nos artigos 76.º, 79.º, alínea a), e 83.º, n.º 1, alíneas c), d), f), g) e i) do Estatuto da Ordem dos Advogados.
 
 O cumprimento da pena teve início a 6 de Março de 2002.
 

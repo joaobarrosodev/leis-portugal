@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:292699:por
 title: Decreto do Presidente da República n.º 100-AF/2004
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a António Barroso Manuel Zua
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a António Barroso Manuel Zua, de 29 anos de idade, no processo n.º 308/00.5PALSB (83/01), da 2.ª Secção da 8.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 29 anos de idade, no processo n.º [número] (83/01), da 2.ª Secção da 8.ª Vara Criminal de Lisboa, é revogada, por indulto, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

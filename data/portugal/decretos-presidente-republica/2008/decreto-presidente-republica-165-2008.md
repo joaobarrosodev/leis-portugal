@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:444228:por
 title: Decreto do Presidente da República n.º 165/2008
 short_title: null
-summary: Reduz, por indulto, a pena residual de prisão aplicada a António Joaquim Madureira Reimão
+summary: Reduz, por indulto, a pena residual de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 30 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena residual de prisão aplicada a António Joaquim Madureira Reimão, de 47 anos de idade, no processo n.º 1032/04.5TBMCN, do 1.º Juízo do Tribunal Judicial de Marco de Canaveses, é reduzida, por indulto, em 5 anos e 6 meses de prisão, por razões humanitárias.
+A pena residual de prisão aplicada a [nome], de 47 anos de idade, no processo n.º [número], do 1.º Juízo do Tribunal Judicial de Marco de Canaveses, é reduzida, por indulto, em 5 anos e 6 meses de prisão, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

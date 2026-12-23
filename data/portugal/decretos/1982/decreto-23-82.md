@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:600924:por
 title: Decreto n.º 23/82
 short_title: null
-summary: Comuta a pena de 11 anos de prisão maior imposta a Vítor Manuel Abrantes Moita
+summary: Comuta a pena de 11 anos de prisão maior imposta a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -91,7 +91,7 @@ de 26 de Janeiro
 
 O Presidente da República decreta, nos termos do artigo 137.º, n.º 1, alínea e), da Constituição, o seguinte:
 
-É comutada a pena de 11 anos de prisão maior, subsistente após o benefício do perdão concedido pela [Lei n.º 3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068), de 13 de Março, que, além do mais, foi imposta a Vítor Manuel Abrantes Moita pelo Acórdão de 27 de Outubro de 1980 do 2.º Juízo do Tribunal Judicial da Comarca de Águeda (processo de querela n.º 1222/80) para a pena de 7 anos de prisão maior.
+É comutada a pena de 11 anos de prisão maior, subsistente após o benefício do perdão concedido pela [Lei n.º 3/81](https://diariodarepublica.pt/dr/detalhe/lei/3-1981-388068), de 13 de Março, que, além do mais, foi imposta a [nome] pelo Acórdão de 27 de Outubro de 1980 do 2.º Juízo do Tribunal Judicial da Comarca de Águeda (processo de querela n.º [número] para a pena de 7 anos de prisão maior.
 
 Assinado em 22 de Dezembro de 1981.
 

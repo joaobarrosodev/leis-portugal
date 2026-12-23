@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:189906:por
 title: Decreto do Presidente da República n.º 76-BQ/97
 short_title: null
-summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a Marco Paulo Capela Cunha
+summary: Revoga, por indulto, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 22 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a Marco Paulo Capela Cunha, de 22 anos de idade, no processo n.º 606/93 do 2.º Juízo Criminal do Tribunal Judicial de Sintra é revogada, por indulto.
+A pena acessória de expulsão do País aplicada a [nome], de 22 anos de idade, no processo n.º [número] do 2.º Juízo Criminal do Tribunal Judicial de Sintra é revogada, por indulto.
 
 Assinado em 22 de Dezembro de 1997.
 

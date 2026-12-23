@@ -86,7 +86,7 @@ validation:
 
 # Edital n.º 1467/2002 (2.ª série)
 
-Edital n.º 1467/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por Acórdão proferido pelo Conselho Distrital do Porto em 9 de Julho de 1998, no processo disciplinar n.º 19/95, e confirmado por Acórdão do Conselho Superior de 26 de Outubro de 2001, foi aplicada ao Dr. Joaquim Augusto da Rocha Ferreira, que também usa Rocha Ferreira, titular da cédula profissional n.º 1654 P, a pena disciplinar de três anos de suspensão do exercício da advocacia, por violação do disposto nos artigos 76.º, n.os 1 e 3, 79.º, alíneas a) e c), e 83.º, alíneas g), h), i) e j), do Estatuto da Ordem dos Advogados, todos na redacção anterior à [Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841), de 20 de Julho.
+Edital n.º 1467/2002 (2.ª série). - José Miguel Júdice, bastonário da Ordem dos Advogados, faz saber que, por Acórdão proferido pelo Conselho Distrital do Porto em 9 de Julho de 1998, no processo disciplinar n.º [número], e confirmado por Acórdão do Conselho Superior de 26 de Outubro de 2001, foi aplicada ao Dr. [nome], que também usa [nome], titular da cédula profissional n.º [número], a pena disciplinar de três anos de suspensão do exercício da advocacia, por violação do disposto nos artigos 76.º, n.os 1 e 3, 79.º, alíneas a) e c), e 83.º, alíneas g), h), i) e j), do Estatuto da Ordem dos Advogados, todos na redacção anterior à [Lei n.º 80/2001](https://diariodarepublica.pt/dr/detalhe/lei/80-2001-392841), de 20 de Julho.
 
 O cumprimento da presente pena teve início em 28 de Julho de 2002.
 

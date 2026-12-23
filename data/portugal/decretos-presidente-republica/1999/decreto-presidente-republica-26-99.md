@@ -3,8 +3,7 @@ schema_version: '1.0'
 id: pt:dre:493539:por
 title: Decreto do Presidente da República n.º 26/99
 short_title: null
-summary: Revoga, por indulto, por razões humanitárias, a pena acessória de expulsão do País aplicada a José Tomás Gomes da
-  Costa
+summary: Revoga, por indulto, por razões humanitárias, a pena acessória de expulsão do País aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -88,7 +87,7 @@ de 6 de Janeiro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 134.º, alínea f), da Constituição, o seguinte:
 
-A pena acessória de expulsão do País aplicada a José Tomás Gomes da Costa, de 27 anos de idade, no processo n.º 40/96 da 3.ª Secção da 3.ª Vara Criminal de Lisboa é revogada, por indulto, por razões humanitárias.
+A pena acessória de expulsão do País aplicada a [nome], de 27 anos de idade, no processo n.º [número] da 3.ª Secção da 3.ª Vara Criminal de Lisboa é revogada, por indulto, por razões humanitárias.
 
 O presente indulto é concedido sob as seguintes condições resolutivas:
 

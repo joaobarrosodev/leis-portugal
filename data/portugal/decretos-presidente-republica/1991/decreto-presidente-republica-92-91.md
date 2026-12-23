@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:195224:por
 title: Decreto do Presidente da República n.º 92/91
 short_title: null
-summary: Indulta, na parte não cumprida, a pena de prisão aplicada a Ramiro Manuel Reis Moreira
+summary: Indulta, na parte não cumprida, a pena de prisão aplicada a [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto-presidente-republica
@@ -87,7 +87,7 @@ de 21 de Dezembro
 
 O Presidente da República, ouvido o Governo, decreta, nos termos do artigo 137.º, alínea f), da Constituição, o seguinte:
 
-Nos termos do disposto nos artigos 126.º e 127.º do Código Penal, é indultada, na parte não cumprida, a pena de prisão aplicada a Ramiro Manuel Reis Moreira, de 50 anos de idade, no processo n.º 118/81, da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca do Porto, com a condição de, no prazo de 30 dias a contar da publicação deste decreto, se apresentar às autoridades competentes.
+Nos termos do disposto nos artigos 126.º e 127.º do Código Penal, é indultada, na parte não cumprida, a pena de prisão aplicada a [nome], de 50 anos de idade, no processo n.º [número], da 1.ª Secção do 1.º Juízo Criminal do Tribunal Criminal da Comarca do Porto, com a condição de, no prazo de 30 dias a contar da publicação deste decreto, se apresentar às autoridades competentes.
 
 O presente indulto só produz efeitos após o trânsito em julgado da sentença condenatória.
 
