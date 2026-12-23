@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '8'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-001-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-1998-31010281
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-1998-31010281
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 670ddc830efced39012f1fd7edf6aa5b082bba853122cf06bc86fd1b31e7fa30
+  source_sha256: 5d8bbc7c268d06cb3e8262c8bac04a05fd5ae8b9b55c22b29cdeeab2af573c72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:32Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 2/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-001-S0.pdf)
+
+Considerando que a competitividade que caracteriza a moderna economia assenta, cada vez mais, na qualificação dos recursos humanos;
+
+Considerando que a evolução científica e tecnológica obriga as instituições a prosseguir, empenhadamente. uma formação profissional que garanta um desempenho eficiente e eficaz dos seus funcionários;
+
+Considerando que a prossecução de tais desideratos implica o recurso a formadores qualificados, designada-mente em áreas específicas, que não existem na Região;
+
+Assim, ao abrigo do disposto na alínea b) do artigo 24.º do Despacho Normativo n.º 53-A/96, de 17 de Dezembro, conjugado com o disposto na alínea b) do artigo 10.º da Portaria n.º 49/97, de 10 de Julho, autorizo o Centro de Formação da Administração Pública dos Açores, da Direcção Regional de Organização e Administração Pública, a praticar, em relação aos seus formadores externos, recrutados fora da Região, os valores máximos do custo horário cofinanciável, no âmbito do Fundo Social Europeu, estabelecidos nos quadros seguintes:
+
+Formadores recrutados no estrangeiro
+
+Níveis de formação de saída (a) Valor horário 4a 5 14.000.00
+
+3 8.400.00
+
+7.300.00
+
+(a) De acordo com a estrutura dos níveis de formação definida no anexo do Despacho Normativo n.º 53-A/96, de 17 de Dezembro.
+
+Formadores recrutados no Continente
+
+Níveis de formação de saida (a) Valor horário 4a 5 8.000.00
+
+3 6.000.00
+
+1ta2 5.100.00
+
+(a) De acordo com a estrutura dos niveis de formação definida no anexo do Despacho Normativo n.º 53-A/96, de 17 de Dezembro.
+
+21 de Dezembro de 1997. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses.

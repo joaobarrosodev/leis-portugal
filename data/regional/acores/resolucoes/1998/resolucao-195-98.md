@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '971'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/195-1998-31018325
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/195-1998-31018325
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9625a684c06ca1ad8ec31b66960418bfe6aa521145c613bf36c0a8b04d110523
+  source_sha256: 08c89eeb7e48825026a4dd1302c4cd9b9c2f2ac2653257ad4d2eebe3ce3e19f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:31Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 195/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-035-S0.pdf)
+
+Considerando a manutenção dos pressupostos que justificaram a atribuição da ajuda às indústrias de lacticínios sediadas na Região Autónoma dos Açores, ao abrigo da Resolução n.º 149/93, de 30 de Dezembro, cujos efeitos foram sucessivamente prorrogados pelas Resoluções n.ºs 82/94, de 3 de Junho, 118/94, de 15 de Setembro, 16/95, de 2 de
+
+Fevereiro, 70/95, de 25 de Maio, 188/95, de 16 de Novembro, 95/96, de 23 de Maio, 283/98, de 24 de Outubro, e 198/97, de 9 de Outubro;
+
+Assim, ao abrigo do disposto na alínea d) do artigo 2.º do Decreto Regional n.º 6/78/A de 30 de Março, o Governo Regional, no uso dos poderes que lhe são conferidos pela alínea o) artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores resolve o seguinte:
+
+1. Prorrogar até 31 de Dezembro de 1998, o período previsto no n.º 2 da Resolução n.º 149/98, de 30 de Dezembro, com a redacção que lhe foi conferida pela Resolução n.º 198/97, de 9 de Outubro.
+
+Alterar o disposto nos n.ºs 3 e 5 da Resolução n.º 149/93, de 30 de Dezembro, os quais passarão a ter a seguinte redacção:
+
+“3. As quantidades de leite recolhidas pela indústria transformadora são determinadas pelo Instituto de Alimentação e Mercados Agricolas (IAMA), com base nas informações mensais relativas às entregas de cada produtor, bem como nas listagens dos pagamentos efectuados por cada empresa industrial, elementos que, para o efeito deverão ser enviados, mensalmente, ao IAMA.
+
+5. Mediante autorização do Secretário Regional da Economia, o FRA paga a ajuda às empresas indus-triais que recolhem o leite, com referência a períodos mensais”
+
+3. A presente resolução entra em vigor à data da sua publicação.
+
+Aprovada em Conselho do Governo, na Vila da Madalena,
+
+6 de Agosto de 1998. - O Presidente do Governo Regional, em exercício, Roberto de Sousa Rocha Amaral.

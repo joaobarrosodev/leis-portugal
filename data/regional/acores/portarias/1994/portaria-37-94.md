@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '506'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-1994-30925236
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-1994-30925236
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e316c13f64e0e14795d868a2ab04626256d9806ac807154c516b4edf7398a4bb
+  source_sha256: 20985608b92667ec613847e271e5dbf73acbbf9c79348358c98d9d68bc8f0342
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,65 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:04Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 37/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-030-S0.pdf)
+
+Considerando o excedente de batata temporã de consumo, da ordem das 500 toneladas, que existe na Região Autónoma dos Açores, e com maior incidência na ilha de São Miguel;
+
+Considerando que se trata de um produto de grande perecibilidade e que, por isso, torna-se necessário escoá-lo;
+
+Considerando que a manter-se a situação, os preços de oferta continuarão a baixar e, consequentemente, os rendimentos dos agricultores que vivem emgrande parte daquela cultura;
+
+Considerando, finalmente, a necessidade imperiosa de tomar medidas tendo em vista a regularização do mercado, por forma a assegurar o bem-estar das populações;
+
+Assim, manda o Governo da Região Autónomados Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º — É concedido um subsídio de 5$/kg de peso líquido à batata
+
+temporã de consumo, comercializada para fora da Região, devidamente certificada.
+
+a e o 0 0 0 A 1 0 8 st 0 mem
+
+TOTAL DAS ALTERAÇÕES =
+
+Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de
+
+###### Artigo 2.º
+
+1. Este subsídio aplica-se a um quantitativo máximo de 500toneladas de batata de consumo e vigorará de 11 de Julho a 15 de Agosto de 1994.
+
+2.Os pedidos de concessão de subsidio, que serão acompanhados da documentação comprovativa da origem do produto e da concretização da comercialização, deverão ser entregues no Instituto de Alimentação e Mercados Agrícolas
+
+- IAMA, após quinze dias da data da efectivação da comercialização.
+
+3. Os beneficiários da ajuda deverão fazer prova de que o produtor vencedor tomou conhecimento do subsídio, mediante declaração a fomecer pelo IAMA, que deverá ser entregue no organismo pagador aquando do pedido de concessão.
+
+###### Artigo 3.º
+
+O pagamento deste subsídio é suportado pelo orçamento de exercício corrente da Secretaria Regional da Agricultura e Pescas, pelo IAMA, no âmbito do programa 01; projecto 09; acção 01 - transformação e comercialização.
+
+###### Artigo 4.º
+
+O presente diploma produz efeitos a partir de 11 de Julho de 1994.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 18 de Julho de 1994.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 617-618
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-017-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/11-2017-106504979
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/11-2017-106504979
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c3f5c443bdbeadca1c05a317136e3f53222e1110c129c1918d5284bd0ce0f22a
+  source_sha256: 565ef71ae861d789ee98b42b145937ad50e1589f9ce4f2b0fba28b2da256c0f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:58Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 11/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-017-S0.pdf)
+
+A Saudaçor – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A. é uma pessoa colectiva de direito público de natureza empresarial, que tem como objecto principal a prestação de serviços de interesse económico geral na área da saúde, sendo seu objecto principal o planeamento e a gestão do sistema regional de saúde e dos respectivos sistemas de informação, infraestruturas e instalações.
+
+Considerando que a Saudaçor, S.A. encontra-se a negociar a contratação de financiamentos no âmbito da gestão do Serviço Regional de Saúde com o intuito de otimizar os recursos;
+
+Considerando que o pedido de concessão de Aval está instruído com os elementos exigidos pelos artigos 7.º, 8.º e 9.º, do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro - Regime de concessão de avales da Região Autónoma dos Açores.
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a concessão de um aval à Saudaçor – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2 - A presente resolução entra em vigor no dia da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 13 de fevereiro de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+FICHA TÉCNICA
+
+Mutuária: Saudaçor - Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A.
+
+Mutuante: Banco Santander Totta, S.A.
+
+Montante: € 8.000.000,00
+
+Tipo de crédito: Crédito financeiro de médio longo prazo
+
+Prazo da operação: 7 anos
+
+Taxa de juro: Euribor (base 360 dias) a 12 meses, média aritmética simples das cotações do indexante no mês anterior ao período de contagem de juros, com floor zero, acrescida de um spread de 2,75%
+
+Pagamento de Juros: trimestral e postecipados
+
+Garantias: Aval da Região Autónoma dos Açores

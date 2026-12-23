@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '371'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/76-1995-30929491
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/76-1995-30929491
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 06ebf8050bbc41559bd5213ccfba09026e5c8c002d21ad47ce4e85be90fe6a99
+  source_sha256: 931e142c15d81d81f41c9f8c6dfb19c1d6acb83d1a636f123a1f592be773befd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:25Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 76/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-022-S0.pdf)
+
+Considerando que, pelas Resoluções n.ºs 229/86, 82/90 e 137/90, respectivamente, de 4 de Novembro, 19 de Junho
+
+e de 25 de Setembro, foi declarada a utilidade pública urgente da expropriação de diversas parcelas de terreno, necessárias à protecção de captações de águas utilizadas para abastecimento público domiciliário, pelos Serviços Municipalizados de Ponta Delgada;
+
+Considerando que aquelas resoluções conferiam às Secretarias Regionais do Equipamento Social e da Habitação e Obras Públicas autorização para tomar posse administrativa das mencionadas parcelas de terreno, o que, por razões de indisponibilidade financeira, não foi concretizado;
+
+Considerando, ainda, que a Câmara Municipal de Ponta Delgada, através dos seus Serviços Municipalizados, submeteu os processos de aquisição de tais terrenos a candidatura ao PEDRAA Il.
+
+Assim, ao abrigo do disposto na alínea 9) do n.º 1 do artigo
+
+229.º da Constituição, e em execução do artigo 17.º do Código das Expropriações, aprovado pelo Decreto-Lei n.º 438/91, de 9 de Novembro, conjugado com o artigo 71.º da Lei n.º 2//92, de 9 de Março, o Governo resolve:
+
+1- Revalidar a declaração de utilidade pública urgente da expropriação das parcelas necessárias à protecção das captações de águas, utilizadas para abastecimento público domiciliário pelos Serviços Municipalizados de Ponta Delgada, a que se referem as Resoluções n.ºs 229/86, 82/90 e 137/90, respectivamente, de 4 de Novembro, 19 de Junho e de 25 de Setembro, autorizando a Câmara
+
+Municipal de Ponta Delgada (Serviços
+
+Municipalizados) a tomar posse administrativa das mesmas, já que tal acto se torna indispensável à concretização imediata da obra.
+
+2- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 10 de Maio de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

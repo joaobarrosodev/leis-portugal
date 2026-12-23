@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2266'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-102-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-102-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/98-2012-31912170
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/98-2012-31912170
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-102-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9306a574521856613c1835c1cce898903cde58ecc77139d9f624647c50fd75e5
+  source_sha256: a2871966a59135a55c2a39174448b24c1d2bce46d6471fd06bccd99c85b5ea8f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,93 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:55Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 98/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-102-S0.pdf)
+
+Nos termos da alínea j), do artigo 88.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 2, do artigo 24.º da Lei n.º 79/98, de 24 de novembro, alterado pela Lei n.º 62/2008, de 31 de outubro, o Conselho do Governo resolve:
+
+Aprovar e apresentar à Assembleia Legislativa da Região Autónoma dos Açores, para efeitos de apreciação e aprovação nos termos da lei, a conta da Região Autónoma dos Açores referente ao ano económico de 2011, cujos mapas síntese constam em anexo à presente resolução, da qual fazem parte integrante.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 21 de junho de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo II
+
+Resumo da Receita por Capítulos
+
+Anexo III
+
+Resumo da Despesa
+
+(Classificação orgânica)
+
+Anexo IV
+
+Despesas por Departamentos e por Capítulos da R.A.A.
+
+Anexo V
+
+Resumo da Despesa
+
+(Classificação Económica)
+
+Anexo VI
+
+Despesas Públicas
+
+(Classificação Funcional)
+
+Anexo VII
+
+Despesas da Região, cruzadas segundo a classificação económica/orgânica
+
+Anexo VIII
+
+Despesas da Região, cruzadas segundo as classificações funcional/orgânica
+
+Anexo IX
+
+Despesas da Região, segundo as classificações económica/funcional
+
+Anexo X
+
+Síntese
+
+Execução Orçamental dos Fundos e Serviços Autónomos
+
+Anexo XI
+
+Receitas Globais dos Fundos e Serviços Autónomos
+
+Segundo a Classificação Orgânica
+
+Anexo XII
+
+Despesas Globais dos Fundos e Serviços Autónomos
+
+Segundo a Classificação Orgânica
+
+Anexo XIII
+
+Despesas Globais dos Fundos e Serviços Autónomos
+
+Especificadas Segundo a Classificação Funcional
+
+Anexo XIV
+
+Despesas Globais dos Fundos e Serviços Autónomos
+
+Especificadas Segundo a Classificação Económica

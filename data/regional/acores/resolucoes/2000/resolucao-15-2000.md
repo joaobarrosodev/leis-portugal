@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '252'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/15-2000-31057297
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/15-2000-31057297
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d8436c580c66cb0bb59ea0818f4454f078e7a931bbf60fb76984842be4d5968d
+  source_sha256: 46ae6c5de4a0bda0b251b918a0d782d75680c0842869f958588f0d36fdae3f4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:46Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 15/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf)
+
+Considerando o interesse da Região em viabilizar a instalação de um empreendimento turístico (estabelecimento hoteleiro) que contribuirá para o aumento da capacidade de alojamento da Região em 100 camas, na Rua Carvalho Araújo, em Ponta Delgada;
+
+Considerando que o desenvolvimento turístico da Região Autónoma dos Açores constitui um sector privilegiado do desenvolvimento regional;
+
+Considerando que o empreendimento turístico em causa englobará a recuperação de um edifício considerado pela Direcção Regional da Cultura como possuidor de relevante valor histórico e arquitectónico.
+
+Considerando que o respectivo projecto de construção se encontra aprovado pela Câmara Municipal de Ponta Deigada;
+
+Considerando, ainda, que foi aprovado o projecto de investimento, no valor de cerca de 700 mil contos, no âmbito do SIFIT III, cuja comparticipação financeira ultrapassa ligeiramente os 366 mil contos;
+
+Considerando, finalmente, que o estabelecimento hoteleiro a instalar foi declarado de utilidade turística, a título prévio, pelo Despacho SRE/98/172 do Secretário Regional da Economia, publicado no Jornat Oficial, 4 série, n.º 44, de
+
+02.11.99.
+
+Assim, nos termos da alinea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1- Ceder, a título definitivo e oneroso, sob o regime do Decreto-Lei n.º 97/70, de 13 de Março, à Sociedade Empreendimentos Turísticos, Lda., o prédio urbano, sito à Rua Carvalho Araújo, 31, 33 e 35, na freguesia de São Sebastião, em Ponta Delgada, inscrito na respectiva matriz predial sob o artigo 385.º e descrito na Conservatória do Registo Predial de Ponta Delgada a favor da Região Autónoma dos Açores comon.º 16.657, a fls. 85, Livro G -106, de 82.02.21.
+
+2- O referido imóvel destina-se à implantação de um estabelecimento hoteleiro, conforme projecto aprovado pela Câmara Municipal de Ponta Delgada.
+
+3- A cessionária pagará a importância de 40 200 0008, pela cedência ora autorizada. No acto da assinatura do auto de cessão será efectuado o pagamento de 40% daquele valor e os restantes 60%, em duas prestações iguais, no prazo de um ano a contar daquela data.
+
+CELT li am
+
+4 — Acessionária obriga-se a construir o empreendimento turístico de acordo com o projecto aprovado e no prazo previsto no projecto de investimento.
+
+5 - O prédio urbano em causa reverterá para o património da Região Autónoma dos Açores, livre de ónus ou encargos, se a cessionária não construir o empreendimento turístico ou não cumprir culposamente qualquer das condições da cessão.
+
+6 - Em caso de reversão, e salvo motivo de força maior atendível pela cedente, a cessionária não tem direito à restituição das importâncias pagas nem a indemnização por benfeitorias realizadas, nos termos do n.º 1 do artigo 2.º do Decreto-Lei n.º 97/70, de 13 de Março.
+
+7 — Construído o empreendimento, a cessionária fica vinculada a obter a confirmação da utilidade turística do empreendimento, nos termos da legislação em vigor.
+
+8 - O auto de cessão será elaborado pela Direcção de Serviços do Património, o qual constitut título bastante para a realização dos necessários registos.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 25 de Janeiro de 2000. - O Presidente do Governo, Carlos Manuel! Martins do Vale César.

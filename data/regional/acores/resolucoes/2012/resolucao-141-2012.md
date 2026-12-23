@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3443'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-2012-31920141
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/141-2012-31920141
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fdd9912a5e0b37ebe8904878158b9408e0a567dab777f8781e64d8f8f75fa487
+  source_sha256: e623882effd20d748deb5d7ca712fcae9f309c39fa59e8e8127ba8fe84ad6c60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:59Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 141/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-153-S0.pdf)
+
+Considerando que, com a publicação da Lei de Bases da Atividade Física e do Desporto, Lei n.º 5/2007, de 16 de janeiro, foram definidas as bases das políticas de desenvolvimento da atividade física e do desporto assentes nos princípios da universalidade e da igualdade, da ética desportiva, da coesão e da coordenação, da descentralização e da colaboração;
+
+Considerando que, no desenvolvimento das bases acima referidas, o Decreto Legislativo Regional n.º 21/2009/A, de 2 de dezembro, alterado pelo Decreto Legislativo Regional n.º 2/2012/A, de 12 de janeiro, veio definir o quadro geral do apoio a prestar pela administração regional autónoma ao desenvolvimento da atividade desportiva não profissional, da promoção desportiva, da formação dos recursos humanos no desporto, do desporto de alto rendimento, da proteção dos desportistas e das infraestruturas desportivas no âmbito do desporto para todos e do desporto federado;
+
+Considerando que aquele diploma seguiu, entre outros, os princípios da transparência dos apoios ao associativismo desportivo e da promoção da excelência desportiva;
+
+Considerando o projeto de desenvolvimento desportivo de atividade competitiva de âmbito internacional apresentado pelo Candelária Sport Club, com vista à participação na fase de grupos da Liga Europeia de Hóquei em Patins, seniores masculinos, 2012/2013 e envolvendo três deslocações;
+
+Considerando que, em matéria de atividade competitiva de âmbito internacional, o mesmo diploma determina que as respetivas comparticipações financeiras destinam-se à participação em quadros competitivos previamente acordados com a administração regional autónoma, sendo concedidas por resolução do Conselho do Governo;
+
+Assim, nos termos do artigo 32.º do Decreto Legislativo Regional n.º 21/2009/A, de 2 de dezembro, alterado pelo Decreto Legislativo Regional n.º 2/2012/A, de 12 de janeiro, o Conselho do Governo resolve:
+
+1. Apoiar o Candelária Sport Clube no projeto de desenvolvimento desportivo de atividade competitiva de âmbito internacional para participar na fase de grupos da Liga Europeia de Hóquei em Patins, Seniores Masculinos, 2012/2013.
+
+2. Determinar que o apoio total é de 82.842,47 (oitenta e dois mil oitocentos e quarenta e dois euros e quarenta e sete cêntimos), a suportar pelo orçamento do Fundo Regional do Desporto.
+
+3. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 26 de setembro de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

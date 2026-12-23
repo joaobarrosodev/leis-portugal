@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '655'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-042-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/77-1997-30908162
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/77-1997-30908162
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 20dc6b1730a1efc06c4e27014f49b580726c401c8a842104554f3d2346389ef7
+  source_sha256: 590795d6e942f193f3bf0d161675741e1dee5d13b828b02d5dc24344810f092d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:39Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 77/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-042-S0.pdf)
+
+O regime de concessão de avales pela Região Autónoma prevê uma comissão a fixar pelo Secretário Regional da Presidência para as Finanças e Planeamento.
+
+A presente portaria estabelece na matéria, por razões óbvias, um tratamento diferenciado entre as entidades privadas e as que prosseguem fins públicos.
+
+Assim, manda o Governo da Região Autónoma dosAçores, pelo Secretário Regional da Presidência para as Finanças e Planeamento, ao abrigo do artigo 16.º do Decreto Legislativo Region! n.º 23/87/A, de 3 de Dezembro, o seguinte:
+
+1- A comissão a pagar em 1997 pelos beneficiários dos avales concedidos pela Região Autónoma é de 0,25.
+
+2- Excluem-se do número anterior, sendo-lhes aplicável ataxa zero, as entidades com a natureza de instituto público, empresa pública ou sociedade sob gestão pública, as empresas concessionárias de serviços e, ainda, sociedades com participações maioritariamente públicas.
+
+Secretaria Regional da Presidência para as Finanças e Planeamento.
+
+Agrupamentos económicos Dotação
+
+(1) 2 21)
+
+(Contos)
+
+Execução %
+
+12 282 205 2 066 846 16,83%
+
+33 432 240 7 447191 22,28%
+
+115 516 240 45112413 39,05%
+
+31 500 000 13711 894 43,53%
+
+147 016 240 58 824 307 40,01%
+
+Assinada em 3 de Outubro de 1997.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral.

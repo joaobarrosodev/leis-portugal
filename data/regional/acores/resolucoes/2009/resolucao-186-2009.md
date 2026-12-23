@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3683'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-190-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-190-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/186-2009-31678158
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/186-2009-31678158
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-190-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5742284b93a6f5ee8ff40d06baf31effdd56503c9ab8a7654a7d89895875f02d
+  source_sha256: 90ba24c20cb15e72bf92be0ef9b84fdef3995ed41d12d9f834a6f94f533ca137
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:18Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 186/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-190-S0.pdf)
+
+Considerando que se encontra em fase de implementação o projecto do Parque Tecnológico de São Miguel, no concelho de Lagoa;
+
+Considerando que é prática comum, no universo nacional e internacional, os parques tecnológicos serem conhecidos por uma designação curta, que, para além de facilitar a sua divulgação, reflicta a identidade funcional e geográfica, a missão ou o projecto de trabalho a que respeita;
+
+Considerando que é necessário motivar os cidadãos para a participação em projectos e decisões de interesse público regional;
+
+Considerando que é necessário sensibilizar a população para uma nova concepção de trabalho no seio de um parque de ciência e tecnologia;
+
+Considerando o interesse que existe na divulgação deste projecto, no âmbito do sistema científico e tecnológico regional.
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1.Autorizar a Secretaria Regional da Ciência, Tecnologia e Equipamentos a lançar um concurso de ideias com o objectivo de seleccionar uma designação original para o futuro Parque Tecnológico de São Miguel.
+
+2.O regulamento do concurso, incluindo a natureza e o número dos prémios a atribuir, é aprovado pelo Secretário Regional da Ciência, Tecnologia e Equipamentos, a quem também compete designar o júri do concurso.
+
+3.A presente resolução produz efeitos imediatos.
+
+Aprovada em Conselho do Governo Regional, na Vila do Corvo, em 12 de Novembro de 2009.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

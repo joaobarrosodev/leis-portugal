@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '600'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-1996-30922608
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-1996-30922608
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b8e5ba02330b876f13ce641b32553f47a49377ed1a9f8013bcb9686f65ae221e
+  source_sha256: e84046c18d7f2b0586deb9b2c794c2868bc871df441cb32a2a38063891b85ad5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:50Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 53/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-032-S0.pdf)
+
+O aumento da produção de leite que se tem verificado nos
+
+Açores nos últimos anos fez com que a quota leiteira que se encontra distribuida na Região fosse preenchida quase na
+
+totalidade, o que traz como consequência que os volumes de leite libertados para a reserva nacional na Região sejam cada vez menores.
+
+Tal situação, aliada à dificuldade que se tem verificado no acesso da Região a quantitativos de leite tibertado noutras regiões do país, é responsável por estrangulamentos ao desenvolvimento de projectos de reestruturação das explorações agricolas.
+
+Muitos desses projectos são objecto de financiamento comunitário, estando a sua aprovação dependente da disponibilidade de quota leiteira.
+
+Deste modo, e considerando:
+
+- que o apuramento final da campanha de produção 95/96 nos Açores, agora concluído, revela uma recuperação de leite para a reserva insuficiente para fazer face ao volume dos projectos apresentados na Região;
+
+- as demoras e incertezas que envolvem a candidatura desses projectos a quantitativos de leite libertados noutras regiões do país;
+
+- Os prejuízos económicos e sociais que decorrem da não aprovação atempada desses projectos.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, ao abrigo da alínea 0) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+A atribuição das prioridades de acesso dos produtores de leite a quantidades de referência a partir da reserva nacional, previstas no artigo 1.º da Portaria n.º 70/94, de 9 de Dezembro, com as alterações introduzidas pelo artigo 1.º da Portaria n.º 64/95, de 14 de Setembro, será feita tendo em consideração, por ordem descrescente de prioridade, as seguintes situações:
+
+a) Projectos apresentados ao abrigo do Regulamento (CEE) n.º 2328/91 e da Portaria Regional n.º 25/95, de 27 de Abril, cujas explorações são objecto de transferência em consequência do disposto no Regulamento (CEE) n.º 2079/92
+
+(cessação da actividade agricola);
+
+b) Projectos candidatos a financiamento ao abrigo do disposto no Regulamento (CEE) n.º 2328/91 e da Portaria Regional n.º 25/95, de 27 de Abril,
+
+c) Outros pedidos de acesso à reserva com Plano de Desenvolvimento apresentados nos termos do artigo 2.º da Portaria Regional n.º 70/94, de 9 de Dezembro.
+
+Em tudo o mais vigora o disposto nas Portarias Regionais n.ºs 70/94, de 9 de Dezembro, e 64/95, de 14 de Setembro.
+
+O presente diploma produz efeitos à data da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 22 de Julho de 1996.
+
+O Secretário Regional daAgricultura e Pescas, Adolfo Ribeiro

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3851'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-192-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-192-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/172-2010-31778160
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/172-2010-31778160
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-192-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2d5df809831827e76f501416b3d19381fe88979c621e1414541c84da7b5cc371
+  source_sha256: 445b64012a6c60659ac8d0aa5c0aff767bed46709631c436b2ae2c5ec0cf639e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:33Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 172/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-192-S0.pdf)
+
+Considerando os objectivos do Governo Regional de prosseguir as intervenções que visam a defesa e valorização do património arquitectónico e cultural da Região, foi a Direcção Regional da Cultura, pela Resolução do Conselho do Governo n.º 69/2008 de 20 de Maio, autorizada a lançar um concurso público com vista à adjudicação da empreitada de construção da “Nova Biblioteca Pública e Arquivo Regional de Angra do Heroísmo”.
+
+Considerando que após conclusão dos procedimentos administrativos de avaliação das propostas, a empreitada em apreço foi adjudicada ao Consórcio FDO-Construções, SA / Construções Couto e Couto, Lda, pela quantia de € 11.331.647,54 (onze milhões trezentos e trinta e um mil seiscentos e quarenta e sete euros e cinquenta e quatro cêntimos), acrescida do IVA à taxa legal de 14%, perfazendo o valor total de € 12.918.078,20 (doze milhões novecentos e dezoito mil setenta e oito euros e vinte cêntimos), com um prazo de execução de 19 meses, contado a partir da datada consignação da empreitada, pela Resolução do Conselho do Governo n.º 9/2009 de 19 de Janeiro.
+
+Considerando que já no decorrer da execução da empreitada, e por decisão do dono da obra, se entendeu alterar, não só a funcionalidade do edifício, não transferindo para ali os seus serviços, conforme previsto no projecto de execução, passando este a ser ocupado unicamente pela Biblioteca Pública e Arquivo Regional, implicando a alteração do programa funcional que gerou a sua concepção, como ainda a alteração dos espaços administrativos da Biblioteca, tendo havido necessidade, desde logo, de se considerarem trabalhos e quantidades de trabalhos inicialmente não previstos;
+
+Considerando, por outro lado, que se optou pela execução de uma laje na cobertura das caleiras técnicas do piso -1 por se constatar que esta seria uma solução mais económica e funcional comparativamente com a inicialmente prevista em lajetas pré-fabricadas,
+
+Considerando as justificações, motivos e razões que enquadram a preparação deste segundo adicional, cujos objectivos visam a qualidade final da intervenção e a minimização dos recursos financeiros afectos à presente empreitada.
+
+Considerando, com base na informação prestada pela fiscalização da obra que o custo destes trabalhos a mais importam globalmente em 230.209,41€ (duzentos e trinta mil, duzentos e nove euros e quarenta e um cêntimos), que compensado pelos trabalhos a menos, no montante de 1.285,76€ (mil, duzentos e oitenta e cinto euros e setenta e seis cêntimos), origina um acréscimo de custo da empreitada de 228.923,65€ (duzentos e vinte e oito mil, novecentos e vinte e três euros e sessenta e cinco cêntimos), a acrescer do IVA, o que equivale a uma percentagem adicional de cerca de 2,02% do valor da adjudicação inicial da
+
+empreitada, percentagem que somada à do 1.º adicional, totaliza um aumento de despesa de 4,55%.
+
+Considerando que a despesa tem enquadramento orçamental no Capítulo 40 (quarenta), Programa 04 (zero quatro), Subdivisão 02 (zero dois), Código 070104, (zero, sete, zero, um, zero, quatro) alínea D, Orçamento 2010.
+
+Assim, no uso das competências conferidas pelas alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e em conjugação com a alínea e) do n.º 1 do artigo 20.º do Decreto Legislativo Regional n.º 25/2009/A, de 30 de Dezembro, e da alínea a) do n.º 1 do artigo 16.º do Decreto Regulamentar Regional n.º 2/2010/A, de 27 de Janeiro, dos artigos 35.º e 36.º do Código do Procedimento Administrativo, dos artigos 4.º e 27.º do Decreto-Lei n.º 197/99, de 8 de Junho, dos n.ºs 1 e 7 do artigo 26.º, dos artigos 116.º a 120.º e dos n.ºs 2 e 3 do artigo 151.º, todos do Decreto-Lei n.º 59/99, de 2 de Março, e do n.º 1 do artigo 16.º do Decreto-Lei n.º 18/2008, de 29 de Janeiro, o Conselho do Governo resolve:
+
+1. Autorizar a realização dos trabalhos a mais, que compensados pelos trabalhos a menos, no montante de 1.285,76€, originam um acréscimo de custo no montante de global de
+
+228.923,65€ (duzentos e vinte e oito mil, novecentos e vinte e três euros e sessenta e cinco cêntimos) acrescido do IVA, no âmbito da empreitada de construção da “Nova Biblioteca Pública e Arquivo Regional de Angra do Heroísmo”.
+
+2. Autorizar a prorrogação do prazo da empreitada em 93 (noventa e três) dias.
+
+3. Delegar no Director Regional da Cultura, as competências para autorizar a correspondente despesa, referida no n.º 1, para aprovar a minuta do contrato a celebrar, autorizar a sua celebração, e para outorgar no mesmo em nome e representação da entidade adjudicante, bem como, para praticar todos os actos subsequentes que, nos termos da lei, sejam cometidos à entidade adjudicante.
+
+4. O presente despacho produz efeitos imediatos.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 8 de Dezembro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

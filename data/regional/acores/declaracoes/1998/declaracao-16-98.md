@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '669'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/16-1998-31014570
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/16-1998-31014570
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b8710cc6feb141fd4e73e72b47f7e42dc2bfd66386e5a3b9434db1ff33257936
+  source_sha256: 34c8e28ff1aa79f0202fc1ebd35fd907d11162d68c548dce7f971457e98bc185
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:55Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 16/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-022-S0.pdf)
+
+A Resolução n.º 75/98, de 2 de Abril, que concede à AGESPI - Associação para a Gestão do Parque Industrial da Ilha Terceira, e gestão e exploração do Parque Industrial da ilha Terceira, bem como dos terrenos que lhe estão afectos, publicada no Jornal Oficial, | série, n.º 14, de 2 de Abril de 1998. p. 353, contém algumas incorrecções que se rectificam.
+
+Assim, onde se lê, na p. 354, no contrato de concessão:
+
+“4. ... descritos na Conservatória do Registo Predial da Praia da Vitória sob os n.ºs ... 322499, fls. 43v., L.º B-86 ...”,
+
+deverá ler-se:
+
+“4. ... descritos na Conservatória do Registo Predial da Praia da Vitória sob O n.ºs ... 32499, fls. 43v, L.º B-86 ...”.
+
+Adiante onde se lê no n.º 3, da cláusula 1.º do contrato:
+
+“3. A presente concessão é feita pelo prazo de 30 dias.”.,
+
+deverá ler-se:
+
+“3. A presente concessão é feita pelo prazo de 30 anos.”.
+
+19 de Maio de 1998. - O Secretário - Geral, António de Oliveira Rodrigues.
+
+Ss 5
+
+a E io:
+
+A ê
+
+\<“MB\<
+
+Depestto te gui DS PUYNS

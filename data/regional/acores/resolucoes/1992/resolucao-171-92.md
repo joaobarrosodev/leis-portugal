@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '718'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/171-1992-30943009
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/171-1992-30943009
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5d4e0d27dbd6bd03be14724e46d2f87b4d1aba7bc4c1e2f8c3e6b8c0355db96b
+  source_sha256: 111650e30ae3fd0fb4d0fbe1fb204e601edc7b1793923160d1e751aa689b83ec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:48Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 171/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S1.pdf)
+
+Na prossecução da política de habitação definida pelo Governo, a Região Autónoma dos Açores tem vindo a adquirir glebas de terreno que, depois de urbanizadas, se destinam à sua cedência em propriedade plena, em condições de preço que nunca ultrapasse os custos teais dos terrenos e das respectivas infraestruturas, para empreendimentos relativos à habitação social e à auto-construção de habitação própria.
+
+Assim, no uso da faculdade de administrar e dispor do património regional, que lhe é conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Autorizar as Secretarias Regionais das Finanças e Planeamento, e da Habitação e Obras Públicas a procederem à cedência, em propriedade plena, segundo as normas constantes das Resoluções n.ºs 54/81, de 9 de Junho, e 71/89, de 4 de Julho, aos interessados em construir habitação própria, em regime de auto-construção, dos lotes que integram os terrenos sitos à freguesia de Rosário, concelho de Lagoa, pertencentes à Região, a que se refere a Resolução n.º 157/83, de 27 de Setembro, que declarou a sua utilidade pública urgente, inscritos na matriz predial sob os artigos n.ºs146 e 147, da Secção P e descritos na Conservatória do Registo Predial de Lagoa, sob os nºs 406/Rosário e 120/Rosário.
+
+2- A cessão de cada um dos lotes de terreno a que se refere o número anterior será autorizada por despacho conjunto dos Secretários Regionais das Finanças e Planeamento, e da Habitação e Obras Públicas, escolhidos que sejam os cessionários, de acordo com as regras constantes das citadas Resoluções n.ºs 54/81 e 71/89, de 9 de Junho e de 4 de Julho, respectivamente.
+
+3- Do despacho conjunto previsto no número anteror constarão, obrigatoriamente, os seguintes elementos:
+
+a) Identificação do cessionário;
+
+b) Descrição do lote a ceder;
+
+c) Fixação do preço base do lote e da respectiva percentagem a pagar pelo cessionário, nos termos do n.º 12 da citada Resolução n.º 54/81 e da Resolução n.º 71/89;
+
+d) | Indicação da entidade ou funcionário que outorgará na escritura de cessão, em representação da Região Autónoma dos Açores.
+
+4 - O modelo geral da minuta das escrituras de cessão será elaborado pelos serviços competentes da Secretaria Regional das Finanças e Planeamento.
+
+Aprovada em Conselho, Ponta Delgada, 8 de Setembro de 1992. - O Presidente do Governo, João Bosco Mota Amaral,

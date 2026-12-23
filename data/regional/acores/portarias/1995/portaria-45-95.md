@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '470'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/45-1995-30922580
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/45-1995-30922580
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 23f9ee7799eb35760d3a4f675a7456dca7d924cd4619ac986104c65dd5d4036c
+  source_sha256: 3b77e108259427ac214b1744f398f304d9d958d3bcf92c9ad7e8a18a70e7bd1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:48Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 45/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf)
+
+Constata-se presentemente um excedente na oferta de novilho para abate, o qual tem originado uma diminuição acentuada dos preços à produção.
+
+Esta situação, deve-se não apenas à marca da sazonalidade da produção, mas também a uma situação conjuntural nos mercados tradicionais, que dificulta a colocação do produto no exterior.
+
+Assim, torna-se necessário implementar mecanismos de apoio ao escoamento de novilho, por forma a evitar situações de excedentes sem colocação no mercado, com reflexos negativos nos circuitos económicos da produção e do comércio de came de bovino.
+
+Nestas circunstâncias, manda o Governo Regional dos Açores, ao abrigo do disposto na alínea 0) do artigo 56.º do Estatuto Político e Administrativo dos Açores, através do Secretário Regional da Agricultura e Pescas, o seguinte:
+
+1. É atribuída uma comparticipação no valor de 40$ por quilograma às carcaças de novilho com peso superior a 200 quilogramas, deduzido o enxugo, comercializadas com destino aos mercados extemos à Região.
+
+2. É também atribuída uma comparticipação no valor de 10 000$ por cabeça, aos novilhos com idade superior a dezoito meses comercializados em vivo com destino aos mercados extemos à Região.
+
+3. A medida referida nos número anteriores será aplicada a uma quantidade máxima de 1 200 animais, comercializados em vivo ou em carcaça, tendo por limite temporal o mês de Julho do corrente ano.
+
+4. Poderão beneficiar da medida ora instituída os operadores que façam prova junto do AMA, mediante a apresentação dos documentos mencionados no ponto 5, de terem procedido em confomidade com o disposto no presente diploma.
+
+5. Os documentos referidos no número anterior são os seguintes:
+
+a) No caso de comercialização em carcaça:
+
+Declaração do matadouro onde conste a relação e identificação dos animais abatidos, pesos das respectivas carcaças, data de contentorização e identificação dos contentores utilizados.
+
+Documento sanitário de transito, emitido pelos Serviços da Direcção Regional do Desenvolvimento Agrário.
+
+Cópia autenticada do conhecimento de
+
+embarque.
+
+b) No caso da comercialização em vivo:
+
+Listagem autenticada pelos Serviços da Direcção Regional do Desenvolvimento Agrário, onde conste a identificação dos animais a embarcar, as respectivas idades e a identificação dos contentores utilizados.
+
+Documento sanitário de transito, emitido pelos Serviços da Direcção Regional do Desenvolvimento Agrário.
+
+Cópia autenticada do conhecimento de
+
+embarque.
+
+6. Os pedidos de comparticipação serão considerados por ordem de entrada no IAMA, até ao limite previsto no número 3.
+
+7. Os encargos resultantes do estipulado no presente diploma serão suportados pelo Orçamento Privativo do IAMA - Instituto de Alimentação e Mercados Agrícolas, através do programa 01 - agricultura, projecto 1.9, transformação e comercialização.
+
+8. A presente portaria produz efeitos a partir de 1 de Julho de 1995.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 3 de Julho de 1995.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

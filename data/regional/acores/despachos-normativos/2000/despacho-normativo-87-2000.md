@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '556'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/87-2000-31073516
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/87-2000-31073516
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f19adc07d535312ee3f80efe8f23bfa8acc604d332c4c7b3f53b65f745e8092d
+  source_sha256: 60655a585b24b5e0b1f2bb666bdc56b21b17b25550b22d3cbe2a14c4db6b00de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:42Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 87/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-021-S0.pdf)
+
+Carreira N.º de tugares
+
+de 25 de Maio Pessoal técnico superior 3
+
+A fim de permitir o preenchimento dos lugares criados no Técnico profissional de arquivo 1 âmbito da reestruturação da orgânica dos serviços da
+
+Assembleia Legislativa Regional, torna-se necessário recor- Assistente administrativo 2 rer à via de descongelamento de admissões, de acordo com
+
+os artigos 12.º e 13.º do Decreto-Lei n.º 41/84, de 3 de Feve- Telefonista 2 reiro, aplicado à Região pelo Decreto Legislativo Regional
+
+n.º 5/87/A, de 26 de Maio. Auxiliar administrativo 6
+
+Assim, a Mesa da Assembleia Legislativa Regional, ao
+
+abrigo da alínea c), do n.º 1, do artigo 48.º da Resolução Motorista de ligeiros 3 n.º 24/98/A, de 4 de Novembro, resolve:
+
+São descongeladas e autorizadas as admissões, para O Mordomo 1
+
+quadro de pessoal da Assembleia Legislativa Regional dos
+
+Açores, de pessoal não vinculado à Administração, de acor- 9 de Maio de 2000. - O Presidente da Assembleia Legislativa do com o mapa seguinte: Regional dos Açores, Humberto Trindade Borges de Melo.

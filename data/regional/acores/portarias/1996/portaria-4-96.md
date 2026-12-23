@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '54'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-1996-30922065
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-1996-30922065
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8768be8bfb1c8141935a23e40d1f132a53949e03cd74db70f6fc6e519d6a705a
+  source_sha256: 7dd53e1a73a3e38d8d0801ab6d9145fed912640f1ef6555b3311b05775072182
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:47Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-003-S0.pdf)
+
+O Decreto-Lei n.º 312/88, de 7 de Dezembro, na redacção que lhe foi dada pelo Decreto-Lei n.º 178/91, de 14 de Maio, transpõe para o direito interno a Directiva do Conselho 66//403/CEE, de 14 de Junho, relativa à produção, certificação e comercialização de batata-semente:
+
+Pelo Despacho Normativo n.º 1/95, de 4 de Janeiro, foi transposta para o direito interno a Directiva da Comissão 93/A7/CEE, de 30 de Março, que determina medidas de carácter fitossanitário mais restritivas do que as previstas na Directiva do Conselho 66/403/CEE, de 14 de Junho, para definir as classes comunitárias de batata-semente de base e as condições e designações aplicáveis a essas classes;
+
+Pela Decisão da Comissão 93/231/CEE, de 30 de Março, é autorizado que alguns Estados-Membros, na totalidade do seu território, ou em parte dele, restrinjam a comercialização de batatas-semente às batatas-semente de base das classes comunitárias, definidas na Directiva da Comissão 93/17/CEE, de 30 de Março;
+
+Considerando que a Comissão, pela Decisão 95/21/CEE, de 2 de Fevereiro, autoriza que Portugal, para zonas da Região Autónoma dos Açores acima dos trezentos metros, limite a comercialização de batata-semente às classes comunitárias, definidas na Directiva da Comissão 93/17/CEE, de 30 de Março;
+
+Considerando que, pela Portaria n.º 344/94, de 1 de Junho, que define as medidas de protecção titossanitária destinadas a evitar a introdução e dispersão, no território nacional e comunitário, de organismos aos vegetais e produtos vegetais, nos termos da Directiva da Comissão 92/76/CEE, de 6 de
+
+Outubro, é reconhecido que a Região Autónoma dos Açores constitui zona protegida da União Europeia relativamente aos organismos nocivos para a cultura da batata, entre outras, Liptinotarsa decemlineata (Say) e “Beet necrotic yellow vein virus”,
+
+Considerando a imprescindibilidade de defesa fitossanitária da Região;
+
+Assim, ao abrigo do disposto no n.º 4 do artigo 1.º do Decreto Legislativo Regional n.º 30/89/A, de 20 de Setembro, manda o Governo da Região Autónoma dos Açores, através do Secretário Regional da Agricultura e Pescas, o seguinte:
+
+1.º A produção de batata-semente é restringida às classes comunitárias de batata-semente da categoria base.
+
+2º Acomercialização de batata-semente só é autorizada para batata-semente de base das classes
+
+comunitárias produzida;
+
+a) Na Região Autónoma dos Açores;
+
+b) Em regiões igualmente produtoras de batata--semente de base das classes comunitárias de
+
+Estados-Membros da União Europeia, nas
+
+condições definidas na Decisão da Comissão
+
+93/231/CEE, de 30 de Março.
+
+3.º A presente portaria entra em vigor à data da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 3 de Janeiro de 1996.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

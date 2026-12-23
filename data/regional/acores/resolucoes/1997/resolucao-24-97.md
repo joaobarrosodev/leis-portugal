@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '77'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-1997-30910946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-1997-30910946
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7cab18b766477017555cf8c77c7960d18ce1fff26197ba4e65d33c32cac0b52c
+  source_sha256: aa4e5288ca3dae170e3508d2c0fdba828310fe1b4bb4a6f110c036204bd5067a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:14Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 24/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-006-S0.pdf)
+
+O Governo pretende reestruturar o quadro institucional dos incentivos financeiros ao investimento.
+
+No âmbito deste objectivo, a presente resolução atribui competência ao Secretário Regional da Economia para definir o serviço que procederá à gestão, a nível regional, do Programa de Apoio à Modernização do Comércio (PROCOM) e do Programa Estratégico de Dinamização e Modernização da Indústria Portuguesa (PEDIP II).
+
+Assim, nos termos do disposto no artigo 73.º do Estatudo Político-Administrativo da Região Autónoma dos Açores conjugado com o disposto no artigo 41.º do Decreto-Lei n.º 184/94, de 1 de Julho, e no artigo 23.º do Decreto-Lei n.º 177/94, de 27 de Junho, o Governo resolve:
+
+1 - As competências da Direcção Regional do Comércio, Indústria e Energia, previstas na Resolução n.º 145/94, de 17 de Novembro, com a redacção dada pela Resolução n.º 264/96, de 10 de Outubro, bem como na Resolução n.º 142/94, de 3 de Novembro, com a redacção dada pela Resolução n.º 265/96, de 10 de Outubro, passam a ser exercidas pelo serviço que for definido por despacho normativo do Secretário Regional da Economia.
+
+2- On.º7 da Resolução n.º 142/94, de 3 de Novembro, com a redacção dada pela Resolução n.º 265/96, de 10 de Outubro, passa a ter a seguinte redacção:
+
+“7 - O representante da Região Autónoma dos Açores nas comissões de selecção e na Comissão de Orientação e Acompanhamento do PEDIP
+
+Il é designado pelo Secretário Regional da Economia”.
+
+3- On 8 da Resolução n.º 145/94, de 17 de Novembro, com a redacção dada pela Resolução n.º 264/'96. de 10 de Outubro. passa a ter a seguinte redacção:
+
+“8 - O representante da Região Autónoma dos Açores na comissão de avaliação do PROCOM é designado pelo Secretário Regional da Economia”.
+
+4- A presente resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho, Ponta Delgada, 17 de Janeiro de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

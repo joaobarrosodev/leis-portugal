@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '246'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/63-1990-30935985
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/63-1990-30935985
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0b38742131223949344ca1e3accc1072965502e9c8a5e1a257cd9894428d271b
+  source_sha256: 849d19d50fdf58208cc4e6dd7fdf4c3c2193e58b1834371be493856dbf350b51
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:01Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 63/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-014-S0.pdf)
+
+Os recursos financeiros transferidos para a Região, provenientes do Estado e dos fundos estruturais da Comunidade Económica Europeia, são insuficientes para se poder prosseguir com o desenvolvimento dos Açores de acordo com o estipulado no Plano Regional de Investimentos 1989/1992.
+
+Assim, ao abrigo dos artigos 3.º e 4.º do Decreto Legislativo Regional n.º 25/89/A, de 30 de Dezembro, conjugados com o n.º 2 do artigo 101.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Proceder à emissão ao par de 1 000 000 de obrigações, no valor nominal de 1 000$ cada uma, em duas tranches iguais de 500 000 obrigações.
+
+2 - A taxa de juro será indexada, em condições a acordar, à taxa de referência para obrigações, fixada por aviso do Banco de Portugal cem vigor no primeiro dia de vencimento de juros.
+
+3 - Os juros serão pagos semestral e postecipadamente.
+
+4 - A duração máxima do empréstimo é de sete anos.
+
+S - A amortização será efectuada por redução do valor nominal, em quatro prestações semestrais e iguais, no valor de 250 000 000$ cada uma, e com início no
+
+11.º semestre a contar da data da emissão.
+
+6 - O Secretário Regional das Finanças e Planeamento fica autorizado a praticar todos os actos e celebrar todos os contratos necessários à efectivação do empréstimo.
+
+Aprovada em Conselho, Horta, 19 de Março de 1990.
+
+- O Presidente do Governo, João Bosco Mota Amaral.

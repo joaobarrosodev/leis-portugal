@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2894'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-139-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-139-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/85-2010-31761257
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/85-2010-31761257
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-139-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a14b38dc07422061f2d11d79848d646e67870fa1d9eb2cf80bab8275528d22ee
+  source_sha256: 2eddd75620d2c340ae35cc8b48d71134962dc771a80897932eb0afbf67a77d31
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:44Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 85/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-139-S0.pdf)
+
+Ao abrigo do disposto no artigo 9.º do Decreto Legislativo Regional n.º 29/2008/A, de 24 de Julho, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+1 – Os valores indicativos das rendas de prédios rústicos para o ano agrícola de 2010/2011 são os constantes do mapa anexo à Portaria n.º 62/2007, de 4 de Outubro, mantidos em vigor pela Portaria n.º 70/2009, de 26 de Agosto.
+
+2 – Os valores dos novos contratos de arrendamento deverão ser expressos em euros e por hectare.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 25 de Agosto de 2010.
+
+O Secretário Regional de Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

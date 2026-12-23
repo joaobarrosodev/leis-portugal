@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '232'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-027-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/97-1979-31001490
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/97-1979-31001490
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3c50fe7d018fbcaf2fccbb888c9ec961761cf1d254557db4664cbfe70b71d4f0
+  source_sha256: 2827c3f6c2bc8c30ea8fdc1bbe73410c32b8a45c682c20a2346480c4a82c31e5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:58Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 97/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-027-S0.pdf)
+
+Ao abrigo da resolução n.º 90/79 do Governo Regional dos Açores, de 10 de Outubro de 1979 e nos termos do art.º 3.º do Decreto Regulamentar Regional n.º 23/77, de 4 de Agosto, são efectuadas as seguintes transferências de verbas no Orçamento da Presidência do Governo Regional em vigor:
+
+REFORÇOS
+
+o. ULAÇÕES
+
+INSCRIÇÕES há
+
+PRESIDÊNCIA DO GOVERNO REGIONAL
+
+GARINETE DO SECRETÁRIO, SECRETARIA-GERAL
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Pessoal dos quadros aprovados por lei . 95 OUUSUU Contribuições para instituições-Previdência Social
+
+DEPARTAMENTO REGIONAL DE ESTUDOS E
+
+PLANEAMENTO
+
+Despesas correntes
+
+Remunerações certas e permanentes
+
+Pessoal dos quadros aprovados por lei
+
+Remunerações do pessoal diverso . 16U 0VOS0O Gratiticações certas e permanentes 14 000$00 Subsídios de térias e de Natal
+
+Horas extraordinárias 6U U00S00
+
+Alimentação e alojamento
+
+Subsidio de refeição
+
+Prestações directas-Previdencia social
+
+Abono de tamilia » 3U UUUSUO
+
+Encargos com a saúde 30 UUUSUU
+
+Outras prestações directas ty UUUSVU
+
+Contribuições para instituições-Previdentia social 5U V00S00 Bens não duradouros-Consumos de secretaria 7U UV0SUU Aquisição de serviços-Não especificados . 210 000SUU
+
+100 VUU$VO
+
+100 U0USUO
+
+50 0U0S0U
+
+Presidência do Governo Regional e Secretaria Regional das Finanças, 10 de Outubro de 1979. — O Presidente do Governo Regional, João Bosco Mota Amaral. — O Secretário Regional das Finanças, Raul Gomes dos Santos. ,

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1108'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-052-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-052-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/329-1996-30928106
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/329-1996-30928106
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-052-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 263056094a26ae333fb5bac62ec2099fa8e2d44aff41f60051dfca9cb9759787
+  source_sha256: cbd714ec1480a9b4a50115a8ffd57171058b93e4003299ed156eddc83ad2deb6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:07Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 329/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-052-S2.pdf)
+
+Considerando que pela Resolução n.º 191/96, de 29 de Agosto, rectificada pela Declaração n.º 33/96, de 29 de Outubro, foi autorizada a aquisição à firma Albano Vieira, Lda., do prédio rústico sito à Abelheira de Cima, inscrito na matriz predial da freguesia de Fajã de Baixo, sob o artigo 90 de Secção B (Parte), e descrito na Conservatória do Registo Predial de Ponta Delgada com o n.º 595 da referida freguesia pelo valor de 71 651 4755, delegados poderes na ex-Directora Regional da Habitação para outorgar em nome e representação da Região Autónoma dos Açores e aprovada a minuta da respectiva escritura de compra e venda;
+
+Considerando que nos termos do disposto na alinea c) do artigo 40.º do Código de Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de Novembro, alterado pelo Decreto-Lei n.º 6/96, de 31 de Janeiro, a delegação de poderes caduca por mudança dos titulares dos órgãos delegantes e ou delegados;
+
+Assim, no uso da competência que lhe é concedida pelas alíneas h) e 0) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Delegar no Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente, os poderes para outorgar em nome e representação da Região Autónoma dos Açores na escritura de compra e venda supra referida.
+
+Aprovada em Conselho, em Ponta Delgada, 18 de Dezembro de 1996. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

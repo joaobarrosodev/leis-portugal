@@ -22,12 +22,13 @@ publication:
   series: II
   supplement: null
   pages: 4564-4564
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2014-136-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2014-136-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/17-2014-59002310
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/17-2014-59002310
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2014-136-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d7741284fe4791dced9c1d41f8ca8dc651959e74a0a39ff6c0c401cfa04b6930
+  source_sha256: 3fd25578d166c23278e3a5c2848e7b381fa51730de32791013441d5e0ededeab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:44Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 17/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2014-136-S0.pdf)
+
+Declara-se, em conformidade com o disposto no Estatuto aprovado pelo Decreto-Lei n.º 119/83, de 25 de fevereiro, adaptado pelo Decreto Legislativo Regional n.º 26/84/A, de 28 de agosto à Região Autónoma dos Açores, e no Regulamento, que se procedeu ao registo definitivo dos estatutos da Instituição Particular de Solidariedade Social abaixo identificada, reconhecida como pessoa coletiva de utilidade pública, por despacho de autorização do registo do diretor regional competente em matéria de Solidariedade Social, datado de 27 de junho de O registo foi lavrado pela inscrição n.º 135, a fls. 167 do livro das associações de solidariedade social, e considera-se efetuado em 25 de junho de 2014, nos termos do n.º 2 do artigo 9.º do regulamento supra citado.
+
+Dos Estatutos constam, nomeadamente, o seguinte:
+
+Denominação: Cáritas da Ilha do Pico.
+
+Sede: Sítio do Granelo, n.º 13, Concelho da Madalena do Pico.
+
+Fins: Assumir os princípios e as finalidades da Cáritas dos Açores.
+
+01 de julho de 2014. – A Presidente do Conselho Diretivo, Sofia Machado do Couto Gonçalves.

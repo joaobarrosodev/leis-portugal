@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '44'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/19-1985-30970734
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/19-1985-30970734
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 18e783b84e8c1750a4d9653da4e1fcead789d88f6d8b8246272b64ff9b14d13d
+  source_sha256: 8f2246e781d468e46cd8b3eba9d2d38fa10e25c6e2cb67bf0cdd49bffffcdc2c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:13Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 19/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-008-S0.pdf)
+
+As condições climatéricas e geológicas do território da Região Autónoma dos Açores são particularmente favoráveis à produção sericicola de tipo intensivo.
+
+As técnicas culturais e as actividades agrícolas praticadas na Região são compatíveis com a criação de amoreiras. No entanto, as técnicas de corte e manutenção das árvores deverão ser objecto de aprendizagem.
+
+A actividade sericicola exige uma grande ocupação de mão-de-obra e uma ocupação reduzida de áreas agrícolas. Estes dois factores determinam que esta produção seja particularmente bem adaptada à Região.
+
+A futura entrada na C.E.E. permitirá também beneficiar das ajudas específicas à sericicultura. :
+
+Por isso as Secretarias Regionais do Trabalho e da Agricultura e Pescas decidiram promover uma acção de formação profissional na área da sericicultura, destinada a implementar esta actividade na Região.
+
+Esta acção de formação, a decorrer no arquipélago, será orientada sobretudo por técnicos estrangeiros.
+
+A Secretaria Regional do Trabalho concederá o apoio técnico indispensável e a Secretaria Regional da Agricultura e Pescas fomecerá o apoio financeiro e todo o suporte técnico necessário a esta acção de formação profissional.
+
+Assim, e ao abrigo do disposto nos artigos 2º, alínea
+
+b)e 14º, alínea a) do Decreto Regional nº 23/82/A, de | de Setembro e do disposto no artigo 10º, nº 1, alínea d), do Decreto Regulamentar Regional nº 14/82/A, de 9 de Novembro é concedido o apoio financeiro para os encargos emergentes da deslocação, estadia e honorários de técnicos formadores, a suportar pelo Gabinete Regional de Gestão do Fundo de Desemprego, no ano de 1985, no montante de Esc. | 200 000$00 (UM MI-LHÃO E DUZENTOS MIL ESCUDOS).
+
+Secretarias Regionais do Trabalho e da Agricultura e Pescas, 4 de Fevereiro de 1985. — O Secretário Regional do Trabalho, Manuel Ribeiro Arruda. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro
+
+ima.

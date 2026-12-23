@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1519'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-077-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-077-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-2009-31617418
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-2009-31617418
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-077-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 813971e06ea2e2c4dade089b135367048c61f4dcdd1ed56b2c4e7fd1d37d713d
+  source_sha256: fdf9dbb5956b8f7d3f7977810b87cc60cc6c075104c740075eadca12bf275d87
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:09Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 83/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-077-S0.pdf)
+
+A Igreja do antigo Convento dos Franciscanos da Horta, hoje propriedade da Santa Casa da Misericórdia da Horta, sofreu graves danos com o sismo de 1998 e a sua recuperação é de grande importância, por se tratar de um notável monumento de profundas raízes históricas na ilha do Faial, que constitui um precioso exemplar do barroco insular;
+
+Considerando que a Resolução n.º 127/2004, de 9 de Setembro, que aprovou os termos em que o apoio à recuperação do referido imóvel seria concedido, colocou, indevidamente, esta situação no âmbito da Resolução n.º 133/2000, de 8 de Agosto, que enquadra os apoios a conceder à recuperação das igrejas pertencentes à Diocese, afectadas pelo sismo de 1998, nas ilhas Pico e Faial;
+
+Considerando que interessa ultrapassar esta incorrecção, revogando a Resolução que lhe deu origem, para que o processo possa ser objecto de um novo enquadramento;
+
+Assim, nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Revogar a Resolução do Conselho do Governo n.º 127/2004, de 9 de Setembro.
+
+2. Autorizar a Directora Regional da Cultura a desenvolver, em conjunto com a Santa Casa da Misericórdia da Horta, as iniciativas necessárias à concretização da recuperação da Igreja do antigo Convento dos Franciscanos da Horta.
+
+Aprovada em Conselho do Governo Regional, na Madalena - Pico, em 6 de Maio de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

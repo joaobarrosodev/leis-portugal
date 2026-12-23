@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2746'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-140-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-140-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/145-2009-31650060
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/145-2009-31650060
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-140-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c212940c0d32888db13f5aae4ac9e7396f8a84d59874395ae8cab9bd35453023
+  source_sha256: ea7dd8b8456037e6f91866632cf8f983a069774686aac0f23ea61dd358645c9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:14Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 145/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-140-S0.pdf)
+
+Considerando que o prédio onde se encontra instalado o Clube Asas do Atlântico (CAA) integra o património da Região Autónoma dos Açores (RAA) por transferência do património do Estado;
+
+Considerando que o CAA é uma antiga associação recreativa, desportiva e cultural, classificada de utilidade pública, que dispõe de uma estação emissora com relevantes serviços prestados;
+
+Considerando que as instalações do CAA se encontram em avançado estado de degradação, impondo-se proceder à urgente e completa recuperação do imóvel;
+
+Considerando que o Governo Regional, em visita estatutária à ilha de Santa Maria, reconheceu a importância e a necessidade de recuperar e modernizar as instalações do CAA;
+
+Considerando, finalmente, o pedido do CAA para que a RAA lhe ceda o imóvel em que aquele se encontra instalado.
+
+Assim, nos termos da alínea e) do n.º 1 artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do artigo 6.º e seguintes do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1 – Ceder ao CAA, a título definitivo e gratuito, nos termos dos artigos 6.º e 7.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o imóvel em que aquele Clube se encontra instalado, sito ao Aeroporto de Santa Maria, freguesia e concelho de Vila do Porto, inscrito na respectiva matriz predial urbana sob o artigo 1926, com a superfície coberta de 756,20 m2 e descoberta de 26.243,80 m2, e em fase de regularização registral;
+
+2 – No prédio ora cedido está instalada a sede do CAA e a respectiva cedência tem por fim a requalificação do imóvel e a dinamização de todas as valências que aquela associação promove ao nível cultural, desportivo, recreativo, associativo e radiofónico.
+
+3 – O imóvel cedido fica sujeito às restrições ao direito de propriedade previstas no artigo
+
+8.º do diploma mencionado no número 1, que ficam sujeitas a registo, nos termos da alínea
+
+u) do artigo 2.º do Código do Registo Predial, designadamente à reversão do imóvel para o património da RAA.
+
+4 – O auto de cessão é lavrado pela Direcção de Serviços do Património, o qual constitui título bastante para todos os efeitos legais, incluindo os de registo.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto – Santa Maria, em 3 de Setembro de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

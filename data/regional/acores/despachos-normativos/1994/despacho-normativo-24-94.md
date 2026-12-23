@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '58'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-002-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/24-1994-30920798
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/24-1994-30920798
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d48c42c0efa9457c0255577fae38aefc1f31336606084c8b4f07f00624aa5ef8
+  source_sha256: 9c74ed7e34aca863c603160dadc4769775a091b83c3343f8290b060bb7a5ef36
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,97 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:45Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 24/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-002-S0.pdf)
+
+ho abrigo do disposto no n.£2, do artigo 11.2, do Decreto Regulamentar Regional n.º 16/93/A, de 3 de Setembro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Agricultura e Pescas:
+
+a A 0 O A ua O O 0 O dd a
+
+“DC DS = = REFORÇOS -
+
+“E A ID CE. NAa= DESIGNAÇÕES = ANULAÇÕES » “PP, uv. uv. = = INSCRIÇÕESC(I) ”
+
+o O a A q q a A O A A 0 O 0 O do
+
+“ = = "
+
+"07 = SECRETARIA REGIONAL DA AGRICULTURA E PESCAS => ” ”- oz = DIRECÇÃO REGIONAL DE DESENUOLUIHENTO AGRARIO = “ “ = = -
+
+- 10 SERVIÇO DE DESENVOLVIMENTO AGRARIO DO PICO - - « 01.00.00 DESPESAS Com O PESSOAL: = “
+
+- 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES; - “ " 01.01.01 = PESSOAL DOS QUADROS = 210 «
+
+- 01.03.00 = SEGURANÇA SOCIAL : = -
+
+- 01.03.02 = ABONO DE FAMILIA - zo -
+
+” = = .
+
+\= 40 DESPESAS DO PLANO - .
+
+. = = -
+
+“\* o1 = AGRICULTURA = “
+
+\* oz = EXPERIMENTAÇÃO, VULGARIZAÇÃO, FORMAÇÃO AGRÁRIA . “
+
+- 07.00.00 AQUISIÇÃO DE BENS DE CAPITAL: = “ bed 07.01.00 INVESTIMENTOS: = -
+
+« 07.01.07 MATERIAL DE INFORMATICA - 110 -
+
+- os APOIO À PRODUÇÃO - .
+
+“ = -
+
+- 05.00.00 SUBSIDIOS; - -
+
+- 05.02.00 INSTITUIÇÕES DE CREDITO: - -
+
+- 05.02.03 = OUTRAS INSTITUIÇÕES DE CREDITO - - “ E = IFADAP = 101
+
+” oz = PESCAS - “
+
+“ oz = FROTA PESQUEIRA E ESTRUTURAS PORTUÉRIKZ = ,
+
+- = = “
+
+- 08.00.00 = TRANSFERENCIAS DE CAPITAL: - -
+
+- 08.01.00 = SOCIEDADES E QUASE SOCIEDADES NÃO FINANCEIRAS: = “ “ 08.01.02 = EMPRESAS PRIVADAS = s 000 »
+
+- = - “
+
+- o3 = TRANSFORMAÇÃO E COMERCIALIZAÇÃO = “
+
+- = TRANSFERENCIAS CORRENTES: = a
+
+- = ADMINISTRAÇÕES PRIVADAS: = “
+
+- = INSTITUIÇÕES PARTICULARES = s 000 “
+
+- = - “
+
+“ - = -
+
+. - = -
+
+“ = TOTAL DA ALTERAÇÃO Nº. ”
+
+RCC Una ns na nana nan na nana ana nan nn nm nm mm
+
+23 de Dezembro de 1993. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

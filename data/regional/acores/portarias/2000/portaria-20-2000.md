@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '378'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/20-2000-31060026
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/20-2000-31060026
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6bee68fc4ca1d49105340e4344607179ada20baa4e0a4d16ac867d8f697ed821
+  source_sha256: 446f2324131714e323613ec62a89a55767b56ff02678cac120da8732b6abca8a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:22Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 20/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-012-S0.pdf)
+
+A Portaria n.º 17/2000, de 2 de Março atribui uma indemnização aos produtores da Região Autónoma dos Açores, detentores de uma quantidade de referência a titulo de entregas e de vendas directas de leite de vaca, que se comprometam a abandonar definitiva e integralmente a produção leiteira até ao dia 30 de Abril de 2000.
+
+Considerando a importância económica e social que aquela indemnização representa e as dificuldades processuais necessárias.
+
+Assim, ao abrigo do disposto na alínea a) do artigo 80 do Regulamento(CEE) n.º 3950/92, do Conselho, de 28 de Dezembro, alterado pelo Regulamento(CE) n.º 1256/99, do Conselho, de 17 de Maio.
+
+Manda o Governo Regional da Região Autónoma dos Açores, pelo Secretário Regional de Agricultura e Pescas o seguinte:
+
+###### Artigo 1.º
+
+O artigo 6.º da Portaria n.º 17/2000, de 2 de Março é alterado, passando a ter a seguinte redacção:
+
+“As candidaturas serão apresentadas pelos produtores, ou seus representantes, até ao dia 24 de Março de 2009, nos serviços de ilha da Direcção Regional de Desenvolvimento Agrário, em impresso próprio a fornecer aos interessados.”
+
+###### Artigo 2.º
+
+A presente portaria produz efeitos no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 10 de Março de 2000.
+
+O Secretário Regional de Agricultura e Pescas, Fernando Rosa Rodrigues Lopes.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '874'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-050-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-2010-31735978
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-2010-31735978
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d7b626c74ac9f5c51b555514e6d9193b293e5805e1b6197171255326049eabd3
+  source_sha256: b5d1eff29d29ce581d460296ab58ce8f947e2c79f78384d6449f27bb49c16e3a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:40Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 30/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-050-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional n.º 23/2009/A, de 16 de Dezembro, que aprova o regime de apoio à habitação pela via do arrendamento, designado famílias com Futuro, foi regulamentado através da Portaria n.º 15/2010, de 11 de Fevereiro de 2010;
+
+Considerando que a citada portaria, mais precisamente o seu anexo III, contém uma imprecisão, no que respeita ao critério de hierarquização – “Rendimento Mensal Bruto”, assim como na nota 3 ao critério de “Proporcionalidade da Renda”;
+
+Assim, nos termos do n.º 2 e n.º 3 do artigo 30º do Decreto Legislativo Regional n.º 23/2009/A, de 16 de Dezembro, conjugados com a alínea a) do artigo 8.º e a alínea i) do artigo
+
+13.º do Decreto Regulamentar Regional n.º 25/2008/A, de 31 de Dezembro, manda o Governo Regional, através do Vice-Presidente do Governo Regional e da Secretária Regional do Trabalho e Solidariedade Social, é fixado o seguinte:
+
+1 – É alterado o anexo III da Portaria n.º 15/2010, de 11 de Fevereiro de 2010, o qual passa a ter a seguinte redacção:
+
+“Anexo III
+
+2 - A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Vice-Presidência e Secretaria Regional do Trabalho e Solidariedade Social.
+
+Assinada em 10 de Março de 2010.
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha Ávila. - A Secretária Regional do Trabalho e Solidariedade Social, Ana Paula Pereira Marques.

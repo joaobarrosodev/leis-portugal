@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '764'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/26-2006-31322747
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/26-2006-31322747
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0b2daa0e3ba62938241ea7e944832586e9ed45bea6b4f55bc67718d16229b831
+  source_sha256: cce0791f1d40a1209f9d9c23af434efc90e63e7748fc8070c06e605cd3989a57
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:10Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 26/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-021-S0.pdf)
+
+Por deliberação da Mesa da Assembleia Legislativa da Região Autónoma dos Açores, na sua reunião de 18 de Abril, foi autorizada a transferência de verbas no Orçamento para o ano de 2005, que consta do mapa anexo.
+
+18 de Abril de 2005. - O Presidente da Assembleia Legislativa da Região Autónoma dos Açores, Fernando Manuel Machado Menezes.
+
+REFORÇOS
+
+DEP.CAP. CÓDIGO DESIGNAÇÃO INSCRIÇÕES ANULAÇÕES
+
+(Euros) (Euros)
+
+01 01.00.00 Despesas com o pessoal:
+
+01.01.00 Remunerações certas e permanentes:
+
+01.01.03 Pessoal dos quadros - Regime de função pública 11 000,00
+
+01.01.07 Pessoal em regime de tarefa ou avença 11 000,00
+
+Total 11 000,00 11 000,00

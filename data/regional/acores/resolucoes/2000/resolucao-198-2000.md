@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '1148'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/198-2000-31098778
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/198-2000-31098778
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d4a5a9bf2d34ef08ad884d28fb11be85e4539a7894741c2f52080cf44522b6b8
+  source_sha256: f1f54a75aee63780a39f51079ab07896606edc4cd640398d979f33d60bbf1abd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:24Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 198/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-052-S0.pdf)
+
+Considerando que pela Resolução n.º 205-D/98, de 15 de Outubro, o Governo Regional autorizou a adjudicação da empreitada de construção de um Bloco no Hospital da Horta, para instalação dos Serviços: Unidade de Cuidados Intermédios, Hemodiálise e Hemato-Oncologia, à empresa EDIFER — Construções Pires Coelho & Fernandes, SA//EDIÇOR -— Edificadora Açoreana, Lda., pelo valor de 465 295 1558, acrescido de IVA à taxa legal em vigor, pelo prazo de execução de 540 dias, e com a seguinte repartição de encargos (IVA incluído), por anos económicos:
+
+- 1998 — 37 000 000800;
+
+- 1999 — 353 847 931800;
+
+- 2000 — 130 242 643800
+
+Considerando que foram cumpridos todos os trâmites legais e que, iniciada a obra, se constatou que face à evolução técnica da medicina e dos equipamentos, se tornava necessário proceder a alterações na estrutura orgânica dos serviços;
+
+Considerando que, por despacho do Subsecretário Regional Adjunto para a Saúde, de 31 de Outubro de 2000, foram autorizadas as referidas alterações, e que por despacho do Secretário Regional da Educação e Assuntos Sociais, de 2 de Novembro de 2000, foi autorizado o pagamento de trabalhos a mais na referida empreitada, no valor de 3 372 0608, acrescido de IVA à taxa legal em vigor;
+
+Considerando, por outro lado, a recomendação formulada pela Secção Regional dos Açores do Tribunal de Contas, no relatório de auditoria n.º 4/2000, no sentido de que todas as despesas relativas a trabalhos a mais e referentes a empreitadas adjudicadas em Conselho do Governo Regional, fossem exclusivamente aprovadas por esta entidade;
+
+Assim, no uso das competências que lhe são conferidas pela alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições constantes da alínea e) do n.º 1 do artigo 10.º e do artigo 11.º do Decreto Legislativo Regional n.º 4/2000/A, de 18 de Janeiro, do n.º 3 do artigo 17.º do Decreto Regulamentar Regional n.º 9/2000/A, de 14 de Março, da alínea a) do n.º 1 e do n.º 2 do artigo 26.º do Decreto-Lei n.º 405/93, de 10 de Dezembro, e nos termos do n.º 3 do artigo 137.º do Código do Procedimento Administrativo, o Governo Regional resolve o seguinte:
+
+1- Ratificar a decisão do Secretário Regional da Educação de Assuntos Sociais e autorizar o pagamento de trabalhos a mais na empreitada de construção de um Bloco no Hospital da Horta, para instalação dos Serviços: Unidade de Cuidados Intermédios, Hemodiálise e Hemato-Oncologia, à empresa
+
+EDIFER - Construções Pires Coelho & Fernandes, SA/ EDIÇOR - Edificadora Açoreana, Lda., no valor de 3 372 0608, acrescido de IVA à taxa legal em vigor;
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 14 de Dezembro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1319'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/310-1998-31020491
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/310-1998-31020491
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 39829c35637f04ff2ef08d3f8e1d56654c659e06f5c69d5b163496f6d3d506e6
+  source_sha256: d5754d83b0f2e6498dcca452cc9d80c4e087073a5ff059f609bfc583e7a5d712
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,135 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:23Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 310/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º, do Decreto Regulamentar Regional n.º 1-B/98/A, de 12 de Fevereiro,
+
+autorizo a seguinte transferência de verbas no orçamento em vigor do Secretário Regional da Presidência para as Finanças e Planeamento:
+
+e e A e O A O 0 O 0 0 O 0 6 2 00 60 0 6 0 400 00 0 0 04 0400 0 0 0
+
+“Dc Ds = = REFORÇOS “
+
+\*E A ID CE NA= DESIGNAÇÕES = ANULAÇÕES
+
+\*P. PU. u. = = INSCRIÇÕESCI) -
+
+e 0 0006340608 30 000000000 0008 004000000 00 0000004 10
+
+- “e = “
+
+” = = “
+
+“03 = SECRETÁRIO REGIONAL DA PRESIDÊNCIA PARA AS FINANÇAS E PLANEAMENTO . " “ - = “
+
+“o = GABINETE DO SECRETÁRIO = ”
+
+“ = - ”
+
+- o! = CENTRO COMU DO GABINETE DO SECRETÁRIO = ” pa = = “
+
+- 01.00.00 = DESPESAS COM O PESSOAL: “ “
+
+- 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = “ “ Ot.0].0! | = PESSOAL DOS QUADROS = 200 « “ 01.03.00 = SEGURANÇA TAL: - -\*
+
+“ 01.03.04 = CONTRIBUL PARA A SEGURANÇA SOCIAL - 200 “ . 02.00.00 = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: - “ “ 02.03.02 = CONSERVAÇÃO DE BENS - 2 000 “ " 02.03.10 = OUTROS SERVIÇOS = 2 000 «
+
+- 06.00.00 = OUTRAS CORRENTES: - “
+
+“ 06.02.00 = RESTITUIÇÕES - = 4 000 “
+
+” 06.03.00 = DIVERSAS - 4 000 n
+
+LORD 00 0 0 00 0 0000-000 4006-009 000 00:00 0 0 00 00-06 0 00 00-00 0 O 0 0 0 0090008000 0400 0,0000090 0 0 0009 0 0 00000 0 O A 6 00 00 0 0 O
+
+MDCDS. = = “
+
+“E A ID CE. NA= DESIGNAÇÕES = ANULAÇÕES
+
+nP. PU. uv. = = INSCRIÇÕESCI) ”
+
+o 0 O O O 0 O O 0 0080000060 090580: 0 080 80 000406 0 000 O O O O 6 0
+
+“ = - - ”
+
+o = DIRECÇÃO REGIONAL DO ORÇAMENTO E TESOURO = “ = - =
+
+a] o = CENTRO COMU DA DIRECÇÃO REGIONAL DO ORÇAMENTO E TESOURO = “
+
+- = = “
+
+“ 01.00.00 = DESPESAS COM O PESSOA - “
+
+“ 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = 0“
+
+- 01.01.01 = PESSOAL DOS QUADROS = so
+
+“ o1.01.11 = SUBSIDIOS DE FERIAS-E DE NATAL = 300 -
+
+- 01.03.00 = SEGURANÇA SOCIAL: .. ”
+
+“ 01.03.04 = CONTRIBUIÇÕES PARA A SEGURANÇA SOCIAL . 200. “
+
+- = - + ”
+
+- oz = TESOURARIAS = “
+
+“ = = -
+
+“ 01.00.00 = DESPESAS COM O PESSOAL: = “
+
+“ 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: - “ “ 01.01.01 = PESSOAL DOS QUADROS = so «
+
+” 01.03.00 = SEGURANÇA SOCIAL: - ps
+
+“ 01.03.04 = CONTRIBUIÇÕES PARA A SEGURANÇA SOCIAL = so \*
+
+- = = .
+
+” = - pa
+
+“ = = “
+
+- = =- “
+
+- = = ”
+
+“ = = “
+
+- - = “
+
+“ = - “
+
+- - = “
+
+“ = = ”
+
+- = = -
+
+- = = ..
+
+o = - “
+
+- = mena
+
+“ - TOTAL DA ALTERAÇÃO NR. 141 = 6 750 6 750 +
+
+e a DD O 0 O O 0 1 O 0 0 4 0 0-0 0 00 406 OO 0 O O 0 0 A 0 0
+
+4 de Novembro de 1998. — O Director Regional do Orçamento e Tesouro, José António Gomes.

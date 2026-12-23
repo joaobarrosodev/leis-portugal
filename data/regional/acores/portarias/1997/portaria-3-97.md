@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '32'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-1997-30908110
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-1997-30908110
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 22dfa38bda379e29de9a213d167d5ca805062cd717d35d9f2d20955c21bb88cc
+  source_sha256: 09247d14322fdbe2d5661899c8e8b20c4a6959851bbd46b19994f37add625e1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:34Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-004-S0.pdf)
+
+Considerando que os animais diagnosticados como seropositivos à brucelose e abatidos de acordo com um plano de abate elaborado pelos Serviços de Desenvolvimento Agrário constituem propriedade do IAMA - Instituto de Alimentação e Mercados Agrícolas;
+
+Considerando que, em algumas ilhas, as carcaças foram comercializadas directamente pelos produtores e tendo em conta o pequeno volume de abates verificado, bem como que esse facto foi do conhecimento dos Serviços de Desenvolvimento Agrário das mesmas ilhas;
+
+Considerando a necessidade de estabelecer o montante da indemnização a atribuir naqueles casos, o qual deverá ter em conta a diferença entre a indemnização prevista no artigo 3.º da Portaria n.º 37/96, de 27 de Junho, e o preço praticado para os diferentes tipos de bovino, publicado no Boletim Informativo do IAMA;
+
+Assim, ao abrigo da alínea o) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores através do Secretário Regional da Agricultura, Pescas e Ambiente, o seguinte:
+
+1- Aindemnização pelos abates de animais brucélicos, ocorridos até 30 de Novembro de 1996, cujas carcaças foram comercializadas pelos respectivos proprietários, é constituída pela diferença entre a indemnização prevista na Portaria n.º 37/96, de 27 de Junho, e o preço médio da carcaça publicado no Boletim Informativo do IAMA, referente ao mês do abate, para o tipo de bovino respectivo.
+
+2 - Os encargos inerentes ao disposto na presente portaria serão suportados pelas dotações no orçamento privativo do IAMA.
+
+3- A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 23 de Dezembro de 1996.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '396'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/86-1999-31018355
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/86-1999-31018355
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 01d5b110235c2c44d4bbbb2bc0da42a1832118a65274141c5cbdf0153ebe026a
+  source_sha256: a67e3659e3ee9473b070af70863056d25dd91944f1f663c6f90b6abce504a87d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:14Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 86/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º, do Decreto Regulamentar Regional n.º 2-A/99/A, de 16 de Março e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor do Secretário
+
+Regional Adjunto da Presidência:
+
+mm
+
+GREINETE DO SECRETÁRIO
+
+CENTRO COMUM DO GABINETE DO SECRETARIO DESPESAS COM O PESSOAL:
+
+REMUNERAÇÕES CERTAS E PERMANENTES:
+
+PESSOAL DOS QUADROS
+
+sa
+
+AQUISIÇÃO DE SERVIÇOS:
+
+COMUNICAÇÕES
+
+RR RR
+
+DESIGNAÇÕES
+
+SECRETÁRIO REGIONAL ADJUNTO DA PRESIDÊNCIA
+
+AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES:
+
+ANULAÇÕES
+
+8 000
+
+a 009
+
+TOTAL DA ALTERAÇÃO NR. 010
+
+14 de Abril de 1999. — O Director Regional do Orçamento e Tesouro, José António Gomes.

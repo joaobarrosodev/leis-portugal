@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '419'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/54-1984-30985022
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/54-1984-30985022
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b01efaaf35a38421c766c3fbd31ccf912631ac961affdfa19dada634bbdc2c97
+  source_sha256: 1b877effe634ae2efa17f6205ce121e80b611f3dc95f9d089ba2efe2582d555f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:22Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 54/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-031-S0.pdf)
+
+Decorridos quatro anos sobre a publicação da Portaria 34/80, de 31 de Março, a qual! fixou em 40800 o subsídio a atribuir por quilograma de carcaça de bovino brucólico abatido, toma-se necessário proceder à revisão daquele subsídio, nos termos do que se encontra previsto no artigo 28º. da Portaria 34/81, de 28 de
+
+ulho.
+
+Assim, manda o Governo Regionai dos Açores, pelos Secretários Regionais das Finanças e da Agricultura e Pescas, o seguinte:
+
+Artigo 1º. — Onº. 1 do artigo 4º. da Portaria 66/80, de
+
+9 de Dezembro, passa a ter a seguinte
+
+redacção:
+
+«1 — E fixado em 95$00 o subsídio a
+
+atribuir por quilograma de carcaça de
+
+fêmeas bovinas destinadas à reprodução e de reprodutores masculinos
+
+de reconhecido valor zootécnico e como tal inscritos nos Serviços Veterinários, que se tenham revelado
+
+brucélicos».
+
+Artigo 2º. — A presente portaria entra imediatamente em vigor.
+
+Secretarias Regionais das Finanças e da Agricultura e Pescas, 10 de Julho de 1984. — O Secretário Regional das Finanças, Alvaro Cordeiro Dâmaso. — O Secretário Regional da Agricultura e Pescas, Adolfo RiBeiro Lima.
+
+2—W—w—NN

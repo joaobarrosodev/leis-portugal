@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2042'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-101-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-101-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2009-31649979
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2009-31649979
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-101-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 27fa7d89e8a2e9bbeb526cc5b01e1db14f388743c6d3e6be8ec673de2675d233
+  source_sha256: 98e382f34d83d7e335a49299ebd27be744db6d12707c9097b68765116ebdf03f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:11Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 110/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-101-S0.pdf)
+
+A Região Autónoma dos Açores é proprietária de um terreno, com a área total de 8.245,00 m2, localizado junto ao loteamento sito à Rua Maria dos Anjos Amaral, na Rua Nova, freguesia de Água de Pau e concelho de Lagoa, actualmente sem utilização;
+
+Considerando que a Câmara Municipal de Lagoa manifestou intenção de promover o loteamento daquele terreno com vista à construção de habitação social e de um equipamento de apoio;
+
+Considerando o manifesto interesse público inerente à constituição daquele loteamento, que permitirá dar resposta às carências que actualmente se verificam;
+
+Assim, nos termos da alínea e) do nº 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do n.º 1 do artigo 7.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1. Autorizar a cedência à Câmara Municipal de Lagoa, a título definitivo e gratuito, do prédio urbano localizado na Rua Nova, na freguesia de Água de Pau, concelho de Lagoa, inscrito na matriz predial urbana sob o artigo 1537 e descrito na Conservatória do Registo Predial de Lagoa sob o n.º 1184, com uma área total de terreno de 8.245,00 m2.
+
+2. A cedência ora autorizada destina-se à execução de infra-estruturas de loteamento para posterior construção de habitação social, assim como para construção de um equipamento, ambos a promover pela Câmara Municipal de Lagoa;
+
+3. O prédio ora objecto de Cessão reverterá para o património da Região Autónoma dos Açores se não lhe for dado o fim a que se destina a presente cedência, ficando ainda sujeitos às restrições ao direito de propriedade definidas no artigo 8º do Decreto Legislativo Regional nº. 11/2008/A, de 19 de Maio, que são objecto de registo, nos termos da mencionada disposição legal;
+
+4. O auto de cessão será elaborado pela Direcção de Serviços do Património e constitui título bastante para efeitos de registo.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 25 de Junho de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins Do Vale César.

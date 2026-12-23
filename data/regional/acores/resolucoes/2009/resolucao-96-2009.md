@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1691'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-084-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-084-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/96-2009-31617443
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/96-2009-31617443
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-084-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 844b37c37bf4c579a4f708f2f41505e919c54008f30786a5ef31532af828eaef
+  source_sha256: ae8b6b3ce28ad17a0d8976ea83a5531c61b107cdc39bd4d68c335a4d6f9d4642
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:10Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 96/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-084-S0.pdf)
+
+O n.º 3 do artigo 88.º do Tratado da Comunidade Europeia estabelece a obrigação de notificação dos auxílios estatais à Comissão Europeia a fim de estabelecer a sua compatibilidade com o mercado comum segundo os critérios definidos no artigo 87.º do Tratado.
+
+O Regulamento (CE) n.º 1998/2006, de 15 de Dezembro, define um limiar de auxilio estatal, abaixo do qual não é aplicável a obrigatoriedade de notificação prévia dos auxílios concedidos, sendo esta excepção designada de regra do minimis, obrigando porém a uma monitorização da sua aplicação por parte dos Estados Membros.
+
+A Resolução do Conselho de Ministros nº. 27/2009, publicada em 20 de Março cria o registo central de auxílios de minimis e atribui a responsabilidade do controlo de destes auxílios ao Instituto Financeiro do Desenvolvimento Regional (IFDR, IP).
+
+Na Região Autónoma dos Açores, a ex-direcção regional de Estudos e Planeamento, actual Direcção Regional do Planeamento e Fundos Estruturais (DRPFE) tem vindo desde a primeira hora a colaborar de forma estreita com o IFDR, IP no fornecimento dos dados relevantes ao registo central de auxílios de minimis relativos à Região, sendo de fulcral importância manter e potenciar a experiência acumulada neste domínio, com o objectivo de desenvolver com
+
+eficiência os procedimentos adequados e conservar um interlocutor regional único para este efeito.
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Incumbir a Direcção Regional do Planeamento e Fundos Estruturais (DRPFE) de estabelecer os elementos e os procedimentos necessários ao levantamento e permanente actualização dos auxílios de minimis na Região;
+
+2. Mandatar a DRPFE, para efeitos de interlocução e articulação com o Instituto Financeiro do Desenvolvimento Regional (IFDR, IP), no que concerne à transmissão dos dados relevantes para o sistema nacional de controlo da regra de minimis.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 18 de Maio de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

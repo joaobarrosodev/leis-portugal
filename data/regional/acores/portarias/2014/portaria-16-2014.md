@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '621'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-2014-31990408
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-2014-31990408
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8ea95c24b70d3d3831961096f9c4e26c8845cdb8a5956541aeeeccc7573eb76a
+  source_sha256: 96db7175e5d9da1594133349624f626f96f8e89384a55b04cbcf5eaf3cff623c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,43 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:17Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 16/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-038-S0.pdf)
+
+Na Região Autónoma dos Açores o funcionamento da farmácia por turnos não pode originar qualquer acréscimo de pagamento nos medicamentos sujeitos a receita médica dispensados, contrariamente ao que se verifica na Região Autónoma da Madeira e no Continente, em que as farmácias de turno de serviço permanente ou de regime de disponibilidade podem cobrar, para além do preço de venda ao público dos medicamentos, um acréscimo no pagamento de medicamentos prescritos em receita médica há mais de um dia.
+
+No entanto, a venda ao público de medicamentos não sujeitos a receita e outros produtos dispensados pelas farmácias de turno podem originar um acréscimo no pagamento.
+
+Assim, manda o Governo Regional, pelo Secretário Regional da Saúde, nos termos do disposto no n.º 2 do artigo n.º 31.º-I, do Decreto Legislativo Regional n.º 6/2011/A, de 10 de março, na redação introduzida pelo Decreto Legislativo Regional n.º 29/2012/A, de 26 de junho, o seguinte:
+
+###### Artigo 1.º — Acréscimo no pagamento
+
+1. Os medicamentos sujeitos a receita médica dispensados pelas farmácias de turno estão isentos de acréscimo no pagamento.
+
+2. Os medicamentos não sujeitos a receita médica e outros produtos dispensados pelas farmácias de turno podem ter um acréscimo no pagamento, no valor máximo de €2,50 por utente.
+
+###### Artigo 2.º — Entrada em vigor
+
+A presente portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional da Saúde.
+
+Assinada em 14 de março de 2014.
+
+O Secretário Regional da Saúde, Luís Mendes Cabral.

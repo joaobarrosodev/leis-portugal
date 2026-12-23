@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2265'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-036-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/44-2006-31351362
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/44-2006-31351362
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8204324473c26d88b0c8fde06b01028400cd74bef99add30083156bf51ab2c61
+  source_sha256: e26375b97871667e22d205559a910624b41037176e9a5337fd18ebe408c8227e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,151 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 14
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:12Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 44/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-036-S0.pdf)
+
+O Empreende Jovem – Sistema de Incentivos ao Empreendedorismo, criado pelo Decreto Legislativo Regional n.º 27/2006/A, de 31 de Julho, consagra a participação na gestão do referido sistema de incentivos, de representantes de diversas entidades, organizadas sob a forma de comissão de selecção.
+
+Dada a diversidade da composição daquela comissão de selecção e o multiplicidade de funções que lhe estão cometidas, torna-se necessário regular a sua estrutura, bem como o seu funcionamento.
+
+Assim, em execução do n.º 3 do artigo 31.º do Decreto Legislativo Regional n.º 27/2006/A, de 31 de Julho, determino:
+
+1 - Aprovar o regulamento, publicado em anexo, que define as condições de funcionamento da comissão de selecção do Empreende Jovem.
+
+2 - O presente diploma entra em vigor no dia imediato ao da sua publicação.
+
+2 de Agosto de 2006. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.
+
+Anexo
+
+Regulamento que define as condições
+
+de funcionamento da Comissão de Selecção
+
+do Empreende Jovem – Sistema de Incentivos ao Empreendedorismo.
+
+CAPÍTULO I
+
+Sede e reuniões
+
+###### Artigo 1.º — Sede
+
+A comissão de selecção do Empreende Jovem tem a sua sede no edifício onde, em Ponta Delgada, funciona a Direcção Regional de Apoio à Coesão Económica.
+
+###### Artigo 2.º — Local das reuniões
+
+As reuniões efectuam-se na respectiva sede, sem prejuízo de, sempre que seja considerado conveniente, poderem ser realizadas noutro local a designar pelo presidente.
+
+###### Artigo 3.º — Convocação das reuniões
+
+1 - As reuniões são convocadas pelo presidente da comissão, com a antecedência mínimo de oito dias, salvo em casos de urgência, em o que o referido prazo pode ser reduzido para dois dias.
+
+2 - A convocação é feita por qualquer meio de comunicação que assegure o seu efectivo conhecimento por qualquer membro.
+
+###### Artigo 4.º — Frequência das reuniões
+
+A comissão de selecção do Empreende Jovem reúne sempre que seja necessário.
+
+###### Artigo 5.º — Comparência nas reuniões
+
+1 - A comparência dos membros da comissão de selecção nas reuniões comprova-se por meio de folhas de presença.
+
+2 - A não comparência de um membro nomeado nos termos do n.º 2 do artigo 31.º do Decreto Legislativo Regional n.º 27//2006/A, de 31 de Julho, sem justificação, a mais de metade das reuniões agendadas, dá lugar à sua exclusão da comissão.
+
+###### Artigo 6.º — Deliberações. Quórum
+
+1 - As deliberações são tomadas por maioria simples dos membros presentes em cada reunião dependendo, no entanto, a sua validade, da existência de quórum.
+
+2 - Há quórum quando estejam presentes na reunião pelo menos sete membros da comissão.
+
+3 - Na falta de quórum, o presidente marcará uma nova reunião, com a antecedência mínima de 48 horas.
+
+4 - Em caso de empate na votação, o presidente dispõe de voto de qualidade.
+
+###### Artigo 7.º — Acta
+
+De cada reunião da comissão de selecção é lavrada acta que depois de aprovada será assinada pelo presidente e por quem a lavrou.
+
+CAPÍTULO II
+
+Presidência da comissão
+
+###### Artigo 8.º — Nomeação
+
+O Secretário Regional da Economia nomeará o presidente da comissão, bem como, sempre que se mostre necessário, o membro desta que o substituirá nas suas faltas e impedimentos.
+
+###### Artigo 9.º — Período do mandato
+
+O mandato do presidente é de dois anos, renovável por iguais períodos.
+
+###### Artigo 10.º — Manutenção em funções
+
+Findo o respectivo mandato, o presidente mantém-se em funções até à tomada de posse dos novos membros.
+
+###### Artigo 11.º — Competências
+
+1- Compete ao presidente:
+
+a) Coordenar os trabalhos da comissão de selecção;
+
+b) Fixar a ordem de trabalhos das reuniões após audição, sempre que possível, dos restantes membros;
+
+c) Assinar a documentação a expedir;
+
+d) Servir de interlocutor da comissão de selecção junto do Secretário Regional da Economia;
+
+e) Exercer as demais funções relacionadas com a prossecução dos objectivos da comissão que não careçam, pela sua natureza, de serem exercidas por todos os membros.
+
+CAPÍTULO III
+
+Membros da comissão
+
+###### Artigo 12.º — Período do mandato
+
+1 - Os mandatos dos membros da comissão são de dois anos, renováveis por iguais períodos.
+
+2 - As vagas que ocorrerem no decurso de um mandato, seja a que título for, são preenchidas no prazo de 30 dias, no havendo lugar à contagem de novo mandato para os substitutos.
+
+3 - O exercício dos mandatos prolonga-se até à tomada de posse dos novos membros da comissão.
+
+CAPÍTULO IV
+
+Direitos e regalias
+
+###### Artigo 13.º — Direitos e regalias
+
+1 - Ao presidente da comissão é atribuído uma gratificação fixa mensal, de valor a atribuir por despacho do Secretário Regional do Economia.
+
+2 - Os restantes membros da comissão são remunerados por meio de senhas de presença, de valor a fixar por despacho do Secretário Regional da Economia.
+
+3 - O presidente e os membros da comissão, quando se desloquem no exercício das suas funções, têm direito a ser abonados para efeitos de alojamento e refeições segundo o regime de ajudas de custo em vigor para a administração pública regional, e ao pagamento de transportes.
+
+4 - Para efeitos do número anterior, o montante das ajudas de custo é o correspondente ao devido ao membro da comissão nomeado que detiver o mais alto cargo ou categoria da administração pública regional.
+
+5 - As despesas a efectuar nos termos dos números anteriores são processadas pela Secretaria Regional da Economia, salvo as respeitantes a representantes de serviços públicos, que são suportadas pelo departamento ou organismo a que pertencem.
+
+CAPÍTULO V
+
+Serviços de apoio
+
+###### Artigo 14.º — Apoio técnico e administrativo
+
+1 - O apoio técnico e administrativo à comissão de selecção é prestado por três funcionários, dois dos quais com formação superior, a nomear por despacho do Secretário Regional da Economia.
+
+2 - É atribuído a esses funcionários, por despacho do Secretário Regional da Economia, uma gratificação fixa mensal.

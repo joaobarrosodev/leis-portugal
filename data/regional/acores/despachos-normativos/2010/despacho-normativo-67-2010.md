@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3049'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-157-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-157-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/67-2010-31778095
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/67-2010-31778095
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-157-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8774acf021425dc036adbc91de596bcbcdea316217cbc3773c29d38305fb862c
+  source_sha256: 6fbd3ad3ad8eaefed8232abe952ad29b7fc7ef1d4400b31de94cca9826e5ccdf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,113 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:44Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 67/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-157-S0.pdf)
+
+O Serviço Regional de Saúde é um conjunto articulado e coordenado de entidades prestadoras de cuidados de saúde, como dispõe o n.º 1 do artigo 1.º do Decreto Legislativo Regional n.º 28/99/A, de 31 de Julho., alterado pelo Decreto Legislativo Regional n.º 1/2010, de 4 de Janeiro.
+
+A cooperação entre os diferentes serviços de saúde constitui, portanto, um elemento caracterizador do Serviço Regional de Saúde, que deve ser explorado em todos os domínios, com o duplo objectivo de melhorar a qualidade dos serviços e racionalizar a utilização dos recursos.
+
+Os hospitais dispõem de serviços farmacêuticos dotados de pessoal técnico, em qualidade e quantidade, que permite equacionar a sua utilização para além do estrito meio hospitalar.
+
+Entretanto, os centros de saúde e as unidades de saúde de ilha, em geral, não dispõem dessa valência, sendo certo que dela poderão beneficiar, através da colaboração com os hospitais.
+
+Assim, ao abrigo do disposto no n.º 2 do artigo 1.º do Decreto Legislativo Regional n.º 28/99/A, de 31 de Julho, alterado pelo Decreto Legislativo Regional n.º 1/2010, de 4 de Janeiro, determino o seguinte:
+
+1.Os hospitais de Angra, Horta e Ponta Delgada devem cooperar com os centros de saúde e unidades de saúde de ilha das respectivas áreas de influência, através dos seus serviços farmacêuticos, na:
+
+a)Selecção dos medicamentos necessários ao perfil assistencial da unidade de saúde;
+
+b) Elaboração e implementação de um formulário de medicamentos a utilizar pelos médicos prescritores;
+
+c) Promoção do uso seguro e racional dos medicamentos;
+
+d) Implementação de um sistema eficiente, eficaz e seguro da distribuição de medicamentos;
+
+e) Instalação de um sistema apropriado de gestão de stocks;
+
+f) Avaliação de custos relacionados com o uso de medicamentos;
+
+g) Promoção de um sistema de informação de medicamentos;
+
+2.A cooperação deve ser formalizada num protocolo a celebrar com cada um dos centros de saúde e unidades de saúde de ilha, conforme modelo em anexo.
+
+3.O protocolo estabelece os meios humanos disponibilizados pelo hospital e os encargos que serão suportados pelo centro de saúde ou unidade de saúde de ilha, designadamente os resultantes de deslocações do pessoal técnico e os acréscimos de custos que resultem da cooperação.
+
+4.O protocolo pode também estabelecer o período da cooperação, a sua eventual renovação e os motivos que possam levar à sua cessação.
+
+5.Será dado conhecimento ao Secretário Regional da Saúde da celebração de cada protocolo e da sua cessação, neste caso, com informação dos motivos que determinaram, assim como um relatório semestral das actividades desenvolvidas ao abrigo dos protocolos em vigor.
+
+28 de Setembro de 2010. - O Secretário Regional da Saúde, Miguel Fernandes Melo de Sousa Correia.
+
+Anexo
+
+MODELO DE PROTOCOLO
+
+O Hospital ……………………….
+
+E o Centro de Saúde de (ou Unidade de Saúde de Ilha) …………………
+
+Celebram entre si um protocolo de cooperação na área farmacêutica, conforme o disposto no Despacho do Secretário Regional da Saúde de ……….., e nos termos das cláusulas seguintes:
+
+Cláusula 1.ª
+
+Objecto
+
+O presente protocolo visa assegurar a cooperação entre o Hospital e o Centro de Saúde / Unidade de Saúde de Ilha nas seguintes áreas:
+
+a)Selecção dos medicamentos necessários ao perfil assistencial da unidade de saúde;
+
+b) Elaboração e implementação de um formulário de medicamentos a utilizar pelos médicos prescritores.
+
+c) Promoção do uso seguro e racional dos medicamentos;
+
+d)Estabelecimento de um sistema eficiente, eficaz e seguro da distribuição de medicamentos;
+
+e) Instalação de um sistema apropriado de gestão de stocks;
+
+f) Avaliação de custos relacionados com o uso de medicamentos;
+
+g) Promoção de um sistema de informação de medicamentos;
+
+Cláusula 2.ª
+
+Obrigações do Hospital
+
+O Hospital compromete-se a ceder ao Centro de Saúde / Unidade de Saúde de Ilha a colaboração do farmacêutico …………………, durante …….. horas semanais (ou mensais). O farmacêutico indicado pode ser substituído a todo o tempo, por iniciativa do Hospital.
+
+Cláusula 3.ª
+
+Obrigações do Centro de Saúde / Unidade de Saúde de Ilha
+
+O Centro de Saúde / Unidade de Saúde de Ilha compromete-se a custear as despesas com as deslocações do farmacêutico e quaisquer outras que sejam necessárias para a realização das actividades constantes da cláusula 1ª .
+
+Cláusula 4.ª
+
+Duração
+
+O presente protocolo vigora pelo período de um ano e renova-se automaticamente.
+
+Cláusula 5.ª
+
+Cessação
+
+O protocolo pode cessar a todo o tempo, por iniciativa de qualquer das partes, quando não possa assegurar as suas obrigações ou quando a outra parte não assegure as suas.
+
+Local e data ………………………………..
+
+Assinaturas dos presidentes dos conselhos de administração das entidades subscritoras.

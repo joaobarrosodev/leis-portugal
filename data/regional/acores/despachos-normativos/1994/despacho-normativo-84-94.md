@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '227'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/84-1994-30924663
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/84-1994-30924663
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c09f17e713e95ee987e6132cf7a633c712f2acb8fce7cc54e3b63afa53440613
+  source_sha256: 5ee2e94769b4f3b75ad38c1a4942654d1a9f95a1cb397ab835636a5d6d5c50e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:06Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 84/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-011-S0.pdf)
+
+Considerando o disposto no Despacho 223/ME/3, de 12 de Novembro, publicado no Diário da República, Il série, nº 282, de 3 de Dezembro de 1993;
+
+Considerando que as acções de formação continua de professores, realizadas na Região Autónoma dos Açores, também têm que ser acreditadas pelo Conselho Coordenador
+
+de Formação Contínua, nos termos do artigo 37.2 e da alínea à) do n22 do artigo 39.2 do Decreto-Lei n.º 249/92, de 9 de Novembro, alterado, por ratificação, pela Lei n.º 60/93, de 20 de Agosto.
+
+Assim, e tendo em conta a alínea o) do artigo 62 do Decreto-Lei nº 338/79, de 25 de Agosto, determino:
+
+- Aplica-se à Região Autónoma dos Açores o disposto no Despacho 223/ME/93, de 12 de Novembro de 1993.
+
+7 de Fevereiro de 1994. - O Secretário Regional da Educação e Cultura, Aurélio Henrique Silva Franco da Fonseca.

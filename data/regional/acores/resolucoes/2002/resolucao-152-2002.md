@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '962'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/152-2002-31098859
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/152-2002-31098859
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3b3a404eee5d4c3032fc779818a7a206c665db0b5db6b9fe7f9380d8188304b3
+  source_sha256: 9c70f27e3c014163984bc70845a97c926ca13b0b7fef4607cf9e49a6b20a457e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:27Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 152/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf)
+
+Na seguência do sismo de 9 de Julho de 1998, que atingiu as ilhas Faial, Pico e São Jorge, por despacho do Presidente do Governo Regional, da mesma data, foi criado um grupo de trabalho de carácter técnico dirigido à coordenação do esforço da reconstrução a empreender no parque habitacional danificado, designado por Centro de Promoção da Recons-trução (CPR), cuja estrutura, composição e competências foram definidas pela Resolução nº 165-A/98, de 10 de Julho.
+
+Embora a actual estrutura e composição do Centro de Promoção da Reconstrução sejam as adequadas à prossecução das suas atribuições e competências, verifica--se, no entanto, a necessidade de ajustar a constituição do respectivo órgão executivo por forma a flexibilizar a representatividade da Delegação da ilha do Pico da Secretaria Regional da Habitação e Equipamentos neste último.
+
+Assim, nos termos da alínea 9) do n.º 1 do artigo 1.º do artigo
+
+227. da Constituição e das alíneas a) e 7) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Aalínea c) do n.º 6 da Resolução n.º 165-A/98, de 10 de Julho, passa a ter a seguinte redacção:
+
+“Um vogal, em representação da Delegação da Ilha do Pico da Secretaria Regional da Habitação e Equipamentos”;
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 17 de Agosto de 2002. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

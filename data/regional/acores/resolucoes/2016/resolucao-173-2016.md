@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 4198-4198
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-150-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2016-150-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-2016-105636082
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-2016-105636082
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-150-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e8ddc3734662c4455e4d0e435b7b9cf1d22e9cc821e88b702714f553131d8969
+  source_sha256: 1f46454f1a02d283a3c725f6ed1bd323d0172bf751703e1a9d5ca2f2856498e3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:56Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 173/2016
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2016-150-S0.pdf)
+
+Considerando que através da Resolução n.º 34/2014, de 21 de fevereiro, foi aprovado o Plano Integrado dos Transportes (PIT) e criada uma estrutura de missão com o objetivo de assegurar a coordenação, o desenvolvimento e o acompanhamento das ações necessárias à implementação do PIT, designada por Estrutura de Implementação do Plano Integrado dos Transportes (EIPIT);
+
+Considerando que o Governo dos Açores pretende continuar a fomentar e aprofundar a coordenação e intermodalidade dos transportes aéreos, marítimos e terrestres, atenta a importância estratégica e decisiva que os transportes assumem no contexto de desenvolvimento económico e social regional;
+
+Considerando que o PIT prevê medidas que serão desenvolvidas e concretizadas no período restante da programação dos programas operacionais financiados pelos Fundos Europeus Estruturais e de Investimento (FEEI), como sejam o Programa Operacional Competitividade e Internacionalização (COMPETE 2020) e o Programa Operacional para os Açores (PO AÇORES 2020);
+
+Considerando que é necessário continuar a assegurar, de forma eficaz, a coordenação, o desenvolvimento e o acompanhamento do PIT;
+
+Assim, nos termos da alínea a) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 6 do artigo 30.º do Decreto Legislativo Regional n.º 1/2005/A, de 9 de maio, o Conselho do Governo resolve:
+
+1- Prorrogar até 31 de dezembro de 2018, o mandato da Estrutura de Implementação do Plano Integrado dos Transportes (EIPIT), criada pela Resolução n.º 34/2014, de 21 de fevereiro.
+
+2- As referências feitas na Resolução n.º 34/2014, de 21 de fevereiro, ao Secretário Regional do Turismo e Transportes consideram-se reportadas ao Secretário Regional dos Transportes e Obras Públicas.
+
+3- A presente resolução produz efeitos na data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 16 de dezembro de 2016. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

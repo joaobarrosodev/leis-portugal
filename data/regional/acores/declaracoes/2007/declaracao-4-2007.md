@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '748'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-022-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/4-2007-31421277
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/4-2007-31421277
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 235479ba8ad109951fafe27017b788cbe46ab7f72bdcbf802a82dda07f3517e5
+  source_sha256: f1b3a519fcdfd28bc1b6306e4cac16ebba47b859aa39261e656467048dd688f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:36Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 4/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-022-S0.pdf)
+
+A Portaria n.º 18/2007, de 29 de Março que aprova a tabela de preços a praticar pelo Serviço Regional de Saúde para o ano de 2007, publicada no Jornal Oficial, I série, n.º 13, de 29 de Março de 2007, p.454, não foi publicada na sua totalidade, na parte referente ao seu Anexo II .
+
+Assim, publica-se agora de novo o referido Anexo II, devidamente rectificado:
+
+“Anexo II
+
+(…)
+
+Artigo 4.º
+
+(…..)
+
+…………………………………………………………...............
+
+a) ...........................................................................................
+
+b) ...........................................................................................
+
+c) No caso das diárias de internamento, em regime de enfermaria, constantes do ponto 1 da tabela de preços, os hospitais regionais podem optar pela facturação de acordo com a Tabela dos Grupos de Diagnóstico Homogéneo (GDH) e com o respectivo Regulamento do diploma que aprova as tabelas de preços a praticar pelo SNS, acrescidos de uma taxa de 20%;
+
+d) .....................……………………………………………..
+
+e) ……………...................………………………………..”.
+
+25 de Maio de 2007 . – O Secretário Regional da Presidência, Vasco Ilídio Alves Cordeiro.

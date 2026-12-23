@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '63'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-1996-30922598
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5-1996-30922598
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4bd10f1fef842e01edbcb32e41d7bb9dd2b33f8311a9ca744a7b286378134efe
+  source_sha256: 5e608012dcb889c372b08116da39e434ff3759b83d64922597aac4eecea2a717
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,53 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:49Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-004-S0.pdf)
+
+Considerando a necessidade de adequar o regime estabelecido na Portaria n.º 57/95, de 10 de Agosto, aos critérios comunitários aplicáveis aos planos de erradicação da tuberculose, brucelose e leucose, previstos na directiva 78/52/CEE, do Conselho, de 13 de Dezembro de 1977, toma--se necessário proceder à alteração da portaria em vigor,
+
+Considerando ainda que a Comissão das Comunidades Europeias, através da Decisão 94/526/CE, de 27 de Julho, aprovou um programa para a erradicação da brucelose bovina para a Região Autónoma dos Açores;
+
+Considerando também ser prioritário, no actual momento, o combate à leucose bovina enzoótica e à tuberculose bovina;
+
+Assim, manda o Governo da Região Autónoma dos Açores através do Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+É alterado o n.º 1 do artigo 1.º da Portaria n.º 57/95, de 10 de Agosto, que passa a ter a seguinte redacção:
+
+“Artigo 1.º
+
+Abate compulsivo
+
+1. É obrigatório o abate de todos os animais diagnosticados pelos Serviços da Direcção Regional do Desenvolvimento Agrário, como portadores de Leucose e Tuberculose.
+
+###### Artigo 2.º
+
+A presente portaria entra em vigor à data da sua publicação, sem prejuízo de serem devidas, aos respectivos proprietários, [Eu ISÉRIE -Nº4-25-1-1996
+
+ll ISÉRIE-Nt4-25-1-1996
+
+as indemnizações respeitantes ao abate de animais portadores de paratuberculose e carcinomas, ao abrigo do n.º 1 do artigo 1.º da Portaria n.º 57/95, de 10 de Agosto, diagnosticados até à presente data.
+
+Secretaria Regional da Agriculturas e Pescas.
+
+Assinada em 8 de Janeiro de 1996.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

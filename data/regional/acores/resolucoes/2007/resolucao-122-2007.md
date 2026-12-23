@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '4552'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-099-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-099-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/122-2007-31452625
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/122-2007-31452625
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-099-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: aaf19b0ab0f98c5e0dc80f596e72964bb25462a4c71f43157b309d8d158174e6
+  source_sha256: 0523d600d69e09a89b44c0a7987d31d2372e1879563fe3b55defd3914c368b13
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:43Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 122/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-099-S0.pdf)
+
+Com a publicação do Decreto Legislativo Regional n.º 14/2005/A de 5 de Julho, compete ao Conselho de Governo, ao abrigo do artigo 33.º, determinar os valores de apoio à actividade competitiva de âmbito internacional.
+
+Assim, em conformidade com o projecto de desenvolvimento desportivo apresentado pelo Candelária Sport Clube e conforme documentação em processo;
+
+Nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo e do artigo 33.º do Decreto Legislativo Regional n.º 14/2005/A de 5 de Julho, o Conselho do Governo resolve:
+
+1-Apoiar o Candelária Sport Clube no projecto de desenvolvimento desportivo de actividade competitiva de âmbito internacional para participar na Liga Europeia da Confederação Europeia de Desportos sobre Patins – 2007/2008 fase de grupos, Hóquei em Patins Sénior Masculino.
+
+2-Determinar que o apoio total para esta fase que engloba 3 deslocações é de €
+
+48.600,00 (quarenta e oito mil e seiscentos euros), a suportar pelo orçamento do Fundo Regional do Desporto.
+
+Aprovada em Conselho do Governo Regional, em na Vila da Madalena - Pico, em 24 de Outubro de 2007. – O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

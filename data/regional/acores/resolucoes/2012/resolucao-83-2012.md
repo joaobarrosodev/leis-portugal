@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2019'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-2012-31908559
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-2012-31908559
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a2ed882f09f0034b0921ddc6c7bcc403802796a2d1fae975e05e4747ff624023
+  source_sha256: e97316b9da499cbf8d5ffd6c42a325f3075ae8fa5c04dbbf7f6cd1e9154f5e23
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:54Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 83/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-089-S0.pdf)
+
+Considerando que a atividade desenvolvida pela LOTAÇOR – Serviço de Lotas dos Açores S.A. assume importância preponderante na economia da Região;
+
+Considerando fundamental a renegociação de um contrato de papel comercial e de uma conta corrente junto do Banco Português de Investimento (BPI), sem aumento do endividamento da LOTAÇOR;
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1. Autorizar a concessão de um aval à LOTAÇOR – Serviço de Lotas dos Açores, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2. A presente resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 31 de maio de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+FICHA TÉCNICA
+
+Finalidade: Refinanciamento das Operações Concedidas pelo Banco BPI no âmbito do PPC e da CCC;
+
+Mutuário: Lotaçor – Serviço de Lotas dos Açores, S.A.;
+
+Montante: 11 300 000.00€;
+
+Taxa e Pagamento de Juros: Euribor 6m/12m + 6,50% p.a., juros debitados semestralmente / anualmente e postecipadamente na conta D/O da Lotaçor, S.A. junto do Banco BPI;
+
+Comissões de Montagem e Gestão: As normalmente praticadas pelo Banco BPI em operações desta natureza;
+
+Prazo e Plano de Reembolso: 10 anos, de acordo com o seguinte plano de amortização:
+
+–20.07.2012: 500 000.00€
+
+–20.07.2013: 750 000.00€
+
+–20.07.2014: 1 000 000.00€
+
+–20.07.2015: 1 000 000.00€
+
+–20.07.2016: 1 000 000.00€
+
+–20.07.2017: 1 000 000.00€
+
+–20.07.2018: 1 000 000.00€
+
+–20.07.2019: 1 250 000.00€
+
+–20.07.2020: 1 250 000.00€
+
+–20.07.2021: 1 250 000.00€
+
+–20.07.2022: 1 300 000.00€;
+
+Mora: Nos termos habituais praticados pelo Banco BPI (Sobretaxa de 4%);
+
+Garantia: Aval do Governo Regional dos Açores, nos termos do Decreto Legislativo Regional 23/87/A, de 3 de dezembro;
+
+Outras Condições: As normalmente praticadas pelo Banco BPI, incluindo mas não limitado a:
+
+a) Assinatura de Contrato programa entre o Governo Regional dos Açores e a Lotaçor, incluindo “inter alia” o compromisso de dotar a empresa das dotações orçamentais necessárias à satisfação do serviço da dívida designadamente a do banco BPI;
+
+b) Amortização antecipada a incidir sobre as últimas prestações do plano de amortização proposto, com o produto de quaisquer recebimentos de verbas no âmbito dos atuais PRODESA e PROPESCAS, incluindo fundos comunitários (FEP) e nacionais.

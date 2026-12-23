@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1349-1350
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-059-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-059-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/44-2017-107494491
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/44-2017-107494491
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-059-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7999b59f02fd15ca18a3c6646e044d94606b601c14ca7821e7ef9a5e2195e62c
+  source_sha256: 0d7ca60a9ce0585b68a45084c495f5648f36568a9942c842a1289e72b1a2475a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,59 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:53Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 44/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-059-S0.pdf)
+
+Considerando o caráter predominantemente formativo que subjaz à avaliação dos alunos, sobretudo no 1.º ciclo, deve a mesma assumir-se como um processo regulador das aprendizagens e orientador do percurso dos alunos. Deve permitir motivar, melhorar e potenciar a capacidade dos alunos através de uma diversidade de instrumentos de avaliação que afiram a qualidade das aprendizagens. As decisões tomadas devem, assim, revestir um caráter eminentemente pedagógico, dar ênfase à evolução escolar do aluno e fornecer informação contextualizada a este, ao encarregado de educação e ao próprio professor, sobre o desenvolvimento das competências e a aquisição das aprendizagens definidas para as várias áreas do currículo.
+
+Impõe-se, sob este desiderato, reforçar a qualidade e a regularidade da partilha presencial desta informação junto dos encarregados de educação.
+
+Assim, manda o Governo Regional, pelo Secretário Regional da Educação e Cultura, nos termos do n. º 1 do artigo 10.º do Decreto Legislativo Regional n.º 15/2001/A, de 4 de agosto, com as alterações introduzidas pelos Decretos Legislativos Regionais n.º 22/2005/A, de 6 de dezembro e n.º 15/2006/A, de 7 de abril, o seguinte:
+
+A presente alteração à Portaria n.º 102/2016, de 18 de outubro entra em vigor no dia seguinte ao da sua publicação.
+
+###### Artigo 1.º — Objeto
+
+A presente portaria procede à primeira alteração à Portaria n.º 102/2016, de 18 de outubro.
+
+###### Artigo 2.º
+
+Alteração à Portaria n.º 102/2016, de 18 de outubro.
+
+O artigo 20.º da Portaria n.º 102/2016, de 18 de outubro, passa a ter a seguinte redação:
+
+«Artigo 20.º
+
+Comunicação dos resultados da avaliação
+
+3 – A comunicação dos resultados da avaliação no 1.º ciclo é obrigatória através da entrega presencial pelo professor titular, de documento contendo os resultados da avaliação, não havendo lugar à afixação de pautas, dada a natureza eminentemente qualitativa e formativa da avaliação dos alunos deste ciclo de ensino.
+
+4 – Nos 2.º e 3.º ciclos, a comunicação dos resultados da avaliação é obrigatória através da afixação de pautas e entrega presencial pelo Diretor de Turma, ao aluno, quando maior de idade, ou ao encarregado de educação, de documento contendo os resultados da avaliação.
+
+5 – [Anterior n.º 4]»
+
+###### Artigo 3.º — Entrada em vigor
+
+A presente alteração à Portaria n.º 102/2016, de 18 de outubro entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada a 16 de junho de 2017.
+
+O Secretário Regional da Educação e Cultura, Avelino de Freitas de Meneses.

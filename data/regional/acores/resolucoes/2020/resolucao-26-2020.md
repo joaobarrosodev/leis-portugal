@@ -18,17 +18,16 @@ official_date: '2020-01-23'
 publication_date: '2020-02-10'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 19/2020, de 2020-02-10, Pág. 638 - 642
-  number: 19/2020
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 19, de 2020-02-10, Pág. 638 - 642
+  number: '19'
   series: I
   supplement: null
   pages: 638-642
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2020/02/10/129113793.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -49,18 +48,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/26-2020-129113793
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:34Z'
+  retrieved_at: '2026-12-23T01:22:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f3eab98876fff2bb5f33d4946f56c03ba7db49489b32540cecddabe57cb95234
+  source_sha256: 3021f997b662cdd4b11574f10457c366cc7cd1ca6e3c9383c94f5968a2815613
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:34Z'
+  generated_at: '2026-12-23T01:22:11Z'
   notes: null
 reuse:
   status: permitted
@@ -69,22 +68,51 @@ reuse:
   notes: Acesso universal e gratuito ao Diário da República (artigo 3.º do Decreto-Lei n.º 83/2016) e regime de dados abertos
     (Lei n.º 68/2021). A edição eletrónica do DR é a que faz fé.
 subjects: []
-relationships: []
+relationships:
+- type: cites
+  target: celex:32014R0508
+  label: null
+  source: null
 article_structure:
   article_count: 0
   section_count: 0
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:34Z'
+  checked_at: '2026-12-23T01:22:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 26/2020
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 26/2020 de 10 de fevereiro de 2020
+
+O Fundo Europeu dos Assuntos Marítimos e das Pescas (FEAMP), aprovado pelo Regulamento (UE) n.º 508/2014, do Parlamento Europeu e da Comissão, de 15 de maio de 2014, definiu para o período 2014-2020 as medidas financeiras da União para a execução da Política Comum de Pescas, as medidas pertinentes relativas ao direito do mar, do desenvolvimento sustentável das zonas de pesca e da aquicultura e da pesca interior e da Política Marítima Integrada.
+
+A Resolução do Conselho do Governo n.º 28/2016, de 15 de fevereiro regulamentou a governação do Programa Operacional (PO) Mar 2020 na Região Autónoma dos Açores.
+
+Em face da execução do PO Mar 2020 há necessidade de rever os procedimentos relativos a candidaturas à Prioridade 4 – aumentar o emprego e a coesão territorial, no âmbito das estratégias de desenvolvimento local de base comunitária.
+
+Por forma a agilizar os procedimentos relativos à Medida 3 – Execução das Estratégias de Desenvolvimento Local, afigura-se necessário ajustar as competências da Secção Regional dos Açores da Comissão de Gestão.
+
+Assim, atento o n.º 12 da Resolução do Conselho de Ministros n.º 16/2015, de 2 de abril, nos termos das alíneas a) e l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 - O n.º 13 da Resolução do Conselho do Governo n.º 28/2016, de 15 de fevereiro, passa a ter a seguinte redação:
+
+«13 – Determinar que, sem prejuízo de outras competências legalmente definidas, a Secção Regional dos Açores da Comissão de Gestão, previamente à decisão do Coordenador Regional, emite parecer sobre todas as candidaturas de projetos localizados na Região Autónoma dos Açores, com exceção das candidaturas relativas à execução das estratégias de desenvolvimento local de base comunitária, da Prioridade 4 do Programa Operacional.»
+
+2 - É republicada em Anexo à presente resolução, da qual faz parte integrante, a Resolução do Conselho do Governo n.º 28/2016, de 15 de fevereiro, com a redação atual.
+
+3 - A presente resolução entra em vigor no dia seguinte ao da sua publicação e produz efeitos a 16 de fevereiro de 2016, sendo aplicável às candidaturas registadas nos Grupos de Ação Local – Pesca que ainda não tenham sido decididas.
+
+Aprovada em Conselho do Governo Regional, nas Velas, em 23 de janeiro de 2020. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexos
+Anexo 1
+
+[Aceder ao PDF]

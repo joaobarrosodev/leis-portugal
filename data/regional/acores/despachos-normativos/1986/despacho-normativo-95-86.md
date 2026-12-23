@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '520'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/95-1986-30974391
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/95-1986-30974391
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3e33cbe57152305841928219238763f484b62194a4a885e86a1168d75ad61e9b
+  source_sha256: ff7227b931dc6dbe33bcb993fd442122e2ce1e2cd318c1f2664f9586b0bcef1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:24Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 95/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-032-S0.pdf)
+
+Considerando que as tabelas salarias praticadas pelos estabelecimentos de ensino particular (EEP.s) da Região são aumentadas, anualmente, a partir de
+
+Outubro;
+
+Considerando que esses aumentos provocam alterações nas mensalidades, autorizadas pela SACI e prati cadas pelos EEP.s, e que estas alterações implicam a necessidade de se proceder a ajustamentos nos subsidios a conceder pela SREC;
+
+Determina-se, ao abrigo do: nº 2 do Artigo 103º. do Decreto-Lei Nº. 553/80, de 21 de Novembro, aplicado à Região pelo Decreto Regulamentar Regional Nº.
+
+30/81/A, de 14 de Maio, o seguinte:
+
+1 — OQ vencimento dos directores pedagógico-“administrativos dos EEP.s, referido no nº. 2 do Despacho Normativo Nº. 75/85, dos SRF e EC, de 28. Maio, não poderá ser ido em acumulação de funções com qualquer outro emprego público ou particular.
+
+2 — As reduções, mencionadas no nº. 3 do acima citado diploma, serão acrescidas de 50% do valor do aumento das mensalidades que for autorizado pela SRCI, a partir de 1986/87 (inclusive).
+
+Secretarias Regionais de Finanças e da Educação e Cultura, 23 de Julho de 1986. — O Secretário Regional das Finanças, Cordeiro Dâmaso. — O Secretário Regional da Educação e Cultura, António Maria de Omeias Ourique Mendes.
+
+aeee eee re eee remetem
+
+\="
+
+IE] mam

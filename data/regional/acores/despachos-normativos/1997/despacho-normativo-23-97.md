@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '47'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-1997-30905568
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-1997-30905568
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6cc4d61246fa9b4ae2f3b282e95c03770ccbeda2c1fc23f82c79e09c32ab0cf8
+  source_sha256: 26aeb58eb610ec1f0a6f7171034ae0300522f2bc321d60b25983984d81f2d19b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,103 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:24Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 23/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril é por proposta do Secretário Regional da Tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Educação e Cultura:
+
+a O A 0 O 0 0 0 0 O 0 0 9 6 9 O 0 9 O O 2 0 0 00 0 0 0 0 0
+
+\= REFORÇOS N ”
+
+“Db cDS -
+
+“E A ID CE NAu DESTGNAÇÕES = ANULAÇÕES +
+
+“PP. U.u. = \* INSCRIÇÕESCI) “
+
+o q 0 0 00.00 000 0 0 0 008 00 09 0 0 O 9 O 008 00 0 40 0 O 0 0 2 O O 6 0 050 0 0 6 0 6
+
+“os = SECRETARIA REGIONAL DA EDUCAÇÃO E CULTURA - - “ = . “
+
+A) = DIRECÇÃO REGIONAL DE EDUCAÇÃO FISICA E DESPORTOS = ” ” oz = DELEGAÇÃO DE EDUCAÇÃO FISICA E DESPORTOS DA ILHA TERCEIRA . “ “ 02.00.00 = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: = ” ” 02.02.00 = BENS DURADOUROS : =“ -
+
+- 02.02.00 = euTROS pen Não - z2s -
+
+“ 02.03.00 = AQUISIÇÃO DE SERVIÇOS: - “
+
+- 02.03.02 =» CONSERVAÇÃO DE BENS = as “
+
+“ 02.03.10 = DUTROS SERVIÇOS = 320 »
+
+- = = ”
+
+ad 04 = DIRECÇÃO REGIONAL DOS ASSUNTOS CULTURAIS - - “ - , -
+
+\* o = CENTRO COMUM DA DIRECÇÃO REGIONAL DOS ASSUNTOS CULTURAIS - ” “ = = “
+
+” 01.00.00 = DESPESAS COM O PESSOA: « “
+
+“ OL.01.00 = CERTAS E PERMANENTES: - “
+
+” 01.01.11 e SUBSIDIOS DE FERIAS E DE NATAL = se ” ” 02.00.00 = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: - “ “ 02.02.00 » MENS DURADOUROS + = “
+
+“ 02.02.06 = CONSUMOS DE SECRETARIA = 100 - ” 02.02.08 = GUTROS BENS NÃO DURADOUROS - 300 = . 02.03.00 = AQUISIÇÃO DE SERVIÇOS: “ “
+
+- 02.03.07 = TRANSPORTES = 200 “
+
+" 07.00.00 = AQUISIÇÃO DE DENS DE CAPITAL: = ”
+
+- 07.01.00 = INVESTIMENTOS: a -
+
+” 07.01.08 - MAQUINARIA E EQUIPAMENTO = 100 ” pa - \* ”
+
+” o6 = MUSEU DE ANGRA DO HERDOISMO = “
+
+“ - . ”
+
+” 01.00.00 = DESPESAS COM O PESSOAL: - -
+
+“ 01.01.00 «REMUNERAÇÕES CERTAS E PERMANENTES: = “
+
+- 01.01.01 = PESSDA DOS QUADROS \* Is6 »
+
+“ = . -
+
+“40 \* DESPESAS DO PLANO = “
+
+» es = DESPORTO = .
+
+” ot = INSTALAÇÕES DESPORTIVAS -
+
+“ = . ”
+
+- 11.00.00 - DUTRAS DESPESAS DE CAPITAL : - “ 11.02.00 = DIVERSAS “
+
+- Ot = PARQUE DESPORTIVO DE PONTA DELGADA 20 000 “ ” 11.072,00 = DIVERSAS ”
+
+\+ 02 = PARQUE DESPORTIVO DE ANGRA DO HERDISHO 20 000 » ” " “
+
+. pn
+
+“ a TOTAL DA ALTERAÇÃO NR. 174 20 776 20 776 « ee e 6 O 0000000009 0 00,0 0000050000 00000 6.66 O 0 6 0 0000600606
+
+- = TOTAL DAS AU “7 sa 47 Sal «
+
+e a O A O O 0-0 0 0 O 0 O 0 0 0-0 O 0 0 0 0 0
+
+17 de Dezembro de 1996.- O Secretário Regional da Presidência para as Finanças e Planeamento. Hoberto de Sousa Rocha Amaral.

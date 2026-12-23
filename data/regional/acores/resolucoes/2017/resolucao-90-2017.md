@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1795-1796
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-081-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-081-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/90-2017-107975385
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/90-2017-107975385
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-081-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 71f40b67222373f862292a7f2e301ff16a2c161263e41a395822b4b554ca56b2
+  source_sha256: 406a74709fc06757b75821f89e1e6914f5c8923fcb1a09b6f298c62f2b0bc322
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,63 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:04Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 90/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-081-S0.pdf)
+
+Considerando que, pela Resolução n.º 129/2016, de 27 de julho, foi autorizada a venda das habitações implantadas nos terrenos desafetados do domínio público aeroportuário do Estado;
+
+Considerando que já terminou o prazo previsto no artigo 8.º da referida resolução, para a apresentação das candidaturas à aquisição das habitações;
+
+Considerando que existem agregados familiares que manifestaram interesse na aquisição das habitações, mas que as mesmas ainda não reúnem todos os requisitos para serem alienadas;
+
+Considerando que, entretanto, vagaram algumas moradias já objeto de loteamento, que reúnem condições para a sua venda imediata;
+
+Assim, nos termos da alínea e), do n.º 1, do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 3, do artigo 2.º e do artigo 13.º do Decreto Regional n.º 17/82/A, de 11 de agosto, o Conselho do Governo resolve:
+
+1- É aditado o artigo 6.º-A ao Anexo da Resolução do Conselho do Governo n.º 129/2016, de 27 de julho, nos termos seguintes:
+
+###### Artigo 6.º-A — Outras condições de venda
+
+1- As habitações vagas ou que ficarem vagas, podem, ainda, ser vendidas aos ocupantes de outras moradias, que fazem parte dos bairros habitacionais do perímetro do Aeroporto de Santa Maria, que não foram objeto de loteamento por não reunirem condições, nos seguintes termos:
+
+a) O valor mínimo de venda corresponde a 25% do valor fixado na portaria indicada no n.º 1 do artigo
+
+7.º, não havendo lugar a quaisquer outras deduções;
+
+b) É dada preferência ao agregado familiar com maior número de pessoas, tendo em conta a tipologia da moradia de acordo com o seguinte quadro:
+
+Tipologia da Habitação Composição mínima do agregado familiar
+
+T - 1 1 a 2 pessoas
+
+T - 2 3 pessoas
+
+T - 3 4 ou mais pessoas
+
+T - 4 5 ou mais pessoas
+
+c) É dada preferência ao agregado familiar com o rendimento ilíquido per capita mais baixo;
+
+d) Em caso de empate, é critério de preferência a maior antiguidade na detenção de título em nome próprio de ocupação/arrendamento da habitação onde reside.
+
+2- Por portaria dos membros do Governo Regional com competência em matéria de finanças e património e com competência em matéria de solidariedade social serão fixadas as demais condições de venda das habitações a que se refere o número 1.”.
+
+2- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto, em 31 de julho de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

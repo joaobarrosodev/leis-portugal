@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '276'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-034-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/148-1983-30979499
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/148-1983-30979499
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f9558328923a691ee231c36e498ad6561ebd11f02f555042f6976b0de58329d0
+  source_sha256: 1d3ff8d3a8bcf17191e1be0bd2d391c589bc897f8e1ebe050b3788528a0c3d79
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:51Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 148/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-034-S0.pdf)
+
+Ao abrigo do disposto no artigo 229º alínea d) da
+
+Constituição e do Decreto-Lei nº 193/79, de 28 de Junho, e em execução dos artigos números 10, nº 1 e 14 nº 1, do Decreto-Lei nº 845/76, de 11 de Dezembro, o Govemo Regional resolve declarar a utilidade pública urgente das parcelas necessárias à Construção do Campo de Futebol da Freguesia de Lajes — Concelho
+
+da Praia da Vitória, incluidas na área referenciada na planta anexa, autorizando a Câmara Municipal da Praia da Vitória a tomar posse administrativa das mesmas já que tal acto se considera indispensável à concretização imediata da citada obra.
+
+Aprovada em Conselho do Governo, 1 de Setembro de 1983. — O Presidente do Govemo Regional, João Bosco Mota Amaral. É
+
+o “> E:
+
+€ N
+
+MARA qMUNICI PAL,
+
+PRAIA DA VITÓNIA
+
+2m

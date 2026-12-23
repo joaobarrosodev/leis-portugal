@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '165'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-1990-30933674
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/11-1990-30933674
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 049ac7950534599d525a9216eee8d89604d45f975e69eedee1e8e2b71962872c
+  source_sha256: 2ac3492e2e628af1a31be64bc6f6923e5e4afa7f61e5c88dc0d7571c20782ab2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,105 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:11Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 11/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-011-S0.pdf)
+
+Considerando o Decreto-Lei n.º 348/85, de 23 de Agosto, que aprova o Regulamento de Inspecção Sanitária dos Animais de Talho, das respectivas Carnes, Subprodutos e Despojos:
+
+Considerando que o Decreto-Lei acima referido se aplica a esta Região:
+
+Considerando por último que a marcação de carnes aprovadas para consumo público, é um capítulo que interessa adaptar em casos pontuais, a nível dos dísticos utilizados e numeração do registo dos matadouros;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agriculturae Pescas, O seguinte:
+
+###### Artigo 1.º
+
+As carnes aprovadas para consumo público serão mar - cadas com um dístico sanitário oficial.
+
+###### Artigo 2.º
+
+O modelo dístico mencionado no artigo anterior consta do Anexo | a este diploma e deve ser utilizado pelos matadouros, de acordo com as instruções da Direcção Regional do Desenvolvimento Agrário.
+
+###### Artigo 3.º
+
+Os dísticos identificam os matadouros responsáveis pela sua aposição, de acordo com os códigos necessários constantes do Anexo II.
+
+###### Artigo 4.º
+
+A presente Portaria entra em vigor à data da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas
+
+Assinada em 12 de Fevereiro de 1990.
+
+O Secretário Regional da Agriculturae Pescas, Adolfo Ribeiro Lima.
+
+ANEXO I
+
+Marcação a tinta.ou a fogo de carnes destinadas ao mercado interno (matadouros)
+
+Matadouros licenciados
+
+Nota: o n.º 3 é dado a titulo exemplificativo.
+
+Data: (a) (b) (c) - número de ordem do dia no ano
+
+Código: (a) (e) - número decódigo a mudar diariamente pelo inspector sanitário
+
+a) 033
+
+b) 029
+
+c) 039
+
+d) AazZ
+
+e) AazZ
+
+Dimensão da marca
+
+Eixo maior: 65mm
+
+Eixo menor: 45mm
+
+ANEXO Il
+
+Código numérico dos matadouros
+
+Matadouro Industrial de Ponta Delgada Matadouro Industrial de Angra do Heroismo Matadouro da Horta
+
+Matadouro do Pico
+
+Casa de Matança de São Jorge
+
+Casa de Matança da Graciosa
+
+Casa da Matança das Flores
+
+'
+
+ZAZZZZZ
+
+“e “o “o "e "o “e “e
+
+IAU AU
+
+N.º 8 - Casa de Matança do Corvo
+
+N.º 9 - Casa de Matança de Santa Maria N.º 10 - Matadouro da Ribeira Grande

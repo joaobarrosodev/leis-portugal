@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1368'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-2004-31223897
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-2004-31223897
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a7c256f7602f5eb3379b257feb162803edaac47e15a6977d80e93a8ae43dc50e
+  source_sha256: 4352c6d8763646e6e0db342e6e464f720d842b406dbe3089a736bceaa0d01bec
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:00Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 149/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-042-S0.pdf)
+
+Considerando que SATA Air Açores – Sociedade Açoriana de Transportes Aéreos, SA, enquanto entidade gestora dos aeródromos do Corvo, Graciosa, Pico, São Jorge e da Aerogare das Flores, tem vindo a promover a melhoria das condições de operação dos referidos aeródromos, com o objectivo de modernizar as infra-estruturas aeroportuárias e consequentemente melhorar as suas condições funcionais e de segurança;
+
+Considerando que tais condicionalismos suscitaram, também, a necessidade de equipar os aeródromos concessionados de diversos equipamentos essenciais ao desenvolvimento da actividade aeroportuária;
+
+Considerando que é objectivo do Governo Regional dos Açores melhorar as condições de operacionalidade dos aeródromos da Região Autónoma dos Açores, e que estes são essenciais ao desenvolvimento económico da Região;
+
+Considerando que o Fundo Regional de Apoio às Actividades Económicas, enquanto organismo de coordenação e intervenção económica está vocacionado para colaborar na execução de políticas de desenvolvimento na área da economia, nomeadamente sob a forma de auxílio financeiro na construção e reparação de infra-estruturas de interesse para a Região;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto na alínea a) do artigo 2.º do Decreto Legislativo Regional n.º 31/2002/A, de 17 de Julho, na alínea p) do n.º 1 do artigo 4.º do Decreto Regulamentar Regional n.º 12/2003//A, de 19 de Fevereiro, diploma que aprova a orgânica do FRAE, em conjugação com a alínea e) do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro, o Governo Regional resolve o seguinte:
+
+1. Autorizar o Fundo Regional das Actividades Económicas (FRAE) a celebrar com a SATA Air Açores –
+
+– Sociedade Açoriana de Transportes Aéreos, SA acordos de colaboração com vista à modernização das infra-estruturas aeroportuárias dos aeródromos do Corvo, Graciosa, Pico, São Jorge e da Aerogare das Flores, até ao montante máximo de € 4.800.000,00 (quatro milhões e oitocentos mil euros).
+
+2. Apresente resolução produz efeitos a partir do dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 30 de Setembro de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

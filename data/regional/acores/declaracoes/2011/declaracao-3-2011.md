@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1223'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-074-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-074-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/3-2011-31804123
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/3-2011-31804123
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-074-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 69a45ee3461dc0214b1a5f7d5fca62fb3d674d462808481783b6e4d71596de93
+  source_sha256: d0a39ca86f66df861ba4ee72a25762cb13c17a30fb704b8fcee0e9747dd85d9e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,23 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:40Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 3/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-074-S0.pdf)
+
+Considere-se nula a Portaria n.º 30/2011, de 10 de Maio, publicada no Jornal Oficial, I Série, n.º 69, de 10 de Maio de 2011, p. 1161, por se tratar de um erro, uma vez que o referido diploma já tinha sido objecto de publicação com o n.º 26/2011, no Jornal Oficial, I Série, n.º 58, de 19 de Abril de 2011, a páginas 983.
+
+11 de Maio de 2011. - O Chefe do Gabinete, Manuel Norberto Garcia de Oliveira.

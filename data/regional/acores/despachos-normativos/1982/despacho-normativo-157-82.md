@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '408'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-046-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-046-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/157-1982-30998756
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/157-1982-30998756
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-046-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3a91760e8f5050d3b4279612d2850f822fed536d585a16a534ec5b54adf910af
+  source_sha256: b66ec29c3559db85e965026dc7f94448ef436e46c919396beb298241b9a5fc35
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:47Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 157/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-046-S2.pdf)
+
+A Fábrica de Tabaco Micaelense — Empresa Pública, apresentou, atempadamente e nos termos estatutários, os documentos de prestação de contas relativas ao ano de 1981, que não vieram acompanhados do parecer da Comissão de Fiscalização devido a esta não se encontrar ainda: constituida.
+
+Feita uma primeira apreciação pelo Secretário Regional do Comércio e Indústria, foram aqueles devolvidos ao Conselho de Gerência com a sugestão de algumas modificações, que se entendeu serem necessárias, no sentido de precisar melhor certos elementos susceptiveis de interpretações que poderiam ser menos correctas.
+
+Como é evidente, este facto implicou inevitáveis demoras, dai resultando o protelamento do prazo para o presente despacho.
+
+Novamente analisados os documentos, conclui-se agora que o Balanço e a Demonstração dos resultados liquidos exprimem realmente a situação económica e financeira da Empresa.
+
+Assim, nos termos do n.º 6 do art.º 38.º do Decreto Regulamentar Regional n.º 29/81/A, de 5 de Maio, os Secretários Regionais das Finanças e do Comércio e Indústria aprovam o Relatório, Balanço e Contas apresentados pelo Conselho de Gerência da F.T.M. — E.P., devendo o saldo apurado na conta respectiva transitar em conta nova
+
+———————>——>— Dt Pt
+
+para o exercicio seguinte.
+
+Comunique-se à Empresa para os legais efeitos.
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, 14 de Outubro de 1982. — O Secretário Regional das Finanças, Raúl Gomes dos Santos. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

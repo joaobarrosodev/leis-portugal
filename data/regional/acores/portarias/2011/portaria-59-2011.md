@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1897'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-103-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-103-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-2011-31810690
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-2011-31810690
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-103-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a9832ab4ec808a61a570c9240e9c0e559ff62afa49e488d75c4c59be6ff3cbbc
+  source_sha256: 4dec069a50c1918441988ce2c9bd9861824a70257fe9b4a92545b6eb2f5ae26d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:51Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 59/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-103-S0.pdf)
+
+Nos termos do disposto do artigo 25.º do Decreto Regulamentar Regional n.º 14/2010/A, de 24 de Julho, e n.º 5 do artigo 5.º do Estatuto do Serviço Regional de Saúde, os dirigentes dos serviços de inspecção e o pessoal de inspecção têm direito a cartão de identificação profissional e de livre-trânsito próprio, de modelo a aprovar por portaria conjunta dos secretário regionais competentes em matéria de administração pública e saúde, que devem exibir no exercício das suas funções.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelos Vice-Presidente do Governo e Secretário Regional da Saúde, o seguinte:
+
+1.º É aprovado o modelo de cartão de identificação profissional e livre-trânsito para uso do pessoal dirigente e da carreira de inspecção da Inspecção Regional da Saúde (IReS) em anexo à presente portaria, de que faz parte integrante.
+
+2.º O cartão tem forma rectangular, com as dimensões de 70 mm de altura por 97 mm de largura, com a esfera armilar e o brasão da República no topo, centrado com as letras impressas a azul escura, com os dizeres «República Portuguesa», seguidos dos dizeres, igualmente centrados, «Região Autónoma dos Açores», «Secretaria Regional da Saúde», «Inspecção Regional da Saúde» e a menção «LIVRE-TRÂNSITO» em letras maiúsculas de cor azul escura.
+
+3.º No cartão consta o número, o nome do titular, o cargo/categoria e a data da emissão do documento.
+
+4.º O cartão tem duas faixas diagonais, com 4 mm de largura, com as cores verde e vermelha no canto superior esquerdo e as cores branca e azul no canto inferior direito, tendo como marca de água o logótipo da Região Autónoma dos Açores utilizado pela Administração Pública Regional.
+
+5.º No verso do documento de identificação estão especificados, a título exemplificativo, os principais direitos que a lei confere ao seu titular.
+
+6.º O cartão é assinado pelo respectivo titular, autenticado com selo branco e com a assinatura do Secretário Regional da Saúde e obrigatoriamente plastificado.
+
+7.º O cartão de identificação é devolvido ao serviço competente sempre que o seu titular cesse o exercício de funções em virtude das quais aquele lhe tenha sido atribuído.
+
+8.º O cartão é substituído sempre se verifique qualquer alteração dos elementos nele inscritos.
+
+9.º A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Vice-Presidência e Secretaria Regional da Saúde.
+
+Assinada em 4 de Julho de 2011.
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila. - O Secretário Regional da Saúde, Miguel Fernandes Melo de Sousa Correia.
+
+Anexo

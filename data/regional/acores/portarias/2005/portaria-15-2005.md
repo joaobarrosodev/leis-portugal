@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '183'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-009-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15-2005-31246294
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15-2005-31246294
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3ea75a49f53ad87920b3081e80ac9a2ce0422733f60523e986b0cb8c16d61974
+  source_sha256: 295cb16d36c56295841a5169be9e70d07181a26c4ccfac74d86df2bc1a800e51
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:00Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 15/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-009-S0.pdf)
+
+A Portaria n.º 88/2003, de 13 de Novembro, veio permitir que, a título excepcional e até 31 de Dezembro de 2004, os proprietários de reboques não matriculados com peso bruto inferior a 750 quilos, que se encontrassem em circulação na Região Autónoma dos Açores, pudessem requerer a atribuição de matrícula junto do Serviço Coordenador dos Transportes Terrestres, da Direcção Regional de Obras Públicas e Transportes Terrestres, ou das Delegações de Ilha da Secretaria Regional da Habitação e Equipamentos.
+
+Porém, tal prazo relevou-se insuficiente, atenta a complexidade do processo, motivada pelo elevado número de reboques a matricular e pelas exigências técnicas que os mesmos têm de preencher para o efeito, pelo que é indispensável prorrogar aquele prazo até 31 de Dezembro de 2005.
+
+Assim, manda o Governo Regional dos Açores, pelo Secretário Regional da Habitação e Equipamentos, ao abrigo da alínea c) do artigo 11.º do Decreto Regulamentar Regional n.º 38-A/2004/A, de 11 de Dezembro, e da alínea a) do artigo 54 da orgânica da Secretaria Regional da Habitação e Equipamentos, aprovada por Decreto Regulamentar Regional n.º 12/98/A, de 6 de Maio, o seguinte:
+
+1 – O prazo referido no n.º 1 da Portaria n.º 88/2003, de 13 de Novembro, é prorrogado até 31 de
+
+Dezembro de 2005.
+
+2 – A presente portaria reporta os seus efeitos a 1 de Janeiro de 2005.
+
+Secretaria Regional da Habitação e Equipamentos.
+
+Assinada em 17 de Fevereiro de 2005.
+
+O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente.

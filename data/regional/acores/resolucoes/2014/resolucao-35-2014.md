@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '338'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-022-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/35-2014-31987976
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/35-2014-31987976
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 13426aabac75ffea14e9ad94f65035670c26af9aaeee544d1cd2368c7a249560
+  source_sha256: 4260cdba86f05bf8a094a9c2ed8f253ab38b796ec4af611415f6eb374d130d76
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:15Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 35/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-022-S0.pdf)
+
+Considerando que, na sequência da Resolução n.º 13/2010, de 18 de janeiro, em 23 de fevereiro de 2010, foi celebrado um contrato de gestão de serviços de interesse económico geral relativo à construção e exploração de navios de transporte de veículos e passageiros
+
+entre as ilhas do arquipélago dos Açores, entre a Região Autónoma dos Açores, o Fundo Regional de Apoio à Coesão e ao Desenvolvimento Económico (Fundo Regional de Coesão) e a Atlânticoline, S. A. (Atlânticoline), o qual incorporou e substituiu o contrato de gestão de serviços de interesse económico geral relativo à exploração de navios de transporte de veículos e passageiros entre as ilhas do arquipélago dos Açores, celebrado em 8 de novembro de 2005, na sequência da Resolução n.º 152/2005, de 3 de novembro, com as alterações que lhe foram introduzidas pelas Resoluções n.ºs 39/2006, de 20 de abril, 9/2007, de 25 de janeiro, e 114/2008, de 1 de agosto;
+
+Considerando que, pela Resolução n.º 9/2014, de 20 de janeiro, foi autorizada a alteração do contrato anteriormente referido, de acordo com a qual, entre o mais, foi alterada a alínea b) do n.º 1 da cláusula 1.ª, daí decorrendo para a Atlanticoline a incumbência de propor o lançamento do procedimento de concurso público, com publicidade internacional, para a formação do contrato de conceção e construção de dois navios monocasco, tendo como caraterísticas de referência a capacidade para 650 passageiros e 150 viaturas, bem como preparar o programa desse procedimento, o caderno de encargos e as demais peças concursais, para aprovação pelo Governo Regional, e praticar os demais atos que nos termos da lei e do procedimento adotado sejam cometidos à entidade competente para a decisão de contratar ou ao contraente público;
+
+Considerando que a mencionada alteração ao contrato foi outorgada a 6 de fevereiro de 2014, entre a Região Autónoma dos Açores, o Fundo Regional de Coesão e a Atlânticoline;
+
+Considerando que a Atlânticoline, em cumprimento do estabelecido na alínea b) do n.º 1 da cláusula 1.ª do citado contrato de gestão de serviços de interesse económico geral, submeteu à aprovação do Governo Regional o lançamento do procedimento do concursal anteriormente referido e as correspondentes peças.
+
+Assim, nos termos das alíneas d) e h) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e da alínea b) do n.º 1 da cláusula 1.ª do contrato de gestão de serviços de interesse económico geral relativo à construção e exploração de navios de transporte de veículos e passageiros entre as ilhas do arquipélago dos Açores, celebrado em 23 de fevereiro de 2010, e alterado em 6 de fevereiro de 2014, o Conselho de Governo resolve:
+
+1- Aprovar o lançamento, pela Atlanticoline, SA, do procedimento de concurso público, com publicidade internacional, para a formação do contrato de conceção e construção de dois navios monocasco, com capacidade mínima para 650 passageiros e 150 viaturas.
+
+2- Aprovar o programa do procedimento, o caderno de encargos e demais peças concursais apresentadas pela Atlanticoline, SA.
+
+3- A presente resolução produz efeitos à data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, na Horta, em 10 de fevereiro de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

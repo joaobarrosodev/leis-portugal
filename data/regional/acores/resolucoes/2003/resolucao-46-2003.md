@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '553'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/46-2003-31139229
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/46-2003-31139229
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 03b14146468c565997c35aabe9871a053d62e37656132ee52e35fcbbf7ad641a
+  source_sha256: 63372fa2f076213fedf06bad665efb9ed04d7d4dfb2b33be9c4a4d39fc297413
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,23 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:37Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 46/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-016-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional n.º 12/96/A de 27 de Junho, procedeu à classificação da Cultura da Vinha da Ilha do Pico como área de Paisagem Protegida de Interesse Regional, com o objectivo de salvaguardar os valores ambientais, de paisagem, de conservação da biodiversidade e de fomento ao desenvolvimento sustentável da ilha.
+
+Considerando que para uma boa prossecução dos objectivos atrás definidos o Governo Regional fez aprovar o

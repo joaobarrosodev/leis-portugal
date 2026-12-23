@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '380'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/5-2005-31271179
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/5-2005-31271179
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b0db27150551c869fa37d9a2e5826c6422219830f57c6d45e0736f3662df4a6a
+  source_sha256: 97c1745164168484a4874484bea7e02a35099eafe4d827b5714dca8077a12327
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:32Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 5/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-020-S0.pdf)
+
+A Portaria n.º 27/2005, de 14 de Abril, que atribui uma comparticipação de € 75 por cabeça, aos animais da espécie bovina, apresentados para abate, até ao 20.º dia de vida, pelos viteleiros situados na ilha de São Miguel, publicada no Jornal Oficial, I série, n.º 15, de 14 de Abril de 2005, no seu artigo 1.º contém uma incorrecção de escrita que se rectifica:
+
+Assim, onde se lê:
+
+“Artigo 1.º
+
+É atribuída uma comparticipação de 75 € por cabeça, aos animais da espécie bovina, apresentados para abate, até ao
+
+20º dia de vida, pelos viteleiros situados na Ilha de São Miguel.”,
+
+deverá ler-se:
+
+“Artigo 1.º
+
+É atribuída uma comparticipação de 80,00 € por cabeça, aos animais da espécie bovina, apresentados para abate, até ao 20.º dia de vida, pelos viteleiros situados na Ilha de São Miguel.”.
+
+Em consequência desta alteração, o sumário da referida portaria também é alterado para:
+
+“Atribui uma comparticipação de € 80 por cabeça, aos animais da espécie bovina, apresentados para abate, até ao
+
+20.º dia de vida, pelos viteleiros situados na ilha de S. Miguel.”.
+
+20 de Abril de 2005. - O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

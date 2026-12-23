@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '704'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/295-1984-30987554
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/295-1984-30987554
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: eafe9c680bd94a13d1abd442ff37ef4084a27602ac30b5478dfd030ac218a2b1
+  source_sha256: 888ca404c78bb1f642b4aef790469ceab2ff0715cc5a4401ab15d89a05805a49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:28Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 295/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-049-S0.pdf)
+
+Considerando que a Câmara Municipal da Praia da Vitória se tem vindo a defrontar com grandes dificuldades de abastecimento de água às cinco freguesias do Ramo Grande, especialmente na época estival;
+
+Considerando que todas as nascentes de água já foram captadas e que se torna indispensável o recurso a outros meios para conseguir aquele bem;
+
+Considerando que um furo de captação no local denominado Quatro Canadas permitiria o abastecimento de água a toda a zona convencionada;
+
+Considerando que os custos da obra, são dificilmente comportáveis para as disponibilidades financeiras do município, devido à grande obra em curso de abastecimento de água Ribeirinha/Cabo da Praia;
+
+Considerando que a concretização daquela obra contribuirá também para a criação de um significativo número de postos de trabalho;
+
+O Governo resolve:
+
+Conceder à Câmara Municipal da Praia da Vitória, através do Gabinete Regional de Gestão do Fundo de Desemprego, o subsídio reembolsável de Esc.
+
+30 000 000$00 (TRINTA MILHÕES DE ESCUDOS), nas condições a definir por Despacho Conjunto das Secretarias Regionais das Finanças, da Administração Pública, do Trabalho e do Equipamento Social.
+
+Aprovada em Conselho do Governo, em 21 de Dezembro de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral.

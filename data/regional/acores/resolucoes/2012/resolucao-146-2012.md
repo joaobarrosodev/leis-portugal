@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '3587'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-162-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-162-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-2012-31920162
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-2012-31920162
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-162-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1d68e8c4c775964ad3d18c223b0fed78b079d05e40000aca828943d4a4a7214c
+  source_sha256: d6c6e8156d73f11d9da2766bae7123800f55322ee3bc1c11f7cde59599484069
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:59Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 146/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-162-S0.pdf)
+
+A EUROSCUT AÇORES – Sociedade Concessionária da SCUT dos Açores, S.A., doravante designada apenas por EUROSCUT AÇORES, é concessionária para a conceção, construção, financiamento, conservação e exploração dos Lanços e conjuntos viários associados na ilha de São Miguel, em regime de portagem sem cobrança ao utilizador, definidos na Base II, anexa ao Decreto Legislativo Regional n.º 44/2006/A, de 2 de novembro;
+
+Considerando que o contrato de concessão entre a EUROSCUT AÇORES e a Região Autónoma dos Açores foi celebrado em 15 de dezembro de 2006;
+
+Considerando que integram o objeto da concessão outorgada à EUROSCUT AÇORES a “Variante à E. R. 1 – 1ª Barreiros - Ribeira Funda (Pico da Criação)” e a “Variante à E.R. 1 – 1ª
+
+– Fenais da Ajuda – Nordeste (Fenais da Ajuda – Achadinha; Achadinha – Nordeste)” conforme previsto nas subalíneas vi) e vii) da alínea a) do n.º 2 da Base II, anteriormente referida;
+
+Considerando que se torna necessário expropriar pequenas áreas para a redefinição e, ou, acréscimo de taludes (nomeadamente no nó de Lomba da Fazenda e no troço de ligação entre este nó e a E.R. 1 – 1.ª), caminhos paralelos, restabelecimentos e elementos de drenagem, bem como áreas para construção de um miradouro;
+
+Considerando que está consignado no n.º 2 da Base XXI, anexa ao Decreto Legislativo Regional n.º 44/2006/A, de 2 de novembro, que são de utilidade pública, com carácter de urgência, todas as expropriações a realizar para o estabelecimento da concessão;
+
+Considerando que, nos termos da referida Base XXI, compete à concessionária, como entidade expropriante, a condução e realização dos processos expropriativos dos bens ou direitos necessários ao estabelecimento da concessão;
+
+Considerando que, em 21 de setembro de 2012, foi requerido ao Governo Regional dos Açores, pela EUROSCUT AÇORES, a declaração de utilidade pública, com carácter de urgência, dos bens imóveis necessários à execução do “Lanço 3.2 – Algarvia/Nordeste – Aditamento 3”, integrado nas obras referidas nas subalíneas vi) e vii) da alínea a) do n.º 2 da Base II;
+
+Considerando que urge proceder à expropriação das parcelas necessárias à execução dos trabalhos inerentes ao projeto de execução da mencionada obra de forma a assegurar-se a prossecução ininterrupta dos mesmos;
+
+Considerando que o projeto de execução de expropriações do “Lanço 3.2 – Algarvia/Nordeste
+
+– Aditamento 3”, do qual fazem parte integrante as plantas parcelares ALNO – P20.1.0 – SC.13 – 01C, ALNO – P20.1.0 – SC.13 – 04C, ALNO – P20.1.0 – SC.13 – 06C a ALNO –
+
+P20.1.0 – SC.13 – 12C e respetivo mapa de áreas, foi aprovado por despacho do Secretário Regional da Ciência, Tecnologia e Equipamentos, de 7 de setembro de 2012;
+
+Considerando que os prédios necessários à construção da obra em apreço, os seus proprietários e demais interessados conhecidos se encontram identificados nas plantas parcelares e no mapa de áreas anteriormente referidos;
+
+Considerando que os encargos a suportar, pela EUROSCUT AÇORES, com as expropriações, se estimam em € 27.475,00, encontrando-se caucionado o fundo indispensável para o pagamento das indemnizações a que houver lugar, em conformidade com o n.º 2 do artigo 12.º do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de setembro.
+
+Assim, nos termos da alínea i) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e dos artigos 15.º e 90.º, n.º 1, ambos do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de setembro, o Conselho do Governo resolve:
+
+1. Declarar a utilidade pública, com carácter de urgência, da expropriação das parcelas de terreno e direitos a elas inerentes, identificadas nas plantas parcelares ALNO – P20.1.0 – SC.13 – 01C, ALNO – P20.1.0 – SC.13 – 04C, ALNO – P20.1.0 – SC.13 – 06C a ALNO – P20.1.0 – SC.13 – 12C e respetivo mapa de áreas anexos à presente resolução, da qual fazem parte integrante, por necessárias à execução do “Lanço 3.2 – Algarvia/Nordeste – Aditamento 3”, que integra o objeto da concessão outorgada à EUROSCUT AÇORES – Sociedade Concessionária das SCUT dos Açores, SA, conforme previsto nas subalíneas vi) e vii) da alínea a) do n.º 2 da Base II, anexa ao Decreto Legislativo Regional n.º 44/2006/A, de 2 de novembro.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 26 de setembro de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexos

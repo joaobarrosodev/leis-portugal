@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '96'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/19-1989-30939859
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/19-1989-30939859
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9d96774e82344c2d684d3e2d7ae46b372b42ec9d62130d240910b86581121824
+  source_sha256: ac4814b9683bb3985336047ff1373a595a9aa1cc535887c7eb76e9e941ea3f23
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:24Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 19/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-012-S0.pdf)
+
+O Governo Regional dos Açores dá um lugar de destaque, no seu programa, à prática do desporto, como parte da educação integral do jovemecondição basilar de promoção do próprio Homem.
+
+Nessa linha de pensamento, entreas políticas sectoriais que se propôs utilizar, encontra-se a do prosseguimento da construção de recintos desportivos adequados às diferentes modalidades, tendo em conta as especificidades de cada Ilha.
+
+OQ Judo Clube de Ponta Delgada tem jáconstruído o seu pavilhão, acontecendo, porém, que o terreno é pertença da Região Autónoma dos Açores, pelo que, neste caso, está indicado que a política de apoio a essa modalidade se consubstancie, desde já, na incorporação ou integração dos dois dominios.
+
+Assim:
+
+No uso das faculdades conferidas pelo artigo 56º., alínea h), do Estatuto Político - Administrativo da Região, o Governo resolve:
+
+1 - Ceder gratuitamente, e em propriedade plena, ao Judo Clube de Ponta Delgada, o terreno onde se acha implantado o seu pavilhão de Judo, com a área de 283.04 metros quadrados e que faz parte do prédio descrito na Conservatória do Registo Predial de Ponta Delgada, sob o número 806/São José, e inscrito na matriz cadastial respectiva sob os números 34/Be 36/B.
+
+2 - Na constituição do direito de propriedade plena, será obrigatoriamente convencionada a atribuição de preferência à Região Autónoma dos Áçores, em primeiro lugar, na alienação do direito ou adjudicação em liquidação e partilha do património do clube.
+
+3 - Autorizar o Secretário Regional da Habitação e Obras Públicas a representar a Região Autónoma dos Açores na outorga da cedência.
+
+Aprovada em Conselho, Ponta Delgada, 1 de Março de 1989. O Presidente do Governo, João Bosco Mota Amaral.

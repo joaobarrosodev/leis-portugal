@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '80'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/32-1983-30975757
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/32-1983-30975757
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c0a0ed1b5e169a02e249720a2c3ca2e43d19b33b7f2a28c327cdd5604329a8e1
+  source_sha256: 6d64b5cd39a8bcb59f04cd4c85865dc841ec7bd8ad6edc39f3c9e49492763b0e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:32Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 32/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-014-S0.pdf)
+
+Nos termos do Decreto Regional n.º 9/82/A, de 14 de Junho, e em face da nova tabela dos vencimentos da função pública aprovada pelo Decreto Lei 106-A/83, de
+
+1 SEktE — NUMERO 4
+
+18 de Fevereiro, são fixados, com efeitos a partir de 1 de Janeiro de 1983, os vencimentos dos elementos dos gabinetes dos membros do Governo Regional nos seguintes montantes:
+
+Chefes de Gabinete
+
+Secretarias Regionais das Finanças e da Administração Pública, 9 de Março de 1983. — O Secretário
+
+Regional das Finanças, Álvaro Cordeiro Dâmaso. O Secretário Regional da Administração Pública, Carlos Henrique Botelho Neves.
+
+D2[Q2L2LDlNl [JURO
+
+[W[W["J]0]Le

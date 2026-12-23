@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1185'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/115-2003-31161204
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/115-2003-31161204
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 82c897c78dc88dd7ff9b9044fa85cf806c4391bafedbd0d9ea83990ecd70ba8b
+  source_sha256: 405dd787a3e9871d5dbebd61439e4497021c3aef60cea40ec1db6e3b2cd7ee49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:44Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 115/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-037-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é titular de 6 lotes urbanos sitos à Abelheira, freguesia de Fajã de Baixo, concelho de Ponta Delgada, destinados à construção de habitações unifamiliares em regime de custos controlados;
+
+Considerando que a firma Ediçor, Edificadora Açoreana, SA, concluiu a construção, ao abrigo de CDH, de 88 fogos, no mesmo loteamento;
+
+Considerando ser de interesse público a construção de mais habitações ao abrigo de CDH, dado o elevado número de candidatos às habitações já concluídas;
+
+Considerando as características das construções já concluídas e que a firma Ediçor, Edificadora Açoreana, SA tem mobilizados no local os meios humanos e materiais necessários ao inicio imediato da construção de mais 6 moradias unifamiliares, nos lotes referidos;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político Administrativo da Região Autónoma dos Açores, e de acordo com o disposto no Decreto Legislativo Regional n.º 14/95/A, de 22 de Agosto, e no Decreto-Lei n.º 97/70, aplicado com as adaptações decorrentes do Estatuto referido, o Conselho do Governo resolve:
+
+1. Autorizar a cedência de 6 lotes de terreno, numerados de 39 a 44, destinados à construção de outras tantas habitações unifamiliares, sitos ao loteamento da Região Autónoma dos Açores na Abelheira, freguesia de Fajã de Baixo, concelho de Ponta Delgada, inscritos na matriz predial urbana com os artigos 1861 a 1866 e descritos na Conservatória do Registo Predial de Ponta Delgada com os
+
+números 1264 a 1269/Fajâ de Baixo.
+
+2. Delegar no Secretário Regional da Habitação e Equipamentos, ou em quem ele designar, poderes para em nome e representação da Região Autónoma dos Açores outorgar no contrato de cedência
+
+3. Autorizar a celebração do contrato, cuja minuta deverá ser previamente aprovada pelo Secretário Regional da Habitação e Equipamentos, atendendo ao disposto no caderno de encargos e proposta da cessionária.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 25 de Agosto de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

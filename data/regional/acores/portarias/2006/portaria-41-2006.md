@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '752'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-019-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/41-2006-31322740
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/41-2006-31322740
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 132c10903ef81462694ace80a35513849bf9f6995b3ba4c921146e7e391a4196
+  source_sha256: b78f5d64ffd9bdbea0dd852652f12e00113a3e48a08539174640fff6b9f20f8e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,83 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:10Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 41/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-019-S0.pdf)
+
+Com a publicação da Portaria n.º 51/2001, de 19 de Julho, foi aprovado o Regulamento do Regime de Apoio à Modernização das embarcações de pesca, no âmbito do PRODESA – Programa Operacional de Desenvolvimento Económico e Social dos Açores;
+
+Verifica-se, no entanto, a necessidade, que na mesma seja introduzida uma alteração de forma a que se clarifique as condições gerais de acesso;
+
+Ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e no n.º 2 do artigo 15.º do Decreto Regulamentar Regional n.º 38-A/2004/A, de 11 de Dezembro, manda o Governo da Região Autónoma dos Açores, pelo Subsecretário Regional das Pescas, o seguinte:
+
+###### Artigo 1.º — Alteração
+
+A alínea b) do artigo 4.º, o n.º 5 do artigo 11.º e o Anexo I do Regulamento de Aplicação da Acção 2.3.2 – Modernização da Frota, Medida 2.3 – Apoio ao Desenvolvimento das Pescas, Eixo 2 – Incrementar a Base Produtiva Regional, que se encontra publicado em anexo à Portaria n.º 51/2001, de 19 de Julho, alterada pelas Portarias n.º 11/2002, de 31 de Janeiro e n.º 30/2003, de 8 de Maio, passam a ter a seguinte redacção:
+
+“Artigo 4.º
+
+Condições gerais de acesso
+
+São condições gerais de acesso para candidatura a este regime:
+
+a) […]
+
+b) Demonstrar uma situação financeira equilibrada que garanta a concretização do projecto ou, em alternativa, dispor de uma suficiente taxa de cobertura, por capitais permanentes, das
+
+aplicações em capitais fixos, nos termos do
+
+Anexo I;
+
+c) […]
+
+d) […]
+
+“Artigo 11.º
+
+Candidaturas
+
+5. O fecho das candidaturas ocorrerá a 30 de Abril de
+
+Anexo I
+
+(a que se refere o artigo 4.º)
+
+Demonstração de situação financeira equilibrada ou de liquidez geral suficiente
+
+1. Sem prejuízo de se aplicar a condição mais favorável, deste anexo, ao promotor, considera-se existir uma situação financeira equilibrada quando a autonomia financeira pré e pós–projecto seja igual ou superior a 20%. A autonomia financeira pré-projecto tem por base o último exercício encerrado à data da apresentação das candidaturas.
+
+5. A taxa de cobertura, por capitais permanentes, das aplicações em capitais fixo, é suficiente quando o respectivo rácio for superior a 1.
+
+Capitais Permanentes > 1
+
+Imobilizações Liquidas
+
+###### Artigo 2.º — Eficácia retroactiva
+
+A presente portaria produz efeitos a partir de 1 de Janeiro de 2000.
+
+###### Artigo 3.º — Entrada em vigor
+
+A presente portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional do Ambiente e do Mar.
+
+Assinada em 19 de Abril de 2006
+
+O Subsecretário Regional das Pescas, Marcelo Leal Pamplona.

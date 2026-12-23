@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '961'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-034-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-1998-31018302
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-1998-31018302
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 679276f9151a45ba5be715ae0977f5303cfb04b784070644c159495389ac80b4
+  source_sha256: 71eb863bf1a1717325ca4acf7e7d429b3dbca039b2179de57fc9f4f576632a39
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:10Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 47/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-034-S0.pdf)
+
+No âmbito das competências que o artigo 34.º do Decreto--Lei n.º 278/87, de 7 de Julho, comete aos órgãos de governo próprio da Região e tendo em vista a transparência dos actos relativos ao trato sucessivo, a própria salvaguarda do valor patrimoriai das embarcações e respectivas artes de pesca e, hem assim, uma melhidr definição do sector das pescas:
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura, Pescas e Ambiente, ac abrigo do disposto no artigo 1.º do Decreto Legisiativo Regionat n.º 15/89/A, de 25 de Agosto, o seguinte:
+
+Artigo 1.º - É alterado o n.º 3, do artigo 12.º, da Portaria n.º 67-C/89, de 26 de Setembro, da Secretaria Regional da Agricultura, Pescas e Ambiente, que passa a ter a seguinte redacção
+
+3. O SRAPA pode recusar a renovação das licenças, mediante comunicação escrita ao interessado, emitida até 30 de Novembro, invocando para o efeite um ou mais dos condicionalismos seguintes
+
+a: Necessidade de conservação de recursos degradados;
+
+b) Fixação de um número máximo de autorizações ou licenças, nos termos do n.º 1 do artigo 34.º do Decreto-Lei n.º 278/87, de 7 de Julho;
+
+o) Falta de actividade não justificada, por período superior a seis meses consecutivos;
+
+d) Incumprimento reiterado das normas reguladoras do exercício da pesca;
+
+e! Falta de comprovativo do registo da embarcação na Conservatória do Registo Comercial, a favor
+
+\* do requerente;
+
+f | Faltade comprovativo de seguro válido pelo valor real da embarcação e respectivos apetrechos;
+
+9) Registos de vendas em LOTA, nos doze meses anteriores ao pedido de renovação da licença, inferiores a 500 0008.
+
+Artigo 2.º - É revogado o anexo | que faz parte integrante da Portaria n.º 67-C/89, de 26 de Setembro, sendo substituído pelo anexo t da presente portaria.
+
+Artigo 3.º - A presente portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 13 de Maio de 1998.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

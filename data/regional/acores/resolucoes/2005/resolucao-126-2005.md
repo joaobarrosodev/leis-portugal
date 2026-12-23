@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '730'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/126-2005-31271273
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/126-2005-31271273
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a788e4e914d366ce9f8fd7081f5d0773b7b96fb8e74f5b6574efd94772bc833f
+  source_sha256: 1ff2d1c14fde923686d977d1dbe18094e8a44d3155266b2ad2cfc9115d44ca1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:12Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 126/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-029-S0.pdf)
+
+Considerando que se encontra em preparação um conjunto de medidas tendo em vista a revisão das actuais condições de funcionamento do transporte marítimo de passageiros e veículos entre as ilhas do Arquipélago dos Açores;
+
+Considerando que após experiências realizadas nos últimos anos se julga necessário, para melhorar a qualidade e a regularidade do transporte marítimo inter-ilhas, criar uma sociedade armadora para aquisição de novos navios, podendo a operação destes navios vir a ser assegurada pela iniciativa privada;
+
+Considerando que essa sociedade deverá ser constituída por domínio total inicial através da Portos dos Açores – Sociedade Gestora de Participações Sociais (SGPS), S.A., holding regional para o sector marítimo e portuário;
+
+Considerando que, para tanto, importa alterar o objecto social da Portos dos Açores – Sociedade Gestora de Participações Sociais (SGPS), S.A., e dotar esta sociedade dos meios necessários para o efeito, e que tal se insere na prossecução do interesse público regional;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e considerando o disposto nos artigos 10.º e 11.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, aplicável supletivamente ao sector empresarial regional, o Conselho do Governo resolve:
+
+1. Encarregar o Vice-Presidente do Governo Regional e o Secretário Regional da Economia de mandatar o representante da Região na assembleia geral da Portos dos Açores – Sociedade Gestora de Participações Sociais (SGPS), S.A., para deliberar no sentido da modificação do seu objecto social por forma a abarcar o sector do transporte marítimo, bem como para deliberar sobre um aumento de capital da Portos dos Açores – Sociedade Gestora de Participações Sociais (SGPS), S.A., no montante de € 6.000.000,00 (seis milhões de euros) que será integralmente realizado em dinheiro e afecto pela Portos dos Açores – Sociedade Gestora de Participações Sociais (SGPS), S.A., à realização do capital de uma nova sociedade a constituir pela Portos dos Açores – Sociedade Gestora de Participações Sociais (SGPS), S.A., por domínio total inicial, tendo como objecto a exploração do transporte marítimo.
+
+2. Autorizar o Fundo Regional de Apoio às Actividade Económicas (FRAE), nos termos da alínea a) do artigo 2.º e da alínea c) do artigo 5.º do Decreto Legislativo Regional n.º 31/2002/A, de 17 de Julho, e tendo presente o disposto na alínea b) do n.º 1 do artigo 4.º do Decreto Regulamentar Regional n.º 12//2003/A, de 19 de Fevereiro, a subscrever, em nome e em representação da Região Autónoma dos
+
+Açores, o aumento de capital da Portos dos Açores – Sociedade Gestora de Participações Sociais (SGPS), S.A., a que se refere o número anterior.
+
+3. A presente resolução entra em vigor no dia imediato ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 11 de Julho de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '156'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/18-1989-30940392
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/18-1989-30940392
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: defae2f2e4fd9456ee4d6a9c87de666d251920f75807674539c0eb76942448d6
+  source_sha256: 652f5045d891c8c0a4c0daae72b08b3f496aa4740d52d775fc9071391c93aa84
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:28Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 18/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-016-S0.pdf)
+
+Considerando que importa aprovar os aumentos das remunerações e demais abonos do funcionalismo da Administração Regional Autónoma dos Açores, para
+
+Considerando que compete ao Governo dirigir os serviços e elaborar os regulamentos necessários ao bom funcionamento da Administração Regional.
+
+Assim:
+
+Manda o Governo da Região Autónoma dos Açores, ao abrigo da alinead) doartigo 229º. da Constituição, o seguinte:
+
+Aos funcionários e agentes da Administração Regional Autónoma dos Açores e dos institutos públicos regionais que revistam a natureza de serviços personalizados ou de fundos públicos, aplicam-se os aumentos das remunerações base, ajudas de custo, gratificações e prestações da ADSE, nos termos e nas condições estabelecidas para o funcionalismo da Administração Central.
+
+22 de Março de 1989. O Presidente do Governo, João Bosco Mota Amaral.

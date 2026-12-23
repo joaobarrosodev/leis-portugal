@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '935'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/151-2000-31091903
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/151-2000-31091903
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 92ac0c3d5f3318fedabd72ff82ff63d33035be5a1d5fbf86ddd19bfeac41534c
+  source_sha256: b1f7873d88d6b360b7f56d6d50e9ddea7144347e629209ba909947ad25a6da7a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:20Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 151/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-041-S0.pdf)
+
+Considerando que pela Resolução n.º 83/98, de 14 de Maio,
+
+o Governo Regional adjudicou a empreitada de reparação e reforço da protecção exterior do Porto das Pipas à empresa
+
+SOMAGUE, Sociedade de Construções, SA, pelo valor de 306 855 6008, acrescido de IVA à taxa legal em vigor e pelo prazo de execução de cinco meses;
+
+Considerando que, entre a execução do projecto e o início dos trabalhos, decorreu um período de cerca de dois anos e meio, findo o qual, se verificou que as condições existentes no prisma de fundação do cais divergiam do projectado;
+
+Considerando que tais alterações obrigaram o Projectista a reformular a solução projectada, tendo havido alteração na sequência dos trabalhos e avançado para a reparação da retenção exterior, enquanto se aguardou pela solução final do projectista;
+
+Considerando por outro lado que, os referidos trabalhos condicionam, igualmente, a reparação dos pavimentos, devido a localização da grua sobre o cais, levando a que, também os mesmos tenham de se iniciar mais tarde;
+
+Considerando que tais alterações e adaptações têm reflexos significativos na execução dos trabalhos, provocando dificuldades acrescidas, que implicam necessariamente uma dilatação do prazo de execução da Empreitada;
+
+Considerando, por fim, que a situação em causa, depois de devidamente analisada, foi considerada aceitável, tanto pelo Dono da Obra, como pela Fiscalização da Obra (Consórcio EFIP — Estudos, Fiscalização e Projectos, Lda. /HI-DROTÉCNICA PORTUGUESA — Consultores para Estudos e Projectos, Lda.);
+
+Assim, no uso das competências que lhe são conferidas pelo disposto na alínea b) do artigo 60.º do Estatuto Político--Administrativo da Região Autónoma dos Açores, e nos termos das disposições conjugadas da alínea e) do n.º 1 do artigo 10.º do Decreto Legislativo Regional n.º 4/2000/A, de 18 de Janeiro e do nº 3 do artigo 142.º do Decreto-Lei n.º 405/93, de 10 de Dezembro, o Governo Regional resolve o seguinte:
+
+1. Aprovar a prorrogação do prazo contratual da empreitada de reparação e reforço da protecção exterior do Porto de Pipas, na ilha Terceira, por um mês, de acordo com o Plano de Trabalhos apresentado pelo empreiteiro.
+
+2. A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 25 de Setembro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

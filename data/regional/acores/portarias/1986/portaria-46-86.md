@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '320'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-1986-30970048
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-1986-30970048
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6a031877c5bf17c13f66aba7a21147e6593ac1e6ec705f005e019fce1de60b5d
+  source_sha256: e84f6e95f2d4e602a72939ae9dd8d578c9db33abccae529c15fc54f616d0bb10
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:00Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 46/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf)
+
+De acordo com o disposto nos art's. 24º., nº. 1, do Decreto Legislativo Regional nº. 10/84/A, de 7 de Fevereiro, e 40º. do Decreto Regulamentar Regional nº.
+
+4/85/A, de 27 de Março, há que proceder à aprovação e publicação do calendário venatório da Ilha de S.Jorge, para o periodo de 1986/87.
+
+Assim, manda o Governo Regional, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+Artº. 1º. — São definidos os seguintes periodos de
+
+caça:
+
+COELHO — durante todo o ano venatório e sem limite de peças por caçador.
+
+POMBO DA ROCHA — De 1 de Julho ao último dia de Fevereiro e sem limite de peças por caçador.
+
+Artº. 2º. — POMBO TORCAZ — De 2 de Agosto a 1 de Fevereiro, apenas aos sábados, domingos, feriados nacionais e regionais com a limitação de 5 peças, por dia e caçador.
+
+Artº. 3º. — Durante a época venatória 1986/87, é proibido caçar as seguintes espécies: GALINHOLA, CODORNIZ e NARCEJA.
+
+Artº. 4º. — É revogada a Portaria nº. 41/85, de 11 de Junho.
+
+Secretaria Regional da Agricultura e Pescas, 30 de Abril de 1986. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

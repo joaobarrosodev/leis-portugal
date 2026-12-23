@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '175'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-1993-30930446
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/37-1993-30930446
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7432be74cec0c67ddbe36c311b70affbd7904280c454061f3adbd624439d3187
+  source_sha256: b09b465ffc8d2828f046c96b40d343b2a56e459ac474e6df7ff596d211db81d4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:38Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 37/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-009-S0.pdf)
+
+Apesarde não se afigurarem numericamente preocupantes, as situações de desemprego de longa duração, traduzidas pela permanência, nos centros de emprego, de inscrições de candidatos que foram formalizadas há mais de um ano, escondem problemas humanos e de subsistência familiar, a que urge dar resposta consequente.
+
+Mais do que pela adopção de medidas proteccionistas, a política de emprego, nesta área, tem, naturalmente, que caracterizar-se pela reinserção de tais trabalhadores no mercado de trabalho, o que só poderá ser feito através da criação de novas oportunidades de emprego e experiências profissionais motivadoras.
+
+Assim, ao abrigo da alínea e) do n.º 4 do artigo 2.º do Decreto Regional, n.º 16/82/A, de 9 de Agosto, e tendo em contao disposto no artigo 2.º do Decreto Legislativo Regional n.º 5/88/A, de 11 de Março, e na alínea a) do artigo 2.º do Decreto Regulamentar Regional n.º 70/88/A, de 17 de Novembro, o Governo resolve:
+
+1- Criar, paraoanode 1993, o Programade Ocupação de Trabalhadores Desempregados (OTD/93), com extensão a toda a Região Autónoma dos Açores.
+
+2- Cometer a respectiva execução à Secretaria Regional da Juventude, Emprego, Comércio,
+
+Indústria e Energia, devendo o seu funcionamento verificar-se durante 35 semanas consecutivas, cominício em3 de Maio e termo em 31 de Dezembro, e tendo como destinatários os trabalhadores, de idade igual ou superior a 25 anos, que se encontrem inscritos, há mais de doze meses, nos centros de emprego de Angra do Heroísmo, Horta e Ponta Delgada.
+
+3- Considerar elegíveis, para a efectivação do Programa, os projectos de ocupação de trabalhadores que sejam protagonizados por organismos da administração pública regional, autarquias, instituições de solidariedade social e entidades privadas.
+
+4- Autorizara afectação da verba até ao montante de 55 000 0008, através do gabinete de Gestão Financeira do Emprego, para suporte e execução do Programa, cujas normas e condições deverão ser objecto de regulamento, a aprovar por
+
+despacho normativo do Secretário Regional da Juventude, Emprego, Comércio, Indústria e
+
+Energia.
+
+Aprovada em Conselho, Ponta Delgada, 24 de Fevereiro
+
+de 1993. - O Presidente do Governo, João Bosco Mata Amaral,
+
+Whole BIO

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '186'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-017-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-017-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/46-1982-30993875
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/46-1982-30993875
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-017-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 42aed4b4b402d099ad2c9e6fda68395c51a7f9c763f7a2ec7a09df6f9cf1bbdb
+  source_sha256: 32f9bf857f7a3058fd5e402b1d7e4dec39b7d18297580b34cbca7878500b1809
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:52Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 46/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-017-S1.pdf)
+
+Considerando que o processo relativo ao empréstimo na Caixa Geral de Depósitos para a Obra de «Reforço de Abastecimento de Agua à Vila do Nordeste, Fazenda e Lomba da Cruz» — Nordeste — S. Miguel, a levar a efeito pela Câmara Municipal do Nordeste, demonstra que o
+
+empreendimento se integra no condicionalismo previsto no Decreto Regional n.º 3/81/A, de 4 de Abril, e se enquadra no disposto no Decreto Regional n.º 55/81/A, de 7 de Dezembro.
+
+No uso da competência que lhe é conferida pelo art.º 9.º do último diploma citado, o Governo resolve:
+
+Participar financeiramente na Obra de «Reforço de Abastecimento de Água à Vila do Nordeste, Fazenda e Lomba da Ciuz» — Nordeste (S. Miguel), concedendo uma tunificação de 12. à taxa de juro do empréstimo, para o referido empreendimento, a contrair pela Câmara Municipal do Nordeste junto da Caixa Geral de Depósitos.
+
+Aprovada em Conselho em 5 de Maio de 1982.
+
+O Presidente do Governo Regional, João Bosco Mota Amaral.

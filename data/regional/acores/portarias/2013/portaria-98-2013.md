@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2648'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-151-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-151-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/98-2013-31979513
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/98-2013-31979513
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-151-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4ea47f46ee7c68510e25565cf29ca9a91a0e98824034518207cdfadd4bf1a165
+  source_sha256: 8f9937a76e28bf41aac7250de92b3d582e9047259c5b46e365d2cde8595ea3d5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:15Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 98/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-151-S0.pdf)
+
+O regime de concessão de avales pela Região Autónoma prevê uma comissão a fixar pelo Vice-Presidente do Governo Regional.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Vice-Presidente do Governo, ao abrigo do artigo 16.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de Dezembro, o seguinte:
+
+1 – A comissão a pagar, em 2014, pelos beneficiários dos avales concedidos pela Região Autónoma é de 0,1%.
+
+2 – A presente portaria vigora no período de 1 de Janeiro a 31 de Dezembro de 2014.
+
+Vice-Presidência do Governo, Emprego e Competitividade Empresarial.
+
+Assinada em 10 de dezembro de 2014.
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila.

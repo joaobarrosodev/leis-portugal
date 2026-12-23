@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '278'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/57-2005-31246342
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/57-2005-31246342
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cc69502c7d54a2b9d612f9a5c255135c7ec111ce9536251562e2f3d68e7d3f18
+  source_sha256: 926e4b7ec9a6056372f24a99aac10c4249b4a1c7ee618f71825f5bb47de2012d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:06Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 57/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-016-S0.pdf)
+
+Considerando que a Verdegolf SA Country Club – Campos de Golf dos Açores, carece de alterar o plano de amortização de dívida a médio prazo do financiamento no valor de 1 802 084,83 euros, sobre o qual recaiu o Aval da Região n.º 100/96, de 9 de Maio, a favor do Banco Comercial dos Açores;
+
+Considerando que o plano inicial, estabelecido no Aval, previa a amortização do capital em trinta e duas prestações trimestrais e sucessivas de montante diferenciado e crescente;
+
+Considerando que a Verdegolf entende que por se perspectivar o alongamento do prazo de transferência do capital da Verdegolf para a entidade adquirente, torna-se necessário reestruturar a tesouraria por forma a não degradar de forma excessiva a relação com fornecedores cujo prazo médio de pagamentos actual representa sensivelmente 5 meses de actividade;
+
+Considerando que o novo plano de pagamento prevê a carência na amortização do capital durante o ano de 2005 e no primeiro trimestre de 2006, prevendo-se a amortização do total do capital actualmente em dívida (1 122 223,30 euros) em 15 de Junho de 2006, o que implica uma modificação substantiva ao plano de reembolso actual;
+
+Considerando que estas alterações acarretam modificações às condições fixadas na ficha técnica da operação;
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de Dezembro, o Conselho do Governo resolve:
+
+1. Autorizar a alteração do plano actual de amortização da dívida à empresa Verdegolf, SA, nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Horta, em 4 de Abril de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Ficha técnica
+
+- Montante Inicial: 1 802 084,83 euros (início 1996-06-15).
+
+- Capital actualmente em dívida: 1 122 223,30 euros.
+
+- Prazo: 10 anos com 2 de carência de capital.
+
+- Reembolso: prestações trimestrais de montante diferenciado e crescente até 15 de Dezembro de 2004. O capital não amortizado até à referida data será totalmente amortizado na maturidade do empréstimo, a 15 de Junho de 2006.
+
+- Taxa de juro: Euribor de 3 meses acrescida de um spread de 2 bp com arredondamento a ¼ superior se necessário.
+
+- Garantido por: Aval da Região Autónoma dos Açores através da Resolução nº 100/96, de 30 de Maio.

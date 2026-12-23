@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '10'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-004-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-004-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/9-1980-30993008
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/9-1980-30993008
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-004-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c15b4b8269f878a4bf42d8e2d624c6a59de6cfd1c4da7ee6fa9a88c61e8ffa25
+  source_sha256: 7b5d4353ac617976c126f6310ebe605df158ac52b51c6be54d6f864d5e7f267a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:51Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 9/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-004-S1.pdf)
+
+A Empresa Caetano, Raposo & Pereira, Lda. explora
+
+somente à actividade de Transportes Colectivos de Passageiros, sendo concessionária da linha rodoviária Ponta Delgada — Ribeira Grande — Nordeste.
+
+- À renovação da frota dos concessionários, na qual se integra a aquisição de dois autocarros de passageiros por parte desta empresa, reveste-se de manifesto interesse para a economia regional, contribuindo ainda para o bem estar e mobilidade das populações servidas.
+
+À obtenção do financiamento necessário à realização do investimento em causa será facilitada com a prestação do aval da Região.
+
+Na medida em que o pedido de aval formulado pela Empresa Caetano, Raposo & Pereiras, Lda. se enquadra na política sectorial definida pelo Governo Regional, na qual se aponta a necessidade de apoiar financeiramente “as entidades que operam neste sector a fim de garantir o
+
+22 DE JANEIRO DE 1980 | 10(3) .
+
+desenvolvimento económico e social da Região, o Governo Regiona, reunido em Plenário, no dia 10 de Janeiro de 1980, resolveu:
+
+1.º Autorizar a concessão do aval da Região Autóno-
+
+- ma dos Açores, nos termos dos Decretos Regionais n.ºs. 12/78/A, de L1 de Agosto e 27/79/A de 19 de Dezembro, até ao montante de 2 465 UQU$00, a favor da sociedade Caetano, Raposo & Pereiras, Lda, relativamente à operação de crédito descrita no anexo à presente Resolução, de que faz parte integrante, e cujo produto se destina à aquisição de dois autocarros de passageiros.
+
+2.º Encarregar o Secretário Regional das Finanças da emissão da competente declaração de aval.
+
+Presidência do Governo Regional, 12 de Janeiro de 1980. — O Presidente do Governo Regional, Jodo Bosco Mota Amaral.
+
+ANEXO
+
+1. MONTANTE: — 4 928 343820 (quatro milhões, novecentos e vinte e oito mil trezentos e quarenta e três escudos e vinte centavos).
+
+2. PLANO DE UTILIZAÇÃO: — Utilização de uma só vez
+
+3. PRAZO: — 5 anos, contados a partir da data da utilização.
+
+4. TAXA DE JURO: — 21,25"o, alterável dentro dos limites legais em vigor à data da alteração.
+
+5. REEMBOLSO: .
+
+5.1, INÍCIO — 6 meses após a data da utilização.
+
+5.2. AMORTIZAÇÕES — 10 semestralidades sucessivas no montante de 500 000$00 cada, excepto a última que será de 428 343520,
+
+6. TITULAÇÃO: — A mobilização dos fundos e correspondentes reformas nos termos do plano de reembolso atrás referido, far-se-á por meio de livranças, não podendo exeder o prazo de um ano a livrança que representar o montante em divida após cada desdobramento.

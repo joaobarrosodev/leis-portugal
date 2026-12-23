@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '504'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/84-1989-30937554
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/84-1989-30937554
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b433f42b915acb0d88e657a26b7c76c88f6357f9ba379493bf864af32d8ca00b
+  source_sha256: f6cb27a453797433cefe330b644419da949e4b33e2f99377d1f4613ea52ce4db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:09Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 84/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-031-S0.pdf)
+
+Considerando que a falta de terrenos devidamente urbanizados constitui sério entrave ao desenvolvimento do programa habitacional;
+
+Considerando que a cedência de terrenos em condições de preço que não ultrapasse os respectivos custos reais e os das infraestruturas que lhe tiveremsido introduzidas, contribuirá para dinamizar a construção habitacional de carácter social;
+
+Considerando, por último, as negociações preliminares levadas a efeito pela Secretaria Regional da Habitação e Obras Públicas, com base em orientações devidamente aprovadas.
+
+Assim, no uso da faculdade conferida pelo artigo
+
+56.2, alínea A), do Estatuto Político- Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 — Autorizar a cessão à Sociedade Técnica Açoreana, Lda.,a título definitivo e ao abrigo da Resolução n.º 54/81, de 22 de Maio, de duas parcelas de terreno com área de 799,5 metros quadrados, sito à Rua Filipe Alvares Cabral, na cidade de Ponta Delgada, para ». construção, em regime de custos controlados, de blocos habitacionais multifamiliares.
+
+2 - Aprovar a minuta do respectivo contrato de cessão, bem como os requisitos e condições que deverão ser observados, no tocante aos seguintes aspectos:
+
+a) Projecto;
+
+b) Caderno de encargos;
+
+c) Obrigações da Secretaria Regional da Habitação e Obras Públicas;
+
+d) Comercialização das habitações e garagens, e preços de venda.
+
+3 - Delegar poderes no Director Regional do Tesouro, Nuno Henrique de Oliveira Pimentel, e no Chefe do Gabinete do Secretário Regional da Habitação e Obras Públicas, António Pedro Rebelo Costa, para outorgarem no mencionado contrato, em nome e em representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho, Angra do Heroísmo, 29 de Junho de 1989. - O Presidente do Governo, João Bosco Mota Amaral. :

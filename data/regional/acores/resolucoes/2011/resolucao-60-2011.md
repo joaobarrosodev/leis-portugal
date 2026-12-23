@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1095'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-064-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-064-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/60-2011-31804099
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/60-2011-31804099
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-064-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4f1c6a98a9ca06918dbd66d7316c0baf80268bacf6bac88e7c3c87db8074d979
+  source_sha256: 4d9f2bf77d2e42c06cab3f7a3bf98150a1b8718e7177a4b8448d85cc2f565c43
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:38Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 60/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-064-S0.pdf)
+
+A empresa Ventos de Harmonia, Exploração de Lares e Residências Assistidas, Unipessoal, Lda manifestou a intenção de desenvolver na Freguesia de Rabo de Peixe, um projecto de investimento destinado a construir e explorar três valências sociais orientadas para o cuidado e
+
+acolhimento de idosos, contribuindo, assim, para a consolidação e diversificação da oferta de serviços sociais de apoio na Ilha de São Miguel, em particular no Concelho da Ribeira Grande.
+
+Considerando que o projecto se enquadra nos objectivos do Programa do IX Governo Regional dos Açores que pretende dar continuidade a uma política de acção social com vista ao alargamento da rede de serviços e equipamentos sociais que, actuando numa lógica de proximidade, concorrem para a manutenção das pessoas no seu meio habitual de vida, mesmo daquelas que se encontram em situação de dependência, promovendo o desenvolvimento e a coesão social e territorial.
+
+Tendo o promotor apresentado o respectivo pedido de reconhecimento de PIR em conformidade com o disposto no n.º 1 do artigo 2.º e com os n.ºs 1 e 2 do artigo 3.º do Decreto Regulamentar Regional n.º 28/2007/A, de 21 de Novembro.
+
+Considerando que foi apresentada pela APIA, Agência para a Promoção do Investimento dos Açores, E.P.E., a proposta de decisão sobre o reconhecimento do referido projecto como PIR, através da Deliberação n.º 2/2011, de 22 de Março de 2011;
+
+Nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto no n.º 1 do artigo 6.º do Decreto Regulamentar Regional n.º 28/2007/A, de 21 de Novembro, o Conselho do Governo resolve:
+
+1. Reconhecer o projecto “Ventos de Harmonia: Lar de idosos, Residências Assistidas e Centros de Noite”, promovido pela empresa Ventos de Harmonia, Exploração de Lares e Residências Assistidas, Unipessoal, Lda, para a Freguesia de Rabo de Peixe, Concelho da Ribeira Grande, como Projecto de Interesse Regional (PIR).
+
+2. Determinar que o presente reconhecimento seja válido por um período de 180 dias, a contar da data da publicação da presente resolução.
+
+3. Determinar que caso se verifiquem alterações nos pressupostos iniciais do projecto apresentado junto da APIA, Agência para a Promoção do Investimento dos Açores, E.P.E., ou incumprimento por motivos imputáveis ao promotor, haverá lugar à revogação do presente reconhecimento.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 4 de Abril de 2011.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '389'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/70-1999-31018370
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/70-1999-31018370
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f0303950b9cee09cdb46cfceac6b68280561cadfa4259b4b9d00a60b2562b1b1
+  source_sha256: a67e3659e3ee9473b070af70863056d25dd91944f1f663c6f90b6abce504a87d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:32Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 70/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-017-S0.pdf)
+
+Considerando que pelo Acordo de Cooperação celebrado entre o Instituto Nacional da Habitação, a Região Autónoma dos Açores e a Câmara Municipal de Angra do Heroismo;
+
+Considerando que o Acordo referido se enquadra num Plano de Intervenção a Médio Prazo, que tem por objectivo programar e financiar a construção de 452 fogos de Habitação social num conjunto de projectos a executar no Concelho de Angra do Heroismo, destinados ao realojamento de famílias que actualmente ocupam barracas e fogos de construção precária, ou em regime de sobreocupação, além dos fogos demolidos para obras de urbanização;
+
+Considerando que no âmbito do referido Acordo de Cooperação a Região Autónoma dos Açores pode comparticipar com a transmissão da titularidade dos terrenos necessários à implantação dos fogos em causa, à Câmara Municipal de Angra do Heroismo;
+
+Assim, nos termos da alínea b) do artigo 60.º da Estatuto Político-Administrativo da Região Autónoma dos Açores, e tendo em conta o disposto na alínea c) do número um da cláusula quarta do Acordo de Cooperação supra referido, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Câmara Municipal de Angra do Heroismo de um terreno sito à Canada das Arrudas, freguesia de São Mateus, em Angra do Heroismo, com a área de 9 680 m2, omisso na respectiva matriz predial, mas participado mediante apresentação do modelo 129 para inscrição de prédios urbanos na matriz, em 19 de Novembro de 1998 e descrito na Conservatória do Registo Predial de Angra do Heroismo com o n.º 1 097/São Mateus, destinados exclusivamente à construção de 36 fogos para habitação social, com vista aos realojamentos supra referidos.
+
+2. Delegar poderes no Director Regional da Habitação, ou em quem ele designar, para outorgar em nome e representação da Região Autónoma dos Açores no respectivo auto de cessão.
+
+Aprovada em Conselho do Governo, Vila Nova do Corvo, 8 de Abril de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

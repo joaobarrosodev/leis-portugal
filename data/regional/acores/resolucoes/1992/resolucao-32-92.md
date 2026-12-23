@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '212'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/32-1992-30938414
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/32-1992-30938414
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1fa38cfa103870ef823d63e98cbe5fd9f170469c453ef6fc9921854ad92ab5f7
+  source_sha256: 8958ad5da0814cb721a891ba94404823e2f4141a9cdbc1290b4b4dcaf190e134
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:12Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 32/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-010-S0.pdf)
+
+Na sequência da Resolução n.º 203/91, de 17 de Outubro, a Comissão de Análise das Propostas designada no Concurso Público n.º 2/91/DREC, para adjudicação da empreitada de concepção, projecto e construção do centro de saúde de Vila do Porto, concretizou o processo de negociação com o concorrente 1.º classificado, com o objecto de, ao abrigo do disposto no artigo 94.º do Decreto-Lei n.º 235/86, de 18 de Agosto, se estabelecer um acordo quanto às alterações na proposta e no projecto base apresentado a concurso.
+
+As alterações a introduzir no projecto relacionam-se, no fundamental, com a racionalização do equipamento proposto e aproveitamento de outro existente no actual Centro de Saúde, bem como substituição de alguns materiais propostos, com vista a garantir menores custos de manutenção, pelo que se considera encerrada a fase de negociação, e criadas as condições para a adjudicação da empreitada.
+
+Asim, ao abrigo do disposto no artigo 98,º do Decreto-Lei nº 235/86, de 18 de Agosto, e no artigo 5.º do Decreto Regulamentar Regional nº 19/89/A, de 22 de Maio, conjugado com o artigo 18.2, nº 1, alínea 9), do Decreto Regulamentar Regional n.º 1/91/A, de 12 de Janeiro, o Governo resolve:
+
+1 - Homologar as conclusões das negociações estabelecidas nos termos da Resolução n.º 203/91, de 17 de Outubro, entre a Comissão de Análise de Propostas e o concorrente 1.º classificado no Concurso Público n.º 2/91/DREC - Empresa Marques, Lda. -, para a adjudicação da empreitada de concepção, projecto e construção do centro de saúde de Vila do Porto,
+
+2 - Adjudicar a mencionada empreitada ao referido concorrente - Marques, Lda., pelo valor de 515 695 000$, em regime de preço global, ao qual acrescerá o IVA à taxa em vigor, e com o prazo de execução de onze meses.
+
+3 - Autorizar a celebração do respectivo contrato entre a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Obras Públicas, e o adjudicatário.
+
+4 - Aprovar a minuta do respectivo contrato.
+
+5 - Delegar poderes no director regional de Equipamentos Colectivos, Dr. Gualter Correia, para outorgar no mencionado contrato, em representação da Região Autónoma dos Açores.
+
+6 - Autorizar o Secretário Regional da Habitação e Obras Públicas mandar processar as despesas inerentes à execução deste empreendimento, pelas dotações do programa 7
+
+- construções de unidades de saúde, capítulo 40 do Plano de Investimentos da Saúde,
+
+Aprovada em Conselho, Ponta Delgada, 26 de Fevereiro de 1992. - O Presidente do Governo, João Bosco Mota Amaral.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '619'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/159-1988-30938437
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/159-1988-30938437
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0a293a3eba191811745f86560d543b3ada871afd243b9882b2e5f727801bfd6e
+  source_sha256: e619f610bde36a554b7c19eca0c35c7616ed7f459e4003ec197e47979be41112
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:13Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 159/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-033-S0.pdf)
+
+Tendo em consideração a importância da Companhia de Seguros Açoreana, para o financiamento dos inves— timentos produtivos na Região através da mobilização de poupanças que uma sua maior capacidade financeira estimular;
+
+Reconhecendo-se a necessidade de conferir à Companhia de Seguros Açoreana um volume de capitais próprios que lhe permita cumprir cabalmente a sua função de investidor institucional e concretizar com sucesso um programa de modernização que lhe assegure uma posição concorrencial no mercado regional,
+
+Sendo necessário reforçar o tecido financeiro regional e assim aumentar a eficiência dos instrumentos de ligação entre a poupançae o investimento na Região Autónoma;
+
+Tidos em conta os novos limites legais para Os capitais das seguradoras com actividade no país e se dediquem cumulativamente â exploração do ramo “não vida" e do "ramo vida”, impostos pelo artigo 26 do Decreto-Lei nº. 188/84, de 5 de Junho;
+
+Considerando que no momento presente se não mostra viável a associação da CSA com outra seguradora com vista à exploração do ramo "vida" e que isso apenas reduziria um pouco o esforço financeiro da região;
+
+Possuindo a Região Autónoma na sua titularidade títulos representativos do direito de indemnização de bens nacionalizados cedidos pelo Estado com finalidade, permitida pelo Decreto-Lei nº. 365/85, de 11 de Setembro, de aumentar o capital estatutário de empresas públicas pelo valor nominal dos mesmos;
+
+O Governo resolve:
+
+1 - Autorizar a Companhia de Seguros Açoreana, E.P., a elevar o seu capital estatutário para 550.000 contos.
+
+2 - Autorizar que a realização do aumento do capital seja concretizada por observação das seguintes regras:
+
+2.1. De 200.000 contos para 212.000 contos por incorporação dos resultados do exercício de 1987;
+
+2:2. De 212.000 contos para 337.000 contos por incorporação de titulos representativos do direito à indemnização cedidos à Região pelo Estado;
+
+2.3. De 337.000 para 550.000 contos por incorporação de recursos orçamentais afectos ao aumento de capital social de empresas participadas pela Região.
+
+3 - Autorizar o Secretário Regional das Finanças a proceder às operações referidas em 2.2 e 2.3.
+
+Aprovada em Conselho, Vila do Porto, 16 de Junho de 1988. O Presidente do Governo, João Bosco Mota Amaral.

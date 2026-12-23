@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '92'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/28-1988-30933646
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/28-1988-30933646
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 11ba310d2aa288873ae79ca2957c4171014fcdc9698cb7a565d888ea6b6f5ef5
+  source_sha256: a8d7c8e415ad94e998a1531f395a8fc86cd64ab2701640c660075e647c7491b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:48Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 28/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-007-S0.pdf)
+
+Pela Resolução nº. 1/88, de 12 de Janeiro, o Governo autorizou o Secretário Regional dos Assuntos Sociais a transferir, pelo regime de duodécimos, para os orçamentos dos serviços de saúde, a dotação atribuída para 1988 ao Serviço Regional de Saúde. Dado que a inscrição da dotação não corresponde à do orçamento;
+
+O Governo resolve:
+
+Proceder à seguinte rectificação da Resolução nº.
+
+1/88, de 12 de Janeiro: onde se 18”... Serviço Regional de Saúde, Capítulo 18, Classificação Económica
+
+38.03, Alínea O1...”, deverá ler-se"... Serviço Regional de Saúde, Departamento 07, Capítulo 04 e Divisão Ol, Classificação Económica 38.03, nº.
+
+Aprovada em Conselho, Horta, 28 de Janeiro de 1988. O Presidente do Governo, João Bosco Mota Amaral.

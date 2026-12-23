@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 9-10
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-2017-105753376
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/1-2017-105753376
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 00232c822140de7558263900f6326d4c7259e80e761ca33d6fb4c8b8fc33899e
+  source_sha256: 89848da86d5bb4f82f694e9423ef81471f2c9a300744fa935b2241c0565077bc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,67 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:19Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 1/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-002-S0.pdf)
+
+Considerando o Regulamento (UE) n.º 228/2013, do Parlamento Europeu e do Conselho, de 13 de março de 2013, que estabelece medidas específicas no domínio da agricultura a favor das regiões ultraperiféricas da União;
+
+Considerando o Regulamento de Execução (UE) n.º 180/2014, da Comissão, de 20 de fevereiro de 2014, que estabelece normas de execução do Regulamento (UE) n.º 228/2013, do Parlamento Europeu e do Conselho;
+
+Considerando que, de acordo com a Portaria que estabelece os regimes de ajuda aplicáveis às medidas a favor das produções agrícolas locais do programa POSEI-Portugal, é necessário estabelecer os limites orçamentais e definir os períodos para apresentação das candidaturas para o ano de 2017;
+
+O Secretário Regional da Agricultura e Florestas, nos termos dos artigos 55.º e 79.º da Portaria n.º 162/2015, de 28 de dezembro, e do artigo 14.º do Decreto Regulamentar Regional n.º 9/2016/A, de 21 novembro, determina o seguinte:
+
+###### Artigo 1.º — Objeto
+
+O presente despacho normativo fixa os períodos de candidatura e os limites orçamentais relativos ao ano 2017, para os seguintes prémios constantes da medida Prémios às Produções Animais do programa POSEI-Portugal para os Açores:
+
+- Prémio à Vaca Aleitante;
+
+- Prémio aos Produtores de Ovinos e Caprinos;
+
+- Prémio à Vaca Leiteira.
+
+###### Artigo 2.º — Apresentação das candidaturas
+
+A apresentação das candidaturas aos prémios identificados no artigo anterior efetua-se junto dos Serviços de Desenvolvimento Agrário de ilha, da Secretaria Regional da Agricultura e Florestas, durante o período que decorre desde o dia de entrada em vigor do presente Despacho Normativo até 31 de janeiro de 2017.
+
+###### Artigo 3.º — Limites orçamentais
+
+1. Os limites orçamentais dos regimes de ajuda mencionados no artigo 1.º constam do anexo ao presente Despacho Normativo, do qual faz parte integrante.
+
+2. Estes limites podem ser alterados de acordo com os procedimentos previstos no artigo 40.º do Regulamento de Execução n.º 180/2014, da Comissão, de 20 de fevereiro de 2014.
+
+###### Artigo 4.º — Entrada em vigor
+
+O presente Despacho Normativo entra em vigor no dia seguinte ao da sua publicação.
+
+6 de janeiro de 2017. - O Secretário Regional da Agricultura e Florestas, João António Ferreira Ponte.
+
+Anexo
+
+(a que se refere o n.º 1 do artigo 3.º)
+
+Prémio Limites orçamentais (Euros)
+
+Prémio à Vaca Aleitante 9.329.854
+
+Prémio aos Produtores de Ovinos e Caprinos 112.000
+
+Prémio à Vaca Leiteira 12.211.000

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '139'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-1987-30961936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-1987-30961936
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f35332d65644eb2468a86ac131056889595aa0e093f7ca006548fd8e6ca81c03
+  source_sha256: da87acc2e2826c8ad7a23d335eaccc448eb2d194186562e929528f78024bce1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:49Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf)
+
+Considerando que o Decreto-Lei nº. 17-C/86, de 6 de Fevereiro, que consagrou o regime sobre concursos e colocações de professores efectivos dos ensinos preparatório e secundário, foi aplicado à Região Autónoma dos Açores, com as adaptações julgadas necessárias, pelo Decreto Legislativo Regional nº.
+
+10/86/A, de 31 de Março;
+
+Considerando as alterações de pormenor introduzidas em algumas disposições do Decreto-Lei nº. 17-C/86, de 6 de Fevereiro, pelo Decreto-Lei ne. 50-B/87, de 29 de Janeiro;
+
+2 ——>——w— NA Std NUMERO 11
+
+Assim, usando a competência atribuída pela alínea
+
+c) do nº. 1 do artº. 72. do Decreto-Lei nº. 338/79, de 25 de Agosto:
+
+Manda o Secretário Regional da Educação e Cultura, nos termos do artigo 59º. da Lei nº. 39/80, de 5 de Agosto, o seguinte:
+
+Artº. único: A nova redacção dada pelo Decreto-Lei ne. SO-B/87, de 29 de Janeiro, à alínea a) do nº.
+
+2 do artigo 2º., ao nº. 5 do artigo 3º., ao nº.
+
+2 do artigo 9º. aos nºs. le 2 doartigo 15º. ao nº. 2 do artigo 19º, e ao nº. 1 doartigo 24º. do Decreto-Lei nº. 17-C/86, de 6 de Fevereiro, aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional nº. 10/86/A, de 31 de Março, é tornada extensiva à Região Autónoma dos Açores.
+
+Secretaria Regional da Educação e Cultura, 24 de Março de 1987 - O Secretário Regional da Educação e Cultura - António Maria de Ornelas Ourique Mendes.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '112'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/13-1994-30926380
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/13-1994-30926380
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 14a469aa4130480f50da861906853c3294dbee6c6297103fe3d7296f56ead0ae
+  source_sha256: e1270fc550df101cba7b5bf51b45a668d0f0831c6670ecb0e4d905c6e564de72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:48Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 13/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-004-S1.pdf)
+
+Considerando que, na actual conjuntura de mercado, é conveniente continuar a facilitar e a apoiar o escoamento dos lacticínios dos Açores, designadamente através da sua promoção no mercado:
+
+Considerando que, no âmbito do Programa POSEIMA -
+
+- Novas Intervenções Estruturais, foi aprovada pela Decisão da Comissão C(93) 1806, de 2 de Julho, uma acção de financiamento, visando o apoio à imagem dos lacticínios dos Açores;
+
+Assim, no uso da faculdade conferida pela alínea h) do artigo 562 do Estatuto Politico-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto na alínea e) do n21 do artigo 18.2 do Decreto Regulamentar Regional n.º 12//92/A, de 18 de Março, o Govemo resolve:
+
+1 - Autorizar a Secretaria Regional da Agricultura e Pescas a conceder um subsídio à Associação Nacional dos Industriais de Lacticinios - Açores (ANIL - Açores), no montante de 255 028 0008, destinado a suportar os custos ca campanha de promoção dos lacticínios dos Açores no ano de 1994.
+
+2- O pagamento da importância referida no número anterior será suportado por verbas do orçamento privativo do Instituto de Alimentação e Mercados Agricolas -
+
+- (Açores), e pago, directamente, por esse Instituto à Associação Nacional dos Industriais de Lacticínios - Açores (ANIL - Açores), em duas prestações de 134.514 contos e 120.514 contos, a realizar em Junho e Dezembro de 1994, respectivamente.
+
+3- O pagamento do subsídio mencionado nos números anteriores fica dependente do cumprimento, por parte da ANIL - Açores, do estabelecido no projecto a aprovar pela Unidade de Gestão e da apresentação dos justificativos das despesas efectuadas.
+
+Aprovada em Conselho, Horta, 17 de Dezembro de 1993.-
+
+- O Presidente do Governo, João Bosco Mota Amaral.

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 2932-2932
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-134-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-134-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/117-2018-116923644
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/117-2018-116923644
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-134-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5b828d0bba657a95258c4adecbec534ad1287b866e03971d9a059e145dd7ca61
+  source_sha256: 6e4fb001260f35f52faadf9941993e60d44852cd512bc6a7c2c634c46d79666d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:19Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 117/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-134-S0.pdf)
+
+Considerando que a empresa Charming Green, Lda., requereu o reconhecimento como Projeto de Interesse Regional (PIR) do projeto de investimento, a desenvolver no concelho da Madalena, ilha do Pico, que consiste na construção de um empreendimento turístico na modalidade de hotel de charme de quatro estrelas;
+
+Considerando que o projeto em apreço integra as prioridades de desenvolvimento definidas nos planos de orientação estratégica regionais, nomeadamente as grandes linhas de orientação estratégica do PO Açores 2020;
+
+Considerando que o projeto de investimento apresenta impacto positivo ao nível da produção de bens e serviços transacionáveis que possam ser objeto de troca internacional ou expostos à concorrência externa, que contribuirá para o aumento das exportações e para a dinamização e promoção externa dos Açores, visando o aproveitamento dos seus recursos e potencialidades;
+
+Considerando que foi apresentado o respetivo pedido de reconhecimento como PIR em conformidade com o disposto no artigo 6.º do Decreto Regulamentar Regional n.º 6/2011/A, de 15 de fevereiro, na sua redação atual;
+
+Assim, nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto no n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 6/2011/A, de 15 de fevereiro, alterado pelos Decretos Regulamentares Regionais n.os 23/2014/A, de 15 de dezembro, e 5/2015/A, de 2 de março, o Conselho do Governo resolve:
+
+1 - Reconhecer o projeto “Hotel de charme de quatro estrelas – Charming Green”, promovido pela empresa Charming Green, Lda., como Projeto de Interesse Regional (PIR).
+
+2 - Determinar que o presente reconhecimento seja válido até 24 de setembro de 2021.
+
+3 - Determinar que o reconhecimento como PIR caduque automaticamente se, decorridos cento e oitenta dias sobre a sua comunicação, por responsabilidade do promotor, não se der início à tramitação prevista no cronograma de procedimentos.
+
+4 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho de Governo Regional, na Horta, em 30 de outubro de 2018. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

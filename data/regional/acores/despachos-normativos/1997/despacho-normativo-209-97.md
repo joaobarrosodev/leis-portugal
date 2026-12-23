@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '751'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/209-1997-30905545
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/209-1997-30905545
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 44a56987a6237c27257bc2e7f0abd9c2c3d4f5c9827f3c9f34836a729ad3050f
+  source_sha256: 911bf38b86a67b1bd5a4e307b0b02c8199e343350bdf282b29ad7c0cf81d06dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:22Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 209/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf)
+
+Considerando a necessidade de imprimir maior transparência à atribuição de comparticipações aos agentes culturais, desportivos e aos organismos de juventude, instituições que por vezes têm beneficiado de apoios consistindo no pagamento de despesas com deslocações e outras, importa determinar aos diversos serviços dependentes da Secretaria Regional da Educação e Assuntos Sociais a obrigatoriedade de tais apoios serem feitos através dos mecanismos legal e regulamentarmente estabelecidos para o efeito.
+
+Assim, ao abrigo da alinea d) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, determino:
+
+1. É vedado a todos os serviços directa ou indirectamente tutelados pela Secretaria Regional da Educação e Assuntos Sociais o pagamento directo de quaisquer despesas com deslocações, estadias ou alimentação a entidades ou indivíduos que não sejam seus funcionários ou agentes em deslocação oficial autorizada de acordo com a regulamentação em vigor.
+
+2- Exceptuam-se do número anterior as seguintes situações:
+
+a) Despesas resultantes da deslocação de utentes do Serviço Regional de Saúde e dos subsistemas associados, quando feitas de acordo com os regulamentos em vigor;
+
+b) Despesas resultantes da deslocação de alunos dos estabelecimentos públicos de educação e ensino, incluindo o ensino profissional, quando feitas de acordo com os regulamentos em vigor;
+
+co) Deslocações e outros apoios concedidos pelos serviços do Instituto de Acção Social no âmbito dos subsídios de precaridade económica, de acordo com os regulamentos em vigor;
+
+& Deslocações de boiseiros da Região, quando as deslocações se encontrem explicitamente
+
+previstas nos regulamentos de concessão das bolsas.
+
+3. São revogados todos os despachos e autorizações que estabeleçam em contrário.
+
+4. O presente despacho normativo vigora a partir de 1 de Outubro de 1997.
+
+30 de Setembro de 1997. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo de Meneses.

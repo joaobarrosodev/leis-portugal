@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '1072'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-077-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-077-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/50-2013-31960393
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/50-2013-31960393
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-077-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a31814e2f41739cce5eb5764bc5ab07bfea4cfe6616ba72dfe9d9c8b90e5538d
+  source_sha256: 9d1b99cb12d11fbb3aecba0442e669a1b5660e6f97c9710562b46fb18d0f1efa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +73,65 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:11Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 50/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-077-S0.pdf)
+
+Considerando a necessidade de dar cumprimento ao disposto no Decreto Legislativo Regional n.º 31/2011/A, de 20 de outubro, que cria a Comissão Regional de Classificação de Espetáculos, no que respeita à fixação das taxas relativas à classificação de espetáculos de natureza artística e ao valor da senha de presença a que têm direito os membros da comissão de classificação, que não sejam trabalhadores da Administração Regional;
+
+Considerando a necessidade de dar cumprimento ao disposto no Decreto Legislativo Regional n.º 19/2012/A, de 18 de abril, que regula o exercício da atividade de edição, reprodução, distribuição, ou troca de videogramas produzidos na Região Autónoma dos Açores, ou fora dela, por entidades na mesma sedeadas, no que respeita à fixação das taxas relativas à classificação dos videogramas;
+
+Assim, manda o Governo Regional da Região Autónoma dos Açores, pelo Vice-Presidente do Governo Regional e pelo Secretário Regional da Educação, Ciência e Cultura, nos termos da alínea b) do n.º 1 do artigo 90º do Estatuto Político-Administrativo da Região Autónoma dos Açores, da alínea a) do artigo 8º e da alínea d) do artigo 11º, ambos do Decreto Regulamentar Regional nº 24/2012/A, de 27 de novembro, e do nº 1 do artigo 7º do Decreto Legislativo Regional n.º 31/2011/A, de 20 de outubro, e do nº 1 do artigo 5º do Decreto Legislativo Regional n.º 19/2012/A, de 18 de abril, o seguinte:
+
+###### Artigo 1.º — Taxas
+
+Os montantes das taxas devidas pela classificação de espetáculos de natureza artística e de videogramas na Região Autónoma dos Açores, conforme estabelecido no n.º 4 do artigo 2.º do Decreto Legislativo Regional n.º 31/2011/A, de 20 de outubro, e no nº 1 do artigo 5º do Decreto Legislativo Regional n.º 19/2012/A, de 18 de abril, são as seguintes:
+
+1 – Obras cinematográficas
+
+1.1- Licenças de distribuição, incluindo classificação (longas e curtas-metragens) - 36,00 €
+
+1.2 – Classificação do Trailer - 2,40 €
+
+2 – Peças teatrais
+
+2.1 – Classificação - 22,00 €
+
+3 - Videogramas
+
+3.1- Classificação – 9,00 €
+
+3.2- Etiqueta de autenticação de videogramas - 0,18 €
+
+###### Artigo 2.º — Isenções
+
+As obras cinematográficas, as peças teatrais e os videogramas classificados de qualidade, bem como as obras de produção regional, estão isentas do pagamento das taxas previstas no artigo anterior.
+
+###### Artigo 3.º — Senha de presença
+
+O valor da senha de presença a que têm direito, por cada reunião em que participem, os membros da comissão de classificação, que não sejam trabalhadores da Administração Regional, conforme estabelecido no nº 1 do artigo 7º do Decreto Legislativo Regional n.º 31/2011/A, de 20 de outubro, é de 50,00€.
+
+###### Artigo 4.º — Entrada em vigor
+
+A presente Portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Vice-Presidência do Governo, Emprego e Competitividade Empresarial e Secretaria Regional da Educação, Ciência e Cultura.
+
+Assinada em 15 de abril de 2013.
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila. - O Secretário Regional da Educação, Ciência e Cultura, Luiz Manuel Fagundes Duarte.

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 609-610
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-017-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/8-2017-106504976
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/8-2017-106504976
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 46be93e726f31d80eef7de5e563e0c84edce3b555f409fe5d97f7b99443c46b9
+  source_sha256: 565ef71ae861d789ee98b42b145937ad50e1589f9ce4f2b0fba28b2da256c0f7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:57Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 8/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-017-S0.pdf)
+
+Considerando que a IROA, S.A. tem por objetivos promover o desenvolvimento sustentado das zonas rurais e incentivar a modernização e diversificação agropecuária, procurando assim contribuir para a melhoria da competitividade da produção regional e, concomitantemente, elevar a qualidade do trabalho dos agricultores açorianos;
+
+Considerando que as atribuições da IROA, S.A. encontram a sua expressão prática na realização de avultados investimentos na construção ou beneficiação de caminhos agrícolas e de redes de abastecimento de água e energia elétrica às explorações;
+
+Considerando a necessidade de cumprimento do Plano de Investimentos da IROA, S.A., tendo em vista o adequado desenvolvimento de um setor tão importante para a Região Autónoma dos Açores, como é o setor agrícola;
+
+Considerando o aval da Região Autónoma dos Açores, autorizado por Resolução do Conselho do Governo n.º 33/2014, de 21 de fevereiro, a favor da IROA, S.A., relativo ao empréstimo concedido pela Caixa de Crédito Agrícola Mútuo dos Açores, C.R.L. à IROA, S.A., em 27/02/2014, no valor de € 4.945.000,00 (quatro milhões novecentos e quarenta e cinco mil euros);
+
+Considerando que foi solicitada pela IROA, S.A. alteração do plano de reembolso do financiamento;
+
+Considerando que desta operação não resultará qualquer aumento do endividamento da IROA, S.A.;
+
+Torna-se necessário autorizar a alteração do plano de reembolso, mantendo as restantes condições do aval concedido.
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a alteração do plano de reembolso do Contrato de Financiamento concedido à IROA, S.A. em 27/02/2014, pela Caixa de Crédito Agrícola Mútuo dos Açores, C.R.L., no montante inicial de € 4.945.000,00 (quatro milhões novecentos e quarenta e cinco mil euros) e atual de € 4.560.515,46 (quatro milhões quinhentos e sessenta mil quinhentos e quinze euros e quarenta e seis cêntimos), com aval da Região Autónoma dos Açores autorizado por Resolução do Conselho do Governo n.º 33/2014, de 21 de fevereiro.
+
+2 - A alteração referida no número anterior consiste na inclusão de um período de carência entre os anos 2015 e 2017 e na repartição do capital não amortizado pelas prestações vincendas.
+
+3 - As restantes condições do empréstimo que constam da ficha técnica aprovada pela Resolução do Conselho do Governo n.º 33/2014, de 21 de fevereiro, mantêm-se inalteradas.
+
+4 - A presente resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 13 de fevereiro de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

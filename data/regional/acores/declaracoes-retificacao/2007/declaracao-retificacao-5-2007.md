@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '1392'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-042-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-042-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-2007-31421366
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-2007-31421366
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-042-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9c0a0886dc733cce4dd94f4073fe86570d3b02dd9091c3ffc27341d4fb76c28e
+  source_sha256: a6c505b83be7befddc8ed96a1b52cce7f236253308fff0d5cb429736398baf18
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:56Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 5/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-042-S0.pdf)
+
+Por ter sido publicado com inexactidão no Índice o sumário referente ao Decreto Regulamentar Regional n.º 16/2007/A, de 13 de Agosto de 2007, que ratifica a revisão do Plano Director Municipal de Ponta Delgada, no Jornal Oficial, I série, n.º 41, de 16 de Agosto de 2007, onde se lê:
+
+“Assembleia Legislativa Regional da Região Autónoma dos Açores Decreto Legislativo Regional n.º 16/2007/A, de 13 de Agosto”;
+
+Deverá ler-se:
+
+“Governo Regional dos Açores
+
+Decreto Regulamentar Regional n.º 16/2007/A, de 13 de Agosto”.
+
+Assim, na página 1296 no seu preâmbulo onde se lê:
+
+Assembleia Legislativa Regional da Região Autónoma dos Açores Decreto Legislativo Regional n.º 16/2007/A, de 13 de Agosto”;
+
+Deverá ler-se:
+
+“Governo Regional dos Açores
+
+Decreto Regulamentar Regional n.º 16/2007/A, de 13 de Agosto”.
+
+16 de Agosto de 2007. – O Adjunto do Gabinete do Secretário Regional da Presidência, Guilherme Júlio Tavares da Silva Marinho.

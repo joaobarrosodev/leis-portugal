@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1486-1486
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-060-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-060-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-2018-115307181
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-2018-115307181
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-060-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d086432b883e89bc6c1ffe235307b41f77efeb4bdf7e85448374348a535c7129
+  source_sha256: fa3a7b991604eaaa42c058b44489a1c2eca7919cb29b4ec8435a829ce0263724
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:14Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 55/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-060-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um prédio urbano, sito na Rua do Saco, n.º 14, freguesia da Matriz, concelho da Horta, inscrito na matriz predial sob o artigo 477/Matriz, descrito na Conservatória do Registo Predial sob o n.º 844/Matriz e inscrito a favor da Região pela AP.
+
+3, de 26 de outubro de 1999;
+
+Considerando o interesse do Município da Horta de cedência, a título definitivo e gratuito, do prédio supramencionado;
+
+Considerando que a referida cedência visa a requalificação daquele espaço, atualmente em avançado estado de degradação, designadamente a sua transformação em parque de estacionamento público;
+
+Considerando o interesse público na requalificação do referido imóvel, uma vez que se situa no centro histórico da cidade da Horta e que o seu estado atual compromete o equilíbrio urbanístico do local.
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e dos artigos 6.º e seguintes do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 8/2017/A de 10 de outubro, o Conselho do Governo resolve:
+
+1- Autorizar a cedência, a título definitivo e gratuito, ao Município da Horta, do prédio urbano, sito na Rua do Saco, n.º 14, freguesia da Matriz, concelho da Horta, inscrito na matriz predial sob o artigo 477 /Matriz, descrito na Conservatória do Registo Predial sob o n.º 844 e inscrito a favor da Região pela AP.
+
+3 de 26 de outubro de 1999.
+
+2- A presente cedência visa a requalificação urbanística do local, designadamente a sua transformação em parque de estacionamento público.
+
+3- Em caso de incumprimento das condições da presente cedência, o bem reverte para o património da Região, por despacho do Vice-Presidente do Governo, ficando ainda sujeito às demais restrições ao direito de propriedade previstas no artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A de 19 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 8/2017/A de 10 de outubro.
+
+4- O auto de cessão, que será elaborado pela Direção de Serviços do Património da Direção Regional do Orçamento e Tesouro, cabendo ao Vice-Presidente do Governo, com a faculdade de subdelegar, a representação da Região no mesmo.
+
+5- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 27 de abril de 2018. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

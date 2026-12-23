@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1836'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-095-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-095-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-2010-31736064
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-2010-31736064
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-095-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f041c9142ec4f1b0b22c819de4b95ad336249f1831385bb1ab5c8b937ac491d3
+  source_sha256: 1f4ea99ec90b4940f49b3a10fbd7edda075ffc0fd581483312306e11471d4f04
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:25Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 83/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-095-S0.pdf)
+
+Considerando o interesse do Governo Regional em aumentar a penetração das energias renováveis na Região Autónoma dos Açores, designadamente através do aproveitamento hídrico;
+
+Considerando a existência de interessados em desenvolver um projecto para o aproveitamento dos recursos hídricos disponíveis na Ribeira do Salto, concelho da Calheta, ilha de S. Jorge, para a produção de energia eléctrica, através da construção das necessárias infra-estruturas hidráulicas;
+
+Considerando que tal empreendimento se encontra localizado em zona de Uso Natural e Cultural no Plano de Ordenamento da Orla Costeira de São Jorge, aprovado pelo Decreto Regulamentar Regional n.º 24/2005/A, de 26 de Outubro;
+
+Considerando que, de acordo com a alínea b) do artigo 9.º do referido Decreto Regulamentar Regional n.º 24/2005/A, de 26 de Outubro, é compatível com o Plano de Ordenamento da Orla Costeira a construção de infra-estruturas de interesse público, desde que devidamente autorizadas nos termos da lei;
+
+Considerando que os estudos ambientais realizados para o efeito demonstram que o impacte do projecto é de reduzida magnitude e pouco significativo devido à diminuta dimensão das infra-estruturas que constituirão o empreendimento;
+
+Considerando que os recursos hídricos disponíveis na linha de água em questão não são utilizados para abastecimento público à população;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e da alínea b) do n.º 1 do artigo 9.º do Decreto Regulamentar Regional n.º 24/2005/A, de 26 de Outubro, que aprova o Plano de Ordenamento da Orla Costeira de São Jorge, o Conselho do Governo resolve:
+
+1.Declarar de interesse público a construção de infra-estruturas necessárias ao aproveitamento dos recursos hídricos disponíveis na Ribeira do Salto, concelho da Calheta, ilha de S. Jorge, para a produção de energia eléctrica;
+
+2.A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 1de Junho de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

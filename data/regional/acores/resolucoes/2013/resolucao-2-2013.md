@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '27'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/2-2013-31938317
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/2-2013-31938317
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 44c6ec3020bd890c9fa09f360d78fc9e75315723b83ec32ea8282a1837f98bda
+  source_sha256: db232c36586e4c8fabd067563375f9256a8568ddb38501b1bbcc1f30fcc72c5c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:02Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 2/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-008-S0.pdf)
+
+É de manifesto interesse público regional que a Atlânticoline, S.A., assegure, em 2013, a prestação do serviço público de transporte marítimo de passageiros e viaturas entre as ilhas da Região Autónoma dos Açores, por forma a garantir a qualidade, continuidade e regularidade desse importante e indispensável serviço.
+
+Considerando que, nos termos do n.º 4 da cláusula 1.ª do contrato de gestão de serviços de interesse económico geral relativo à construção e exploração de navios de transporte de veículos e passageiros entre as ilhas do arquipélago dos Açores, outorgado entre a Região Autónoma dos Açores e a Atlânticoline, S.A., aprovado pela Resolução n.º 13/2010, de 18 de janeiro, o Governo Regional pode, a título temporário e excecional, incumbir aquela empresa pública de prosseguir a prestação do serviço público de transporte marítimo de passageiros e viaturas entre as ilhas da Região;
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com o disposto no artigo
+
+30.º e no n.º 1 do artigo 31.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de março, alterado pelos Decretos Legislativos Regionais n.º 17/2009/A, de 14 de outubro, e n.º 7/2011/A, de 22 de março, e com o n.º 4 da cláusula 1.ª do contrato de gestão de serviços de interesse económico geral, aprovado pela Resolução n.º 13/2010, de 18 de janeiro, o Conselho do Governo resolve:
+
+1 – Incumbir a Atlânticoline, S.A., de prosseguir no ano 2013 a prestação do serviço público de transporte marítimo de passageiros e de viaturas entre as ilhas da Região Autónoma dos Açores.
+
+2 – Os encargos decorrentes da prestação do serviço referido no n.º 1, que sejam diretamente suportados pela Atlânticoline, S.A., ficam abrangidos pelo estabelecido no n.º 1 da cláusula 3.ª do contrato de gestão de serviços de interesse económico geral relativo à construção e exploração de navios de transporte de veículos e passageiros entre as ilhas do arquipélago dos Açores, outorgado entre a Região Autónoma dos Açores e aquela empresa pública.
+
+3 – Ratificar todos os atos praticados pelo Conselho de Administração da Atlânticoline, S.A., com vista a dar execução ao disposto no n.º 1 da presente resolução, nos termos do artigo
+
+137.º do Código do Procedimento Administrativo.
+
+4 – A presente resolução produz efeitos na data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 22 de janeiro de 2013. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

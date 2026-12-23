@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '74'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-003-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-003-S1.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2-b-2003-31181204
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2-b-2003-31181204
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-003-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4e9871495d710de2d91af461edc3fb215047ad43c4e4b0d894556f4445c4f664
+  source_sha256: dfa2115c472e039b8b1ca73346295f63d2f528a08c8f680e14875d48f3eaf2ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:51Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 2-B/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-003-S1.pdf)
+
+O artigo 7.º do Decreto Regulamentar Regional n.º 2/2002//A, de 22 de Janeiro, estabelece um conjunto de procedimentos para determinar a necessidade de serem aplicados incentivos à fixação de pessoal docente. Nos termos do n.º 1 do referido artigo, compete ao Secretário Regional da Educação e Cultura, ouvidos os conselhos locais de educação, fixar, por portaria, o âmbito de aplicação dos incentivos.
+
+Com base no estudo para o corrente ano escolar, e porque já então não existiam indicadores que impusessem a manutenção ou alargamento da atribuição de incentivos a grupos de docência determinados ou a escolas consideradas como carenciadas para este efeito, apenas a ilha do Corvo manteve a atribuição generalizada de incentivos para o ano escolar 2002/2003.
+
+No entanto, e tendo presente os dados constantes do mapacomparativodosúltimostrêsanosdestaescola,verifica--se uma grande estabilidade do seu corpo docente.
+
+Assim, nos termos do disposto no n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 2/2002/A, de 22 de Janeiro, manda o Governo Regional pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+1. De acordo com as disposições conjugadas dos artigos 3.º, 4.º e 9.º do Decreto Regulamentar Regional n.º 2/2000/A, de 22 de Janeiro, são mantidos para os docentes que deles beneficiem, nos termos e pelos prazos legalmente previstos, os incentivos à estabilidade.
+
+2. São revogados o Despacho Normativo n.º 88/97 de 2 de Maio, o Despacho Normativo n.º 165/98 de 2 de Julho, a Portaria n.º 11/2000, de 3 de Fevereiro, e a Portaria n.º 2/2002, de 17 de Janeiro.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 13 de Janeiro de 2003.
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '218'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-1981-31000027
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-1981-31000027
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 88fc4b7f4c2223fffa2b67ae50c48de42292dd1700d04aaf2caed0869fa8d2ac
+  source_sha256: 9d262623a8be4aae14dae8ca74fedc5c240da71709294241b85bcb483e72e164
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:45Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 37/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-030-S0.pdf)
+
+À experiência tem vindo a demonstrar a necessidade de adequar o tarifário dos automóveis ligeiros de passageiros, aprovado pela Portaria nº 10/81, de Sde Maio, à generalidade das situações concretas da Região.
+
+Assim, manda o Governo Regional dos Açores, através das Secretarias Regionais dos Transportes e Turismo e do Comércio e Indústria, ao abrigo da alínea
+
+c) do artigo 44º do Estatuto Político-Administrativo da Região Autónoma dos Açores o seguinte:
+
+1 — O mínimo de cobrança, referido na Tabela II — Serviço ao quilómetro, da Portaria 10/81, de 5 de Maio, dá direito à utilização pelo utente de um percurso de 3 Km de ida e volta t aplica-se a percursos iguais ou inferiores a 10 Km, também ida e volta.
+
+2 — Para percursos imediatamente superiores a 10 Km, de ida e volta, não paderão resultar valores inferiores aos obtidos para a distância de 10 Km.
+
+Secretarias Regionais dos Transporte” € Turismo e do Comércio e Indústria, 31 de Julho ac 1981. — O Secretário Regional dos, Transportes e Turismo, Alberto Romão Madruga da Costa. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.
+
+. .
+
+«O prego dos anúncios e de 20$ a
+
+linha, acrescido do respektivo imposto de Selo. dependendo a sua
+
+publicação do.pagamento antecipado a efectuar na Selretaria da Pre-
+
+|sidência do Governo Regional dos
+
+Açores».

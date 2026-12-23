@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '27'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-1985-30970044
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-1985-30970044
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7a939c8241421be284509ef7a8350e09d3019606f55de9fd326ef294cf9e6a3a
+  source_sha256: 5db379520dddae1845c536ed549861ca78f63a8e07fbbd088d8b3c4523984128
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:11Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 11/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-006-S0.pdf)
+
+A Câmara Municipal da Praia da Vitória, para ultrapassar graves dificuldades no domínio do saneamento básico, concretamente no abastecimento de água às cinco freguesias do Ramo Grande, propõe-se levar a efeito um conjunto de obras que visam solucionar as correspondentes carências, implicando a criação de um significativo número de postos de trabalho, constituindo uma medida não só para debelar o desemprego na zona como também para eliminação de situações de subsidiados de desemprego.
+
+Este projecto preconizado pela Câmara Municipal da Praia da Vitória irá reflectir-se positivamente no mercado através da criação de um significativo número de postos de trabalho bem como na satisfação de necessidades básicas da sua população.
+
+Assim, no seguimento da Resolução nº 295/84, publicada no Jornal Oficial, |\* Série — nº 49 de 31/12/1984, e ao abrigo do artigo 8º, alíneas c) e g) do Decreto Regional nº 23/83/A, de 1 de Setembro e da alínea b) do artigo 3º do Decreto Regulamentar Regional nº 41/82/A, de 9 de Novembro, concede-se à Cãmara Municipal da Praia da Vitória, através do Gabinete Regional de Gestão do Fundo de Desemprego, para financiamento daquelas obras, o subsídio reembolsável de Esc. 30 000 000$00 (TRINTA MILHÕES DE ES-CUDOS), nas condições seguintes:
+
+| — O financiamento será feito em prestações mensais de montante não superior a 5 000 contos cada com início em | de Março
+
+processando-se com a primeira as vencidas até ao montante em que aquela for efectuada;
+
+2 — As prestações a que se refere o nº anterior serão processadas em face dos documentos comprovativos das despesas visadas pela Secretaria Regional do Equipamento Social;
+
+3— O empréstimo deverá ser levantado na totalidade dentre do prazo de 18 meses contados a partir da publicação deste despachc, findos os quais a verba cativa será descativada, não podendo ser mais levantada;
+
+4-— O reembolso efectuar-se-á em 15 anos, em 30 prestações semestrais de igual montante,
+
+vencendo-se a primeira em | de Agosto de
+
+5 —- Apenas poderá ter lugar qualquer alteração aos prazos de reembolso após prévia autorização concedida por despacho do Secretário Regional do Trabalho;
+
+6-— O não pagamento de alguma das prestações de reembolso na data convencionada implicará o vencimento imediato de todas as restantes;
+
+7— O reembolso do subsídio será caucionado pelas receitas ordinárias da Câmara Municipal da Praia da Vitória.
+
+Secretarias Regionais das Finanças, da Administração Pública, do Trabalho e do Equipamento Social, 31 de Dezembro de 1984. — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — O Secretário Regional da Administração Pública, António Manuel Goulart Lemos de Menezes. — O Secretário Regional do Trabalho, Manuel Ribeiro Armuda. — O Secretário Regional do Equipamento Social, Germano da Silva Domingos.

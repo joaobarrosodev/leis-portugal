@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '549'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/127-1992-30932319
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/127-1992-30932319
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d104799f0a02d01b454f767b8b30768b597d85543cb0236fb53800c1100d0f2c
+  source_sha256: 17b217d61218549996e7fd31cd5faf31077b167277947af93335bea0920b9173
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:25Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 127/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-029-S0.pdf)
+
+Considerando que, para suportar os encargos anuais com os aumentos das tabelas salariais da Convenção Colectiva de Trabalho, os estabelecimentos do ensino particular e cooperativo, vão ter que alterar os valores das mensalidades, a praticar para o ano lectivo de 1992/93;
+
+Considerando que, no âmbito da educação - pré-escolar e escolar, ao Estado compete assegurar a igualdade de oportunidades no exercício da livre escolha entre pluralidade de opções de vias educativas e condições de ensino.
+
+Assim, nos termos do n.º 2 do artigo 103.2 do Decreto-Lei nº 553/80, de 21 de Novembro, aplicado à Região pelo Decreto Regulamentar nº 35/81/A,'de 21 de Julho, determina-se o seguinte:
+
+1- A redução das mensalidades a que se refere o ponto 4.1 do Despacho Normativo n.º 132/81, de 29 de Dezembro, será a partir do ano lectivo de 1992/93, inclusivé, de:
+
+a) 3 6008 na educação pré-escolar;
+
+b) 6 6008 no ensino básico e secundário.
+
+2- É revogado o ponto 1 do Despacho Normativo nº 144/91, de 6 de Agosto.
+
+8 de Julho de 1992. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. - O Secretário Regional da Educação e Cultura, Aurélio Henrique Silva Franco da Fonseca.

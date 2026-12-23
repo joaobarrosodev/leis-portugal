@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '746'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/239-1997-30910945
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/239-1997-30910945
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 078ecb37d9438fdc1eb4deb852a1d9bc80b45acd8670d24448bb4f10f74bf36d
+  source_sha256: 911bf38b86a67b1bd5a4e307b0b02c8199e343350bdf282b29ad7c0cf81d06dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:14Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 239/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf)
+
+Considerando que a AGESP! - Associação para a Gestão do Parque Industrial da Ilha Terceira, pessoa colectiva de utilidade pública, tem como atribuições a promoção, instalação e desenvolvimento do Parque Industrial da Ilha Terceira;
+
+Considerando que se mostra necessário dotar o Parque Industrial da ilha Terceira das infra-estruturas necessárias ao seu funcionamento.
+
+Assim, o Governo Regional resolve, ao abrigo da alinea 1) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+1- Atribuir à AGESPI - Associação para a Gestão do Parque Industrial da ilha Terceira uma comparticipação financeira no montante de 100 000 000$ para fazer face aos encargos com a infraestruturação do Parque Industrial da ilha Terceira.
+
+2- Para efeitos da comparticipação financeira mencionada no ponto anterior, a AGESP! - Associação para a Gestão do Parque Industrial da ilha Terceira, deverá:
+
+a) Promover todas as diligências conducentes à execução das obras de construção das infraestruturas necessárias ao bom funcionamento do Parque Industrial da ilha Terceira;
+
+b) Satisfazer, com a regularidade necessária, os pagamentos às entidades executoras da obra,
+
+bem como os adiantamentos solicitados nos termos legais, tendo presente os documentos de despesa dos trabalhos já executados;
+
+c) Promover as diligências necessárias, tendo em vista o início e a conclusão das obras, as quais deverão ficar concluídas até final de 1999;
+
+o Promover o acompanhamento e fiscalização da obra;
+
+e) Apresentar à Secretaria Regional da Economia os relatórios relativos à execução fisica e financeira da obra, dos quais deverão fazer parte integrante cópias autenticadas dos documentos justificativos das despesas realizadas;
+
+h Proceder à recepção provisória e definitiva da obra, bem como remeter à Secretaria Regional da Economia um relatório final da sua execução física e financeira;
+
+9) Assegurar a publicitação da comparticipação financeira do Governo Regional, nos termos da regulamentação aplicável.
+
+3- Encarregar a Secretaria Regional da Economia de acompanhar e fiscalizar a execução das obras da responsabilidade da AGESPI, apreciar os relatórios que descrevam a situação fisica e financeira das mesmas, bem como elaborar um relatório final de síntese a remeter à Secretaria da Presidência para as Finanças e Planeamento.
+
+4- Os encargos da atribuição da comparticipação financeira mencionada no ponto 1. da presente resolução, serão suportados por dotações inscritas no capítulo 40, divisão 9, subdivisão 01, classificação económica
+
+08.03.01 e processados em duas partes:
+
+a) A primeira no valor de 50 000 0008 a título de adiantamento;
+
+b) A segunda no valor de 50 000 0008 a processar mediante entrega, pela AGESP! dos documentos justificativos de que foi integralmente esgotada a 1.º parte da comparticipação total.
+
+5 - Se houver excesso e/ou sobreposição de comparticipações financeiras da responsabilidade da Secretaria Regional da Economia, tendo em conta o valor final das mesmas e eventuais participações provenientes de outras entidades, a AGESPI fica obrigada a restituir os montantes transferidos em excesso, acrescidos de juros calculados à taxa legal.
+
+6- AAGESPI terá de dar início às obras após a publicação da presente resolução, devendo a sua execução decorrer sem suspensões injustificadas e prolongadas, sob pena de ficar obrigada a restituir a comparticipação já processada. Caso as suspensões não possam ser imputáveis à AGESPI, esta fica obrigada a comunicar imediatamente à Secretaria Regional da Economia as circunstâncias que levaram à suspensão das obras.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 24 de Outubro de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

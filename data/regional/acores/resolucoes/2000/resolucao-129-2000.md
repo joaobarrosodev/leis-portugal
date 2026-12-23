@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '783'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/129-2000-31086642
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/129-2000-31086642
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c1fc7192e5febc1768328f9b2dfe7945779f5020786117c00ded146cf47ad5fa
+  source_sha256: 2f66b23a1222a54bd59d592a46c65ef62d806001a3aaeed9d7b377f49a7c842c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:18Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 129/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf)
+
+O Hospitat de Santo Espírito de Angra do Heroísmo é uma Unidade da rede de saúde da Região Autónoma dos Açores, iniciada pela então Direcção-Geral de Construções Hospitalares na década de 60 e apenas parcialmente construído.
+
+Depois de 1980 foi completada a fase de construção dos espaços de que apenas existia a estrutura — Bloco C — e elaborado o projecto que permitiria actualizar e concluir, dentro do perímetro existente, o projecto inicial. Diversos condicionalismos desviaram a obra do objectivo então definido, tendo sido construídos alguns espaços anexos para permitir a instalação imediata de serviços já em bloqueio de funcionamento.
+
+Considerando que o Hospital de Santo Espírito de Angra do Heroismo atingiu agora um estágio de ameaça de ruptura
+
+por falta de instalações adequadas ao eficaz funcionamento dos diversos serviços nos edifícios actualmente existentes;
+
+Considerando que a capacidade de construir na actual cerca do hospital está esgotada e não há hipóteses viáveis para a sua expansão;
+
+Considerando que já decorrem estudos com uma programação de obras que visa garantir apenas uma situação de funcionamento precário;
+
+Considerando que o processo de definição de um novo hospital e início da sua construção são muito morosos — 4 a 5 anos — implicando uma muito cuidada programação e a selecção de uma localização segura e adequada;
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1 — Iniciar o processo que levará à construção de um novo hospital em Angra do Heroismo.
+
+2 —Criar um grupo de trabalho com o objectivo de estudar e propôr:
+
+a) A modalidade de construção a adoptar;
+
+b) As etapas e iniciativas necessárias à concretização da construção.
+
+3 - O grupo de trabalho é coordenado pelo Presidente do Conselho de Administração do Instituto de Gestão Financeira da Saúde e integra dois técnicos do mesmo Instituto e dois do Hospital de Santo Espírito de Angra do Heroísmo, a designar pelos respectivos conselhos de administração, no prazo de quinze dias, a contar da data da publicação da presente resotução.
+
+4 - As despesas relacionadas com o funcionamento do grupo de trabalho são suportadas pelo Instituto de Gestão Financeira da Saúde, a quem incumbe
+
+igualmente o apoio administrativo necessário.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 25 de Julho de 2000.- O Presidente do Governo, Carlos Manuel Martins do Vale César.

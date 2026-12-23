@@ -16,17 +16,16 @@ official_date: '2019-05-24'
 publication_date: '2019-05-31'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 63/2019, de 2019-05-31, Pág. 1842 - 1843
-  number: 63/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 63, de 2019-05-31, Pág. 1842 - 1843
+  number: '63'
   series: I
   supplement: null
   pages: 1842-1843
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/05/31/122476926.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -47,18 +46,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/67-2019-122476926
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:27Z'
+  retrieved_at: '2026-12-23T01:22:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3f1eea978e89af704b14b1363fe6f5f3e4ce1d7cab23a00d6c98003f28f42754
+  source_sha256: 6b0941c5f9f7c526587fda91210e7316aa272d4da25aafbdcd15bc4b741815c5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:27Z'
+  generated_at: '2026-12-23T01:22:00Z'
   notes: null
 reuse:
   status: permitted
@@ -74,15 +73,36 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:27Z'
+  checked_at: '2026-12-23T01:22:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 67/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 67/2019 de 31 de maio de 2019
+
+Considerando que a Ilhas de Valor, S.A. desenvolve a sua atividade no âmbito da promoção turística, nomeadamente na gestão e exploração de campos de golfe e de apoio às empresas através de linhas de apoio às PME.
+
+Considerando que a referida empresa está a negociar a reestruturação de financiamentos de modo a reduzir custos e otimizar os seus recursos.
+
+Considerando que a operação de refinanciamento em causa não origina aumento do endividamento líquido.
+
+Considerando que a atribuição de um aval pela Região Autónoma dos Açores é condição necessária para efetivação da operação.
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a concessão de um aval à Ilhas de Valor, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2 - A presente resolução produz efeitos à data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 24 de maio de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexos
+Anexo 1
+
+[Aceder ao PDF]

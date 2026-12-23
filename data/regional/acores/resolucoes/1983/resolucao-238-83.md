@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '420'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-048-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/238-1983-30982947
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/238-1983-30982947
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ffca569a8c20886242b4dc04d571167d6ac722c885038edfac8a359f33948e6f
+  source_sha256: d033009ea7298a430a3c2f2b27408cf6fd52a5ab2279805d1e894935d7c02d2c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:09Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 238/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-048-S0.pdf)
+
+Considerando que a posse e gestão dos Matadouros e Casas de Matança localizados no Arquipélago foram transferidas da Junta Nacional dos Produtos Pecuários para esta Região Autónoma, por força do disposto no Decreto-Lei nº 242/78, de 19 de Agosto;
+
+Considerando que, por força do disposto naquele diploma e no Decreto Regional nº 18/79/A, de 20 de Agosto, foram depois aqueles estabelecimentos integrados no património do Serviço Regional dos Produtos Agro-Pecuários;
+
+Considerando que a Câmara Municipal de São Roque do Pico solicitou a cedência do edifício onde funcionou a Casa de Matança do mesmo concelho;
+
+Considerando não ter o mesmo interesse para o Serviço Regional,
+
+No uso dos poderes de administrar e dispor do patriméónio regional que lhe são conferidos nas alíneas 9) e
+
+n) do artº 44º do Estatuto Político-Administrativo, o Governo resolve:
+
+1º — Desafectar a antiga Casa de Matança do
+
+Concelho de S.Roque do Pico do património do Serviço Regional dos Produtos Agro-Pecuários;
+
+2º — Autorizar a cedência, a título gratuito, daquela antiga instalação à Câmara Municipal do respectivo Concelho, com destino exclusivo a arrecadação e armazenagem municipal. pelo que na mesma não poderá ser desenvolvida qualquer actividade de abate, desmanche ou venda de carnes;
+
+Encarregar a Secretaria Regional das Finanças de, pelos seus competentes serviços, elaborar e outorgar o documento legal necessário à concretização da cedência agora
+
+autorizada.
+
+3º —
+
+Aprovada em Conselho, aos 7 de Dezembro de 1983.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral.

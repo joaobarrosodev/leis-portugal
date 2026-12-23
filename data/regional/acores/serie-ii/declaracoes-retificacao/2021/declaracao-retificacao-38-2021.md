@@ -18,17 +18,16 @@ official_date: '2021-09-21'
 publication_date: '2021-09-24'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 2.ª SÉRIE, Nº 190/2021, de 2021-09-24, Pág. 11201 - 11201
-  number: 190/2021
+  reference: JORNAL OFICIAL DOS AÇORES - 2.ª SÉRIE, Nº 190, de 2021-09-24, Pág. 11201 - 11201
+  number: '190'
   series: II
   supplement: null
   pages: 11201-11201
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2021/09/24/171939771.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -49,18 +48,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/38-2021-171939771
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:19:46Z'
+  retrieved_at: '2026-12-23T01:22:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 43df5ddeee78ac9ff265683714cdee62dcb0a4af5d63f9cf094f8f0af00f75a0
+  source_sha256: e50ada737fcd543de4ec3e8d22d80312aa8273fe9e3d90e19200e43dc995f58a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:19:46Z'
+  generated_at: '2026-12-23T01:22:14Z'
   notes: null
 reuse:
   status: permitted
@@ -76,15 +75,29 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:46Z'
+  checked_at: '2026-12-23T01:22:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 38/2021
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Declaração de Retificação n.º 38/2021 de 24 de setembro de 2021
+
+O Despacho n.º 2177/2021, de 20 de setembro, publicado no n.º 186, II Série, do Jornal Oficial, de 20 de setembro, carece de correção por erro material proveniente de divergência entre o texto original e o texto editado.
+
+Assim, nos termos dos n.ºs 1 e 2 do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27, republicado pelo Decreto Legislativo Regional n.º 19/2020/A, de 31 de julho, e no uso dos poderes que me foram conferidos pelo do n.º 2 da Resolução do Conselho do Governo n.º 28/2016, de 15 de fevereiro, alterada e republicada pela Resolução do Conselho do Governo n.º 26/2020, de 10 de fevereiro, conjugado com o Despacho n.º 2111/2020, de 24 dezembro, publicado no n.º 250, da II Série, do Jornal Oficial, de 24 de dezembro, procede-se à retificação do suprarreferido despacho, nos seguintes termos:
+
+Onde se lê:
+
+«Assim, nos termos do artigo 20.º-A do regulamento do regime de compensação, do n.º 2 da Resolução do Conselho do Governo n.º 28/2016, de 15 de fevereiro, alterada e republicada pela Resolução do Conselho do Governo n.º 26/2020, de 10 de fevereiro, conjugado com o Despacho n.º 2111/2030, de 24 de dezembro, decido:»
+
+deve ler-se:
+
+«Assim, nos termos do artigo 20.º-A do regulamento do regime de compensação, do n.º 2 da Resolução do Conselho do Governo n.º 28/2016, de 15 de fevereiro, alterada e republicada pela Resolução do Conselho do Governo n.º 26/2020, de 10 de fevereiro, conjugado com o Despacho n.º 2111/2020, de 24 de dezembro, decido:»
+
+21 de setembro de 2021. - A Coordenadora Regional do Mar 2020, Alexandra de Carvalho dos Santos Garcia Guerreiro.

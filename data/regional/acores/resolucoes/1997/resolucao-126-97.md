@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '386'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/126-1997-30909120
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/126-1997-30909120
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f9251db4500035d4788d426300d53524ac1ea53aad4391dd91d5abb5c693bf0f
+  source_sha256: 2a73af1cdc88a712884abe5fcd5d8776a23fa544156b6040246644cf4bbdea61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,111 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:04Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 126/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-029-S0.pdf)
+
+Considerando que a eficácia da acção governativa depende, em grande medida, da forma, mais ou menos eficiente, como funcionam, as diferentes direcções regionais;
+
+Considerando a necessidade que por vezes se verifica em termos de articulação interdisciplinar, para tomadas de decisão, execução de medidas ou apreciação de processos legislativos;
+
+Considerando que a circulação de informação entre as diferentes direcções regionais contribui de forma decisiva para melhorar a eficácia das respectivas intervenções;
+
+Considerando a necessidade de um acompanhamento integrado da execução material do Plano e da execução orçamental;
+
+Considerando que a implementação do processo de planeamento regional exige a participação e intervenção de todas as direcções regionais e que tal participação não se esgota com o trabalho desenvolvido pelos representantes das diferentes Secretarias Regionais na Comissão Técnica de Planeamento;
+
+Considerando ainda que a gestão dos Fundos Comunitários, designadamente no que respeita à afectação dos recursos disponíveis, à definição de prioridades ou à aplicação de critérios de selectividade, exige os contributos de algumas direcções regionais com destaque para as que são responsáveis pelas diferentes sub-unidades de gestão do PEDRAA II;
+
+O Govemo Regional resolve o seguinte:
+
+1- É constituído um “Conselho de Directores Regionais”, presidido pelo Presidente do Governo Regional, com a seguinte composição:
+
+a) Assessores do Presidente do Govemo Regional;
+
+b) Todos os directores regionais da Administração Regional Autónoma dos Açores (incluindo os cargos legalmente equiparados).
+
+rio, independentemente da realização de sessões de trabalho de grupos sectoriais, em que participem alguns dos seus membros, a efectuar em função de necessidades específicas.
+
+3- O conselho poderá constituir “Grupos Sectoriais de
+
+Projecto”, os domínios em que se manifeste necessidade, que deverão reunir sob a presidência do Secretário Regional, a designar pelo presidente do Govemo Regional em razão da matéria, sendo automaticamente extintos após a realização da finalidade para que foram criados.
+
+4- São constituídos os seguintes “Grupos Sectoriais
+
+Permanentes”, sem prejuizo de outros grupos, a serem constituídos no âmbito do Conselho de Directores Regionais, cuja criação venha a ser determinada pelo Conselho do Governo Regional, os quais reunam obrigatoriamente de dois em dois meses:
+
+a) “Grupo Sectorial Permanente de Gestão dos Fundos Comunitários”, presidido pelo Secretário Regional da Presidência para as Finanças e Planeamento, com a seguinte composição:
+
+Assessores do Presidente do Govemo Regional para
+
+as Relações Extemas e para as Finanças e Administração Pública;
+
+Director Regional de Estudos e Planeamento;
+
+Director Regional da Juventude, Emprego e Formação
+
+Profissional;
+
+Director Regional de Organização e Administração
+
+Pública;
+
+Director Regional do Comércio, Indústria e Energia;
+
+Director Regional do Desenvolvimento Agrário;
+
+Director Regional das Pescas;
+
+Director Regional das Obras Públicas.
+
+b) “Grupo Sectorial Permanente de Acção Social”,
+
+presidido pelo Secretário Regional da Educação e Assuntos Sociais, com a seguinte composição:
+
+Assessor do Presidente do Governo Regional para a
+
+Ciência e Tecnologia e Assuntos Sociais;
+
+Director do Gabinete de Emigração e Apoio às Comunidades Açorianas;
+
+Director Regional da Educação;
+
+Director Regional da Segurança Social;
+
+Director Regional da Juventude, Emprego e Formação Profissional,
+
+Director Regional da Habitação.
+
+c) “Grupo Sectorial Permanente para o Turismo e Relações com o Exterior”, presidido pelo Secretário Regional da Economia, com a seguinte composição:
+
+Director do Gabinete de Emigração e Apoio às Comunidades Açorianas;
+
+Director Regional de Estudos e Planeamento;
+
+Director Regional dos Assuntos Culturais;
+
+Director Regional do Comércio, Indústria e Energia;
+
+Director Regional do Turismo;
+
+Director Regional do Ambiente.
+
+5 - Compete aos Secretários Regionais convocar as reuniões dos “Grupos Sectoriais Permanentes” a que presidem e estabelecer a ordem do dia de cada reunião.
+
+6- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Vila das Lajes do Pico, 28 de Junho de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

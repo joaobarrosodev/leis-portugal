@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3360'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-167-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-167-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2008-31544854
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2008-31544854
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-167-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4f3fc8a42b51a7f56a67d1fc223c5f3ef7790927881d186cdd431b2e60cd032d
+  source_sha256: 23005f15f885b3418136f9b477b877dc4e3e67997dce08fb449a3c1de07e3c61
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:57Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 8/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-167-S0.pdf)
+
+A Portaria n.º 74/2008, de 26 de Agosto, que aprova o regulamento do sistema de incentivos de apoio à pesca local e costeira da Região Autónoma dos Açores, publicada no Jornal Oficial, I série, n.º 160, de 26 de Agosto de 2008, contém as seguintes inexactidões que importa rectificar:
+
+Na última linha do número 4 do artigo 2.º deverá eliminar-se a frase “ou no respectivo segmento do nível de referência”.
+
+Assim, a versão rectificado do número 4 do artigo 2.º deverá ler-se:
+
+“4. Os projectos que se destinem a construir novas embarcações que se dediquem exclusivamente à pescaria do peixe-espada preto ou à pescaria do atum com salto-e-vara, no segmento da frota regional igual ou superior a 12 metros, poderão ser dispensadas da apresentação de contrapartidas de saídas da frota, caso existam capacidades disponíveis, nos termos definidos nas alíneas a), c), d) e e) do número 1 do presente artigo.”.
+
+Na penúltima linha do número 6 do artigo 2.º a frase onde se lê “ficará sujeito ao estipulado na alínea g) do número 1 do presente artigo” deverá ler-se “ficará sujeito ao estipulado no número 1 do presente artigo”.
+
+Assim, a versão rectificado do número 6 do artigo 2.º deverá ler-se:
+
+“6. O armador que execute o processo de construção e certificação de uma nova embarcação de forma a que a entrada na frota só possa ser efectivada, a partir da data da publicação do presente diploma, sem prejuízo do disposto no número seguinte do presente artigo, ficará obrigado a retirar previamente da frota, sem auxilio público, pelo menos idêntica capacidade, em potência e arqueação, proveniente de embarcação da frota regional que esteja em actividade, bem como ficará sujeito ao cumprimento do estipulado no número 1 do presente artigo e demais regulamentação comunitária aplicável.”.
+
+29 de Agosto de 2008. – O Director Regional das Pescas, Rogério Paulo Simão Feio.

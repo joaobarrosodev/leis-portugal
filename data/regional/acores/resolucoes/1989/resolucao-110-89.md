@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '605'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-1989-30945241
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-1989-30945241
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4b94f8debe262542fdc881312c2a1bb7e7fa3c4ddd239525fd76bfcdc7331cce
+  source_sha256: 72fe372cb6939252401803dac780f1c4bfcdd0f55cbb94915af24bcd9ede205a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,25 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:07Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 110/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-038-S0.pdf)
+
+Nos termos do disposto no n.º 2 do ES 6.2"
+
+do Decreto Legislativo Regional n.º 10/89/A, de 25 de Julho, que criou o Instituto de Investimento e Privatizações dos Açores (IPA), o Governo resolve, sob proposta do Secretário Regional da Economia, nomear para o cargo de administrador-delegado do citado Instituto o engenheiro Henrique José Moura de Sousa Montelobo.
+
+Aprovada em Conselho, Vila do Porto, 1 de Setembro de 1989. - O Presidente do Governo, João Bosco Mota Amaral.

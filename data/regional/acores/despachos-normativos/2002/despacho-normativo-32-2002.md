@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '774'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/32-2002-31091970
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/32-2002-31091970
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 456adcd94f98c76cb65a36740fa5f52580486d338a34634a4e00074f61f68908
+  source_sha256: 9f304742704c2546c71770ae61d627a552190bdc09f0500b1975b17caa9d9864
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:49Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 32/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-025-S0.pdf)
+
+Considerando que a base de cálculo para a determinação das remunerações dos membros da Comissão de Aplicação de Coimas em Matéria Económica, nos termos previstos no Despacho Normativo n.º 70/89, de 25 de Julho, se encontra desajustada face às alterações verificadas no estatuto remuneratório do pessoal dirigente;
+
+Considerando que urge rectificar a situação, em conformidade, aliás, com o que já foi feito em relação a outros cargos anteriormente remunerados pelo mesmo sistema;
+
+Assim, nos termos do disposto no n.º 3 do artigo 2.º do Decreto Legislativo Regional n.º 14/85/A, de 23 de Dezembro, determina-se:
+
+1- O presidente e os vogais da Comissão de Aplicação de Coimas em Matéria Económica têm direito a uma gratificação mensal correspondente a 40% da remuneração base dos cargos de director de serviços e de chefe de divisão, respectivamente.
+
+2- É revogado o Despacho Normativo n.º 70/89, de 25 de Julho. .
+
+3- O presente despacho normativo entra em vigor no mês seguinte ao da sua publicação.
+
+9 de Abril de 2002. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Economia, Duarte José Botelho da Ponte. - O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

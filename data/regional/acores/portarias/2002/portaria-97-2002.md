@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1055-1056
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-040-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/97-2002-31104624
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/97-2002-31104624
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 91edfb6be1f427b114429633e3e84ed42e1dce5fc0f0c6750cac8a6d4cd37fe1
+  source_sha256: 39c36e6e468a99a9a97f4427fa528d11b0b061356af2c6d8e3f673f0861b9ba5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,33 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:40Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 97/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-040-S0.pdf)
+
+Considerando que os atrasos processuais do POSEIMA do atum resultaram, em grande parte, da dispersão geográfica das ilhas e tendo em conta os custos gerados pela ultra--perifericidade, na perspectiva de não penalizar o sector, importa alterar as condições de apresentação dos pedidos de pagamento pelos beneficiários a este regime, bem como os prazos de pagamento a efectuar pelo IFADAP.
+
+Assim, manda o Governo da Região Autónoma dos Açores, ouvido o Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP), pelo Secretário Regional da Agricultura e Pescas, nos termos do disposto na alínea z) do Estatuto Político-Administrativo, e no uso da faculdade conferida pela alínea g) do n.º 1 do artigo 227.º da Constituição da República Portuguesa, o seguinte:
+
+###### Artigo 1.º
+
+Os n.ºs 1 e 3 do artigo 7.º e os n.º 1 e 4 do artigo 8.º da Portaria 48/1999, de 8 de Julho, alterada pela Portaria 69//2002, de 18 de Julho, passam a ter a seguinte redacção:
+
+“Artigo 7.º
+
+1. Os pedidos de pagamento devem ser apresentados trimestralmente, pelos produtores, proprietários de embarcações de pesca registadas nos portos da RAA ou suas associações e pelos operadores do sector de transformação, à SRAPA, o mais tardar até 45 dias, após o final de cada trimestre. No entanto, este prazo pode ser estendido até 30 de Setembro de 2002 ou 15 dias a contar da data de publicação da presente portaria, para os anos de 1998, 1999, 2000, 2001 e 1.º e 2.º trimestres de 2002.

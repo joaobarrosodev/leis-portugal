@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '248'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/54-1989-30942383
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/54-1989-30942383
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cba38208e57c6782acc370b6228a6d08ca4874f2be2f3a3a4a4843d2b9b5ddb4
+  source_sha256: 41c957393bcce693d96ce7eba35e3fc820a490ec59145ed4ea79bb638d4be7f2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:42Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 54/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-026-S0.pdf)
+
+Considerando que decorreram nove anos sobrea data do violento sismo de 1 de Janeiro de 1980, que afectou seriamente os imóveis-sede das associações culturais, desportivas ou de reconhecido valor social;
+
+Considerando que o apoio instituído pelá Resolução n.º 43/80, de 11 de Junho, permitiu, à quase totalidade das associações, recuperar o seu património destruído;
+
+Considerando, por último, que não se justifica a manutenção em vigor da citada resolução.
+
+Assim:
+
+O Governo resolve:
+
+Revogar a Resolução n.º 43/80, de 11 de Junho, sem prejuízo dos processos em curso à data de publica ção da presente resclução.
+
+Aprovada em Conselho, Angra do Heroísmo, 5 de Abril de 1989. - O Presidente do Governo, João
+
+Bosco Mota Amaral.

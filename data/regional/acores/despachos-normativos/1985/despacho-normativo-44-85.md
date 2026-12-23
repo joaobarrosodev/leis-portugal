@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '102'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/44-1985-30975135
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/44-1985-30975135
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c14961593dc5d1f190ceca875d3efbcf9309238a4042ff3fb2382b276fd04e76
+  source_sha256: dd366c0b90f68d8fac19e35c80d24bbe82a959ec6c040b41b1c07d740724b35d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:29Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 44/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-013-S0.pdf)
+
+Através da Portaria nº. 42/84, de 17 de Julho foi aprovado o novo esquema tarifário aplicável aos transportes colectivos regulares.
+
+Verifica-se a necessidade de proceder à actualização do sistema tarifário das carreiras urbanas em exploração na cidade da Horta, que não foi abrangido pelo diploma acima mencionado, pelo facto de ser de concessão municipal.
+
+Assim, ouvida a Câmara Municipal da Horta, conforme o disposto no nº. 146 do Regulamento de Transportes em Automóveis e ao abrigo do nº. 11 da Portaria nº. 42/84, de 17 de Julho, determino o seguinte:
+
+1 — É fixado em Esc. 15$00 o custo do bilhete da carreira urbana em exploração dentro da área da cidade da Horta;
+
+2— É criado o sistema do bilhete pré-comprado, em cadernetas de 10 bilhetes com o desconto de
+
+3 — Os bithetes de assinatura ou passes sociais, que a poderão ser adquiridos por qualquer categoria de utente, obedecerão ao esquema seguinte:
+
+3.1 — Os semanais serán válidos para 10, 12, 20 ou 22 viagens e terão uma redução de
+
+3.2 — Os mensais serão, por sua vez, válidos para 44, 52, 88 ou 96 viagens e terão
+
+igualmente, uma redução de 30%;
+
+3.3 — Aqueles para um número mensal ilimitado de viagens terão o preço de 1.300$00;
+
+3.4 — O passe social da terceira idade e o passe escolar custarão 650$00 mensalmente, o primeiro é válido para utentes de idade igual ou superior a 65 anos, não podendo, porém, ser utilizado nos períodos compreendidos entre as 06.30 — 09.30 e as
+
+16.00 — 20.00.
+
+Secretaria Regional dos Transportes e Turismo, 21 de Março de 1985. — O Secretário Regional dos Transportes e Turismo, Tomaz Duarte Junior.

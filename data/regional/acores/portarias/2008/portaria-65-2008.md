@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2810'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-149-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-149-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/65-2008-31544831
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/65-2008-31544831
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-149-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b8b3132ecdff277d7196762cb7aac10f85777c8541e5c79d38cdba7f1c4352f7
+  source_sha256: 2f503fd81c738273b495b5fec686d900ef5fec9ca2b14b5044944b6cf190f40c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:26Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 65/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-149-S0.pdf)
+
+O Decreto Legislativo Regional nº 3/2008/A, de 19 de Fevereiro, procedeu à aplicação à Região Autónoma dos Açores do regime instituído pelo Decreto-Lei nº 181/2007, de 9 de Maio, introduzindo-lhe algumas adaptações no sentido de permitir que a doença possa também ser comprovada mediante declaração, de modelo a aprovar por portaria conjunta dos membros do Governo Regional competentes, em matéria de saúde e de Administração Pública, passada por estabelecimento hospitalar, unidade de saúde de ilha, centro de saúde ou instituições destinadas à prevenção ou reabilitação de toxicodependência ou alcoolismo e instituições de saúde mental, integrados no Serviço Regional de Saúde, e ainda por médico ou médico dentista inscrito na Direcção Regional da Saúde.
+
+Assim, ao abrigo do nº 1 do artigo 2º do Decreto Legislativo Regional nº 3/2008/A, de 19 de Fevereiro, manda o Governo Regional, pelo Vice-Presidente do Governo Regional e pelo Secretário Regional dos Assuntos Sociais, o seguinte:
+
+###### Artigo 1.º
+
+1º É aprovado em anexo à presente portaria, dela fazendo parte integrante, o modelo de declaração comprovativa de doença a que se refere o nº 1 do artigo 2º do Decreto Legislativo Regional nº 3/2008/A, de 19 de Fevereiro.
+
+2º O reconhecimento e a duração da incapacidade temporária são fundamentados em exame clínico do funcionário ou agente, sendo os respectivos elementos de informação anotados e arquivados no respectivo processo clínico.
+
+3º O modelo referido no nº 1 encontra-se disponível no sítio do Portal do Governo e no do departamento do Governo Regional que tutela a área da Administração Pública.
+
+###### Artigo 2.º
+
+A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Vice-Presidência do Governo e Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 7 de Julho de 2008.
+
+O Vice-Presidente do Governo Regional dos Açores, Sérgio Humberto Rocha de Ávila. - O Secretário Regional dos Assuntos Sociais, Domingos Manuel Cristiano Oliveira da Cunha.
+
+Anexo

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '38'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/18-2002-31075701
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/18-2002-31075701
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 77230bc8e0af8c9779d89998e92cfc37bfc1c78b6ca4b2d7571b81a5edb89ef0
+  source_sha256: 84dcce2ec50a5b1a54b2a8b74bd4cebe01f50f2a3eaa891324df70f043a80a00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:08Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 18/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf)
+
+Considerando que um dos objectivos do Programa do VIII Governo Regional assenta na formação e qualificação profissional;
+
+Considerando que é essencial assegurar a estabilidade do funcionamento das acções de formação profissional;
+
+Considerando que no âmbito das atribuições do Gabinete de Gestão Financeira do Emprego se encontra o financiamento de acções e esquemas de promoção da formação e reabilitação profissional;
+
+Assim, no uso das competências que lhe são conferidas pelas alíneas a), z) e aa) do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas dos artigos 9.º e 18.º do Decreto Regional n.º 23//82/A, de 1 de Setembro, e do artigo 2.º do Decreto Legislativo Regional n.º 5/88/A, de 11 de Março, o Governo Regional resolve o seguinte:
+
+1 - AutorizaroGabinetedeGestãoFinanceiradoEmprego a proceder ao pagamento de despesas inerentes ao financiamento do Programa Formativo de Inserção de Jovens – PROFIJ.
+
+2 - A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho de Governo, Ponta Delgada, 19 de Dezembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

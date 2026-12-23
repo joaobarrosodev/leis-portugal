@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '236'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/89-1983-30979484
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/89-1983-30979484
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: efbdad7e654d1dcf02d8b5aeab1e0064156841b9bb3a3284c7dfe66f36605a8f
+  source_sha256: 830f35e1f5093f283926f60897c79e2f5819cd1f375fe094f32d0b963f27addd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:40Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 89/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-030-S0.pdf)
+
+Criado pelo Decreto Regional n.º 14/79/A, de 16 de Agosto, O SERVIÇO REGIONAL DO AÇÚCAR E DO ÁLCOOL, como estrutura jurídica de intervenção do Poder Público nas áreas do abastecimento e da fiscalização da distribuição de açúcar e de álcool nesta Região Autónoma, foi nomeado o seu Conselho Directivo pelo Despacho Normativo n.º 64/83, de 20 de Maio, tomando-se agora necessário, à semelhança do que tem acontecido com outros organismos com autonomia administrativa e financeira, fixar os critérios reguladores das gratificações a atribuir aos membros desse
+
+Assim, determina-se o seguinte:
+
+1.º — A gratificação dos membros do Conselho Directivo do SERVIÇO REGIONAL DO AÇÚ-
+
+CAR E DO ÁLCOOL terá como base a remuneração dos Técnicos Superiores Principais, atribuindo-se 30% do seu-valor ao Presidente e 20% a cada um dos Vogais.
+
+2.º — Quando se desloquem gm desempenho das suas funções, os membros do Conselho Directivo terão ainda direito ao abono de transporte e às ajudas de custo da letra F da tabela classificativa do Funcionalismo Público.
+
+3º — O presente Despacho produz efeito a partir da data de nomeação do referido Conselho rectivo.
+
+Secretarias Regionais das Finanças, da Administraão Pública do Combo o indi, 25 de Julho dd roi Dário e O Secretário Fiona da Admi-
+
+Cordeiro
+
+nistração Pública, Carlos Botelho Neves. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

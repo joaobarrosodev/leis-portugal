@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '366'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/88-1996-30921400
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/88-1996-30921400
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 22f4d934d277ea827d4dbc4d32c289d454eae233e87328371cb10607c8acdc0d
+  source_sha256: 334430cd5f10bbbfc0ffa4e499fc1ec77b5ee422d67eee74112e2551f8384dfc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,97 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:53Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 88/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-022-S0.pdf)
+
+Nos termos do artigo 2.º do Decreto Legislativo Regional n.º 5/96/A, de 16 de Abril, e ao abrigo do disposto no n.º 3 do artigo 4.º do Decreto Legislativo Regional n.º 36/88/A, de 28 de Novembro, mantido em vigor pelo Decreto Legislativo Regional n.º 1/93/A, de 5 de Janeiro, por proposta dos Secretários Regionais das Finanças, Planeamento e Administração Pública e da tutela, determino a aprovação dos orçamentos para 1996 dos seguintes fundos e serviços autónomos:
+
+Receita Despesa
+
+Organismo Orçamento
+
+Correntes Capital Contas Correntes Capital Contas de Ordem de Ordem
+
+Instituto de
+
+Acção Social Orçamento 455428 300 - 424728 31000 -
+
+| e ————e———————ee———————————————e . Receita Despesa
+
+Organismo Orçamento >
+
+Correntes Capital Contas Correntes Capital Contas de Ordem de Ordem
+
+Instituto Reg. de
+
+Ordenamento
+
+Agrário Ordinário 53340
+
+Gabinete de
+
+Gestão Fin. do
+
+Emprego Ordinário 937 000
+
+Fundo Reg. de 5 306 584
+
+Abastecimento Ordinário
+
+Fundo Reg. de
+
+Acção Cuitural Ordinário 154048
+
+Serviço Regional
+
+Protecção Civil Ordinário 305951
+
+Inst. Alim. e
+
+Merc. Agricolas Ordinário 677400
+
+Fundo Açoreano
+
+Seg. Agricolas Ordinário 8000
+
+Inst. Apoio Com.
+
+à Agric. Pecuária 417866 e Silvicultura Ordinário
+
+Junta Autónoma
+
+Porto deAngra
+
+do Heroismo Ordinário 621511
+
+Junta Autónoma
+
+Porto de Ponta
+
+Delgada Ordinário 1320000
+
+20000 20600 72340 1000 20600
+
+173000 - 906 200 203800 -
+
+130 - 4613 314 693 400 - 4108 - 154048 4108 -
+
+92 205 - 305 951 92 205 - 1000 310100 678400 - 310 100 120200 - 416216 121850 - 879189 - 505 554 995 146 -
+
+780 160 - 1216160 884000 .
+
+23 de Maio de 1996. - O Presidente do Governo, Alberto Romão da Costa.

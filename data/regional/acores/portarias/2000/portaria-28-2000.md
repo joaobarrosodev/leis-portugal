@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '464'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/28-2000-31091951
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/28-2000-31091951
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b2bcb205a62f9b48f700776cc54bd6c226a88d3712cc9c4e5d0a116d0c8c882d
+  source_sha256: 645e61cbc321725c5c649410affc3ab495f9b26e94c2bc87e9f483ebabc88a4e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:35Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 28/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-016-S0.pdf)
+
+Considerando a importância que as touradas à corda, de forte tradição popular, detêm na comunidade açoriana, em especial na ilha Terceira;
+
+Considerando que a última alteração introduzida ao horário de realização das touradas teve por objectivo garantir que as mesmas não se realizem, em regra, depois do sol posto, por forma a salvaguardar a qualidade daquela manifestação popular,
+
+Considerando, não obstante, que a experiência entretanto colhida fez concluir pela necessidade de adequar os horários às condições concretas de cada localidade;
+
+Considerando que, nestes termos, são as câmaras municipais, as entidades melhor habilitadas para decidir, em cada caso, O horário mais favorável à concretização do objectivo acima reterido;
+
+Manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais Adjunto da Presidência e da Agricultura e Pescas, ao abrigo das faculdades conferidas pelo Estatuto Político--Administrativo da Região Autónoma dos Açores, o seguinte:
+
+Artigo 1.º: “O artigo 3.º da Portaria n.º 21/93, de 13 de Maio, com as alterações introduzidas pela Portaria
+
+n.º 25/94, de 30 de Junho, pela Portaria n.º 38/96, de 4 de Julho e pela Portaria n.º 20-A/99, de 29 de Abril, passa a ter a seguinte redacção:
+
+“Artigo 3.º
+
+(..)
+
+2 - Sem prejuizo do disposto no n.º 4, compete às câmaras municipais a fixação do horário de início de cada tourada, desde que o mesmo ocorra entre as 168 e as 18 horas do dia a que respeite.
+
+Ne No So ot e at
+
+Artigo 2.º: A presente portaria entra em vigor no dia seguinte à data da sua publicação.
+
+Secretário Regional Adjunto da Presidência e Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 10 de Abril de 2000.
+
+O Secretário Regional Adjunto da Presidência, Francisco
+
+Manuel Coelho Lopes Cabral. - O Secretário Regional da Agricultura e Pescas, Fernando da Rosa Rodrigues Lopes.

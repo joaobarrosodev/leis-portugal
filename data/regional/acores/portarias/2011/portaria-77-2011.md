@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2490'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-132-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-132-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/77-2011-31810742
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/77-2011-31810742
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-132-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b461259a2e13d413350553aa3af71e05955bd73b1e7999afc780ae6f96d56726
+  source_sha256: c6fdf7d4301b68dd0aff263bb2fc3ed7c55109f89dc1175f203beb7e18a2f840
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,77 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 7
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:53Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 77/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-132-S0.pdf)
+
+Considerando a Portaria n.º 63/2008, de 5 de agosto, alterada e republicada pela Portaria n.º 46/2009, de 5 de junho, que, no âmbito do plano de vigilância epidemiológica das Encefalopatias, regulamenta a atribuição de uma comparticipação financeira às organizações de produtores que executem, através dos seus serviços médico-veterinários de campo, a recolha dos troncos cerebrais de bovinos, ovinos e caprinos, acidentalmente mortos nas explorações;
+
+Considerando que a referida Portaria, na redacção introduzida pela Portaria n.º 46/2009, de 5 de junho, regulamentava a atribuição de uma comparticipação financeira pela recolha dos troncos cerebrais de bovinos com mais de 36 meses de idade e de ovinos e caprinos com mais de 18 meses de idade;
+
+Considerando que, com a revisão do programa anual de vigilância da EEB autorizada pela Decisão de Execução da Comissão 2011/358/UE, de 17 de junho de 2011, a partir de 1 de
+
+julho de 2011, a referida obrigação passou a aplicar-se apenas aos bovinos com mais de 48 meses de idade;
+
+Considerando que se mantém a necessidade de cumprir o plano de vigilância epidemiológica das Encefalopatias e consequentemente de garantir a execução de todas as medidas nele previstas enquanto o mesmo vigorar,
+
+Manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas, ao abrigo da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+É alterado o artigo 1.º da Portaria n.º 63/2008 de 5 de agosto de 2008, alterada e republicada pela Portaria n.º 46/2009 de 5 de junho de 2009, que passa a ter a seguinte redacção:
+
+“Artigo 1.º
+
+1. É atribuída uma comparticipação financeira com vista a apoiar as organizações de produtores que executem, através dos seus serviços médico-veterinários de campo, a recolha dos troncos cerebrais de bovinos, com mais de 48 meses de idade e de ovinos e caprinos com mais de 18 meses de idade, acidentalmente mortos nas explorações.
+
+###### Artigo 2.º
+
+É republicada em anexo, sendo parte integrante da presente portaria, a Portaria n.º 63/2008 de 5 de agosto de 2008, alterada e republicada pela Portaria n.º 46/2009 de 5 de junho de 2009, com a redacção resultante do presente diploma.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 8 de Setembro de 2011.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+Anexo
+
+###### Artigo 1.º
+
+1. É atribuída uma comparticipação financeira com vista a apoiar as organizações de produtores que executem, através dos seus serviços médico-veterinários de campo, a recolha dos troncos cerebrais de bovinos, com mais de 48 meses de idade e de ovinos e caprinos com mais de 18 meses de idade, acidentalmente mortos nas explorações.
+
+2. A adesão das organizações de produtores ao processo de recolha dos troncos cerebrais será expressa em protocolo, a celebrar para o efeito com a Direcção Regional do Desenvolvimento Agrário.
+
+###### Artigo 2.º
+
+Por cada colheita efectuada em bovinos, ovinos e caprinos acidentalmente mortos nas explorações, nos termos do artigo anterior, é atribuído o montante de 46€ até ao limite de
+
+1.500 animais por semestre.
+
+###### Artigo 3.º
+
+As comparticipações previstas na presente portaria, relativas ao primeiro semestre de cada ano serão pagas no mês de Setembro do mesmo ano e as relativas ao segundo semestre serão pagas no mês de março do ano seguinte.
+
+###### Artigo 4.º
+
+Os encargos resultantes do estipulado na presente portaria serão suportados pelo orçamento da Direcção Regional do Desenvolvimento Agrário, através do capítulo 40, programa 7 – Aumento da Competitividade dos Setores Agrícola e Florestal, projeto 7.2 – Modernização das Explorações Agrícolas, ação 7.2.1 – Sanidade Animal.
+
+###### Artigo 5.º
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.

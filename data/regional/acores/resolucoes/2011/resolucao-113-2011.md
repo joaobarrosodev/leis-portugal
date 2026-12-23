@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2483'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-131-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-131-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/113-2011-31810748
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/113-2011-31810748
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-131-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 830811d02478c140364de2839670047dd4c8bfed45d8a23afe6a973e942d2f44
+  source_sha256: 6873e46a5d6896297acb644948a83de82be55fad89c26125a91dde081be157d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:43Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 113/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-131-S0.pdf)
+
+Considerando que os auxílios prestados ao desendividamento de unidades industriais, económica e socialmente imprescindíveis, ajudaram a recuperar e a reduzir substancialmente atrasos persistentes aos produtores agrícolas e à obtenção de rácios de solvabilidade que permitiram candidaturas ao investimento apoiado;
+
+Considerando que o investimento realizado na recuperação económica e no reequilíbrio financeiro do tecido agro-industrial regional, em particular no sector cooperativo leiteiro, impulsionou uma dinâmica, sem precedentes, de requalificação e modernização das suas estruturas;
+
+Considerando que alguns dos investimentos em causa, desenvolvidos numa perspectiva de integração plena dos vários agentes da fileira do leite, foram concluídos já num clima económico e financeiro adverso, marcado por dificuldades e incertezas e por restrições ao crédito;
+
+Considerando que a modernização em causa, por absolutamente necessária, foi também acompanhada por uma reestruturação económica e financeira e por um novo figurino organizacional que se revela mais adequado à competitividade dos mercados;
+
+Considerando que se deverá aprofundar e consolidar todo este processo de redimensionamento empresarial, de concentração e de articulação de actividades comuns, para reduzir custos e garantir melhores níveis de eficiência,
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar o Secretário Regional da Agricultura e Florestas a destinar um máximo de
+
+69.380,42€ (sessenta e nove mil trezentos e oitenta euros e quarenta e dois cêntimos) para
+
+ajuda financeira aos processos em curso de reestruturação organizacional e económico-financeira da Cooperativa Agrícola de Lacticínios dos Lourais, CRL.
+
+2. O montante fixado no número anterior será afecto àquela entidade que se encontra envolvida por protocolo celebrado com a Secretaria Regional da Agricultura e Florestas ou algum dos seus serviços, quando se verifique estarem executados ou cumpridos por aquela Cooperativa.
+
+3. O Secretário Regional da Agricultura e Florestas poderá celebrar novos protocolos ou autorizar a introdução de alterações aos protocolos existentes, sempre que tal se mostre necessário à concretização dos objectivos inicialmente contratados.
+
+4. O encargo decorrente da presente resolução será suportado pelo orçamento privativo do Instituto de Alimentação e Mercados Agrícolas – IAMA, no âmbito do capítulo 40, programa 07 Aumento da Competitividade dos Sectores Agrícola e Florestal, projecto 07.03 Aumento do Valor dos Produtos Agrícolas e Florestais, acção 07.03.03 – CC Regularização de Mercados.
+
+5. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 1 de Setembro de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

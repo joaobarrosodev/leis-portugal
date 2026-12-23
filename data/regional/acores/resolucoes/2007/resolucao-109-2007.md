@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '4133'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-072-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-072-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/109-2007-31452599
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/109-2007-31452599
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-072-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4a10c878baca276fe8daaf9c2858a55b496a11381f0999c263a05fd72793d60d
+  source_sha256: 936c2158e727fbb14077ff6661429ee906f5ea5ba619951d70316a2901ce934e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:42Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 109/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-072-S0.pdf)
+
+O regime da cooperação técnica e financeira entre a administração regional e a administração local, foi aprovado pelo Decreto Legislativo Regional n.º 32/2002/A, de 8 de Agosto;
+
+Considerando que a colocação de relva sintética em campos de futebol já existentes pode ser objecto de cooperação financeira directa, de acordo com a alínea c) do artigo 6.º e alínea a) do artigo 16.º, ambos do mencionado diploma;
+
+Considerando a candidatura seleccionada pela Secretaria Regional da Educação e Ciência à cooperação financeira directa relativamente ao arrelvamento sintético do campo de futebol da Freguesia da Calheta, Concelho da Calheta;
+
+Assim, nos termos da alínea b) do artigo 60º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1-Aprovar a inclusão do investimento constante do quadro anexo à presente Resolução, da qual faz parte integrante, no programa de cooperação financeira directa, no âmbito do Plano Regional Anual para 2007; Capítulo 40 — Despesas do Plano: Programa 5 — Desenvolvimento desportivo; Projecto 0.1; Acção 5.1.2 “Apoio ao arrelvamento de campos de futebol”, Classificação Económica 08.05.02Y.
+
+2-Prever que a comparticipação financeira do Governo Regional no empreendimento abrangido pela presente Resolução, e aprovado no PRODESA, corresponderá a € 52 706,91 (cinquenta e dois mil, setecentos e seis euros e noventa e um cêntimos), o que equivale a 10% do custo do arrelvamento.
+
+3-Estabelecer que a concretização da comparticipação prevista nesta Resolução fica dependente da celebração de contrato ARAAL entre a Administração Regional Autónoma, representada pela Vice-Presidência do Governo Regional, a Secretaria Regional da Educação e Ciência e a Câmara Municipal da Calheta.
+
+4-A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 26 de Setembro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César
+
+Anexo
+
+Cooperação Financeira Directa
+
+Câmara
+
+Municipal
+
+Projecto Total
+
+do
+
+investimento
+
+Valor
+
+aprovado no
+
+PRODESA
+
+Custo do
+
+arrelvamento
+
+Comparticipação
+
+da SREC
+
+Câmara
+
+Municipal da
+
+Calheta
+
+Arrelvamento sintético do
+
+campo de futebol da
+
+Freguesia da Calheta € 1 506 769,48 €1 280 754,06 € 527 069,93 € 52 706,91

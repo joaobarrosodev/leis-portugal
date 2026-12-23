@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '428'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S6.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S6.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/273-1983-30988203
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/273-1983-30988203
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S6.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 96b039429e3e9709b6c614f5e48c6757e6ff904f70ddf0311730247f8528fa5b
+  source_sha256: af4d7715cb08d3caa7eaaaf01c197301accc6aff63b193ee52bc69edf5184911
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,25 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:33Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 273/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S6.pdf)
+
+Nos termos do artº 3º do Decreto Regulamentar Regional nº 23/77/A, de 4 de Agosto, o Governo resolve:
+
+Autorizar os Secretários Regionais das Finanças e da Administração Pública a proceder a transferências de verbas no Orçamento da Secretaria Regional da Administração Pública no montante de 14 442 contos.
+
+Aprovada em Conselho, 20 de Dezembro de 1983. — O Presidente do Governo Regional, João Bosco Mota Amaral.

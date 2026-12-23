@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '27'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-006-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7-1985-30970063
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7-1985-30970063
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0da7f5b89a6497f7db5c290f1a0734813d2d7e36354b1d1c741b94e73890e5f3
+  source_sha256: 5db379520dddae1845c536ed549861ca78f63a8e07fbbd088d8b3c4523984128
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:01Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-006-S0.pdf)
+
+Considerando as vantagens decorrentes da utilização de híbridos na cultura do milho, em comparação com os chamados «milhos regionais»;
+
+Considerando, consequentemente, a necessidade de continuar a estimular aquela utilização através de um apoio que alargue os benefícios dela provenientes,
+
+Nestes termos, manda o Governo Regional, pelos Secretários Regionais das Finanças e da Agricultura e Pescas, o seguinte:
+
+Artº 1º — Será concedido um subsídio a fundo perdido no montante de 60$00/Kg de semente certificada de milho híbrido, para as variedades indicadas pela Direcção Regional da Agricultura.
+
+Artº 2º — O presente subsídio será concedido, no corrente ano, apenas para o período que decorre entre | de Março e 15 de Maio.
+
+Artº 3º — O processamento deste subsídio será efectuado pela Direcção Regional da Agricultura, através das Associações Agrícolas Regionais.
+
+Artº 4º — Os encargos decorrentes da aplicação do disposto no presente diploma serão suportados por conta das verbas inscritas no Programa 29 — Modemização das Estruturas Agrícolas, do Plano de Investimentos da Secretaria Regional da Agricultura e Pescas.
+
+Anº 5º — O presente diploma produz efeitos a partir de | de Março do corrente ano.
+
+Secretarias “Regionais das Finanças e da Agricultura e Pescas, 4 de Fevereiro de 1985. — O Secretário Regional das Finanças, iro Dâmaso. — O
+
+Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

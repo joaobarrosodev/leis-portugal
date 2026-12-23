@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '448'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/9-2003-31139190
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/9-2003-31139190
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e37f6f67f1c41f0d02893f6d9227c718ec65f1b1029dfa84571d2b31b28bb0ed
+  source_sha256: c36d162ed5fe479c1d8fa9381ec81fe2caaf5694075d0abf9b138ac2280ff33c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:53Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 9/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-013-S0.pdf)
+
+A fim de permitir o preenchimento dos lugares vagos no quadro de pessoal da Assembleia Legislativa Regional dos Açores, tendo em vista assegurar o regular funcionamento dos serviços deste organismo, torna-se necessário proceder ao descongelamento de admissão, de acordo com os artigos
+
+12.º e 13.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional nº. 5/87/A, de 26 de Maio.
+
+Assim, a Mesa da Assembleia Legislativa Regional, ao abrigo da alínea c), do n.º 1, do artigo 48.º da Resolução n.º 24/98/A, de 4 de Novembro, resolve:
+
+Descongelar e autorizar a admissão para o quadro de pessoal da Assembleia Legislativa Regional dos Açores, para o ano de 2003, de pessoal não vinculado à Administração, de acordo com o mapa seguinte:
+
+Grupo de Pessoal/Categoria N.º de Lugares
+
+Pessoal Técnico-profissional
+
+Técnico-profissional de Arquivo 1
+
+Pessoal administrativo
+
+Assistente administrativo 1
+
+Pessoal auxiliar
+
+Telefonista 1
+
+17 de Março de 2003. - O Presidente da Assembleia Legislativa Regional dos Açores, Fernando Manuel Machado Menezes.

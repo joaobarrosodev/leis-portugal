@@ -17,17 +17,16 @@ official_date: '2019-02-27'
 publication_date: '2019-03-14'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 30/2019, de 2019-03-14, Pág. 863 - 863
-  number: 30/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 30, de 2019-03-14, Pág. 863 - 863
+  number: '30'
   series: I
   supplement: null
   pages: 863-863
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/03/14/121254493.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -48,18 +47,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/31-2019-121254493
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:24Z'
+  retrieved_at: '2026-12-23T01:21:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 014d814c43738e09c2d69f18b297ec7f16853b6bdcbc2b3bf6bf0509fe8b5f2a
+  source_sha256: 376f2ec6960ceae62ba3a80ae18673502d1b153745049b37976e541e805c8a00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:24Z'
+  generated_at: '2026-12-23T01:21:51Z'
   notes: null
 reuse:
   status: permitted
@@ -75,15 +74,27 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:24Z'
+  checked_at: '2026-12-23T01:21:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 31/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 31/2019 de 14 de março de 2019
+
+Considerando o montante significativo da despesa comparticipada por fundos da União Europeia paga no final do ano económico de 2018;
+
+Considerando que é essencial refletir, no exercício económico de 2018, a comparticipação comunitária da despesa executada no referido ano, torna-se necessário alargar o prazo previsto no n.º 7 do artigo 8.º do Decreto Regulamentar Regional n.º 3/2018/A, de 5 de fevereiro.
+
+Assim, nos termos da alínea a) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com o n.º 7 do artigo 8.º do Decreto Regulamentar Regional n.º 3/2018/A, de 5 de fevereiro, o Conselho do Governo resolve:
+
+1 - Autorizar, com caráter excecional, o alargamento do período do registo da receita da comparticipação de fundos comunitários referentes a projetos de investimento realizados, por conta do Orçamento de 2018, até 31 de março de 2019.
+
+2 - A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 27 de fevereiro de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '219'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-1996-30928754
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-1996-30928754
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b045b3c276b9056b4041d7395b4823a89de26764c415d11f3cc433fbe89ea0b4
+  source_sha256: c7289f5385ef9418b87560e6002b733ffa288ded93b2d3db362c65a031a8ab68
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:21Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 59/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-014-S0.pdf)
+
+Considerando que está previsto, para breve, o início das empreitadas de execução das obras marítimas de reparação do Porto das Lajes das Flores e do Porto da Casa na Ilha do Corvo e da reparação da Pista do Aérodromo da ilha do Corvo;
+
+Considerando, por outro lado, que a execução daquelas empreitadas se irá realizar em simultâneo, bem como a dimensão e complexidade das mesmas, mostra-se conveniente adquirir, a uma empresa da especialidade, a prestação de serviços, no âmbito do Planeamento, Coordenação e Fiscalização.
+
+Assim, ao abrigo do disposto nos artigos 7.º, 8.2, 31.º, alínea a), e 32.º, alínea a), todos do Decreto-Lei n.º 55/95, de 29 de Março, conjugados com a alínea 9) do n.º 1 do artigo
+
+18.º do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro, e, ainda, nos termos da alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Autorizar a abertura de um concurso público, para adjudicação da prestação de serviços de planeamento, coordenação e fiscalização das empreitadas a seguir discriminadas:
+
+a) Empreitada de execução das obras marítimas de reparação do Porto das Lajes das Flores e do Porto da Casa na ilha do Corvo;
+
+b) Empreitada de Reparação da Pista do Aeródromo da ilha do Corvo.
+
+2- O preço base da adjudicação referida no número anterior é de 8 000 0008, acrescidos de IVA, e pelo prazo de quatro meses.
+
+Aprovada em Conselho, Santa Cruz, Graciosa, 26 de Março de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '14'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1997-30909088
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/1-1997-30909088
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 180cc8c4e07c770c448b9d5a8e7afbcbb45dd5d5e4c8d857d1c3c84dbfe00d63
+  source_sha256: 1f1d6d0ff7dad25e2a4abebc35040e77145e3805b04e9677b28fad776c67e12a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:01Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 1/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-003-S0.pdf)
+
+Considerando que urge tomar medidas que minimizem os estragos provocados na Vila da Povoação pelas cheias do dia 14 do corrente mês;
+
+Considerando que o comércio e indústria foram sectores onde os prejuízos ascendem a algumas centenas de milhares de contos;
+
+Considerando que esta quadra é tradicionalmente aquela em que o pequeno comércio se revitaliza, facto que não aconteceu por via da enchente;
+
+Considerando a necessidade urgente de serem atribuídos àqueles sectores alguns subsídios destinados a fazer face ao abastecimento rural das populações.
+
+Assim, ao abrigo do disposto na alínea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+Transferir o montante de 80 000 000$ das verbas inseridas no Plano de 1996, programa 5 - desenvolvimento industrial para o Fundo Regional de Abastecimento.
+
+Aprovada em Conselho, Ponta Delgada, 18 de Dezembro de 1996. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

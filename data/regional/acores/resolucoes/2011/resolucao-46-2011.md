@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1048'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-061-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-061-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/46-2011-31804083
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/46-2011-31804083
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-061-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5281ff7affca0e9038f231d362edd1ef4b15fd3adb235a30e96cce7a12f10fc1
+  source_sha256: 5646858e0aef194896dd64bdc1f92b7d8c533838d91809104ec9c05f582256d8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:37Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 46/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-061-S0.pdf)
+
+O n.º 5 do artigo 20.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de Março, na redacção dada pelo Decreto Legislativo Regional n.º 7/2011/A de 22 de Março, determina que as reduções remuneratórias do pessoal que integra as empresas públicas regionais a que se reporta o artigo 19.º da Lei n.º 55-A/2010, de 31 de Dezembro, abrange aqueles que aufiram
+
+remunerações totais ilíquidas mensais nos termos a definir por Resolução do Conselho do Governo Regional.
+
+A presente resolução visa, pois, estabelecer um conjunto de regras parametrizadoras, necessariamente de carácter genérico, conducentes a uma adequada implementação daquela medida de redução remuneratória por parte das empresas públicas regionais.
+
+Nos termos da alínea h) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 5 do artigo 20.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de Março, na redacção dada pelo Decreto Legislativo Regional n.º 7/2011/A, de 22 de Março, o Conselho do Governo resolve:
+
+1. Estabelecer que a aplicação das normas de redução remuneratória das empresas públicas regionais a que se refere o artigo 19.º da Lei do Orçamento do Estado para 2011, abranja todo o pessoal que nele preste serviço e que aufira uma remuneração total ilíquida superior a € 2 000.
+
+2. O pessoal a que se refere o número anterior cuja remuneração total ilíquida se situe acima dos € 2 000, e que, por força da aplicação da redução remuneratória efectuada por via do Orçamento do Estado, resulte uma remuneração total ilíquida inferior a € 2 000, o respectivo serviço tomará as medidas necessárias que garantam uma remuneração tendente a assegurar a percepção daquele valor, em termos totais ilíquidos.
+
+3. Ficam isentos da redução remuneratória todo o pessoal que preste serviço nas empresas públicas regionais que aufira uma remuneração total ilíquida igual ou inferior a € 2 000.
+
+4. Fica vedado às empresas públicas regionais atribuírem aos trabalhadores ou aos seus cônjuges, unidos de facto, ascendentes, descendentes ou pessoas com quem vivem em economia comum, quaisquer subsídios geradores de encargos, designadamente, subsídios, ajudas de custo ou quaisquer outros suplementos pecuniários, com a finalidade de compensar, directa ou indirectamente, as reduções remuneratórias a que os mesmos estão sujeitos nos termos da Lei do Orçamento do Estado para 2011.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 4 de Abril de 2011.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

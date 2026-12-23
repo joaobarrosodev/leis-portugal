@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '348'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-034-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-034-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/96-1982-30996929
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/96-1982-30996929
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-034-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0013cf6ea7487ddec8ed8982818bb4bbd8d9b05f8334a54648154ac57dbf22c0
+  source_sha256: 3d79fc6ef21152f06e7187e56cd8d5d357bfdb0076c128c6ab675f2901c6639f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,93 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:40Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 96/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-034-S1.pdf)
+
+Ao abrigo da resolução n.º 89/82, do Governa Regional dos Açores, de 14 de Julho de 1982 e nas termos do
+
+art.º 3.º do Decreto Regulamentar Regional n.º 23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas na Orçamento da Secretaria Regional das Finanças em vigor:
+
+SECRETARIA REGIONAL DAS FINANÇAS DELEGAÇÃO DA CONTABILIDADE PÚBLICA REGIO-NAL EM PONTA DELGADA
+
+348 (14 | SERIE — NUMERO 34
+
+DELEGAÇÃO DA CONTABILIDADE PÚBLICA REGIO-NAL EM ANGRA DO HEROÍSMO
+
+Remunerações certas e permanentes
+
+Aquisição de Serviços — Não especificados
+
+DELEGAÇÃO DA CONTABILIDADE PÚBLICA REGIO-
+
+NAL NA HORTA
+
+Remunerações certas e permanentes
+
+Pessoal contratado não pertencente nos quadros
+
+Diuturnidades
+
+Horas extraordinárias
+
+Alimentação € alojamento
+
+Subsídio de refeição
+
+DIRECÇÃO REGIONAL DO TESOURO
+
+Remunerações certas e permanentes
+
+Pessoal dos quadros aprovados por lei
+
+TESOURARIA EM PONTA DELGADA
+
+Remunerações certas e permanentes
+
+Pessoal fora do serviço aguardando aposentação
+
+Horas extraoedinárias
+
+Abonas diversos — Numerário
+
+Prestações directas — Previdência Social
+
+Abono de família
+
+Outras prestações directas
+
+Aquisição de Serviços — Transportes e comunicações
+
+Aquisição de Serviços — Não especificados
+
+TESOURARIA EM ANGRA DO HEROÍSMO
+
+Remunerações certas e permanentes
+
+Pessoal dos quadros aprovados por lei
+
+Subsídios de férias e de Natal
+
+Dintumidades
+
+TESOURARIA NA HORTA
+
+Remunerações certas e permanentes
+
+Pessoal requisitado de outros serviços do Estado TOTAL
+
+4 Secretaria Regional das Finanças, 14 de Julho de 1982. — O Secretário Regional das Finanças, Raúl Gomes los Santos.

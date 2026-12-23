@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '310'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/72-1989-30942447
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/72-1989-30942447
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e93cf81b2470b6d9e1300d07dfc03d6417a749bca89bd00ee75136deb3b53637
+  source_sha256: 4ad660e910a14ae4c4346b76e5a8a032352c6c36ae049d3b0bc42511d1899d39
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:55Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 72/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-030-S0.pdf)
+
+Considerando o disposto no n.º 5 do artigo 19.º do Decreto Regulamentar Regional n.º 4/85/A, de 27 de Março, determino que:
+
+1 - Fica permitida a caça ao coelho, em toda allha de São Jorge, pelos processos legais e ainda os constantes nas alíneas d) e e) do n.º 1 do artigo 19.8 do Decreto Regulamentar Regional n.º 4/85/A, de 27 de Março, com excepção do perímetro florestal e áreas sujeitas ao regime de parques e reservas florestais.
+
+26 de Junho de 1989. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+AUT
+
+Ny ig

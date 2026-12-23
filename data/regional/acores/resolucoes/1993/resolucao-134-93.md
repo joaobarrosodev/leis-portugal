@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '758'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/134-1993-30929549
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/134-1993-30929549
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 859a1fb3fb8b2b763bc1fe2030b6a70d658496e3f7b9b0d55cabb522c09b01c1
+  source_sha256: 27a4075689f04d73489bf3d4ad9f4b2b97358203a14a1b0df6b6ffc250a4011a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:30Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 134/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-049-S0.pdf)
+
+de de Dezembro
+
+A Empresa de Electricidade dos Açores (EDA), EP, no exercicio da sua actividade de produção, transporte e distribuição de enesgia eléctrica, está sujeita a obrigações de serviço público, que envolvem encargos pelos quais deve ser especialmente compensada, para que tal não tenha implicações negativas no tarifário praticado e não seja afectado o seu equilibrio económico-financeiro.
+
+Assim, ao abrigo do disposto na alinea 6) do n2.1 do artigo
+
+31.2 do Estatuto da EDA, EP, aprovado pelo Decreto Regulamentar Regional nº 19/86/A, de 17 de Junho, conjugada com a alinea 9) do n.º 1 do artigo 18.2 do Decreto Regulamentar Regional nº 16/93/A, de 3 de Setembro, o Govemo resolve:
+
+1- Transterir para a Empresa de Electricidade dos Açores (EDA), EP, o montante de 200 000 0008, destinado a compensar as especiais obrigações decorrentes do serviço público que explora.
+
+2- O montante referido no número anterior será processado através do orçamento da Secretaria Regional da Juventude, Emprego, Comércio, Indústria e Energia, capítulo 40, programa 17 - energia.
+
+Aprovada em Conselho, Angra do Heroísmo, 25 de Novembro de 1993. - O Presidente do Governo, João Bosco Mota Amaral.

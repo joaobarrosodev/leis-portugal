@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '514'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-1992-30940984
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-1992-30940984
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f7d28d91e4ca7c0ef4b9510139c55a5abe27f3b7870f9b4666aadc55fb7aaff4
+  source_sha256: 7d6da442a7667ae39e8e2d83dcbb6b63da97fbdf1494898c990c3375520601cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:29Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 29/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-026-S0.pdf)
+
+Considerando que, nos termos do n.º 2 do artigo 43.º e do mapa anexo ao Decreto Regulamentar Regional n.º 17/90/A, de 8 de Maio, a carreira de agente de inspecção foi configurada por referência à carreira geral técnica-profissional, nível 4, nomeadamente quanto ao desenvolvimento indiciário dos vencimentos base;
+
+Considerando que o vencimento dos agentes em estágio foi ficado no Índice 160, pela Portaria n.º 58/90, de 27 de Novembro, numa altura em que o escalão 1 da categoria de ingresso na carreira técnica-profissional, nível 4, correspondia ao Índice 175;
+
+Considerando que a alínea c) do nº 1 do artigo 2.º do Decreto-Lei n.º 420/91, de 29 de Outubro, incrementou em 15 pontos O índice do escalão referido;
+
+Justifica-se que O vencimento dos agentes de inspecção estagiários seja incrementado do mesmo modo, para que, tanto quanto possível, o diferencial existente entre os dois índicos se mantenha constante.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Administração Interna e do Turismo e Ambiente e ao abrigo do disposto na alínea b) do artigo 4º do Decreto Legislativo Regional n.º 13/86/A, de 21 de Abril, o seguinte:
+
+Artigo 1.2
+
+O artigo 4.º da Portaria n.º 58/90, de 27 de Novembro, passa a ter a seguinte redacção:
+
+“Os formandos vencem pelo índice 175, excepto os mencionados na primeira parte do artigo anterior que optem pelo vencimento de origem.”
+
+Antigo 2.
+
+Este diploma produz efeitos a partir de 1 de Janeiro de 1992.
+
+Secretarias Regionais da Administração Interna e do Turismo e Ambiente.
+
+Assinada em 8& de Abril de 1992.
+
+O Secretário Regional da Administração Interna, Caros Henrique da Costa Neves. - O Secretário Regional do Turismo e Ambiente, Eugénio Manuel Pereira Leal,
+
+rea e o e E
+
+EO ===[[=][=="""""..e...eee.eXXe.

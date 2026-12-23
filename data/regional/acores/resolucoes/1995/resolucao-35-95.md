@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '155'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/35-1995-30928129
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/35-1995-30928129
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e5aaf8cd51f383021d30deff32fd32a246486980ba6f189939046fcd678b2b4e
+  source_sha256: 86221646317491fed89c80b40f2e8d0d1c64944a8f73655367bbd87eef6a418e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:09Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 35/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-010-S0.pdf)
+
+A empreitada de construção da variante Ponta Delgada - -Lagoa e sua ligação à Cidade - 1.º fase, tal como foi posta a concurso e adjudicada, não integrava a iluminação pública da via.
+
+Pela Resolução n.º 103/91, de 21 de Maio, o Governo autorizou a execução dos trabalhos de iluminação do prolongamento da marginal até ao Nó da Praia dos Santos.
+
+Tendo por base os preços aprovados por aquela resolução, no decurso da realização da obra, foram elaboradas diversas informações orçamentais, respeitantes ao fornecimento de materiais e equipamentos e à execução dos trabalhos referentes às instalações eléctricas de iluminação viária de toda a restante parcela urbana da citada obra, designadamente da Rotunda de Belém, do lanço entre esta e São Gonçalo, do seu ramo de ligação a São Roque, do seu bordo exterior referenciado em projecto de Aí e do trecho inicial da vulgarmente denominada Via Rápida para a Ribeira Grande.
+
+Pretendeu-se, assim, procurar fazer cumprir exigências normativas de segurança e de fluidez ao tráfego nocturno, nomeadamente possibilitar aos condutores o rápido reconhecimento de eventuais obstáculos e do traçado das vias onde circulam, com especial atenção para as ligações entre os diversos ramos (entradas, saídas e circulação na Rotunda) e entre estes e a secção corrente.
+
+Primeiramente, foram inventariados e orçamentados os trabalhos estritamente imprescindíveis, e a executar no decurso da realização da empreitada, de modo a permitirem, no futuro, iluminar a via, sem que, para isso, fosse necessário vir a proceder a demolições, tendo-se constatado serem, no seu cômputo, do âmbito da competência da Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações.
+
+Seguidamente, e tendo consciência das implicações e consequências em que se incorria ao não integrar na obra toda a parte enterrada referente à dita iluminação, procedeu--se de igual modo, tendo-se também verificado o mesmo âmbito de competência.
+
+Por último, orçamentou-se a parte restante do projecto de iluminação em apreço, ou seja, a aérea, nomeadamente o fornecimento e assentamento de colunas, armaduras e armário, tendo-se, igualmente, observado idêntico âmbito de competência.
+
+Tendo em consideração que estas três partes da obra, embora individualizadas, de per si, encerram, no seu conjunto, um mesmo fim em si próprias, ou seja, o de iluminar a superfície viária urbana da obra;
+
+Tendo em consideração ser o orçamento global a soma algébrica dos parciais mencionados;
+
+Tendo em consideração que o disposto no artigo 24.º do Decreto-Lei n.º 211/79, de 12 de Julho, determina a não admissibilidade de fraccionamento de despesas para efeito da sua correspondente autorização, o mesmo é dizer que prescreve a obrigatoriedade da sua autorização global.
+
+Assim, ao abrigo da alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro, o Governo resolve:
+
+1- Autorizar a execução dos trabalhos referentes à supra mencionada iluminação, como trabalhos a mais da empreitada, no valor de 78 886 4068, a que acrescerá o IVA, à taxa legal em vigor.
+
+2- Autorizar a dispensa de celebração de aditamento ao contrato escrito da empreitada.
+
+Aprovada em Conselho, Ponta Delgada, 22 de Fevereiro de 1995. - O Presidente do Govemo, João Bosco Mota Amaral.

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '611'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/42-2006-31322707
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/42-2006-31322707
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cd67bd662bfeb5d83d6f3587bdccd6ed6e92de72bb511fe0478d64c8e275e691
+  source_sha256: 5f6ee3bb3978057e87f97601e0ef247ebe8f3f992815b80aa5692a2c2d18f4b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:22Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 42/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-016-S0.pdf)
+
+A Resolução n.º 123/2000, de 27 de Julho, com a alteração introduzida pela Resolução n.º 176/2000, de 12 de Outubro,
+
+definiu a composição da Unidade de Gestão e da Comissão de Acompanhamento das intervenções na Região no âmbito do Programa Operacional para o Desenvolvimento dos Açores – PRODESA;
+
+Considerando que o n.º 1 do artigo 31.º e o n.º 6 do artigo
+
+39.º do Decreto-Lei n.º 54-A/2000, de 7 de Abril, prevêem que a composição da Unidade de Gestão e da Comissão de Acompanhamento das intervenções operacionais regionais nas Regiões Autónomas seja da competência dos respectivos Governos Regionais;
+
+Considerando que o Decreto Regulamentar Regional n.º 38-A/2004, de 11 de Dezembro, definiu a estrutura orgânica do IX Governo Regional;
+
+Considerando que, em consequência, é necessário alterar a composição da unidade de gestão do Programa Operacional para o Desenvolvimento dos Açores – PRODESA.
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. O n.º 1 da Resolução n.º 123/2000, de 27 de Julho, passa a ter a seguinte redacção:
+
+a) Director Regional dos Assuntos Comunitários da Agricultura, responsável pela subunidade de gestão do FEOGA-O;
+
+b) ……............................................................................
+
+c) …………………………............................................
+
+d) ………………………............................................…
+
+e) ……………………………......................................”
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 27 de Março de 2006. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

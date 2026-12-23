@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '3953'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-216-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-216-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/90-2008-31562531
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/90-2008-31562531
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-216-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c5d334738783380d2a05775b9054389e8ac64f8f281d97e71bda086b221844ef
+  source_sha256: 809c5ce4ca64754a9fa0e6df9cc899267de1cf9975dfd85d1736ee6aa61abf7d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,61 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:28Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 90/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-216-S0.pdf)
+
+Considerando que através do Decreto Legislativo Regional, n.º 14/2008/A, de 11 de Junho, foi criado o regime jurídico aplicável à venda e consumo de bebidas alcoólicas na Região Autónoma dos Açores, reunindo num só normativo todo o regime jurídico sobre a regulação da venda e consumo de bebidas alcoólicas.
+
+Considerando que o referido diploma manda aprovar, por Portaria do membro do Governo com tutela sobre a Inspecção Regional das Actividades Económicas, o modelo do aviso, impresso com caracteres facilmente legíveis e sobre fundo contrastante, contendo as restrições à venda e consumo de bebidas alcoólicas.
+
+Assim, ao abrigo do disposto no artigo 4.º, n.º 3, do Decreto Legislativo Regional, n.º 14/2008/A, de 11 de Junho, manda o Governo Regional dos Açores, pelo Secretário Regional da Economia o seguinte:
+
+###### Artigo 1.º
+
+É aprovado o modelo de Aviso contendo as restrições à venda e consumo de bebidas alcoólicas anexo a esta Portaria.
+
+###### Artigo 2.º
+
+O Aviso a que se refere o artigo anterior tem as seguintes características:
+
+a) Forma rectangular e dimensões mínimas de 290 mm x 210 mm (A4), com caracteres em formato de letra arial.
+
+b) Símbolo e inscrições da Região Autónoma dos Açores e da Secretaria Regional da Economia.
+
+c)Título com caracteres de tamanho 36, em maiúsculas, de cor branca em fundo vermelho.
+
+d) Subtítulos de tamanho 22, em maiúsculas de cor preta e negrito, em fundo branco.
+
+e) Os restantes dizeres possuem tamanho 16 e cor preta, em fundo branco.
+
+f) Na parte inferior do modelo, contém uma legenda identificando o Decreto Legislativo Regional n.º 14/2008/A, de 11 de Junho.
+
+###### Artigo 3.º
+
+O Aviso será facultado de forma gratuita em todos os serviços da Secretaria Regional da Economia e no Portal do Governo Regional.
+
+Secretaria Regional da Economia.
+
+Assinada em 27 de Junho de 2008.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte.
+
+Anexo I
+
+Modelo a que se refere o n.º 3, do artigo 4.º, do Decreto Legislativo Regional, n.º 14/2008/A, de 11 de Junho

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '994'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/331-1986-30988234
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/331-1986-30988234
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7f4cf4209fc41db528f455a43fde96d3508a681880a2f553c29db02b5dd93739
+  source_sha256: acf854ac2f6e1c3465652f2c248feeaf3c2e4d1274e52e5d8ce8aeddfd116286
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:35Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 331/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-052-S0.pdf)
+
+Considerando que a Empresa de Electricidade dos Açores EP. tem necessidade de contrair empréstimos junto da Banca Nacional e Regional com vista a financiar parte dos investimentos programados para 1986, mais concretamente as obras de construção da linha de 60 KV entre a Central do Caldeirão e Ponta Delgada e entre aquela Central e Lagoa;
+
+O Governo resolve:
+
+Conceder o aval da Região, nos termos do Decreto Regional nº. 27/79/A, de |9 de Dezembro a favor da Empresa de Electricidade dos Açores, E.P., até ao montante de 75 000 000$00 (setenta e cinco milhões de escudos), relativamente a operação de crédito que o Banco Português do Atlântico se propõe facultar-lhe, cuja ficha técnica se anexa a presente Resolução, de que faz parte integrante.
+
+Aprovada em Conselho, Vila do Porto, I6 de Dezembro de 1986. — O Presidente do Governo, João Bosco
+
+Mota Amaral.
+
+FICHA TÉCNICA
+
+MONTANTE: 75 000 000$00 (setenta e cinco milhões de escudos)
+
+PRAZO TOTAL: 7 anos .
+
+PERIODO DE AMORTIZAÇÃO: IO semestralidades postecipadas,
+
+sendo as 9 primeiras iguais, no valor
+
+de 4 687,5 contos e
+
+a IQº. no valor de 32
+
+812,5 contos, ocorrendo a |º. amortizaçao 2 anos após
+
+a |º, amortização a
+
+assinatura do contrato.
+
+TAXA DE JURO: 21,5%, isento de sobretaxa, susceptivel de alteração de
+
+acordo com a legislação
+
+aplicável.
+
+FINALIDADE: Financiamenio de parte dos investimentos programados para I986.

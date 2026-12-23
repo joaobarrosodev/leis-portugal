@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1116'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-1999-31015271
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-1999-31015271
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3c7846482789e5eb703e732ac84afeef7c1cd002b012233c8c110df449a4fdc4
+  source_sha256: 6f1901165be5771d2ff8fe54ec43bc6dd5a943b365ea6c22c77fc47699af05b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:23Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 142/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf)
+
+Pela Portaria n.º 88/83, de 15 de Novembro, foi aprovado o protocolo de cooperação celebrado entre a Direcção Regional das Pescas e a Lotaçor — Serviço Açoriano de Lotas, EP, anexo a referida portaria;
+
+Nos termos do disposto na mencionada portaria, a Lotaçor, EP, apresentou à Secretaria Regional da Agricultura, Pescas e Ambiente a estimativa das despesas a realizar no ano de 1999, no âmbito do referido protocolo;
+
+Assim, ao abrigo das disposições conjugadas do n.º 2 do artigo 8.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, e do n.º 1 do artigo 19.º do Decreto Regulamentar Regional n.º 2-A/99/A, de 16 de Março, o Governo Regional resolve o seguinte:
+
+1. Aprovar 0 orçamento, relativo ao ano económico de 1999, das despesas a efectuar pela Lotaçor — Servigo Açoriano de Lotas, EP, no âmbito do protocolo de cooperação celebrado entre esta empresa pública e a Direcção Regional das Pescas, no montante global de 500 000 0008 .
+
+2. Autorizar a realização da respectiva despesa, a processar em doze prestações mensais, onze das quais no valor de 41 500 000$ e uma no valor de 43 500 0008, a qual será suportada pelas verbas inscritas nos programas 5 — estruturas de apoio à actividade da pesca, e 6 -
+
+- modernização das pescas, do Plano da Região para o ano económico de 1999.
+
+3. Delegar no Secretário Regional da Agricultura, Pescas e Ambiente os poderes necessários para autorizar, se tal se mostrar necessário, o reforço do orçamento mencionado no n.º 1.
+
+Aprovada em Conselho do Governo, Vila do Porto, 3 de Setembro de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

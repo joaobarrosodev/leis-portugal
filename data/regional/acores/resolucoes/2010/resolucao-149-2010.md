@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '3228'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-167-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-167-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-2010-31778111
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-2010-31778111
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-167-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ee4da943cca8fd9ed71ea61dcff4de8b8e63cf08dbfe38cdb21c29719e4760ab
+  source_sha256: e974ffe74650fc919d45661a4799ca16f8c4c63ba4a5517e56a98a7c58561486
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:31Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 149/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-167-S0.pdf)
+
+Considerando que é competência da Secretaria Regional do Ambiente e do Mar o estudo, coordenação, fiscalização e execução das acções de ordenamento territorial e planeamento urbanístico, na perspectiva da criação de condições para uma boa qualidade de vida da população, em articulação com as demais entidades com competência nesta matéria, nos termos da alínea g) do n.º 1 do artigo 2.º do Anexo I do Decreto Regulamentar Regional n.º 13/2007/A, de 16 de Maio.
+
+Considerando que através da Resolução do Conselho do Governo n.º 33/2010, de 4 de Março de 2010 foi autorizada a abertura dos procedimentos por ajuste directo com fundamento em critério material da “Empreitada de Concepção - Construção do Reperfilamento do Leito da Ribeira da Agualva – Ilha Terceira – Açores”, com o preço base estimado de € 1.500.000,00 (um milhões e quinhentos mil euros) e o prazo de execução previsto de 18 meses, e da
+
+“Empreitada de Concepção -Construção de Limpeza e Renaturalização da Ribeira da Agualva
+
+– Ilha Terceira – Açores”, com o preço base estimado de € 1.000.000,00 (um milhão de euros) e o prazo de execução previsto de 18 meses.
+
+Nos termos das alíneas a), d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, do artigo 35.º a 41.º e do artigo 137.º, todos do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 422/91, de 15 de Novembro, na redacção dada pelo Decreto-Lei n.º 6/96, de 31 de Janeiro, do artigo 109.º, todos do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, na redacção conferida pelo Decreto-Lei n.º 278/2009, de 2 de Outubro, o Conselho do Governo resolve:
+
+1. Rectificar o ponto 3. da Resolução do Conselho do Governo n.º 33/2010, de 4 de Março de 2010, pelo que onde se lê: “Delegar competências no Secretário Regional do Ambiente e do Mar para proceder às respectivas adjudicações e autorizar as correspondentes despesas, bem como praticar todos os demais actos, no âmbito do Código dos Contratos Públicos, necessários à boa execução das empreitadas;” deverá ler-se: “Delegar competências no Secretário Regional do Ambiente e do Mar, com poder de subdelegar, para proceder às respectivas adjudicações e autorizar as correspondentes despesas, bem praticar todos os demais actos, no âmbito do Código dos Contratos Públicos, necessários à boa execução das empreitadas;”
+
+2. Ratificar todos os actos que, no âmbito da subdelegação de competências, hajam sido praticados desde 4 de Maio de 2010;
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz das Flores, em 13 de Outubro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1323'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/80-2013-31960441
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/80-2013-31960441
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e16e1025cc13dbc286bfb1e13e18e7cd9e4904f7ff00d71bd97361017873994f
+  source_sha256: f97ef04f078cad305363c9d47a929fd07e1264401db1a0d5adf2f3c53f72682d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:08Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 80/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-085-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária dos terrenos constantes do mapa anexo à presente Resolução, que dela faz parte integrante;
+
+Considerando que a Sociedade de Promoção e Reabilitação de Habitação e Infra - Estruturas (SPRHI, S.A.) planeia construir habitações sociais na freguesia de Santa Cruz, concelho da Praia da Vitória, onde a Região Autónoma dos Açores possui terrenos disponíveis;
+
+Considerando que aquela empresa pública regional solicitou a cedência dos referidos terrenos;
+
+Considerando, finalmente, a conveniência de se proceder ao aumento do capital social da SPRHI, S.A., sociedade anónima de capitais públicos, que tem, designadamente, por objeto social a promoção e a gestão de parques habitacionais, bem como obras de requalificação urbanística;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 - Ceder à SPRHI, S.A., a propriedade dos terrenos constantes do mapa anexo à presente Resolução, que dela faz parte integrante;
+
+2 - A presente cedência tem por finalidade a construção de habitações sociais;
+
+3 - Determinar que os terrenos ora cedidos sejam convertidos em aumento de capital social da SPRHI, S.A., pelo valor da correspondente avaliação, nos termos dos artigos 28.º e 89.º do Código das Sociedades Comerciais.
+
+4- A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 23 julho de 2013. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Mapa Anexo

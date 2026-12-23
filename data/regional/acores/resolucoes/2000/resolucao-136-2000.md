@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '786'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/136-2000-31086654
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/136-2000-31086654
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3aeff6e03960d6c29ca993031ec5c2f3d6fc30b2cd291c5b4033ca21ff4e6584
+  source_sha256: 2f66b23a1222a54bd59d592a46c65ef62d806001a3aaeed9d7b377f49a7c842c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:19Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 136/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf)
+
+Considerando que pela Resolução n.º 38/99, de 4 de Março, o Conselho do Governo Regional autorizou a abertura de um Concurso Público para arrematação da empreitada de Construção e Beneliciação dos Caminhos Agricolas CP 9, CP 10 e €S 12, no Perimeiro de Ordenamento Agrário de Ponta Delgada, em São Miguel;
+
+Considerando que, consequentemente, se procedeu ao respectivo processo de concurso, aberto pelo aviso A/IROA/199/29, publicado no Jornal Oficial, || série, n.º 47, de 23 de Novembro de 1999, tendo sido cumpridos todos os trâmites legais para que se possa proceder à adjudicação da referida empreitada;
+
+Considerando, por outro lado, a concordância com o relatório da Comissão que procedeu à análise das propostas, efectuada segundo os critérios fixados no processo de concurso, no quai se conclui considerar, como sendo a mais vantajosa, a proposta apresentada pelo concorrente “Tecnovia Açores — Sociedade de Empreitadas, Lda.;
+
+Assim, no uso das competências que lhe são conferidas pela alínea b) do artigo 60.º do Estatuto Político — Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º t do artigo 10.º do Decreto Legislativo Regional n.º 4/2000/A, de 18 de Janeiro, do n.º 1 do artigo 110.º, e dos artigos 116.º e 120.º do Decreto-Lei n.º 59/99, de 2 de Março, o Governo Regional resolve o seguinte:
+
+1. Adjudicar à empresa “Tecnovia Açores — Sociedade de Empreitadas, Lda, a empreitada de Construção e Beneficiação dos Caminhos Agrícolas CP 9, CP 10 e CS 12, no Perímetro de Ordenamento Agrário
+
+de Ponta Deigada, na ilha de São Miguel, pelo valor de 219 744 3008 (1.096.080 €), ao qual acrescerá IVA à taxa legal em vigor, e com um prazo de execução de dez meses.
+
+2. Aprovar a minuta do respectivo contrato de empreitada e autorizar a sua celebração entre o Instituto Regional de Ordenamento Agrário (IROA) e a
+
+empresa adjudicatária.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 25 de Julho de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

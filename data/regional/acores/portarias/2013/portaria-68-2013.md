@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2039'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-104-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-104-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-2013-31965439
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-2013-31965439
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-104-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7fabd021c612f724e8199d0a05ae3b32e0add105a737673a13b58b477dbd10d2
+  source_sha256: c83c707c21986ca7a25c206905d87c22f739639a529c4a5193479bb49f762e93
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:13Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 68/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-104-S0.pdf)
+
+Verificando-se a presença de uma maré vermelha na Lagoa da Caldeira de Santo Cristo, ilha de S. Jorge, fenómeno natural que resulta do desenvolvimento anormal de uma microalga (do tipo dinoflagelado) que em concentrações elevadas forma manchas vermelhas extensas na água.
+
+Considerando que as análises preliminares realizadas pelo Instituto Português do Mar e da Atmosfera (IPMA) indicam com um grau de certeza elevado que a espécie em causa pertencente ao género Alexandrium é de facto uma das espécies que produzem a toxina PSP (Paralytic Shellfish Poisoning), que pode afetar seriamente a saúde dos consumidores de amêijoas sujeitos aos efeitos da maré vermelha.
+
+Considerando que importa adotar medidas cautelares de salvaguarda da saúde pública que passam pela interdição, a título temporário, do exercício da pesca na área afetada.
+
+Neste sentido, manda o Governo Regional, através do Secretário Regional dos Recursos Naturais, ao abrigo do disposto na alínea d) do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, no artigo 10.º do Decreto Legislativo Regional n.º 9/2010/A, de 8 de março, republicado pelo Decreto Legislativo Regional n.º 31/2012/A, de 6 de julho, e no artigo 27.º, n.º 1 do Decreto Legislativo Regional n.º 9/2007/A, de 19 de abril, o seguinte:
+
+1.º É proibido todo e qualquer exercício da pesca marítima, quer comercial quer lúdica, na Lagoa da Caldeira de Santo Cristo, ilha de São Jorge, incluindo a apanha de amêijoa.
+
+2.º A proibição estabelecida na presente portaria aplica-se também à apanha de qualquer grupo de algas marinhas.
+
+3.º Exclui-se do âmbito da proibição estabelecida no n.º 1 da presente portaria o exercício da pesca ou a apanha para fins científicos, desde que devidamente autorizada pela Direção Regional das Pescas.
+
+4.º As infrações ao disposto neste diploma são processadas e punidas de acordo com as disposições pertinentes do capítulo XII do Decreto Legislativo Regional n.º 9/2010/A, de 8 de março, republicado pelo Decreto Legislativo Regional n.º 31/2012/A, de 6 de julho, ou nos termos do capítulo VI do Decreto Legislativo Regional n.º 9/2007/A, de 19 de abril, consoante os casos.
+
+5.º A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional dos Recursos Naturais.
+
+Assinada em 12 de setembro de 2013.
+
+O Secretário Regional dos Recursos Naturais, Luís Nuno Ponte Neto de Viveiros.

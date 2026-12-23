@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '678'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/260-1990-30949639
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/260-1990-30949639
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0d30760cdadcd7d2b7bd411f1a8d54844dea2908a988f426db6548dffab9e933
+  source_sha256: 1d8724345e077a5c7dc728dd49e7f41da976bef464760f3540719c5345e20906
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:25Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 260/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf)
+
+Considerando o período alargado de ausência da residência habitual que os doentes sujeitos a transplante da medula óssea estão obrigados para seguimento ambulatório;
+
+Considerando que os referidos doentes têm de estar sujeitos, durante três meses, a um regime “pós-operatório” que requer condições especiais de alimentação e de assepsia, que evitem o elevado risco de rejeição;
+
+Assim, ao abrigo da alínea 9) n.º 1 do artigo 229.º da Constiuição, determino o seguinte:
+
+1 - Os doentes submetidos a transplante da medula óssea, bem como os respectivos acompanhantes, são equiparados, para efeito de comparticipação nas despesas de alojamento, alimentação e transporte, ao regime em vigor para os doentes renais em hemodiálise ambulatória, conforme consta da Portaria n.º 85/87, de 31 de Dezembro.
+
+2 - À comparticipação a que se refere o número anterior, vigora por um período máximo de três meses, contados após efectuado transplante e a partir da data em que o doente passa a regime ambulatório sob vigilância hospitalar.
+
+3 - Findo o período mencionado no número anterior, tanto o doente como o acompanhante, passarão ao regime geral de comparticipação de estadias.
+
+4- O presente despacho normativo produz efeitos a partir do dia 1 de Novembro de 1990.
+
+10 de Dezembro de 1990, - O Secretário Regional da Saúde e Segurança Social, António Manuel Goulart Lemos de Menezes,

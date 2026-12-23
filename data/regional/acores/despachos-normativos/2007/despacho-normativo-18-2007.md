@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '577'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-017-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-2007-31379944
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/18-2007-31379944
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e110ed2a14a6a106205ca680c0adf7af935e111d13a5f05687117acb52196a46
+  source_sha256: a275191bf442092969cb3c6aaf36822f96e73726a7f2d187f107e2ca518aeb4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:15Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 18/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-017-S0.pdf)
+
+Considerando a recente transformação dos hospitais da Região Autónoma dos Açores em Entidades Públicas Empresariais, através do Decreto Legislativo Regional n.º 2//2007/A, de 24 de Janeiro, torna-se necessário fixar a remuneração dos membros dos Conselhos de Administração daqueles Hospitais.
+
+Considerando ainda que a remuneração dos membros dos Conselhos de Administração dos Hospitais em causa varia em função da complexidade de gestão inerente a cada uma daquelas entidades.
+
+Assim nos termos do n.º 2 do artigo 13.º dos Estatutos aprovados pelo Decreto Legislativo Regional n.º 2/2007/A, de 24 de Janeiro, determina-se o seguinte:
+
+1. A remuneração dos membros dos Conselhos de Administração dos Hospitais, Entidades Públicas Empresariais da Região, tem como ponto de referência o índice 100, correspondente a remuneração devida a um chefe de serviço hospitalar, em regime de dedicação exclusiva, 42 horas semanais, escalão 3.
+
+2. A estrutura indiciária dos referidos cargos é estabelecida da forma que se segue:
+
+2.1 Para o Hospital Divino Espírito Santo de Ponta Delgada, E.P.E. e Hospital de Santo Espírito de Angra do Heroísmo, E.P.E., a estrutura indiciária dos referidos cargos é a seguinte:
+
+- Presidente ............................ 120
+
+- Vogal .................................... 115
+
+- Director Clínico ..................... 110
+
+- Enfermeiro Director .............. 100
+
+2.2 Para o Hospital da Horta, E.P.E., a estrutura indiciária é a seguinte:
+
+- Presidente ............................. 115
+
+- Vogal ..................................... 110
+
+- Director Clínico ...................... 105
+
+- Enfermeiro Director ............... 100
+
+3. Estes índices são revistos, caso se proceda a revalorizações da estrutura indiciária das carreiras médicas.
+
+4. É revogado o Despacho Normativo n.º 2/96, de 4 de Janeiro, da Secretária Regional das Finanças, Planeamento e Administração Pública e do Secretário Regional da Saúde e Segurança Social, publicado no Jornal Oficial, I Série, n.º 1, de 4 de Janeiro de
+
+5. O presente despacho produz efeitos à data da nomeação dos titulares daqueles cargos.
+
+19 de Março de 2007. - O Vice-Presidente do Governo, Sérgio Humberto Rocha de Ávila. - O Secretário Regional dos Assuntos Sociais, Domingos Manuel Cristiano Oliveira da Cunha.

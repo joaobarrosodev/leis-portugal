@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '33'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-1997-30908121
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-1997-30908121
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 48d2da3e1579a848bf6514cbcaa3a0fcf4b366e40958fee13b1162297f117b98
+  source_sha256: 09247d14322fdbe2d5661899c8e8b20c4a6959851bbd46b19994f37add625e1a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:36Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-004-S0.pdf)
+
+Considerando que as condições climatéricas adversas, ocorridas no concelho da Povoação no passado dia 19 de Dezembro de 1996 inviabilizaram a utilização da rampa de varagem do porto da Ribeira Quente pelos pescadores daquela freguesia;
+
+Considerando que estas condições de adversidade climatérica se repetiram no passado dia 25 de Dezembro de 1996, agravando as condições da rampa de varagem e destruindo o molhe de protecção daquele porto;
+
+Considerando que a paralização da actividade piscatória na Ribeira Quente está a provocar situações de grave carência económica aos pescadores e seus familiares,
+
+Considerando que importa conceder um auxílio financeiro extraordinário;
+
+Assim, ao abrigo da alínea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo Regional, através do Secretário Regional da Agricultura, Pescas e Ambiente, o seguinte:
+
+1- Atribuir aos pescadores que exerçam exclusivamente, a actividade da pesca em embarcações de boca aberta, um auxílio extraordinário no montante de 50 000$, destinado a cobrir as graves carências sentidas por essas famílias.
+
+2- O subsídio será pago pelo Serviço Açoriano de Lotas, EP - Lotaçor, de acordo com o levantamento realizado por aquela empresa pública.
+
+3- As despesas resultantes da atribuição deste subsidio serão asseguradas pela Direcção Regional das Pescas.
+
+4- A presente portaria entra imediatamente em vigor.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 27 de Dezembro de 1996.
+
+O Secretário Regional da Agricultura , Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

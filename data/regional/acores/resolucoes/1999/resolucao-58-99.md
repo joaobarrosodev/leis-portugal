@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '312'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/58-1999-31017528
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/58-1999-31017528
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7710feca00fdca2863eb0cb735501cb2cec2a09182427a88ec0119d62bfe1273
+  source_sha256: a9ad3416de3bc55edecb1a00ce964fba75c07119d5156bca43f9126823c9d0e1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:30Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 58/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-014-S0.pdf)
+
+Ao abrigo do Decreto Legislativo Regional n.º 2/95/A, de 20 de Fevereiro, que cria o Sistema de Incentivos Financeiros da Região Autónoma dos Açores (SIRAA) e do Decreto Regulamentar Regional n.º 13/95/A, de 28 de Julho, que o regulamenta, foram considerados elegíveis e seleccionados pelo Conselho Regional de Incentivos, em reunião de 28 de Janeiro, projectos de investimento no âmbito do Subsistema de Apoio à Actividade Local dos Açores (SIRAPA).
+
+Assim, nos termos do artigo 15.º do Decreto Regulamentar Regional n.º 13/95/A, de 28 de Julho, e sob proposta do Secretário Regional da Presidência para as Finanças e Planeamento, o Governo Regional resolve o seguinte:
+
+- Aprovar, nos termos e fundamentos da proposta apresentada, os projectos de investimento no âmbito do SIRAPA, cujas condições constam dos mapas anexos à presente resolução, da qual fazem parte integrante.
+
+Aprovada em Conselho do Governo, Horta, 15 de Março de 1999. — O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+SIRAA — SISTEMA DE INCENTIVOS DA REGIÃO AUTÓNOMA DOS AÇORES
+
+SIRAPA - SUBSISTEMA DE APOIO À ACTIVIDADE PRODUTIVA
+
+MAPA III
+
+Listagem de processos que obtiveram perecer favorável do Conselho Regional de Incentivos
+
+Nº
+
+Processo
+
+Promotor
+
+Localização Actividade Fundo
+
+perdido
+
+Investimento Empréstimo
+
+reembolsável
+
+Aplicações |Postos [Pontuação
+
+relevantes |trabalho
+
+85 924 000,00 5 59,00%
+
+970076 | Marques, Lda. Ponta Delgada Construção Civil e | 65 924 000,00
+
+obras públicas
+
+Construtora ideai| Angra do HeroismolExtrada de pedra | 26 004 916,00
+
+da Terceira, Lda. britada
+
+29171370,00] 9723790,00
+
+980093 26 004 916,00 54,00% | 10531991,00] 3510 664,00
+
+91 928 916,00 |91 928 916,00 39703 361,00] 13234 454,00

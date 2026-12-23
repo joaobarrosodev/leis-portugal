@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '410'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-1995-30929537
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-1995-30929537
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 21ffa7fe68d2f6a69f0ba592a9a8f58f69e2cd4ef5fc77cfc8639e51495f875a
+  source_sha256: d996a9cf92ddfdf1e4f93b99c827259458ee8332afddfa76b8129b26fd3b278b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:29Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 92/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-025-S0.pdf)
+
+Considerando que o Decreto-Lei n.º 521/77, de 19 de Dezembro, que criou a Junta Autónoma do Porto da Horta, passou para a sua jurisdição os portos, cais, varadouros e muralhas maritimas, de interesse portuário, das ilhas de São Jorge, Pico, Faial, Flores e Corvo;
+
+Considerando que a instalação para carenagem, reparação e construção naval do Porto da Madalena do Pico, construída pelo Govemo Regional dos Açores, constituindo, como tal, domínio privado da Região e cuja exploração foi concessionada à empresa Compico - Companhia de Pesca do Pico, SARL, em 1990, pela Direcção Regional dos Transportes e Comunicações, se encontra na área de jurisdição da referida Junta.
+
+Considerando, finalmente, a maior vocação, proximidade e disponibilidade em recursos humanos desta entidade para
+
+proceder a uma eficaz gestão das mencionadas instalações, quer directamente, quer através da atribuição do seu uso privativo.
+
+Assim, ao abrigo do disposto na alínea A) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- São transferidas para a Junta Autónoma do Porto da Horta todas as infraestruturas e outras instalações fixas, bem como equipamentos mecânicos, eléctricos e outros, e, ainda, as redes de água e electricidade, que constituem a instalação para carenagem e reparação de barcos, designada por carreiras do Porto da Madalena, e situada na ilha do Pico.
+
+2- A presente resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho, Madalena, Pico, 8 de Junho de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

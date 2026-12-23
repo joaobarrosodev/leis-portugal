@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '838'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/56-1999-31021651
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/56-1999-31021651
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8d609b12da31f21103186c3d3562255abdda9a6b8c615b71bcb76e5b69162cf7
+  source_sha256: f4a4aff97a5cf4708357977a299753d316ed26d9cf4effe9819a35eff931fd92
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,87 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:18Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 56/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S0.pdf)
+
+Ao abrigo do disposto no n.º 1 do artigo 15.º do Decreto Legistativo Regional n.º 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura, Pescas e Ambiente, o seguinte:
+
+###### Artigo 1.º
+
+1. É aprovado o calendário venatório da ilha do Faial, que consta em anexo a esta portaria e que dela faz parte integrante.
+
+2. O calendário venatório aprovado nos termos do número anterior, é válido para a época venatória de 1999/2000, a qual se inicia a 1 de Julho e termina a 30 de Junho.
+
+###### Artigo 2.º
+
+1. Calendário venatório, constante do anexo à presente Portaria, vigora em toda a ilha do Faial incluindo as áreas do Perímetro Florestal.
+
+###### Artigo 3.º
+
+1. Na presente época venatória é restringida a caça das seguintes espécies:
+
+Codorniz- Permitida a caça apenas aos domingos das
+
+9.00 horas até às 13.00 horas, pelo processo de caça «de salto», com limite máximo de três peças por dia e por caçador;
+
+Galinhola- Permitida a caça aos domingos, feriados e regionais, pelo processo «de salto», com limite máximo de duas peças por dia e por caçador;
+
+Narceja- Permitida a caça aos domingos, feriados nacionais e regionais, pelo processo «de salto», com limite máximo de quatro peças por dia e por caçador;
+
+Pato- Permitida a caça aos domingos, feriados Nacionais e Regionais, pelo processo «de salto» sem limite de peças.
+
+Pombo da Rocha- Permitida a caça às quintas-feiras, aos domingos e feriados Nacionais e Regionais, com limite máximo de dez peças, por dia, e por caçador, expecto nos dias de caça à codorniz.
+
+2. É proibido a caça ao pombo da rocha com utilização de barco.
+
+###### Artigo 4.º
+
+Na época venatória de 1999/2000, é proibida a caça El perdiz. .
+
+###### Artigo 5.º
+
+É revogada a Portaria n.º 40/98, de 6 de Agosto.
+
+###### Artigo 6.º
+
+A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional de Agricultura, Pescas e Ambiente.
+
+Assinada em 21 de Junho de 1999.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.
+
+Anexo
+
+(A que se refere o artigo 1.º)
+
+Calendário venatório da ilha do Faial
+
+Codorniz - Nos quatro domingos de Dezembro;
+
+Coelho - Toda a época venatória;
+
+Galinhola- Do primeiro domingo de Setembro ao último domingo de Outubro;
+
+Pato - De 3 de Outubro a 27 de Fevereiro de 2000;
+
+Narceja- De 3 de Outubro a 27 de Fevereiro;
+
+Pombo da Rocha - De 1 de Agosto de 1999 a 27 de Fevereiro de 2000.

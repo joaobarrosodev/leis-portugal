@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '750'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/81-1987-30971468
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/81-1987-30971468
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cea8e495ce2831cf8b6d15799eebdc20e1a41edae434449f1b0198fa82abd929
+  source_sha256: 4ab5353bba8ccdb8f6d516105ea629b0b2b295d7c18ecc19250c4baca9779fc0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,69 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:02Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 81/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S0.pdf)
+
+A presente portaria dá cumprimento ao normativo contido no artigo 2º. do Decreto Regulamentar Regional nº. 47/80/A, de 15 de Outubro, definindo quais os órgãos e serviços que devem usar o selo branco da Região.
+
+Para tal estabelecem-se determinados critérios gerais, nomeadamente, a necessidade legal de os serviços autenticarem documentos, a afectação de uso de selo bran - co às unidades funcionais básicas do Governo Regional, a contemplação de serviços que exerçam a sua actividade territorialmente desconcentrados em relação às respectivas Secretarias Regionais, ou cuja localização seja em ilha diversa da respectiva Secretaria Regional, e o grau de autonomia administrativa que possuem.
+
+Assim:
+
+O Governo Regional, nos termos do artigo 2º. do Decreto Regulamentar Regional nº. 4/80/A, de 15 de Outubro, pelos Presidente do Governo e Secretário Regional da Administração Pública, determina O seguinte:
+
+###### Artigo 1.º — Os órgãos e serviços que usam o selo da Região
+
+a) A Assembleia Regional;
+
+b) A Presidência do Governo Regional, as Secretarias Regionais e as Subsecretarias quando as haja;
+
+c) Os serviços dos departamentos governamentais que por lei tenham que autenticar documentos, e
+
+que exerçam a sua actividade territorialmente desconcentrada, ou cuja localização seja em ilha diversa da sede dos mesmos;
+
+d) Os institutos públicos regionais que revistam a natureza de serviços personalizados ou fundos públicos;
+
+e) Os estabelecimentos do ensino oficial da Região.
+
+###### Artigo 2.º
+
+0) selo branco é posto nos documentos ex pressamente previstos na lei, e nos modelos oficiais de impressos que prevejam lugar para a sua oposição.
+
+###### Artigo 3.º
+
+A responsabilidade pelo uso e guarda do selo branco compete ao chefe ou responsável pelos serviços admi - nistrativos respectivos ou a funcionário por ele designado.
+
+###### Artigo 4.º — Em cada um dos órgãos ou serviços mencionados no nº. 1, haverá somente um selo branco. *
+
+###### Artigo 5.º
+
+A segurança do selo branco obedecerá ao seguinte:
+
+a) O selo branco deverá estar obrigatoriamente munido de um sistema de segurança, que garanta o seu uso apenas pelo seu responsável;
+
+b) O selo branco deverá estar arrecadado, em local que ofereça segurança, no final de cada dia normal de trabalho.
+
+30 de Novembro de 1987 - O Presidente do Governo - João Bosco Mota Amaral - O Secretário Regional da Administração Pública - António Manuel Goulart Lemos de Menezes.
+
+e]
+
+ee] mm
+
+Ed

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '2'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-001-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-1993-30919019
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/2-1993-30919019
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1103f91ec838e57c9733171ca0b140992e0e3c865a2defc1f72cac5fd791997d
+  source_sha256: 033ab60dcf2091bc1882a17c1dde1822e461f030077629643a21274ffaffc305
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,163 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:21Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 2/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-001-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 12/92/A, de 18 de Março autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Juventude e Recursos Humanos:
+
+Do a a q
+
+DESIGNAÇÕES
+
+â
+
+SECRETARIA REGIONAL DA JUVENTUDE E PETURSCS HunANoS o GABINETE DO SECRETARIO
+
+ot CENTRO COMUM DO GABINETE DO SECRETARIO
+
+DESPESAS COM O PESSOAL:
+
+REMUNERAÇÕES CERTAS E PERMANENTES:
+
+PESSOAL DOS QUADROS
+
+PESSOAL ALEM DOS QUADROS
+
+PESSOAL CONTRATADO A PRAZO o
+
+PESSOAL EM QUALQUER GUTPA SITUAÇÃO
+
+GRATIFICAÇÕES
+
+REPRESENTAÇÃO .
+
+SUBSIDIO DE REFEIÇÃO
+
+SUBSIDIOS DE FERIAS E DE NATAL
+
+ABONOS VARIAVEIS OU EVENTUAIS:
+
+OUTROS ABONOS EM NUNERARIO GU ESPECIE
+
+REMUNERAÇÃO COMPLEMENTAR
+
+SEGURANÇA SOCIAL:
+
+vaia
+
+\=
+
+as
+
+EESC!
+
+MADURA CHEN RNA DRA
+
+ERR
+
+sumnuana
+
+remo mt q em mm tom nen n nc anna manaus «Dc ps - = REFORÇOS -
+
+“E A ID CE NAs LESIGNAÇÕES . = ANULAÇÕES a PP. UV. u. = = INSCRIÇÕES(I) “
+
+e a a 0 00 0 0 0 0 0 0 8 8 O 1d 0 Md do 0 MM mp e pa - - “
+
+- G1.03.02 = ABONO DE FANILIA - 20 “
+
+- 01.03.03 = PRESTAÇÕES COMPLEMENTARES = 30 e
+
+- 0:.03.04 = CONTRIBUIÇÕES PARA A SEGURANÇA SOCIAL = 150 »
+
+- 92.00.00 | = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: - « “ 02.01.00 = BENS DURADOUROS: = “
+
+“ 02.01.03 = HATERIAL DE SECRETARIA - so»
+
+- 02.02.00 = BENS NÃO DURADOUROS: = “
+
+- 02.02.02 = COMBUSTIVEIS E LUBRIFICANTES - so.
+
+“ 02.02.05 = ROUPAS E CALÇADO = 28 «
+
+. 02.03.00 AQUISIÇÃO DE SERVIÇOS: = -
+
+- 02.03.06 = COMUNICAÇÕES . = 325 -
+
+“ 02.03.07 = TRANSPORTES - 325 -
+
+“ 02.03.10 = OUTROS SERVIÇOS = “08 “
+
+- 06.00.00 = OUTRAS DESPESAS COPRENTES: = -
+
+- 06.03.00 = DIVERSAS « 100 »
+
+“ - “
+
+\= o CENTRO COMUM DA DIRECÇÃO FEGIGNEL La JUVENTUDE = - pa = - ”
+
+“ oi = CENTRO COMUM DA DIRECÇÃO REGIONAL DA JUVENTUDE = ” ” - ”
+
+- 01.00.00 = DESPESAS COM O PESSOAL: - “ ON.GI.GO = REMUNEPAÇÕES CERTAS E PERMANENTES: - “ ” O1.61.C1 = PESSOAL DOS QUADROS = 150 e ” 01.01.11 = SUBSIPIOS DE FERIAS E DE NATAL = 500 a ” 01.02.00 = ABONOS VARIAVEIS OU EVENTUAIS: = “
+
+- 01.02.05 = OUTROS AEONOS EM NUMERAPIO OU ESPECIE = - ” A = ADICIONAL À REMUNERAÇÃO DE 2% = so «
+
+- 01.03.00 = SEGURANÇA SOCIAL: = “
+
+- 01.03.02 = ABONO DE FAMILIA = so»
+
+- = = -
+
+"os = SECRETARIA REGIONAL DA JUVENTUDE E RECURSCS HUMANOS = .
+
+” oz = DIRECÇÃO REGIONAL DA JUVENTUDE - ”
+
+- o = CENTRO COMUM DA DIRECÇÃO REGIONAL DA JUVENTUDE = e “ 02.00.00 = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: = “
+
+- 02.01.00 = BENS DURADOUROS: = ”
+
+” 02.01.05 = OUTROS BENS DURADOUROS so .
+
+- 02.02.00 = BENS NÃO DURADOUROS: “
+
+a 02.02.08 = OUTROS BENS NÃO DURADOUROS so - “ 02.03.00 = AQUISIÇÃO DE SERVIÇOS: = - “ 02.03.10 = OUTROS SERVIÇOS - 100 «
+
+“ 05.00.00 = QUTRAS DESPESAS CORRENTES: - ” ” 06.03.00 = DIVERSAS = seo “
+
+E) CENTRO COMUM DA DIRECÇÃO REGIONAL DO EMPRESO E FORMAÇÃO PROFISSIONAL - “ ” = = ”
+
+- oz = CENTRO DE FORMAÇÃO PROFISSIONAL DOS AÇORES - “ “ 01.60.60 = DESPESAS COM O PESSOAL: - -
+
+- 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = - ” 01.01.01 = PESSOAL DOS QUADROS = 250 » ” 01.01.02 = PESSOAL ALEM DOS QUADROS = 340 « “ 01.01.03 = PESSOAL CONTRATADO A PRAZO - 160 «
+
+- 01.01.10 = SUBSIDIO DE REFEIÇÃO = 120 « “ O3.GI.13 = SUBSÍDIOS DE FERIAS E DE NATAL - so “
+
+- 01.62.00 = ABONOS VARIAVEIS QU EVENTUAIS: = -
+
+- 01.02.02 HORAS EXTRAORDINARIAS - 250 - ” 01.02.05 = OUTROS ABONOS EM NUMERARIO OU ESPECIE - 100 = “ - = a
+
+. = - po
+
+a - = ”
+
+“ = menina -
+
+” = TOTAL DA ALTERAÇÃO NR. 154 = 2 603 2603 +
+
+O O a a
+
+7 de Dezembro de 1992. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.

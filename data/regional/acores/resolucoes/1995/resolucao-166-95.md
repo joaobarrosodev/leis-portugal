@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '627'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-036-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/166-1995-30924617
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/166-1995-30924617
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d36c1a4d8f82c290e77f928dd123e7f6da59c86ccd28c0223d8b55b62b783a23
+  source_sha256: 5dffc306e57fa77cf57d8768796052d8b240ac9035e0ab724f287ad4d4e34a6c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:36Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 166/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-036-S0.pdf)
+
+de 7 de Sétembro
+
+O fortalecimento do tecido empresarial, nomeadamente através de um crescente protagonismo da iniciativa privada, aos diversos níveis da actividade económica regional, constitui um dos objectivos estratégicos da política de desenvolvimento definida pelo Governo Regional.
+
+As privatizações, para além de reduzirem a intervenção do Estado na economia, promovem a transferência, para a esfera da iniciativa privada, de áreas de actividade em que esta revela muito maior apetência para as liderar, contribuindo, deste modo, para a concretização daquele objectivo.
+
+Neste sentido, dando sequência às orientações contidas no programa de privatizações da Região Autónoma dos Açores, aprovado pela Resolução n.º 79/92, de 30 de Abril, entende o Govemo que se encontram reunidas as condições para se proceder à alienação da participação detida pela Região no capital social da Siturjorgense - Sociedade de Empreendimentos Turísticos de São Jorge, SA.
+
+A figura da venda directa é a modalidade escolhida pelo Govemo, com vista à alienação da referida participação.
+
+Assim, no uso da faculdade conferida pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugada com a alínea b) do artigo 4.º do Decreto Legislativo Regional n.º 10/89/A, de 25 de Julho, o Govemno resolve:
+
+1- Promover a alienação de 132.206 acções, representativas de 97,7% do capital social da Siturjorgense - Sociedade de Empreen-dimentos
+
+Turísticos de São Jorge, SA, detidas pela Região Autónoma dos Açores.
+
+2- A alienação da participação da Região efectuar--se-á por negociação directa, nos termos da presente resolução e de acordo com os princípios decorrentes da Lei n.º 71/88, de 24 de Maio, e legislação complementar.
+
+3- Encarregar o Instituto de Investimento e Privatizações dos Açores (IIPA) de proceder à negociação de venda das acções referidas com os potenciais interessados.
+
+4- O prazo para apresentação das propostas e as
+
+restantes condições de negociação constarão do respectivo anúncio e do caderno de encargos, em conformidade com o anexo à presente resolução.
+
+5- O anúncio deverá ser publicado no Jornal Oficial da Região Autónoma dos Açores e em, pelo
+
+menos, dois jornais de grande circulação, um de Lisboa 6 outro dos Açores.
+
+6- A adjudicação da participação será decidida pelo Conselho de Governo, sob proposta do Secretário Regional das Finanças, Planeamento e Administração Pública. ,
+
+7- O montante correspondente à receita derivada da alienação será contabilizado como receita da Região, sem prejuízo de, por resolução do
+
+Governo, lhe poder ser dado destino diverso.
+
+Aprovada em Conselho, Ponta Delgada, 23 de Agosto de 1995. - O Presidente do Govemo, João Bosco Mota Amaral.

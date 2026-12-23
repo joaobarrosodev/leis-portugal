@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '693'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/172-1995-30924631
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/172-1995-30924631
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5a340bb579923bf133466e5605c381bcc4a0273580176d705a786356a2870faa
+  source_sha256: 5778bbe9c31cb604bbcc0b260421aa9e78e904b7c5c82bbf924341fd20041630
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:37Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 172/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-040-S0.pdf)
+
+Considerando que o projecto da empreitada de remodelação da Aerogare Civil das Lajes, na ilha Terceira foi aprovado pela Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações, e que a despesa com a obra tem cabimento nos Planos de Investimento de 1995 e 1996;
+
+Considerando a urgência e utilidade manifesta da execução das obras, de que vai resultar sensível aumento da qualidade da utilização das instalações, que vão ser melhoradas.
+
+Assim, ao abrigo do disposto no artigo 3.º do Decreto Regulamentar Regional n.º 19/89/A, de 22 de Maio, o Governo resolve:
+
+1- Autorizar a abertura de concurso público para arrematação da empreitada de remodelação da
+
+Aerogare Civil das Lajes, na ilha Terceira, em regime de preço global, com base de licitação de 40 000 000$, acrescidos de IVA à taxa de 13%, e com o prazo de execução de 180 dias.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Angra do Heroísmo, 21 de Setembro de 1995. - O Presidente do Govemo, João Bosco Mota Amaral.

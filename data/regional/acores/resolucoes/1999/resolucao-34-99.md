@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '222'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/34-1999-31014544
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/34-1999-31014544
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c6ec5f62a578c2ca05310bb36bd8fa9e800cc3bd47c7aafbccb01da20144369f
+  source_sha256: 4bdef8be48cbc61a63aeb646ec6464f47fe1ddeedbaaca6a09389a41fbe0b7cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:17Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 34/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf)
+
+Considerando a solicitação, pela Associação dos Bombeiros Voluntários da Madalena, ilha do Pico, de cedência de um prédio para permuta com um terreno anexo às instalações desta Associação necessário à ampliação das mesmas;
+
+Considerando que a Região Autónoma dos Açores é titular dos prédios sitos à Rua de Santana, na freguesia e concelho de Madalena, na ilha do Pico, inscritos na matriz predial com os artigos 45.º rústico e 847.º urbano, com as áreas respectivamente de 484 m2 e 47,5 m2 de área coberta e 68 m2 de logradouro, descritos na Conservatória do Registo Predial de Madalena com os n.ºs 02317 e 02317/Madalena;
+
+Considerando o interesse em colaborar com a Associação de Bombeiros Voluntários em questão, com o intuito de possibilitar a ampliação das actuais instalações;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1- Autorizar a cedência, a título definitivo e gratuito, à Associação dos Bombeiros Voluntários da Madalena, ilha do Pico, dos prédios sitos à Rua de Santana, na freguesia e concelho de Madalena, inscritos na matriz predial com os artigos 45.º rústico e 847.º urbano, com as áreas respectivamente de 484 m2 e 47,5 m2 de área coberta e 68 m2 de logradouro, descritos na Conservatória do Registo Predial de Madalena com os n.ºs 02317 e 02317/Madalena, nas seguintes condições:
+
+a) Os prédios ora cedidos destinam-se a ser permutados pela Associação de Bombeiros Voluntários da Madalena com um prédio propriedade da Rent-a-Car Colombis, cuja área é necessária à ampliação das actuais instalações dos Bombeiros Voluntários da Madalena;
+
+b) Aoterreno a ceder não poderá ser dado tim diferente do que motivou a presente cessão, sob pena de reversão;
+
+c) A reversão a que se refere as alíneas anteriores será efectuada por despacho conjunto dos Secretários Regionais da Presidência para as Finanças e Planeamento e da Habitação e Equipamentos.
+
+2- Delegar poderes no Director Regional de Obras Públicas e Transportes Terrestres para outorgar no auto de cessão, em nome e representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho do Governo, Vila do Porto, 11 de Fevereiro de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

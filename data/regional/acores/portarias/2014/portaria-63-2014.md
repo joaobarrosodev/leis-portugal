@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: 1893-1894
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-105-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-105-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/63-2014-59040677
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/63-2014-59040677
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-105-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f2e557157ecb9d2001dcfab1756f5312d17bf5df74868698a461ab883502f95e
+  source_sha256: 59d951b18103a44aa1451db021adae3a02a52857cd01332524797ac7d64b80b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,89 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:21Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 63/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-105-S0.pdf)
+
+Considerando o disposto na Portaria n.º 82/2007, de 17 de dezembro, na redação dada pela Portaria n.º 22/2011, de 4 de abril, definindo a lista de contracetivos para entrega, pelos hospitais e unidades de saúde de ilha, aos utentes do Serviço Regional de Saúde a título gratuito;
+
+Considerando que interessa atualizar a citada listagem de forma a proporcionar aos utentes um planeamento familiar cada vez mais seguro e eficaz, o qual deve acompanhar as evoluções na área da medicina de reprodução.
+
+Assim, manda o Governo Regional, pelo Secretário Regional da Saúde, ao abrigo do disposto nas alíneas a) e l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+As unidades de saúde de ilha são responsáveis pela aquisição e entrega a título gratuito aos utentes do Serviço Regional da Saúde dos seguintes contracetivos:
+
+a) Acetato ciproterona / etinilestradiol [2mg/0,035mg; comp](1/3 ciclos)
+
+b) Acetato medroxiprogesterona [150mg; inj.]
+
+c) Desogestrel [75 mcg, comp] (1 ciclo)
+
+d) Dispositivo intra-uterino de cobre
+
+e) Etinilesttradiol 0,02 mg + drospreidona 3mg
+
+f) Etinilestradiol 0,03 mg + drospreidona 3mg
+
+g) Etinilestradiol 0,015 mg/24h + etonogestrel 0,12 mg/24h (sistema de libertação vaginal)
+
+h) Etinilestradiol 0,02 mg + levonorgestrel (3 / 6 ciclos)
+
+i) Etinilestradiol 0,02 mg + desosgestrel (3/6 ciclos)
+
+j) Etinilestradiol 0,02mg + gestodeno (3/6 ciclos)
+
+k) Etinilestradiol 0,03 mg + desosgestrel (3/6 ciclos)
+
+l) Etinilestradiol 0,03 mg + gestodeno (3/6 ciclos)
+
+m) Etinilestradiol 0,03 mg+ levonorgestrel (3/6 ciclos)
+
+n) Etonogestrel [68mg/ implante sub-cutâneo]
+
+o) Levonorgestrel - sistema intra-uterino
+
+p) Levonorgestrel [1,5 mg; comp]
+
+q) Preservativo extra forte
+
+r) Preservativo masculino
+
+###### Artigo 2.º
+
+A contraceção de emergência deverá ser disponibilizada de imediato, conforme o disposto no artigo 3.º da Lei n.º 12/2001, de 29 de março, nas unidades de saúde.
+
+###### Artigo 3.º
+
+Os utentes dos subsistemas usufruem do disposto no artigo 1.º, devendo os respetivos encargos serem debitados aos subsistemas.
+
+###### Artigo 4.º
+
+É revogada a Portaria n.º 82/2007, de 17 de dezembro, na redação dada pela Portaria n.º 22/2011, de 4 de abril.
+
+###### Artigo 5.º
+
+A presente portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional da Saúde.
+
+Assinada em 19 de setembro de 2014.
+
+O Secretário Regional da Saúde, Luís Mendes Cabral.

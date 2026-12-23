@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '320'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/112-1994-30901638
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/112-1994-30901638
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2e5c79af4748882b7a5143600ff85fcfa8b718ebd590911e4b399741b3af6d25
+  source_sha256: b9cacba1b5652f881c137b2f34f188ec832099804a81d24e6d7dad77dab5554d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:13Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 112/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-017-S0.pdf)
+
+Ao abrigo do disposto no n.º 2 do artigo 1.2 do Decreto-Lei n.º 420/80, de 29 de Setembro, conjugado com o artigo 43.2 do Decreto-Lei n.º 48912, de 18 de Março de 1969, e com o nº 2 do artigo 160.2 do Decreto-Lei nº 422/89, de 2 de Dezembro, e mediante proposta da Secretaria Regional das Finanças, Planeamento e Administração Pública, determino o seguinte:
+
+1- É autorizado o Sport Club Angrense, com sede na Rua de São João, 44, em Angra do Heroismo, a explorar, na sua sede, uma modalidade de jogo denominada de tômbola, pelo prazo de um ano, eventualmente renovável por iguais períodos, caso se mantenham os pressupostos de emissão da mesma licença.
+
+2- O jogo agora autorizado, que constitui uma modatidade afim de jogo de fortuna e azar, não envolve a emissão de bilhetes, nem poderá ter prémios representados em dinheiro, obedecendo, ainda, às seguintes regras:
+
+a) Os prémios a atribuir serão constituídos, exclusivamente, por electrodomésticos ou produtos similares;
+
+b) Para concorrer, é necessário comprar uma senha, onde estão inscritos determinados números;
+
+c) O sorteio dos prémios é feito através de um conjunto de bolas numeradas, de modo a que estas perfaçam um número, ao qual corresponderá um prémio determinado.
+
+3- A tômbola pode funcionar de 22 a 6.2 feira, entre as 20 horas e as 23 horas e aos Sábados e Domingos, entre as 15 horas e as 23 horas.
+
+4- Durante o funcionamento da tômbola, estará sempre presente, pelo menos, um elemento da direcção do Sport Club Angrense, ou um responsável por esta indicado, ao qual caberá zelar pelo correcto desenrolar do jogo.
+
+5 - Qualquer situação não prevista fica sujeita a decisão da direcção do Sport Club Angrense, precedida sempre de parecer favorável do Govemo Regional.
+
+6- Para efeitos de fiscalização do jogo, deve o Sport Club Angrense manter um registo actualizado, donde conste, por cada dia, o número de senhas vendidas e o valor correspondente, os números sorteados, os prémios atribuídos e o nome das pessoas premiadas.
+
+7- O jogo fica sujeito à fiscalização da Inspecção Administrativa Regional, ao abrigo do n.º 2 do artgo 1.2 do Decreto Regulamentar Regional n.º 11/91/!A, de 11 de Abril.
+
+14 de Abril de 1994. - O Presidente do Governo, João Bosco Mota Amaral.

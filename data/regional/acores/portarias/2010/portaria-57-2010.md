@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2007'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-102-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-102-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-2010-31761180
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/57-2010-31761180
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-102-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2a1267611f25b876cdb34aebb53f287ad8cd5f55ac075785a4238a982395b9b9
+  source_sha256: 3e93109312a858b83395fca362bd683e207a1edcb6a43eb9524d52be9a65ba50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:42Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 57/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-102-S0.pdf)
+
+A Portaria n.º 426/2006, de 2 de Maio, criou o Programa de Alargamento da Rede de Equipamentos Sociais (PARES) com o respectivo regulamento, ambos adaptados à Região Autónoma dos Açores pela Portaria n.º 63/2007, de 10 de Outubro, por sua vez alterada e republicada pela Portaria n.º 26/2009, de 1 de Abril.
+
+Volvido um ano após a última alteração, mostra-se necessário proceder a novos ajustes, sobretudo no que concerne aos pagamentos a efectuar às entidades contratadas. Com efeito, ultrapassada a fase de candidatura e celebrado o contrato de comparticipação financeira, verifica-se que os projectos nem sempre são realizados com a celeridade inicialmente possível.
+
+Esta delonga deve-se a diversos factores entre os quais se destaca a natureza jurídica dos comparticipados, na sua maioria instituições sem finalidades lucrativas, aliada ao actual cenário de falta de liquidez financeira, o que impossibilita o recurso ao financiamento em tempo útil.
+
+Neste contexto, é preferível flexibilizar as regras de pagamento da comparticipação de modo a estimular a continuação dos projectos de índole social, sem no entanto descurar das medidas de salvaguarda da Região Autónoma dos Açores.
+
+Por conseguinte, manda o Governo da Região Autónoma dos Açores, pela Secretária Regional do Trabalho e Solidariedade Social, ao abrigo do artigo 13.º do Decreto Regulamentar Regional n.º 25/2008/A, de 31 de Dezembro, o seguinte:
+
+1. O artigo 19.º do Regulamento do Programa de Alargamento da Rede de Equipamentos Sociais dos Açores, aprovado pela Portaria n.º 63/2007, de 10 de Outubro, alterada e republicada pela Portaria n.º 26/2009, de 1 de Abril, passa a ter a seguinte redacção:
+
+«Artigo 19.º
+
+[...]
+
+3. Os pagamentos à entidade promotora, relativos a despesa elegível, são efectuados mediante apresentação ao CGFSS de pedido de pagamento, devidamente instruído com documentos indicativos ou previsionais da despesa, a que devem juntar-se, sempre que possível, documentos comprovativos da despesa, nomeadamente, facturas, recibos e autos de medição, bem como o parecer favorável da comissão técnica a que se refere o artigo 8.º-A do presente regulamento.
+
+4. Para efeitos do referido no número anterior, os documentos comprovativos da despesa devem ser apresentados no prazo máximo de 90 dias úteis, contados a partir da data do pagamento do financiamento público.
+
+5. Os pagamentos à entidade promotora, relativos a despesas elegíveis referentes a obras em infra-estruturas, são efectuados de acordo com o disposto no n.º 3.
+
+8. Podem ser efectuados adiantamentos à entidade promotora após a assinatura do contrato de comparticipação financeira, desde que devidamente justificados, aplicando-se o disposto nos n.os 3 e 4, com as devidas adaptações.
+
+9. Os adiantamentos são pagos em parcelas, no máximo de quatro, com um valor mínimo correspondente a 15% do investimento elegível, excepto quanto à última parcela que não pode ser inferior a 20% e que apenas poderá ser paga após apresentação e validação dos documentos a que se referem os n.os 4 e 7, referentes a todo o financiamento público.».
+
+2. A presente portaria produz efeitos a partir da data da sua publicação.
+
+Secretaria Regional do Trabalho e Solidariedade Social.
+
+Assinada em 18 de Junho de 2010.
+
+A Secretária Regional do Trabalho e Solidariedade Social, Ana Paula Pereira Marques.

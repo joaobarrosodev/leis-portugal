@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '64'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-1997-30907518
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/38-1997-30907518
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 759c7f6379c68ca89f640755d5f5548b06b9eea93517338e6fdd66a5b231c7f5
+  source_sha256: 26aeb58eb610ec1f0a6f7171034ae0300522f2bc321d60b25983984d81f2d19b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:28Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 38/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-005-S0.pdf)
+
+A Portaria n.º 56/92, de 1 de Outubro, criou um novo sistema de incentivos destinado à promoção dos produtos açorianos nos mercados prioritários neta definidos.
+
+A concretização desses apoios está dependente das disponibilidades orçamentais, tornando-se necessário fixar os limites das ajudas a conceder até 30 de Setembro de
+
+Assim, de acordo com o disposto no n.º 5 da Portaria n.º 56/92, de 1 de Outubro, na autorização n.º 92/0-261/07 da Comissão das Comunidades que, no âmbito das disposições dos artigos 92.º e 93.º do Tratado de Roma, aprovou o referido sistema de incentivos, determino:
+
+1- As comparticipações financeiras a conceder nos termos da Portaria n.º 56/92, de 1 de Outubro, serão as seguintes:
+
+a) Até 25% do montante das despesas relativas aos apoios estabelecidos nas alíneas a) e b) do
+
+b) Até 30% do montante das despesas relativas aos apoios estabelecidos na alínea f) do nº1;
+
+c) Até 35% do montante das despesas relativas aos apoios estabelecidos nas alíneas c) do nº;
+
+c) Até 40% do montante das despesas relativas aos apoios estabelecidos nas alineas d) e ejdo
+
+2- O presente despacho normativo produz efeitos até 30 de Setembro de 1997.
+
+20 de Janeiro de 1997.- O Secretário Regional da Economia, Duarte José Botelho da Ponte.
+
+ee
+
+\= ——me o —T——————

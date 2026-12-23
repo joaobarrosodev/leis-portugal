@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2593'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-132-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-132-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/79-2010-31761248
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/79-2010-31761248
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-132-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d3dfbad60a21bfc4ec69fd81ea88d6ac5706085505c7ed2d3aae094a5ce7ad21
+  source_sha256: 905a3d344ff46574362bc0291aeb411c2094df16c7b6ac7bc1ea4b44ef18c9ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,69 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:44Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 79/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-132-S0.pdf)
+
+Considerando a necessidade de regulamentação do Decreto Legislativo Regional n.º 20/2010/A, de 31 de Maio, que introduz regras de transparência na aquisição de publicidade pelos serviços da administração regional e local;
+
+Considerando que, nos termos do artigo 6.º do referido diploma, a regulamentação necessária à correcta execução daquelas normas é aprovada pelo membro do Governo Regional com competência em matéria de Comunicação Social;
+
+Considerando que, de acordo com o alínea b) do n.º 1 do Decreto Regulamentar Regional n.º 25/2008/A, de 31 de Dezembro, que aprova Orgânica do X Governo Regional dos Açores, a competência em matéria de Comunicação Social é exercida pelo Secretário Regional da Presidência.
+
+Assim:
+
+Nos termos do disposto no artigo 6.º do Decreto Legislativo Regional n.º 20/2010/A, de 31 de Maio, articulado com o disposto na alínea b) do n.º 1 do Decreto Regulamentar Regional n.º 25/2008/A, de 31 de Dezembro, manda o Governo Regional, pelo Secretário Regional da Presidência, o seguinte:
+
+###### Artigo 1.º — Objecto
+
+O Decreto Legislativo Regional n.º 20/2010/A, de 31 de Maio, que introduz regras de transparência na aquisição de publicidade pelos serviços da administração regional e local, é regulamentado nos termos da presente portaria.
+
+###### Artigo 2.º — Relatório Anual
+
+O Relatório previsto no artigo 4.º do Decreto Legislativo Regional n.º 20/2010/A, de 31 de Maio, será emitido até 31 de Março do ano seguinte ao que se refere.
+
+###### Artigo 3.º — Dever de colaboração
+
+1 – Para efeitos do disposto no artigo 5.° do Decreto Legislativo Regional n.º 20/2010/A, de 31 de Maio, até 15 de Fevereiro de cada ano, as entidades públicas sujeitas ao dever de colaboração enviarão ao membro do Governo Regional com competência em matéria de Comunicação Social os seguintes elementos referentes ao ano anterior:
+
+a)Identificação da entidade pública adquirente
+
+b)Órgão de comunicação social a quem foi adquirido;
+
+c)Entidade proprietária do órgão de comunicação social;
+
+d)Preço da aquisição;
+
+e)Data da publicação, difusão ou transmissão da mensagem.
+
+2 – Os órgãos de comunicação social sujeitos ao dever de colaboração imposto pelo artigo
+
+5.° do Decreto Legislativo Regional n.º 20/2010/A, de 31 de Maio, enviarão em prazo não superior a 15 dias a contar da respectiva notificação qualquer dos elementos constantes do artigo anterior, quando solicitados pelo membro do Governo Regional com competência em matéria de Comunicação Social.
+
+3 – Os elementos elencados no n.º 1 do presente artigo podem ser enviados electronicamente, através de formulário adequado a disponibilizar no portal do Governo Regional pelo departamento do Governo Regional com competência em matéria de Comunicação Social.
+
+###### Artigo 4.º — Entrada em vigor
+
+A presente Portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretário Regional da Presidência.
+
+Assinada em 10 de Agosto de 2010.
+
+O Secretário Regional da Presidência, André Jorge Dionísio Bradford.

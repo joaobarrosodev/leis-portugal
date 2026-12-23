@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1283'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/112-2014-32001285
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/112-2014-32001285
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e38775c0898f7efbb62009bd61d1fe2599b4573dfa4bdbcd5c6c8aad880ad581
+  source_sha256: 120fc659997011c9b66022bc7e6de373ee02448e7be7116ab545d4ced0abcaa3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:22Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 112/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-073-S0.pdf)
+
+Por Resolução do Conselho do Governo n.º 93/2012 de 28 de junho, foi adjudicada a empreitada de “Ampliação do porto de pesca de Rabo de Peixe”, ao agrupamento composto pelas sociedades TECNOVIA AÇORES – SOCIEDADE DE EMPREITADAS, S.A. / SOMAGUE EDIÇOR – ENGENHARIA, S.A. / MARQUES, S.A., pelo valor de €14.025.000,01 (catorze milhões, vinte e cinco mil euros e um cêntimo), a que acresce IVA à taxa legal em vigor, pelo prazo de execução de 730 (setecentos e trinta) dias.
+
+Considerando que, conforme informação da Fiscalização da Obra, de forma a garantir a plena operacionalidade daquele porto, é imprescindível proceder à realização de trabalhos de
+
+suprimento de erros e omissões detetados no momento da execução dos trabalhos, relativos ao solo marítimo;
+
+Considerando que a percentagem do valor dos trabalhos de suprimentos de erros e omissões, de 1,70% do preço contratual, não ultrapassa o limite quantitativo previsto no n.º 3 do artigo 376.º do Código dos Contratos Públicos e não determina a prorrogação do prazo de execução.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas d) e e), do n.º 1, do artigo
+
+90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º 1 do artigo 21.º do Decreto Legislativo Regional n.º 2/2014/A, de 29 de janeiro, em conjugação com o preceituado nos artigos 35.º e 36.º do Código do Procedimento Administrativo e alínea a), do n.º 1 do artigo 15.º do Decreto Regulamentar Regional n.º 4/2014/A, de 14 de fevereiro, nos artigos 310.º e 376.º a 378.º todos do Decreto-Lei n.º 18/2008, de 29 de janeiro, conjugados com o artigo 21.º do Decreto-Lei n.º 197/99, de 8 de junho, o Conselho do Governo resolve:
+
+1 - Autorizar a realização de trabalhos de suprimento de erros e omissões necessários à boa conclusão da empreitada de “Ampliação do porto de pesca de Rabo de Peixe”, pelo valor de €238.196,09 (duzentos e trinta e oito mil, cento e noventa e seis euros e nove cêntimos), a que acresce IVA à taxa legal;
+
+2 - Autorizar a celebração do respetivo contrato, e delegar poderes no membro do governo responsável pelas pescas para aprovar a sua minuta, bem como para nele outorgar em nome e em representação da Região Autónoma dos Açores;
+
+3 - Delegar no membro do Governo Regional competente em matéria de pescas, relativamente à empreitada identificada, as competências para a prática de todos os atos que nos termos do Código dos Contratos Públicos e regras especiais da contratação pública na Região Autónoma dos Açores sejam atribuídos ao dono da obra.
+
+4 - A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas, em 24 de junho de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

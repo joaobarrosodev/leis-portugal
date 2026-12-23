@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1155'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-068-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-068-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/50-2008-31523075
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/50-2008-31523075
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-068-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 60dd05026230a187b6d835a31ec30189e52f76d4c6662c8dd80e1d2a2de30ab3
+  source_sha256: c8841a916ee1bf71e1599ae65f53ef3402f7b4f9c611111eef7b6f42a22780cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:52Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 50/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-068-S0.pdf)
+
+A EUROSCUT AÇORES – Sociedade Concessionária da SCUT dos Açores, S.A., doravante designada apenas por EUROSCUT AÇORES, é concessionária para a concepção, construção, financiamento, conservação e exploração dos Lanços e conjuntos viários associados na ilha de
+
+São Miguel, em regime de portagem sem cobrança ao utilizador, definidos na Base II, anexa ao Decreto Legislativo Regional n.º 44/2006/A de 2 de Novembro;
+
+Considerando que o contrato de concessão entre a EUROSCUT AÇORES – Sociedade Concessionária da SCUT dos Açores, S.A. e a Região Autónoma dos Açores foi celebrado em 15 de Dezembro de 2006;
+
+Considerando que uma das obras que integra o objecto da concessão outorgada à EUROSCUT AÇORES é a da “Variante à Vila Franca do Campo” conforme previsto na subalínea iii) da alínea a) do n.º 2 da Base II, anexa ao Decreto Legislativo Regional n.º 44/2006/A de 2 de Novembro;
+
+Considerando que está consignado no n.º 2 da Base XXI, anexa ao Decreto Legislativo Regional n.º 44/2006/A de 2 de Novembro, que são de utilidade pública com carácter de urgência todas as expropriações a realizar para o estabelecimento da concessão;
+
+Considerando que, nos termos da referida Base XXI, compete à concessionária, como entidade expropriante, a condução e realização dos processos expropriativos dos bens ou direitos necessários ao estabelecimento da concessão;
+
+Considerando que, em 26 de Fevereiro de 2008, foi requerido, pela EUROSCUT AÇORES, ao Governo Regional dos Açores a declaração de utilidade pública, com carácter de urgência, dos prédios necessários à execução do “Lanço 1.7 – Variante a Vila Franca do Campo”, bem como a afectação à concessão de um bem imóvel da Região Autónoma dos Açores, por igualmente necessário à execução da referida obra;
+
+Considerando que urge, assim, proceder à expropriação das parcelas necessárias à execução dos trabalhos inerentes ao projecto de execução da referida obra de forma a assegurar-se a prossecução ininterrupta dos mesmos e o cumprimento dos prazos fixados para a abertura do tráfego;
+
+Considerando que o projecto de execução de expropriações do “Lanço 1.7 – Variante a Vila Franca do Campo”, do qual fazem parte integrante as plantas parcelares VVFC-P20.1.0-SC13-001 a VVFC-P20.1.0-SC13-004 e respectivo mapa de áreas, foi aprovado por despacho do Secretário Regional da Habitação e Equipamentos, de 13 de Fevereiro de
+
+Considerando que os prédios necessários à construção da obra em apreço, os seus proprietários e demais interessados conhecidos se encontram identificados nas plantas parcelares VVFC-P20.1.0-SC13-001 a VVFC-P20.1.0-SC13-004 e respectivo mapa de áreas, anexos à presente resolução;
+
+Considerando que os encargos a suportar, pela EUROSCUT AÇORES, com as expropriações, se estimam em €3.089.413,15, encontrando-se caucionado o fundo indispensável para o pagamento das indemnizações a que houver lugar, em conformidade com
+
+o n.º 2 do artigo 12.º do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de Setembro.
+
+Assim, nos termos da alínea bb) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e dos artigos 15.º e 90.º, n.º 1, ambos do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de Setembro, o Conselho do Governo resolve:
+
+1. Declarar a utilidade pública, com carácter de urgência, da expropriação dos bens imóveis e direitos a eles inerentes, identificados nas plantas parcelares VVFC-P20.1.0-SC13-001 a VVFC-P20.1.0-SC13-004 e respectivo mapa de áreas anexos à presente resolução, da qual fazem parte integrante, por necessárias à execução do “LANÇO 1.7 – Variante a Vila Franca do Campo”, que integra o objecto da concessão outorgada à EUROSCUT AÇORES – Sociedade Concessionária das SCUT dos Açores, SA, conforme previsto na subalínea iii) da alínea a) do n.º 2 da Base II, anexa ao Decreto Legislativo Regional n.º 44/2006/A, de 2 de Novembro, com excepção do bem imóvel referido no número seguinte.
+
+2. Declarar a afectação à concessão do bem imóvel da Região Autónoma dos Açores, identificado como parcela 27, nas plantas parcelares e respectivo mapa de áreas mencionados no número anterior, por igualmente necessário à execução da referida obra.
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 17 de Março de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexos

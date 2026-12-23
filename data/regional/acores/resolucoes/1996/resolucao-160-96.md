@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '594'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/160-1996-30924600
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/160-1996-30924600
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 31c8e490fbc37b8c927002fbb53f00592ba8f118c04ed665efbe5e519faea8ef
+  source_sha256: e84046c18d7f2b0586deb9b2c794c2868bc871df441cb32a2a38063891b85ad5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:35Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 160/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-032-S0.pdf)
+
+Considerando a relevante importância patrimonial, arquitectónica e funcional do Palácio de Sant'Ana, sede da Presidência do Governo, e a necessidade de implementar no mesmo, com carácter de muita urgência, um Sistema de Detecção de Incêndios e de Intrusão;
+
+Considerando que as caracteristicas arquitectónicas, patrimoniais e construtivas do Patácio de Sant'Ana restringem, fortemente, a exequibilidade dos processos normais de elaboração de um projecto específico e a consequente definição dos termos de referência para os trabalhos a executar;
+
+Considerando, ainda, que a empresa Azolectra, Lda., é a que, no mercado da Região, reúne as condições de idoneidade e
+
+capacidade para conceber, projectar e executar os referidos trabalhos, devidamente enquadrados, numa metodologia de trabalho adequada às circunstâncias operacionais.
+
+Assim, ao abrigo do disposto na alínea h) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Autorizar a concretização de um ajuste directo, através de consulta, à empresa Azolectra, Lda., com base na alinea bjdo n.º 2 do artigo 52.º do Decreto-Lei n.º 405/193, de 10 de Dezembro, para a execução dos trabalhos referentes ao Sistema de Detecção de Incêndios e de Intrusão do Palácio de Sant'Ana.
+
+2- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 24 de Julho de 1996.- -O Presidente do Governo, Alberto Romão Madruga da Costa.

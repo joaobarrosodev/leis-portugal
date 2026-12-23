@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '197'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-017-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8-2014-31984140
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8-2014-31984140
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 10ce8fcf1a71d202d0bf72d781fb4c79be33930d92ac7b7535e7ff39cbde86e3
+  source_sha256: e44f6f7d7e3350a025bf9ca533d67b8f706397f884edbc991aedf4b842222043
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,61 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:16Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 8/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-017-S0.pdf)
+
+A Portaria N.º 26/2008 de 18 de março, com as alterações introduzidas pela Portaria n.º 113/2012 de 31 de dezembro, aprovou o Regulamento da Medida 2.1 – “Manutenção da Atividade Agrícola em Zonas Desfavorecidas”, do Eixo 2: “Melhoria do Ambiente e da Paisagem Rural”, do Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013 (PRORURAL);
+
+Considerando que o referido programa vigorou até 31 de dezembro de 2013 e que o programa de desenvolvimento rural, referente ao período 2014-2020, ainda não se encontra aprovado e não se prevê quando venha a ocorrer em virtude da legislação comunitária de suporte ainda não ter sido toda aprovada;
+
+Considerando que o Regulamento (UE) n.º 1310/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro, que estabelece certas disposições transitórias relativas ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), prevê que os Estados- -Membros podem continuar a assumir, em 2014, novos compromissos jurídicos para com os beneficiários, relativamente a determinadas medidas, entre as quais a medida “Manutenção da Atividade Agrícola em Zonas Desfavorecidas”, nos termos dos programas de desenvolvimento rural adotados com base no Regulamento (CE) n.º 1698/2005, do Conselho, de 20 de setembro, e que as despesas resultantes desses compromissos são elegíveis para contribuição do FEADER no período de programação 2014-2020;
+
+Considerando que o mesmo Regulamento dispõe que os compromissos a assumir no âmbito da medida “Manutenção da Atividade Agrícola em Zonas Desfavorecidas”, passa a ser anual;
+
+Considerando que alguns beneficiários terminaram os seus compromissos em 2013 e a possibilidade de existirem novos beneficiários, torna-se necessário criar as condições regulamentares, para poderem beneficiar destes apoios em 2014;
+
+Assim, ao abrigo do disposto na alínea da alínea l) do nº 1 do artigo 90 do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 4 do artigo 4.º do Decreto-Lei n.º 37-A/2008, de 5 de março, e do nº 12 da Resolução do Conselho do Governo n.º 35/2008, de 5 de março, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional dos Recursos Naturais, o seguinte:
+
+###### Artigo 1.º
+
+1. É permitido, no ano 2014, a apresentação de pedidos de apoio à medida 2.1 – “Manutenção da Atividade Agrícola em Zonas Desfavorecidas”, do Eixo 2: “Melhoria do
+
+Ambiente e da Paisagem Rural”, do Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013 (PRORURAL).
+
+2. Os apoios previstos no n.º anterior respeitam a compromissos anuais.
+
+###### Artigo 2.º
+
+1. Aos apoios concedidos nos termos do artigo anterior, aplicam-se as condições previstas no Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013 (PRORURAL), regulamentados pela Portaria n.º 26/2008 de 18 de março e respetivas alterações.
+
+2. O prazo para a apresentação dos pedidos é fixado nos termos do disposto no artigo 8.º do Regulamento anexo à referida Portaria
+
+###### Artigo 3.º
+
+A aprovação e o pagamento dos apoios objeto do presente diploma ficam sujeitos à aprovação do Programa de Desenvolvimento Rural para a Região Autónoma dos Açores, para o período 2014-2020.
+
+###### Artigo 4.º
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional dos Recursos Naturais.
+
+Assinada em 11 de fevereiro de 2014.
+
+O Secretário Regional dos Recursos Naturais, Luís Nuno da Ponte Neto de Viveiros.

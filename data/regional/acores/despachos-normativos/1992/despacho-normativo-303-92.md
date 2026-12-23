@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1049'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-052-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/303-1992-30936691
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/303-1992-30936691
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: df53aa518cd05b6a69044eff88f9a7e506e2fab805ea07ce9ee33459e4676cc4
+  source_sha256: a1838a124c58418bab1c2ddb403b6101bb84d62712036dbe5ced156e2ac3c56e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:43Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 303/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-052-S0.pdf)
+
+Considerando que através da decisão da Comissão das Comunidades Europeias C (92) 1947, de 5 de Outubro de 1992, toi aprovada uma contribuição do Fundo Europeu de Orientação e Garantia Agrícola (Secção Orientação) para financiamento do Programa Operacional - Reestruturação da vinha, adiante designado por PO, relativo à reestruturação da vinha nas Regiões Autónomas dos Açores e da Madeira;
+
+SERENO S2- 24-12-1992
+
+Considerando que o Programa Operacional - Reestrutu- h Remeter os processos aprovados ao IFADAP, ração davinha no continente já foi implementado por despacho do-Ministro da Agricultura de 10 de Dezembro de 1991, publicado no Diário da República, |l série, n.º 294, de 21 de entidade a quem compete celebrar o contrato e efectuar o respectivo pagamento;
+
+9) - Proceder ao acompanhamento, controlo e avaliação Dezembro de 1991, definindo a sua forma de gestão; do PO e fiscalizar a execução dos projectos
+
+Considerando a urgência em definir igualmente os pro- aprovados; cedimentos a adoptar na Região Autónoma dos Açores no âmbito da aprovação de projectos ao abrigo do respectivo
+
+h)' Elaborar os relatórios semestrais, anuais e final do PO, os quais devôm ser enviados ao organismo PO. nacional responsável pela coordenação do Pro-
+
+Determino o seguinte: grama Operacional;
+
+à Garantir uma divulgação adequada à acção e formação dos técnicos envolvidos indispensáveis à
+
+realização dos objectivos do PO.
+
+1. “A coordenação regional da execução do PO é da responsabilidade da direcção regional do Desenvolvimento Agrário, competindo-lhe designadamente:
+
+2. Oprazo de recepção dos processos de candidatura
+
+termina em 31 de Dezembro de 1993.
+
+3. AsSecretaria Regional da Agricultura e Pescas, proa) Coordenar a execução do PO;
+
+b) Emitir as instruções e demais documentação
+
+necessária à elaboração dos projectos e a sua tramitação;
+
+c) Verificar os aspectos técnicos e formais dos projectos de candidatura à luz do disposto no PO e decidir em conformidade;
+
+d) Calcular os montantes das ajudas;
+
+6) Dar conhecimento da decisão ao respectivo viticuitor;
+
+videnciará pela transferência oportuna, para o IFADAP, emtermos a acordar com este Instituto, das verbas correspondentes à comparticipação do orçamento regionalno financiamento deste programa.
+
+7 de Dezembro de 1992. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima. automático

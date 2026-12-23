@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '975'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-052-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-052-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/85-2014-31999588
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/85-2014-31999588
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-052-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dd5a6a55c72351b39346baf1c295d620fee2bbdfe264129a1389fdd3762b196d
+  source_sha256: 462f6e2bfc933430003c5a7ae24d0f3e0f050816af9aef72ba1bd11235f7591b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:20Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 85/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-052-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um prédio urbano conhecido como “Armazém da Batata”, sito à Chã da Rocinha, freguesia de Ponta Garça, concelho de Vila Franca do Campo, inscrito na matriz predial urbana sob o artigo 1429º;
+
+Considerando que o referido armazém tem estado afeto à Secretaria Regional dos Recursos Naturais, entidade que de momento não tem interesse no mesmo;
+
+Considerando que o já mencionado armazém está há já algum tempo a ser utilizado pela “TERRA VERDE – Associação de Produtores Agrícolas dos Açores, entidade que dele necessita para apoio às atividades que desenvolve, nomeadamente à horticultura, fruticultura e floricultura;
+
+Considerando, finalmente, o estipulado no Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, designadamente no artigo 5.º quanto à cedência de utilização.
+
+Assim, no uso das competências que lhe são atribuídas pela alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Autorizar, nos termos dos n.ºs 2 e 3 do artigo 5.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, a cedência de utilização do armazém acima referido à Associação TERRA VERDE.
+
+2- A cedência ora autorizada transmite a mera posse do imóvel, continuando o mesmo a integrar o património da Região Autónoma dos Açores.
+
+3- A conservação do imóvel é responsabilidade da Associação TERRA VERDE.
+
+4- O imóvel, cuja cedência de utilização ora é autorizada, reverterá para a posse do Governo Regional se não for utilizado para o fim a que se destina ou se a Região dele necessitar.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 14 de abril de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

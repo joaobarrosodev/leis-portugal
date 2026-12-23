@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '627'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/28-2003-31139253
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/28-2003-31139253
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cb9baf0a50b121e4f49a7f86a29ee11dbd666ff4378168a69c8d27385debe58d
+  source_sha256: 13da77a279caf21552279497e3ea6fc263d666cd40fdf4bde6c3e9eaf8ae182e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,71 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:44Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 28/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-017-S0.pdf)
+
+Considerando as condições edafo-climáticas da Região para a produção de batata e a tradição que esta cultura
+
+agrícola apresenta no arquipélago, bem como o peso sócio-
+
+-económico que esta representa;
+
+Considerando que os agricultores açoreanos, de um modo geral, dominam e encontram-se identificados com as técnicas culturais exigidas para este tipo de cultura;
+
+Considerando que o aperfeiçoamento desta cultura provoca excessos de produção, na variedade de batata de consumo conduzindo a dificuldades de escoamento, especialmente na ilha de São Miguel;
+
+Considerando que as dificuldades de escoamento não se devem à falta de qualidade da produção mas, ao excedente de batata de consumo nos mercados tradicionais;
+
+Considerando que se trata de um produto difícil de armazenar e conservar e que, por isso, torna-se necessário escoá-to, adoptando medidas tendentes à regularização do mercado, por forma a assegurar os rendimentos dos agricultores que vivem em grande parte daquela cultura;
+
+Assim, manda o Governo da Região Autónoma dos Açores, ao abrigo da alínea 2) do Estatuto Político-Administrativo da Região, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+É concedida uma ajuda à batata de consumo produzida em São Miguel, nos seguintes montantes:
+
+a) 0,03 €/kg de peso líquido de batata comercializada para as restantes ilhas;
+
+b) 0,06 €/Kg de peso líquido de batata comercializada para fora da Região.
+
+###### Artigo 2.º
+
+A ajuda prevista neste diploma aplica-se até ao limite máximo de 900 toneladas de batata produzida no ano de 2002 e comercializada até 31 de Março de 2008.
+
+###### Artigo 3.º
+
+Os pedidos de concessão da ajuda, deverão ser entregues na Direcção de Serviços de Protecção das Culturas, sita à Quinta de São Gonçalo, Ponta Delgada, até quinze dias após a entrada em vigor do presente diploma.
+
+###### Artigo 4.º
+
+O montante da ajuda será determinado com base no registo existente no Instituto de Alimentação e Mercados Agrícolas, efectuado de acordo com os documentos comprovativos de concretização da comercialização entregues naquele Instituto.
+
+###### Artigo 5.º
+
+O pagamento desta ajuda é suportado pela dotação inscrita no programa 3 - diversificação agricola, projecto 03.01, diversificação da produção agrícola, acção 3.1.2 — novas culturas, do plano de investimentos da Secretaria Regional da Agricultura e Pescas.
+
+###### Artigo 6.º
+
+O presente diploma entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 2 de Abril de 2008.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amara! Rodrigues.

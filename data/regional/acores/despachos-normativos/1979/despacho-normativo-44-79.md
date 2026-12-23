@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '119'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/44-1979-30999343
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/44-1979-30999343
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 28daeec3d128a1df734716e23e33faecfdfb0fca28f707d4a97bbaab300dea6f
+  source_sha256: 77cad319316eeaa8e08057d9635f776815f2bb787b1d598395d91409b8b719de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:50Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 44/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-015-S0.pdf)
+
+\+
+
+Convindo detinir as condições em que é possivel o transporte de trabalhadores do sector agro-pecuário, de e para o local de trabalho nos veiculos normalmente afectos a este sector, determino o seguinte:
+
+1.º — | — E autorizado o transporte de trabalhadores em reboques agricolas nas seguintes condições:
+
+a) Com licença prévia das Delegações de Viação e Transportes;
+
+b) Com tractoristas encartados;
+
+c) Cóm fixação do número de trabalhadores e transportar sentados; '
+
+.d) Com a velocidade máxima de 15 Km/hora;
+
+e) Com cobertura de seguro contra acidentes de trabalho que abranja o transporte dos trabalhadores empcausa;
+
+2 — E autorizado o transporte em cada reboque de um trabalhador por cada 1 U0O Kgs. de carga útil, com um máximo de 5 (cinco) e permitindo-se sempre o minimo de 2 (dois). : '
+
+2.º — E autorizado, a utulo excepcional, o transporte de dois trabalhadores na caixa de carga por vezes acoplada aos tractores agricolas, nas condições especiais seguintes:
+
+a) Com tractoristas encartados;
+
+b) Com a velocidade máxima de 15 Km/hora;
+
+c) Com cobertura de seguro contra acidentes de trabalho que abranja o transporte dos trabalhadores em causa;
+
+d) Com obrigatoriedade de os trabalhadores irem sentados e, caso simultaneamente sejam transportadas bilhas, estarem protegidos por armação metalica que poderá ser amovivel.
+
+3º — A transgressão de qualquer das disposiçõ y presente despacho deve ser considerada como cado da à violação do art. $.º e seus $$ do Regulamento de Transportes em Automóveis e, portanto, punida nos termos do art.” 213.º de mesmo Regulamento.
+
+|
+
+Secretaria Regional dos Transportes e Turismo, 14 de Maio de 1979. — O Secretário Regional dos Transportes e Turismo, Manuel António Meireles Martins Mota.

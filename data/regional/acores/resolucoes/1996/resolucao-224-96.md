@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '749'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/224-1996-30926412
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/224-1996-30926412
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 891db780d4ed4db604cda69c3a6c7ba5d37e22b9a98a4dd246a9ac3d9cb79467
+  source_sha256: 115e8e40aed51a8e512b183c5cb83bf3321af3466b5860dd574f636fc888c1dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:50Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 224/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-039-S0.pdf)
+
+Considerando que o preço de venda do cimento na Região Autónoma dos Açores é calculado com base numa distribuição normal do seu consumo pelas diversas ilhas, tendo em conta que este é menor naquelas para onde o custo do transporte é mais elevado;
+
+\=D NSERIE-Nº39 -26-9-1996
+
+Considerando que, quando o consumo aumenta
+
+significativamente nessas mesmas ilhas, devido à realização de obras de grande vulto, o preço convencionado deixa de poder ser praticável;
+
+Considerando que a situação acima descrita se verificou na ilha das Flores, onde decorreu a empreitada de construção das infraestruturas de transportes;
+
+Considerando, ainda, que à data da indicação dos preços para elaboração das propostas para aquele empreendimento, nem a Cimentaçor, empresa fornecedora, nem a Sociedade de Empreitadas Somague, SA, posterior adjudicatária da obra, tiveram em conta que as grandes quantidades de cimento, necessárias para uma realização daquela envergadura, teriam que suportar, inevitavelmente, um sobrecusto derivado dos grandes encargos com o seu transporte;
+
+Considerando, por outro lado, que pela Resolução n.º 181/190, de 26 de Dezembro, o Governo resolveu, suportar o sobrecusto anteriormente mencionado através da obra, até ao montante total estimado de 410.000 contos, procedendo--Se para tanto à revisão do contrato com a Somague, SA, a fim de, conforme a equidade, se obter a compensação do aumento dos encargos com o transporte do cimento que ficarão de sua conta;
+
+Considerando, finalmente, que também foi autorizada a celebração de adicional ao contrato respectivo, no qual foram fixadas as condições da referida revisão.
+
+Assim, no uso dos poderes que lhe são concedidos pela alínea h) do artigo 56.º do Estatuto'Político-Administrativo da Região Autónoma dos Açores, ao abrigo do disposto nos artigos 7.º e 8.º do Decreto-Lei n.º 55/95, de 29 de Março, conjugado com a alinea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Govemo resolve:
+
+1- Aprovar, para efeitos de pagamento à Cimentaçor, através de liquidação à Somague, SA, a verba de 4 5235475, a acrescentar o IVA à taxa legal em vigor, referente a sobrecustos de transporte de cimento.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Horta, 3 de Setembro de 1996. -
+
+- O Presidente do Governo, Alberto Romão Madruga da Costa.

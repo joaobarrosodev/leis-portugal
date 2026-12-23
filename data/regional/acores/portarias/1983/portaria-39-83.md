@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '186'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/39-1983-30978222
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/39-1983-30978222
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3d07ca26270b307d069f2c6291601d993100b50e15b3cf3437b3685e6c4284db
+  source_sha256: d0a2eb5baa1ae67f8e77af59950e0e7c766cfdf0e7df4e6c21c676e03f6ef7c2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:13Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 39/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-025-S0.pdf)
+
+Sendo necessário rever Os preços de tabaco que a Fábrica de Tabaco Micaelense está a produzir por contrato e sob licença da Empresa Industrial de Tabacos,
+
+Manda o Govemo Regional dos Açores, pelos Secretários Regionais das Finanças e do Comércio e Indústria, ao abrigo da alínea d) do art.º 229.º da Constituição, o seguinte:
+
+1º — Os preços de venda ao público nos Açores
+
+dos tabacos SG e SG gigante que, para efeitos fiscais, se enquadram nas categorias B e A2, são os seguintes, por embalagem de 20 cigarros:
+
+2.º — Esta portaria entra em vigor no dia 15 de Julho de 1983.
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, aos 4 de Julho de 1983. — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.
+
+ST A 7] ae aa e ET O a Tee e e]

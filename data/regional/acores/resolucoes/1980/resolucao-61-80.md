@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '258'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/61-1980-30997647
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/61-1980-30997647
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 985c672b887a1b204344e7a9388264e353ca2f917ee43bfec09b0d2d1507986f
+  source_sha256: f1c25895d262a5ba9291a7fd82e742e0e7af59c63dd270bd378bbe6e9f3b4e0a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:11Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 61/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-024-S0.pdf)
+
+Considerando que a publicação do Decreto Regulamentar Regional n.º 16/80/A, de 26 de Março, só foi feita no «Jornal Oficial» a 13 de Maio; -
+
+Considerando que, por esse facto, alguns industriais da Região ficaram impedidos de, atempadamente, concorreram ao apoio financeiro directo instituído pelo Decreto Regional n.º 26/79/A, de 15 de Dezembro, e visando acções e empreendimentos que se enquandrem dentro das linhas gerais do fomento industrial, mediante investimentos produtivos, conforme a regulamentação estabelecida naquele primeiro diploma;
+
+O Governo Regional dos Açores reunido em Conselho, no dia 1 de Julho de 1980, resolveu:
+
+Prorrogar o prazo de apresentação dos pedidos de apoio até ao dia 15 de Julho; data em que se completam sessenta dias após a publicação da referida regulamentação no « Jornal Oficial». Presidência do Governo Regional, 1 de Julho de 1980, o Presidente do Governo Regional, João Bosco Mota Amaral.

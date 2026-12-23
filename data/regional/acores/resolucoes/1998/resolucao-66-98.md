@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '321'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/66-1998-31011658
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/66-1998-31011658
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0324e7330b84113182cc2e69f12fece21ad1505b2ff576b89bc93f9ad74b8d2f
+  source_sha256: 6f7a2039ff51cee7bc6f93c1935929133eeeefb0cdcb86a0d564a4d5f868a46d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:07Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 66/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-013-S0.pdf)
+
+Considerando que existem vários organismos que desenvolvem actividade na área cientifica e dão apoio tecnológico ao tecido empresarial açoriano;
+
+Considerando a necessidade de se criarem sinergias na actividade cientifica e tecnológica:
+
+Considerando que actualmente a maioria daqueles organismos já se encontram sediados num espaço conjunto;
+
+Considerando. ainda. que a existência de uma infraestrutura em que se iocalizem diversas instituições ligadas à área cientifica e tecnológica, permitirá uma redução de custos de instalação e funcionamento e um aumento da sua eficácia;
+
+Assim:
+
+Nos termos da alínea 0) do artigo 56.º do Estatuto Político-
+
+- Administrativo da Região Autónoma dos Açores, o Governo Regionaf resolve o seguinte:
+
+1 Criar um grupo de trabalho com a missão de elaborar um relatório sobre a criação de um Parque Tecnológico nos Açores.
+
+2- Orelatório deverá anunciar propostas de medidas concretas com vista à efectiva criação do Parque Tecnológico, apresentando, nomeadamente, os projectos de diplomas que se mostrem necessários à sua efectivação.
+
+3- O grupo de trabalho terá como coordenador um representante da Presidência do Governo Regional, e dele farão parte representantes dos seguintes Secretários Regionais:
+
+- Secretário Regional da Presidência para as Finanças e Planeamento;
+
+- Secretário Regional da Educação e Assuntos Sociais;
+
+- Secretário Regional da Economia;
+
+- Secretário Regional da Agricultura, Pescas e Ambiente;
+
+- Secretário Regiônal da Habitação e Equipamentos.
+
+4 - O relatório deverá estar concluído no prazo de 60 dias. a contar da publicação em Jomal Oficia do despacho que designar todos os membros da Comis-são.
+
+Aprovada em “onselho do Governo. Ponta Delgada.
+
+10 de Março de 1998. - O Presidente do Governo. Carlos Manuel Martins do Vale César.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '912'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/75-2002-31098848
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/75-2002-31098848
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: abe39b242dc1e3ac4d978fdffa1c00669e7df6a9743c346afed1eb128b6dd02c
+  source_sha256: 7cc0a911835b0a5a8a00aaae105840ab74d06886402b084e1a48bfc91e31d013
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:38Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 75/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-032-S0.pdf)
+
+Pelo Decreto Legislativo Regional n.º 21/2002/A, de 25 de Junho, foi regulamentado o regime de realização de estágios pedagógicos integrados em licenciaturas em ensino e dos ramos educacional e de especialização em ensino. Com a aplicação daquele regulamento, deixa a administração regional de ser responsável pelo pagamento dos transportes e alojamento dos alunos estagiários quando estes devam participar em actividades realizadas nas instituições de ensino superior que frequentam ou a elas necessitem de se deslocar por razões administrativas ou do seu percurso académico. Tal situação torna necessário o estabelecimento de uma bolsa de estudo, complementar àquela de que beneficiem no âmbito do ensino superior, destinada a apoiar os alunos que tenham de realizar os seus estágios pedagógicos em escola situada emiilha onde não funcione a instituição de ensino superior que frequentam.
+
+Para a determinação do valor da bolsa usou-se como critério o custo médio das passagens aéreas, o período previsível de estadia em ilha diferente daquela onde estagiam e o custo com o alojamento aquando das deslocações.
+
+Assim, ao abrigo do disposto no n.º 4 do artigo 9.º do Decreto Legislativo Regional n.º 21/2002/A, de 25 de Junho, manda o Governo Regional, pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+1. A presente portaria regulamenta a bolsa de estudo complementar destinada a apoiar a realização em
+
+escolas da rede pública de estágios integrados em cursos superiores especificamente destinados ao ensino, nos moldes estabelecidos pelo Decreto Legislativo Regional n.º 21/2002/A, de 25 de Junho.
+
+2. Beneficia de bolsa complementar o aluno estagiário que cumpra cumulativamente as seguintes condições:
+
+a) Esteja a realizar estágio em curso para o qual tenha sido celebrado protocolo com a administração regional autónoma, nos termos do artigo 3.º do Decreto Legislativo Regional n.º 21/2002/A, de 25 de Junho;
+
+b) O estabelecimento de ensino superior que frequenta não esteja localizado na ilha onde o estágio é realizado;
+
+c) Quando se encontre na situação prevista na alinea anterior tal resulte de razões que não lhe sejam imputáveis.
+
+3. O valor da bolsa é de € 1 500,00 por ano escolar, pago em duas prestações iguais, uma no primeiro trimestre do ano escolar e outra até ao seu termo.
+
+4. Os alunos estagiários, mesmo quando não sejam bolseiros, podem adquirir refeições nas escolas onde estagiem ao preço fixado para o escalão V do apoio social escolar.
+
+5. A presente portaria produz efeitos a 1 de Setembro de 2002.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 15 de Julho de 2002.
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses.
+
+”

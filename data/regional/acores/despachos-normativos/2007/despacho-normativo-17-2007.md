@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '575'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-017-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2007-31379942
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2007-31379942
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bca631ab5f98ece162a5e361917bae6937a5baa6f9f7cecb67c317647f946b83
+  source_sha256: a275191bf442092969cb3c6aaf36822f96e73726a7f2d187f107e2ca518aeb4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:15Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 17/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-017-S0.pdf)
+
+Por deliberação da Mesa da Assembleia Legislativa da Região Autónoma dos Açores, na sua reunião de 30 de Março, foi autorizada a transferência de verbas no Orçamento para o ano de 2007, que consta do mapa anexo.
+
+30 de Março de 2007. - O Presidente da Assembleia Legislativa da Região Autónoma dos Açores, Fernando Manuel Machado Menezes.
+
+Reforços
+
+Dep. Cap. Código Designação Inscrições Anulações (Euros) (Euros)
+
+01.00.00 Despesas com o pessoal:
+
+01.01.00 Remunerações certas e permanentes:
+
+01.01.01a) Deputados 51 000,00
+
+01.01.01b) Subsídio de reintegração 9 000,00
+
+01.01.03 Pessoal do quadros - Regime de função pública 69 000,00
+
+01.01.06 Pessoal contratado a termo 9 000,00
+
+01.01.07 Pessoal em regime de tarefa ou avença 20 000,00
+
+01.01.09 Pessoal em qualquer outra situação 84 000,00
+
+01.03.00 Segurança Social:
+
+01.03.05 Contribuições para a segurança social 16 000,00
+
+02.00.00 Aquisição de bens e serviços:
+
+02.02.00 Aquisição de serviços:
+
+02.02.03 Conservação de bens 30 000,00
+
+06.00.00 Outras despesas correntes:
+
+06.02.03 Outras:
+
+06.02.03c) Provedor da criança acolhida 6 000,00
+
+07.00.00 Aquisição de bens de capital:
+
+07.01.00 Investimentos:
+
+07.01.03 Edifícios 30 000,00
+
+07.01.09 Equipamento administrativo 3 000,00
+
+07.01.10 Equipamento básico 3 000,00
+
+Total 165 000,00 165 000,00
+
+Reforços
+
+Dep. Cap. Código Designação Inscrições Anulações (Euros) (Euros)

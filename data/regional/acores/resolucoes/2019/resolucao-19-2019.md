@@ -18,17 +18,16 @@ official_date: '2019-01-23'
 publication_date: '2019-01-29'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 13/2019, de 2019-01-29, Pág. 407 - 407
-  number: 13/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 13, de 2019-01-29, Pág. 407 - 407
+  number: '13'
   series: I
   supplement: null
   pages: 407-407
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/01/29/118877291.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -49,18 +48,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/19-2019-118877291
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:23Z'
+  retrieved_at: '2026-12-23T01:21:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0babed83e99cfa5a3925194d23eea87a878dbf890895b77c7c16b2e8c71d24fa
+  source_sha256: 7998636b59964a0dfb72247cba9439f9579009edb2f9223f397a81e243819293
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:23Z'
+  generated_at: '2026-12-23T01:21:49Z'
   notes: null
 reuse:
   status: permitted
@@ -76,15 +75,35 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:23Z'
+  checked_at: '2026-12-23T01:21:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 19/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 19/2019 de 29 de janeiro de 2019
+
+O Decreto Legislativo Regional n.º 30/2006/A, de 8 de agosto, prevê a celebração de contratos programa com associações sem fins lucrativos com vista à realização de projetos de interesse público nos domínios da promoção turística, da qualificação dos recursos humanos, da criação de uma oferta estruturada de animação turística, da qualificação da oferta turística da Região e para o suporte de estudos, monitorização e acompanhamento da atividade turística nos Açores.
+
+De acordo com o disposto nos n.os 2 e 3 do artigo 10.º do referido diploma, compete ao Conselho do Governo Regional fixar o limite máximo do montante global das comparticipações financeiras a atribuir para cada uma das tipologias dos programas anteriormente mencionadas, bem como estabelecer as fases de candidatura.
+
+Assim, nos termos das alíneas b) do n.º 1 do artigo 89.º e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e dos n.os 2 e 3 do artigo 10.º do Decreto Legislativo Regional n.º 30/2006/A, de 8 de agosto, o Conselho do Governo resolve:
+
+1 - Fixar em € 4.233.369,00 (quatro milhões, duzentos e trinta e três mil e trezentos e sessenta e nove euros) o limite máximo global das comparticipações financeiras a atribuir no ano 2019 para contratos programa que se enquadrem no artigo 2.º do Decreto Legislativo Regional n.º 30/2006/A, de 8 de agosto.
+
+2 - Determinar que o início da fase de apresentação de candidaturas seja na data de entrada em vigor da presente resolução com o seu término vinte e cinco dias úteis após a respetiva publicação.
+
+3 - Determinar que a entrada das candidaturas, sob pena de exclusão, na Direção Regional do Turismo, seja feita até ao termo do prazo fixado no número anterior.
+
+4 - Delegar na Secretária Regional da Energia, Ambiente e Turismo, com a faculdade de subdelegação, a competência para autorizar a realização das despesas decorrentes dos contratos programas, aprovar as respetivas minutas e proceder à sua outorga, em nome e em representação da Região Autónoma dos Açores.
+
+5 - Determinar que compete à Secretária Regional da Energia, Ambiente e Turismo definir, por despacho, o enquadramento orçamental com os encargos resultantes da celebração dos contratos programa, nos programas que lhe estão adstritos no respetivo Plano Regional Anual.
+
+6 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas, em 23 de janeiro de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

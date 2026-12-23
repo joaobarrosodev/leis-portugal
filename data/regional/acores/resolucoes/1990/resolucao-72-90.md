@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '322'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/72-1990-30941032
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/72-1990-30941032
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 37c378b32004360022844434ff5207b5b2e9c131708b761d0d7c949db805df0d
+  source_sha256: 1ad7d30b8303dc4e73e6983a2affab52fb187e6c9ef1b90a8409095ad8115cd5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:33Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 72/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf)
+
+Considerando as dificuldades transitórias que afectaram a situação financeira do Sindicato dos Trabalhadores das Indústrias de Alimentação, Bebidas e Afins da Região Autónoma dos Açores, impossibilitando-o de dºr cumprimento ao plano de reembolso do subsídio para aquisição de um imóvel para instalação da sua sede;
+
+Assim, e no uso dacompetênciaatribuída pelo artigo
+
+229.8, n.º 1, alínea g), da Constituição, o Governo resolve alterar o n.º 3 da Resolução n.º 37/89, de 30 de Maio, que passa a ter a seguinte redacção:
+
+"3 — O reembolso será efectuado em prestações mensais, sendo as primeiras quinze no valor de 80 000% e as restantes de 150 000$, até integral pagamento, vencendo-se a primeira das prestações no último dia do sexto mês seguinte ao da utilização do subsídio".
+
+Aprovada em Conselho, Ponta Delgada, 9 de Maio de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

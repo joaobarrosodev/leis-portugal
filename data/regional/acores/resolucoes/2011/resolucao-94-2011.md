@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '1903'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-104-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-104-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/94-2011-31810691
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/94-2011-31810691
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-104-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: af5ede5a6042811c6c3bd2e8f1b7045dd6453cf9e739d0d264772b6687e4e590
+  source_sha256: 19218e878ec5e47963be671b6dfdb7eb339052943b2c57a5c3f139f8a273323a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:41Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 94/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-104-S0.pdf)
+
+Considerando a necessidade de proceder de modo contínuo, e mais acentuadamente nos próximos meses, ao acompanhamento dos temas constantes do memorando de entendimento de assistência externa ao país, subscrito pelo Governo da República, pelo Banco Central Europeu, pelo Fundo Monetário Internacional e pela Comissão Europeia;
+
+Considerando que importa escrutinar o seu grau de execução,
+
+a)quer quanto a medidas da responsabilidade dos órgãos de soberania com implicações directas ou indirectas nos Açores,
+
+b)quer quanto a medidas de aplicação territorial no Continente mas que possam ser aplicadas ou adaptadas à região por iniciativa dos órgãos regionais,
+
+c)quer, ainda, quanto às disposições que incumbe ao Governo e à Assembleia Legislativa tomar;
+
+Assim, nos termos das alinhas a), b), d) e h) do nº 1 do artigo 90º do Estatuto Politico Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1.É aprovada a constituição de um Grupo de Monitorização (GM) na dependência do Vice-Presidente do Governo, e coordenada pelo seu representante, com a composição a seguir indicada:
+
+Vice Presidência do Governo Regional – Dr. Fernando Mesquita Gabriel, coordenador;
+
+Secretário Regional da Presidência – Dr. Francisco Tavares, Adjunto;
+
+Secretaria Regional da Educação e Formação – Prof. João Carlos Mateus, Adjunto;
+
+Secretaria Regional da Ciência, Tecnologia e Equipamentos – Dr. Paulo Ribeiro, Adjunto;
+
+Secretaria Regional da Economia – Engº Nuno Ferreira Domingues, Director Regional dos Transportes Aéreos e Marítimos;
+
+Secretaria Regional do Trabalho e da Solidariedade Social – Dra. Lucília Soares, do Instituto para o Desenvolvimento Social dos Açores;
+
+Secretaria Regional da Saúde – Dr. Pedro Costa, Chefe do Gabinete;
+
+Secretaria Regional da Agricultura e Florestas – Dr. Fernando Pontes, Adjunto;
+
+Secretaria Regional do Ambiente e Mar – Dr. Nuno Pacheco, Director do Gabinete de Estudos e Planeamento.
+
+2.Para os efeitos previstos nos considerandos, o GM, em articulação com o Vice-Presidente do Governo, deve expedir para todos os membros do Governo, memorandos de periodicidade semanal, e outros que pontualmente sejam oportunos pela sua especificidade ou urgência, com a informação, os alertas e as recomendações atinentes.
+
+3.Todas as recomendações referidas no número anterior devem ser validadas previamente pelo Presidente do Governo Regional através de processo expedito.
+
+4.A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 15 de Junho de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

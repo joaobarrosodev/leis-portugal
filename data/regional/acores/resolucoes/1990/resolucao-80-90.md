@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '348'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/80-1990-30941592
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/80-1990-30941592
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 99af2297ca6b7cbc61dad2aed74b6cee0e8e25335d82539c7ade821655514501
+  source_sha256: d1130d2d314e307c9384bbf2518ffb7d926709df2f2a7ff0e1259f26a7493645
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:37Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 80/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-025-S0.pdf)
+
+Na adminisiração Regional Autónoma dos Açores, os cargos de chefia administrativa compreendem, para além de actividades de natureza meramente executiva nas diferentes vertentes administrativas, funções nas áreas de organização, gestão e jurídica, a par deexigirem capacidade de liderança e chefia.
+
+stas exigências não podem ser unicamente satisfeitas pela aprendizagem resultante do normal desempenho da carreira administrativa, pelo que se mostra necessário criar um curso de elevado grau técnico-científico, que possibilite aos candidatos a estes cargos os conhecimentos e as capacidades pretendidas.
+
+A criação deste curso possibilitará à Administração formar funcionários devidamente qualificados para preencherem estes cargos de grande impotência para o bom funcionamento dos serviços, e contribuirá, ao mesmo tempo, para a dignificação das chefias adminis \* trativas, assim como para O aumento da sua qualificação.
+
+Tratando-se de um curso de média duração, com .
+
+elevado nível de exigência e com avaliação dos participantes, justifica-se que a sua frequência e consequente aproveitamento devem ser obrigatoriamente ponderados nos concursos de acesso para as diferentes categorias de chefia administrativa, existentes na Administração Regional Autónoma.
+
+Assim, ao obrigo do disposto no artigo 229.8, n.º 1, alínea 8), da Constituição, o Governo resolve:
+
+1 - O “Curso para Chefias Administrativas” do programa de formação da Secretaria Regional da Administração Interna adoptará a designção de "Curso de Graduação para Chefias Administrativas" eadaptar-se-á aos principios definidos na presente resolução.
+
+2- A partir de 1992, nos concursos para os lugares de chefia administrativa, será obrigatoriamente considerada, na avaliação curricular, e com o mesmo peso que a experiência profissional, as habilitações literárias e a classificação de serviço, a nota obtida no Curso mencionado no número anterior.
+
+- A avaliação dos participantes no "Curso de Graduação para Chefias Administrativas" será expressa em “não aproveitamento" e “aproveitamento”, sendo esta última menção qualitativa discriminada entre dez e vinte valores.
+
+4 - Para efeitos de concurso, os candidatos que não possuam o Curso referido anteriormente ou que no mesmo tenham obtida\*não aproveitamento", serão clas - sificados com oito valores.
+
+Aprovada em Conselho, Angra do Heroismo, 23 de Maio de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

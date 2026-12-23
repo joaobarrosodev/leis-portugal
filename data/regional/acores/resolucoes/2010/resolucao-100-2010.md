@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2238'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-110-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-110-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2010-31761203
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/100-2010-31761203
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-110-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 41007db5e1e93c82e6c894e6f4598d2591a9c9882bc4945bd52d9d4523bc4ea0
+  source_sha256: 522e4abe2d7ad36ec7dbd1f91bd02eb740f0dbe57fa62f98c3254a564539f8d6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:27Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 100/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-110-S0.pdf)
+
+Considerando que o Centro de Gestão Financeira da Segurança Social dispõe de uma quota de 680 avos sobre o prédio rústico sito na Rua Dr. Manuel Gregório (antiga Rua Val-Verde), com a área de 13068m2, freguesia e concelho de Santa Cruz da Graciosa;
+
+Considerando o interesse manifestado pela Câmara Municipal de Santa Cruz da Graciosa no sentido de lhe ser cedido o referido prédio para construção de um parque de estacionamento;
+
+Considerando a importância da criação do referido parque de estacionamento, que permitirá alterar e melhorar o estacionamento na Vila de Santa Cruz da Graciosa;
+
+Nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e dos artigos 6.º a 9.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1.Autorizar a cedência, a título definitivo e gratuito, ao Município de Santa Cruz da Graciosa, de uma quota de 680 avos sobre o prédio rústico sito na Rua Dr. Manuel Gregório (antiga Rua Val-Verde), com a área de 13.068m2 de terra e mato, freguesia e concelho de Santa Cruz da Graciosa, inscrito na matriz sob o artigo 5846 e descrito na Conservatória do Registo Predial de Santa Cruz da Graciosa sob o número 1380.
+
+2.O prédio identificado no número anterior destina-se à construção, pela cessionária, de um parque de estacionamento.
+
+3.O incumprimento do disposto no número anterior determina a reversão para a Região Autónoma dos Açores do prédio cedido, livre de quaisquer ónus e encargos.
+
+4.O auto de cessão será elaborado pelos serviços competentes da Direcção Regional do Orçamento e Tesouro e constitui título bastante para efeitos de registo.
+
+5.A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Madalena – Pico, em 29 de Junho de 2010.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

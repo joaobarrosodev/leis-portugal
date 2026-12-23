@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '516'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-1988-30937478
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/142-1988-30937478
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 755e50e2ccabee2f7a1ce4d01c8ea1b72b38023519cc16b060dcaf4b8f0c2a08
+  source_sha256: 276a15ea75271d58096c0e0fa03f04595864bd4d1f0b6579314b599135200c64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:08Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 142/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf)
+
+A Secção Regional dos Açores do Tribunal de Con-- tas, cujo início de funções é recente - 2 de Junho de 1986 -, tem encontrado bastantes dificuldades em recrutar pessoal para OS seus serviços.
+
+Torna-se, assim, necessário dotá-la dos instrumen - tos indispensáveis ao preenchimento dos lugares do seu mapa de pessoal que se encontram vagos.
+
+Nestes termos, o Governo resolve:
+
+1 - Descongelar, durante o ano de 1988, as admissões para os lugares seguintes, constantes do mapa de pessoal aprovado pelo Decreto-Lei nº. 137/82, de 23 de Abril, e alterado pela Portaria nº. 176/88, de 23 de Março:
+
+Técnico Superior de 2!. classe - 3
+
+Escriturário-Dactilógrafo de 2\*. classse - 1
+
+2 - A presente Resclução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho, Ponta Delgada, 27 de Maio de 1988. O Presidente do Governo, João Bosco Mota Amaral.

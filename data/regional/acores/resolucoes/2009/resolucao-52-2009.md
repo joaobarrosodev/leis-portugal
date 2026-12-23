@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '441'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-033-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/52-2009-31591943
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/52-2009-31591943
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 55712c7d6863f6fdadddbf22b0af2fbe78eeb56b6c37519ecc9f6e89dd9ef8cc
+  source_sha256: e1cfab1ae2e44c978ee4fc668c5b76f6442262cc07967e42ba11f85196ed393a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:06Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 52/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-033-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um terreno, sito à Canada Entre Muros, Freguesia de S. Mateus, concelho de Angra do Heroísmo, com a área de
+
+10.648 m2, inscrito na matriz predial sob o artigo P2101/S. Mateus, descrito na Conservatória do Registo Predial de Angra do Heroísmo sob o nº 628/011091 e inscrito a favor da Região pela inscrição G-5;
+
+Considerando que o referido prédio se destina à construção de habitação social;
+
+Assim, nos termos da alínea e) do nº 1 do art. 90 do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar a cedência de propriedade à Sociedade de Promoção e Reabilitação de Habitação e Infra-Estruturas (SPRHI), S.A., do prédio urbano sito à Canada Entre Muros, inscrito na respectiva matriz predial sob o artigo P2101 da freguesia de S. Mateus, descrito na Conservatória do Registo Predial de Angra do Heroísmo sob o nº 628/011091, e inscrito a favor da Região pela inscrição G-5, Ap.01/14112007;
+
+2. Determinar que a referida cedência seja convertida em aumento do capital social da SPRHI, S.A, pelo valor da correspondente avaliação, nos termos dos artigos 28º e 89º do Código das Sociedades Comerciais;
+
+3. Delegar no Vice-Presidente do Governo Regional os poderes para a prática de todos os actos necessários à execução da presente Resolução.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 11 de Fevereiro de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

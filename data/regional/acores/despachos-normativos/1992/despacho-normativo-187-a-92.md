@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '718'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/187-a-1992-30932887
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/187-a-1992-30932887
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c1a467b42579b53eac9e87d80f5fdec7aa0355f1327cb86e7cb8c2aaa3284972
+  source_sha256: 9fd8ab72399f48fc1e54aacd90467c95e1abbfaeced490c83dbdaa98db9ff188
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:30Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 187-A/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-037-S2.pdf)
+
+Pela Resolução n.º 79/91, de 23 de Abril, o Governo resolve alienar as habitações atribuídas aos funcionários e agentes da Administração Regional Autónoma dos Açores.
+
+O processo de alienação vem-se desenvolvendo, contudo, de forma mais morosa que o inicialmente previsto, com óbvios prejuízos para as legítimas expectativas dos seus destinatários.
+
+Urge, deste modo, tomar medidas que salvaguardem regras basilares de justiça e equidade, pelo que se determina:
+
+1- Salvo odisposto no número seguinte, a partir de 1 de Janeiro de 1992 será congelada a importância mensal a pagar pela utilização das habitações atribuídas ao abrigo das portarias a que se refere a Resolução n.º 79/91.
+
+2- A importância mensal à que se refere o número
+
+- anterior será sempre devida e sujeita às correcções -
+
+que forem as previstas, pelos funcionários e agentes não abrangidos pelas disposições daquela resolução bemcomo por aqueles que, notificados, se decidiram pela não aquisição do imóvel que habitam.
+
+3- Os vencimentos Ilquidos a que se refere o n.º 15 da Resolução n.º 79/91 são reportados a 31 de Dezembro de 1991.
+
+13 de Fevereiro de 1992. - O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves. -O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. - O Secretário Regional da Habitação e Obras Públicas, Américo Natalino Pereira de Viveiros.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '154'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/25-1977-31006348
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/25-1977-31006348
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 511f9f7f4eaac22add60e69d9df8d08341ce18ec201ebdee41aa9f3771d24095
+  source_sha256: 7d0dfa354aca82c93688d2b6373803842e4c2d03b711ea450a5a7a23b383870f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,79 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:50Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 25/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-014-S0.pdf)
+
+O Governo Regional reunido em 25 de Outubro de 1977 e nos termos do art.º 3.º do Decreto Regulamentar Regional n.º 22/77/A, de 4 de Agosto, resolveu:
+
+Autorizar os Secretários Regionais das Finanças e do Equipamento Social a proceder a transferências de verbas no Orçamento da Secretaria Regional do Equipamento Social no montante global de 2 000 000$00.
+
+Presidência do Governo Regional, 25 de Outubro de 1977. — O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+SECRETARIAS REGIONAIS DAS FINANÇAS E
+
+DO TRABALHO
+
+dos Açores, de 25 de Outubro de 1977 e nos termos do art.º 3.º do Decreto Regulamentar Regional N.º 22/77,
+
+de 4 de Agosto, são efectuadas as seguintes transferências Despacho Conjunto N.º 7/77
+
+Ao abrigo da Resolução N.º 23 do Governo Regional Secretarias Regionais das Finanças e do Trabalho, 28 “de Outubro de 1977. — O Secretário Regional das - de verbas no Orçamento da Região Autónoma dos Açores em vigor:
+
+Finanças, Raul Gomes dos Santos. — O Secretário Regional do Trabalho, António Gentil Lagario.
+
+Secretaria Regional do Trabalho
+
+Serviços e Actividades das extintas Juntas Gerais
+
+Delegações da Secretaria de Estado do Trabalho e Tribunais do Trabalho
+
+Bens não duradouros — Consumos de secretaria
+
+Aquisição de serviços — Encargos das instalações
+
+Aquisição de serviços — Transportes e comunicações 15 000800
+
+SECRETARIAS REGIONAIS DAS FINANÇAS E
+
+DO COMÉRCIO E INDÚSTRIA
+
+ho Conjunto Nº8/77
+
+dos Açores, de 25 de Outubro de 1977 e nos termos do art.º 3.º do Decreto Regulamentar Regional N.º 22/77, de 4 de Agosto, são efectuadas as seguintes transferências
+
+de verbas no Orçamento da Região Autónoma dos
+
+Ao abrigo da Resolução N.º 24 do Governo Regional Açores em vigor:
+
+300 000$00
+
+300 000800
+
+O
+
+Secretaria Regional do Comércio e Indústria
+
+Remunerações certas e permanentes
+
+Pessoal dos Quadros aprovados por lei
+
+Aquisição de serviços — Não especificados
+
+Secretarias Regionais das Finanças e do Comércio é Indústria, 28 de Outubro de 1977. — O Secretário
+
+Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros. .

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '703'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/180-1988-30939081
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/180-1988-30939081
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8c5e2530dfa34df03f9f4cb02f199a9a9e8f964f2a2bd6311075295e4ad7a8e6
+  source_sha256: e8c31370ef7b4a75576c8596c0083dad4c494cee8e6d82d9e24a62aeb9753a35
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:16Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 180/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-037-S0.pdf)
+
+Considerando a necessidade de incentivar entidades que possam proporcionar a valorização profissional dos trabalhadores que lhes estão associados;
+
+Considerando que o esforço que tais entidades fazem nesse sentido deve ser em parte compensado quando se verifique a impossibilidade de bom êxito apenas com os recursos próprios;
+
+O Governo resolve ao abrigo da alínea /) do artigo 9º. do Decreto Regional nº. 23/82/A de 1 de Setembro e nos termos do nº. 2 do artigo
+
+172. do mesmo diploma, conceder ao SINTAP, Sindicato dos Trabalhadores da Administração Pública, Secção Regional Coordenadora do SINTAP - Açores, Rua Recreio dos Artistas, 14, Angra do Heroísmo, Terceira, um subsídio não reembolsável no valor de 265.000$, a suportar pelo orçamento do Gabinete
+
+Regional de Gestão do Fundo de Desemprego, nos termos da alínea a) do artigo 14º. do referido Decreto Regional, destinado a compensar aquela entidade por um programa de formação profissional destinados aos respectivos sócios.
+
+Aprovado em Conselho, em Ponta Delgada, em 25 de Agosto de 1988. O Presidente do Governo, João Bosco Mota Amaral.

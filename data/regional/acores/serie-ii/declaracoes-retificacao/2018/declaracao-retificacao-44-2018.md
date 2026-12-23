@@ -24,12 +24,13 @@ publication:
   series: II
   supplement: null
   pages: 12396-12396
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2018-235-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2018-235-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2018-117216483
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2018-117216483
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2018-235-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:20:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c51a1126ef3a2d2055f8061e14758e20db31d64ad6d889f15fec2c5825e4bc7c
+  source_sha256: 4d2fc4b00e409ed147b697adb93d61809c23cf341736e1483de9cae7e5c1f387
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:08Z'
+  checked_at: '2026-12-23T01:23:39Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 44/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2018-235-S0.pdf)
+
+Nos termos dos n.ºs 1 e 2, do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 14/2007/A, de 25 de junho, e no uso dos poderes que me foram delegados pelo Despacho n.º 2805/2016, de 06 de dezembro, publicado no n.º 233 da II Série do Jornal Oficial, declara-se que o sumário do Despacho n.º 2107/2018, de 5 de dezembro, que se encontra publicado no n.º 234, da II série, do Jornal Oficial, saiu com a seguinte inexatidão que, mediante declaração da entidade emitente, assim se retifica:
+
+Onde se lê:
+
+“Convenções de Fisioterapia - USI São Miguel”.;
+
+deve ler-se:
+
+“Atualização dos preços constantes do anexo I da Portaria n.º 51/2014, de 30 de julho.”.
+
+5 de dezembro de 2018. - A Chefe do Gabinete do Secretário Regional Adjunto da Presidência para os Assuntos Parlamentares, Lina Maria Cabral de Freitas.
+
+Município de Lagoa

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '835'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/175-1998-31016824
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/175-1998-31016824
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0cb5092cd5c64db6835ac4705a77dddb6800aa6ab92e044f39f1eacd6c4f7074
+  source_sha256: d30d34a9dd386ebaf16d45858e08a8958722a6f19aa4cd78481de4bba33d9778
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,181 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:06Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 175/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º, do Decreto Regulamentar Regional n.º 1-B/98/A, de 12 de Fevereiro, autorizo a seguinte transferências de verbas no orçamento em vigor do Secretário Regional da Presidência para as Finanças e Planeamento:
+
+«DC Ds = REFORÇOS -
+
+“E A ID CE. LESIGNAÇÕES = ANULAÇÕES -P. Pu. = INSCRIÇÕESCI) ”
+
+vaum
+
+SECRETÁRIO REGIONAL LA PRESIDÊNCIA PARA AS FINANCAS E PLANEAMENTO
+
+o!
+
+[o
+
+o!
+
+GABINETE DO SECRETÁRIO
+
+CENTRO COMUM DO GABINETE LG SECRETÁRIO
+
+AQUISIÇÃO DE BENS E SERVIÇOS CORFENTES:
+
+PENS NÃO DURADOURCS:
+
+ROUPAS E CALÇADO
+
+AQUISIÇÃO DE SERVIÇOS:
+
+OUTROS SERVIÇOS
+
+DIRECÇÃO REGIONAL DO ORÇAMENTO E TESOURO
+
+sou
+
+soo
+
+o3
+
+ei.ca.co
+
+1.61.00
+
+G1.61.G1
+
+OL.G1. 10
+
+o1.0r.11
+
+DESPESAS COM O PESSOAL :
+
+REMUNERAÇÕES CERTAS E PERMANENTES:
+
+PESSOAL DOS QUADROS
+
+SUBSIDIO DE REFEIÇÃO
+
+SUBSIDIOS DE FERIAS E DE NATAL
+
+DIRECÇÃO REGIONAL DE ESTUDOS E PLANEAMENTO
+
+as
+
+DESPESAS COM O PESSOAL:
+
+REMUNERAÇÕES CERTAS E PERMANENTES:
+
+PESSOAL DOS QUADROS
+
+PESSOAL CONTRATADO A PRAZO GRATIFICAÇÕES
+
+SUBSIDTO DE REFEIÇÃO
+
+SUBSIDIOS DE FERIAS E DE NATAL ABONOS VARIAVEIS CU EVENTUAIS:
+
+AJUDAS DE CUSTO
+
+SEGURANÇA SOCIAL:
+
+ENCARGOS COM A SAUDE
+
+PRESTAÇÕES COMPLEMENTARES
+
+CONTRIBUIÇÕES PARA A SEGURANÇA SOC et
+
+s29
+
+eso
+
+| - ua = DIKELLAU KELIUNAL DE UMGANICADAL E ADMINISTRAÇÃO PUBLICA = ” “ er = CENTRO COMUM DA DIRECCÃO REGIONAL DE ORGANIZAÇÃO E ADHINISTRACÃO FÚRLI O = -
+
+cenco
+
+a.C
+
+CA
+
+DESPESAS
+
+RENLINFPAÇÕES CERT
+
+PE: e EM QUAL QUE
+
+E PEEMANENT
+
+TEM Dó Tio
+
+bom
+
+- 03 = SECRETARIO REGIONAL DA PRESILENCIA PARA AS FINANÇAS E PLANEAMENTO = " ” 04 = DIRECÇÃO REGIONAL DE ORGANIZAÇÃO E ADMINISTRAÇÃO PUBLICA - - ” o) = CENTRO COMUM DA DIRECCÃO REGIONAL DE ORGANIZAÇÃO E ADMINISTRACAO PÚBLI O = -
+
+os
+
+01.60.00
+
+01.03.00
+
+01.03.03
+
+02.00.05
+
+02.01.00
+
+02.01.04
+
+02.02.00
+
+02.02.08
+
+02.03.00
+
+02.03.09
+
+ca
+
+DESPESAS COM O PESSOAL:
+
+SEGURANÇA SOCIAL:
+
+PRESTAÇÕES COMPLEMENTARES
+
+INSPECÇÃO REGIONAL
+
+CENTRO COMUM DA INSPECÇÃO REGIONAL
+
+AQUISIÇÃO DE BENS E SERVIÇOS UURRENTES:
+
+BENS DURADOUROS :
+
+MATERIAL DE CULTURA
+
+BENS NÃO DURADOUROS :
+
+OUTROS BENS NÃO DURADOLIROS
+
+AQUISIÇÃO DE SERVIÇOS:
+
+SEGUROS
+
+so
+
+25 de Junho de 1998. - O Director Regional do Orçamento e Tesouro, José António Gomes.

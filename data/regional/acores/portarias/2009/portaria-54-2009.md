@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2071'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-103-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-103-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/54-2009-31649989
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/54-2009-31649989
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-103-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 554f21082ad5d56f1c97d40d165badadf16a3494889e6fca4655fcf79029c04a
+  source_sha256: 3bdeecf783e27526935b5bcfb394fcb6a4aa193b65276f46ac54ca436516eec1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,79 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:33Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 54/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-103-S0.pdf)
+
+Ao abrigo do disposto do nº 4 do artigo 32º de Decreto Regulamentar Regional nº 4/2009/A de 5 de Maio, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas o seguinte:
+
+###### Artigo 1.º
+
+1-É aprovado o calendário venatório da Ilha das Flores, que consta do anexo à presente portaria e dela faz parte integrante.
+
+2-O calendário venatório aprovado nos termos do número anterior é válido para a época venatória de 2009/2010, a qual se inicia a 1 de Julho de 2009 e termina a 30 de Junho de
+
+###### Artigo 2.º
+
+O calendário venatório, constante do anexo à presente portaria, vigora em toda a Ilha das Flores, incluindo as áreas do Perímetro Florestal.
+
+###### Artigo 3.º
+
+1 - Na época venatória 2009/2010, é restringida a caça às seguintes espécies:
+
+Coelho – Permitida a caça todos os dias, com o limite máximo de 18 (dezoito) peças por dia e por caçador. Nos grupos com cinco ou mais caçadores, 60 (sessenta) peças por dia e por grupo;
+
+Galinhola – Permitida a caça pelo processo de “caça de salto”, aos Domingos, com o limite máximo de duas peças por dia e por caçador;
+
+Narceja - Permitida a caça pelo processo de “caça de salto” aos Domingos, Feriados Nacionais e Regionais, com o limite máximo de duas peças por dia e por caçador;
+
+Pombo-da-rocha – Permitida a caça todos os dias, pelo processo de “caça de espera” com o limite de 15 (quinze) peças por dia e por caçador.
+
+2- É proibida a caça ao pombo-da-rocha com utilização de barco.
+
+3 - É proibida a caça a qualquer espécie constante no ponto nº 1, num perímetro de 250 metros envolvente à Lagoa Branca.
+
+###### Artigo 4.º
+
+1 - Na época venatória 2009/2010, é proibida a caça à codorniz, à perdiz-vermelha e ao pato.
+
+###### Artigo 5.º
+
+É revogada a Portaria n.º 59/2008, de 9 de Julho.
+
+###### Artigo 6.º
+
+A presente portaria entra em vigor a 1 de Julho de 2009.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 29 de Junho de 2009.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+ANEXO
+
+Calendário Venatório das Flores
+
+Coelho – De 1 de Julho de 2009 a 30 de Junho de 2010;
+
+Galinhola – De 27 de Setembro a 22 de Novembro de 2009;
+
+Narceja – De 1 de Novembro a 27 de Dezembro de 2009;
+
+Pombo-da-Rocha – De 1 de Setembro de 2009 a 28 de Fevereiro de 2010.

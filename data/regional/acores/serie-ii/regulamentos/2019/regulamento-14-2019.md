@@ -24,12 +24,13 @@ publication:
   series: II
   supplement: null
   pages: 5042-5045
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2019-091-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-13).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2019-091-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/regulamento/14-2019-122294576
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/regulamento/14-2019-122294576
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2019-091-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-13T08:25:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b52f90827040bb72b15d96983a7bdfee9c1d1a254799c42186b21b1354b1b981
+  source_sha256: 19c9cd9338a45cf849d4c563db69f413ce0b55b0a936abdbf203a35271e1135b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +73,183 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 12
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-13T08:25:49Z'
+  checked_at: '2026-12-23T01:23:39Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Regulamento n.º 14/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2019-091-S0.pdf)
+
+REGULAMENTO DE APOIO AO ASSOCIATIVISMO DA FREGUESIA DE RELVA
+
+Preâmbulo
+
+O movimento associativo da Freguesia de Relva, independentemente da área de intervenção (desportiva, social, cultural ou recreativa), tem tido particular relevância ao longo dos anos no desenvolvimento e promoção da nossa Freguesia.
+
+O presente Regulamento estabelece regras que disciplinam o procedimento de atribuição de auxílios financeiros, técnicos e logísticos às associações sediadas na freguesia, bem como às que promovam atividades de manifesto interesse para a mesma.
+
+Os apoios a conceder pela autarquia não têm como finalidade garantir a subsistência das entidades requerentes, apenas incentivar a realização de ações/projetos de interesse relevante para a Freguesia, cabendo às mesmas demonstrar a sua autonomia e sustentabilidade financeira.
+
+Assim, a Junta de Freguesia de Relva, na sua reunião de 25 de março de 2019, deliberou, ao abrigo da alínea do n.º 1 do artigo 16.º da Lei n.º 75/2013, de 12 de setembro, aprovar a presente proposta
+
+h)
+
+de alteração, para ser enviada à Assembleia de Freguesia de Relva, para efeitos do disposto na alínea f) do n.º 1 do artigo 9.º da Lei n.º 75/2013, de 12 de setembro, referida anteriormente.
+
+Esta proposta de alteração do Regulamento de Apoio ao Associativismo da Freguesia de Relva foi sujeita a audição dos interessados e consulta pública, nos termos dos artigos 100.º e 101.º do Código do Procedimento Administrativo, nos termos legais, a qual não sofreu qualquer alteração e foi aprovada pelo órgão deliberativo, em sua sessão ordinária de 29 de abril de 2019.
+
+CAPÍTULO I
+
+Disposições gerais
+
+###### Artigo 1.º — Objeto e âmbito de aplicação
+
+1. O presente Regulamento tem por objeto a fixação de critérios e procedimentos relativamente à concessão de apoios a prestar pela Junta de Freguesia de Relva às ações desenvolvidas pelas associações legalmente constituídas sediadas na freguesia ou que promovam atividades de manifesto interesse para a mesma, bem como por grupos informais, constituídos ao abrigo do disposto nos artigos
+
+195.º a 201.º A do Código Civil.
+
+2. A concessão de apoio ao movimento associativo visa estimular o desenvolvimento das atividades dinamizadas pelas nossas associações e salvaguardar as particularidades essenciais das mesmas, não descurando o fomento de novos públicos e novos eventos.
+
+3. Poderão ser ainda apoiadas outras instituições/associações de qualquer natureza, não sediadas na freguesia, desde que o fim do apoio se destine ao interesse público coletivo.
+
+4. Excluem-se do âmbito deste regulamento contratos-programa e protocolos já firmados ou a firmar que visem a contratualização de atividades inerentes às atividades da própria Junta de Freguesia.
+
+###### Artigo 2.º — Tipos de Apoios
+
+1. Com vista a garantir a regularidade da atividade associativa, os apoios a conceder pela Junta de Freguesia de Relva podem revestir-se das seguintes formas:
+
+a) Apoio financeiro anual;
+
+b) Apoio material;
+
+c) Cedência de instalações e equipamentos;
+
+d) Isenção de pagamento de taxas;
+
+e) Apoio técnico e logístico.
+
+2. Podem ainda ser concedidos outros apoios, com avaliação caso a caso, designadamente para:
+
+a) Deslocações;
+
+b) Projetos de criação/produção de espetáculos e eventos;
+
+c) Outras situações de interesse para a Freguesia.
+
+CAPÍTULO II
+
+Procedimentos
+
+###### Artigo 3.º — Solicitação de apoios financeiros
+
+1. As comparticipações financeiras a atribuir pela Junta de Freguesia às associações serão concedidas com base na apresentação de candidaturas, com a respetiva justificação do pedido de apoio, com a indicação das ações/programas que pretendem desenvolver.
+
+2. As candidaturas aos apoios financeiros anuais deverão ser apresentadas entre 1 de janeiro e 30 de abril de cada ano, devidamente acompanhadas dos seguintes elementos:
+
+a) Ofício dirigido à Junta de Freguesia de Relva, requerendo apoio ao abrigo deste regulamento, referindo o indicado no ponto anterior;
+
+b) Cópia da escritura de constituição da associação, ou documento que o substitua, bem como os estatutos da respetiva associação.
+
+c) Cópia da ata de realização do último ato eleitoral e a identificação dos membros que integram os corpos sociais da associação;
+
+d) Cópia do plano de atividades da associação para o ano corrente ao pedido de apoio, assim como a cópia da ata da sua votação em Assembleia Geral;
+
+e) Cópia do último relatório de contas e parecer do conselho fiscal, assim como a cópia da ata da sua votação em Assembleia Geral. (Do Relatório de Contas deverá contar menção às atividades realizadas apoiadas pela Junta de Freguesia);
+
+f) Certidão comprovativa de regularização da situação perante as Finanças e a Segurança Social;
+
+g) Outros documentos adicionais que se entendam serem essenciais para a aprovação e seguimento da candidatura em causa.
+
+3. A Junta de Freguesia, poderá, fora do prazo referido no ponto anterior, apoiar ações pontuais de comprovada relevância não inscritas no plano de atividades das associações, desde que requerido com uma antecedência mínima de 30 dias relativamente à data de realização da ação.
+
+4. As associações deverão organizar autonomamente toda a documentação justificativa da aplicação dos apoios concedidos.
+
+###### Artigo 4.º — Avaliação de pedidos de apoio
+
+1. Compete à Junta Freguesia deliberar a apreciação qualitativa e quantitativa das candidaturas e apoios apresentados.
+
+2. Todas as entidades proponentes serão informadas acerca da atribuição, ou não, do apoio requerido.
+
+3. Os apoios serão atribuídos desde que a Junta de Freguesia possua cabimentação orçamental.
+
+###### Artigo 5.º — Critérios de Apoio
+
+1. A atribuição de apoios financeiros terá em conta, quer na sua avaliação quer na definição dos montantes, os seguintes critérios:
+
+a) Regularidade dos projetos da associação e qualidade de anteriores realizações;
+
+b) O interesse público das suas atividades e ações;
+
+c) Especificidade e diversidade das atividades das associações;
+
+d) Número de pessoas residentes na freguesia que beneficiam ou participam nas ações da associação;
+
+e) Número de sócios da associação em pleno gozo dos seus direitos;
+
+f) Ações com destino ao fomento de novos públicos;
+
+g) Outras de interesse relevante.
+
+2. O apoio à realização de eventos/ações tem como finalidade propiciar às associações o desenvolvimento do seu próprio programa de atividades e que tenham indiscutível interesse comunitário, seja pela sua dimensão cultural, social, desportiva ou outra.
+
+CAPÍTULO III
+
+Protocolos e publicidade
+
+###### Artigo 6.º — Protocolos e Contratos-Programa
+
+1. Poderão ser celebrados protocolos específicos ou contratos-programa, sempre que a Junta de Freguesia entenda que o conteúdo seja estabelecido de acordo com os interesses de ambas as partes, salvaguardando sempre o valor e a qualidade das atividades em prol do interesse público.
+
+2. Os protocolos ou contratos-programa celebrados nos termos do número anterior deverão especificar os modos de financiamento e outros eventuais tipos de participação da autarquia nas ações contempladas.
+
+###### Artigo 7.º — Publicidade
+
+Para além de outras contrapartidas que venham a ser estabelecidas entre as partes, os organismos apoiados ao abrigo do presente Regulamento comprometem-se a inserir em materiais de divulgação que venham a ser editados ou impressos a menção "Apoio da Junta de Freguesia de Relva".
+
+CAPÍTULO IV
+
+Fiscalização e incumprimento
+
+###### Artigo 8.º — Recibo
+
+As entidades beneficiárias de apoios financeiros devem, obrigatoriamente, entregar o respetivo recibo, no ato do seu pagamento.
+
+###### Artigo 9.º — Controlo da aplicação dos apoios financeiros
+
+A concessão de apoios obriga à aceitação pelas entidades apoiadas do exercício dos poderes de fiscalização da Junta de Freguesia, destinados a controlar a correta aplicação dos montantes atribuídos.
+
+###### Artigo 10.º — Incumprimento
+
+1. O incumprimento das regras e condições estabelecidas nas propostas apresentadas, no plano de atividades, da publicidade ou de outras condições estabelecidas no objeto deste regulamento constitui, salvo motivo devidamente fundamentado, argumento para condicionar a atribuição de novos apoios, por período a definir pela Junta de Freguesia.
+
+2. No caso de apoio a atividades/ações, a Junta de Freguesia poderá solicitar o retorno das importâncias atribuídas, caso a associação em causa não justifique cabalmente a não realização da(s) atividade(s) prevista(s) e que justificaram a atribuição do respetivo apoio financeiro.
+
+CAPÍTULO V
+
+Disposições finais
+
+###### Artigo 11.º — Interpretação e casos omissos
+
+A interpretação do presente regulamento, as dúvidas e os casos omissos são resolvidos por deliberação da Junta de Freguesia.
+
+###### Artigo 12.º — Entrada em vigor
+
+O presente regulamento entra em vigor no dia seguinte à sua publicação.
+
+Aprovado pelo órgão executivo em 25/03/2019
+
+Aprovado pelo órgão deliberativo em 29/04/2019
+
+Junta de Freguesia de Relva

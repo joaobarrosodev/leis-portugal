@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '150'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1989-30940387
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/16-1989-30940387
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7b5bef3e54e4810fcaadcde665a3ed33c531893d68e9f20df34a64f9506d36ac
+  source_sha256: 54ed868369a47bee5cafebdc088ee08a5d0f76bbb53f7d2eab4b7a8bfaf4fbda
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:28Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 16/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-015-S0.pdf)
+
+As alterações decorrentes da nova Lei Orgânica do Governo e do Decreto Regulamentar Regional nº.
+
+74/88/A, de 6 de Dezembro, diploma que criou o Centro Regional de Apoio ao Artesanato, implicam que se proceda à fixação de um novo modelo do Cartão de Artesão.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Economia, ao abrigo do artigo 12º. do Decreto Regulamentar Redas Finanças e Planeamento, Gualter José Andrade
+
+gional nº. 26/86/A, de 23 de Julho, coma redacção dada pelo artigo 6º. do Decreto Regulamentar Regional nº. 74/88/A, de 6 de Dezembro, o seguinte:
+
+1º. O modelo do cartão de artesão a atribuir às pessoas singulares ou colectivas que se dediquem a uma actividade ou profissão artesanal é o que se publica em anexo a esta portaria.
+
+2º. O cartão de artesão obedecerá aos seguintes requisitos:
+
+a) Formato 102x73 mm;
+
+b) Fundo decor creme com os dizeres:
+
+AÇORES;
+
+c) Impressão dos caracteres a negro.
+
+ARTESANATO
+
+DITO Nm
+
+3º. A presente Portariaentraem vigor no dia imediato ao da sua publicação.
+
+10 de Março de 1989. O Secretário Regional da Economia, álvaro Cordeiro Dâmaso.
+
+ANEXO
+
+Modelo a que se refere o nº. 1º. da Portaria nº. 16/89, de 11 de Abril
+
+REGIÃO AUTÔNOMA DOS AÇORES
+
+SECRETARIA REGIONAL DA ECONOMIA
+
+CENTRO REGIONAL CHE APOIO AO ARTESANATO
+
+CARTÃO DE ARTESÃO N.º
+
+Actividades)
+
+O COORDENADOR DO CRAA
+
+Morada:
+
+Freguesia: .
+
+Concelho
+
+ilha
+
+Data de Emissão: 4
+
+Valido até ns
+
+Assinatura do Portador

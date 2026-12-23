@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '557'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-016-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/20-2007-31379939
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/20-2007-31379939
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9270bea606d201d2afcf8d3ecfd0a6fc91dd1a40e66aaefeb34db04842cd7b98
+  source_sha256: 82bd7608e51c923a31517d3fd5ae550f1dd55b01146c688135bdf67c2eef2d6a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,35 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:16Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 20/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-016-S0.pdf)
+
+Manda o Governo Regional, pelo Secretário Regional da Economia, ao abrigo do disposto no artigo 18.º, n.º 1, do Decreto Regulamentar n.º 38/97, de 25 de Setembro, alterado e republicado pelo Decreto Regulamentar n.º 4/99, de 1 de Abril, o seguinte:
+
+Na Região Autónoma dos Açores, os modelos das placas identificativas do tipo de estabelecimento de restauração e bebidas são os aprovados pela Portaria n.º 60/98, de 12 de Fevereiro, do Ministério da Economia, com excepção dos estabelecimentos mistos, cujas placas obedecem ao modelo aprovado pela Portaria n.º 25/2000, de 26 de Janeiro, do mesmo Ministério.
+
+###### Artigo 2.º
+
+O presente diploma produz efeitos desde a entrada em vigor da Portaria n.º 25/2000, de 26 de Janeiro, do Ministério da Economia.
+
+Secretaria Regional da Economia.
+
+Assinada em 30 de Março de 2007.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte.

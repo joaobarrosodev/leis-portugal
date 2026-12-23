@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '320'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/67-1994-30928145
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/67-1994-30928145
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0d5127eca8c2f7ee3e4919640d1310d73583c474ec11f0b5fe3daf4deabe4a9b
+  source_sha256: b9cacba1b5652f881c137b2f34f188ec832099804a81d24e6d7dad77dab5554d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:10Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 67/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-017-S0.pdf)
+
+Considerando que incumbe ao Govemo Regional apoiar as associações de carácter cultural e recreativo, de manifesto interesse público;
+
+Considerando que a Filarmónica Recreio dos Artistas, da Vila de Santa Cruz da Graciosa, instituição particular sem fim lucrativo, desenvolveu e desenvolve actividades de grande importância para o desenvolvimento sócio-cultural da ilha Graciosa;
+
+Considerando, ainda, que, para a continuação da sua actividade, aquela instituição necessita de apoio financeiro, conforme o estudo de viabilização económica apresentado.
+
+Assim, ao abrigo do disposto na alínea 0) do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Govemo resolve:
+
+1- Conceder um empréstimo sem juros, no montante de 3 500 0008, à Fitarmónica Recreio dos Artistas, com sede em Santa Cruz da Graciosa, destinado à sua recuperação financeira, conforme o respectivo estudo de viabilização económica, a ser processado por verba inscrita no capítulo 40, programa 23 -
+
+- defesa e preservação do património, código
+
+09.06.03, do orçamento da Secretaria Regional da Educação e Cultura, para o corrente ano.
+
+2- O montante do empréstimo será entregue ao beneficiário, contra a apresentação de uma declaração de divida subscrita por este, com a aceitação expressa de todas as condições previstas na presente resolução, acompanhada da respectiva garantia, que revestirá a forma de garantia bancária.
+
+3- O pagamento do empréstimo processar-se-á em oito anos, com um de carência, efectuando-se em sete prestações anuais de 500 0008, a vencerem-se a partir de 1996, no dia e mês correspondente à publicação desta resolução, devendo cada prestação ser realizada na tesouraria da Delegação de Contabilidade Pública Regional! de Angra do Heroismo, através de guias emitidas pela Secretaria Regional da Educação e Cultura.
+
+4- A beneficiária obriga-se a não utilizar o empréstimo para fins diferentes daqueles que determinaram a sua concessão, a não locar ou alienar o seu património, ou onerá-lo de qualquer forma, sem autorização da Secretaria Regional da Educação e Cut tura, sob pena do imediato vencimento do crédito, e a manter as suas contribuições pontualmente pagas.
+
+Aprovada em Conselho, Angra do Heroismo, 13 de Abril de 1994. - O Presidente do Governo, João Bosco Mota Amaral.

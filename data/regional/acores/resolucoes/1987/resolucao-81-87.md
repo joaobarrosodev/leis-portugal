@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '139'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/81-1987-30961946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/81-1987-30961946
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dc6bc52f9e9174ad536f9fbe276a0575a62b065b64248dbb7d76322f437daf42
+  source_sha256: da87acc2e2826c8ad7a23d335eaccc448eb2d194186562e929528f78024bce1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:26Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 81/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-011-S0.pdf)
+
+As visitas regulares de trabalho efectuado pelos membros do Governo Regional a todas as ilhas do arquipélago, proporcionam ao executivo uma leitura aprofundada das realidades locais e, consequentemente, um conhecimento das carências mais acentuadas nas diversas áreas geográficas da Região.
+
+Efectivamente, tem sido possível constatar que os problemas detectados estão correlacionados com insuficiências financeiras, as quais uma vez ultrapassadas, são a fonte geradora de empreendimentos que satisfazem as necessidades das comunidades, vindo também colmatar dificuldades de colocação sazonal de trabalhadores dada a quebra relativa de ofertas de emprego.
+
+As populações, perante as dificuldades enfrentadas, no seu quotidiano, organizam-se de modo aencontrar a solução das mesmas, nomeadamente, através da formulação de diversas modalidades de apoio aentidades oficiais.
+
+Considerando o Governo Regional queas respostas solicitadas têm subjacente a ocupação de mão-de-obra com todos os seus múltiplos reflexos de ordem social, tais pedidos de apoio encontram-se previstos naalínea
+
+i) do artigo 3º, consubstanciado no artigo 12º. do Decreto Regional nº. 23/82, de 1 de Setembro e alínea d) do artigo 82. do mesmo diploma.
+
+Considerando ainda que este tipo de financiamento se enquadra na alínea b) do artigo 3º. e artigo 10º. do Decreto Regulamentar Regional nº. 41/82/A, de 9 de Novembro.
+
+O Governo, de acordo com o estipulado no nº.
+
+2 do artigo 17º. do citado Decreto Regional nº.
+
+23/82/A, resolve:
+
+1. Manda o Secretário Regional do Trabalho para apreciar e decidir sobre os pedidos de apoio requeridos pelas Associações de Melhoramentos.
+
+2. Autorizar o Secretário Regional do Trabalho à realização de despesas correntes aos apoios, mediante a atribuição de subsídios não reembolsáveis, através do orçamento do Gabinete Regional de Gestão do Fundo de Desemprego, até ao montante de Esc.
+
+65.000.000$00.
+
+3. A Secretaria Regional do Trabalho poderá recorrer a todos os departamentos regionais para cumprimento do conteúdo do nº. 1 e verificação das aplicações correspondentes aos financiamentos.
+
+Aprovada em Conselho, Horta, 17 de Março de 1987
+
+- O Presidente do Governo - João Bosco Mota Amaral.

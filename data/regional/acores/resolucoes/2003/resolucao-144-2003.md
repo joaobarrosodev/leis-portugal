@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1389'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/144-2003-31161266
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/144-2003-31161266
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dd831f144c9b98abbfe345e4dbbdc22485b807695376a217b8ba10f971a52c10
+  source_sha256: 7fc1bf80b1a1a9389ec0cb265a31208e2cfde191079b4f3c242f366688c0764d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:46Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 144/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-048-S0.pdf)
+
+Considerando que pela Resolução n.º 28/2003, de 6 de Março, o Governo Regional adjudicou a Empreitada de Construção do Matadouro da Ilha Terceira” ao consórcio constituído pelas empresas Engil – Sociedade de Construção Civil, SA; Ediçor – Edificadora Açoreana, SA e Somague -
+
+- Engenharia, SA;
+
+Considerando que a apreciação por parte do IMOPPI foi favorável ao projecto de cisão-fusão e fusão por incorporação que envolve as empresas requerentes, “Mota e Companhia, SA e Engil – Sociedade de Construção Civil, SA;
+
+Considerando que foram transmitidos para a “Mota e Companhia, SA.” posições contratuais detidas pela “Engil -
+
+- Sociedade de Construção Civil, SA” em Consórcios, Agrupamentos Complementares de Empresas e nos diversos contratos celebrados no exercício da sua actividade;
+
+Considerando que os outros membros do consórcio, “Ediçor – Edificadora Açoreana, SA” e a “Somague – Engenharia, SA”, nada têm a opôr a que seja alterada a posição contratual;
+
+Nos termos das alíneas a), b), e) e z) do artigo 60.º do Estatuto Político Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas do n.º 1 do artigo 148.º e do artigo 273.º ambos do Decreto-Lei n.º 59//99, de 2 de Março, do artigos 424.º a 427.º do Código Civil e do artigo 35.º do Código de Procedimento Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar a cessão da posição contratual da Engil -
+
+- Sociedade de Construção Civil, SA, como parte do consórcio Engil – Sociedade de Construção Civil, SA; Ediçor – Edificadora Açoreana, SA e Somague
+
+– Engenharia, SA., para a construção do Matadouro da Ilha Terceira a favor da empresa “Mota e Companhia, SA.”;
+
+2. Delegar no Presidente do IAMA – Instituto de Alimentação e Mercados Agrícolas, a competência para aprovar a minuta do contrato de cessão da posição contratual, assim como para, neste outorgar em nome e em representação da Região Autónoma dos Açores;
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Vila do Porto, 7 de Novembro de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '966'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/29-2003-31148350
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/29-2003-31148350
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 238b0babfaa877ea624b898a7228fa4076938ef61b40ec61b8ae07eb7c822019
+  source_sha256: ed03e1099b6c421b6d265547a8addc599e5da587474c1b05b44b22b53f0a704e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,71 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:55Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 29/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-029-S0.pdf)
+
+A lista das doenças incapacitantes que exigem tratamento oneroso, e em muitos casos requerem frequentes deslocações a unidades de saúde com serviços especializados não disponíveis em todo o território, foi fixada pelo Despacho Conjunto n.º A-179/89-XI, de 22 de Setembro.
+
+Tendo em conta a necessidade de estabelecer, nos termos do respectivo regulamento de concurso, quais as patologias que conferem prioridade na afectação do pessoal docente, é adoptada para tal fim aquela listagem.
+
+Por outro lado, tendo em conta que a prioridade na afectação por razões de saúde graves passa a integrar os mecanismo de concurso, sendo para tal relevante a listagem ora fixada, é revogado o Despacho Normativo n.º 175/94, de 18 de Agosto.
+
+Assim, os Secretários Regionais da Educação e Cultura e dos Assuntos Sociais, nos termos do disposto na alínea a) no n.º 4 do artigo 35.º do Regulamento de Concurso do Pessoal Docente da Educação Pré-Escolar e dos Ensinos Básico e Secundário, aprovado pelo Decreto Legislativo Regional n.º 27/2003/A, de 9 de Junho, determinam o seguinte:
+
+1. São consideradas doenças incapacitantes para os efeitos do n.º 4 do artigo 35.º do Regulamento de Concurso do Pessoal Docente da Educação Pré--Escolar e dos Ensinos Básico e Secundário, aprovado pelo Decreto Legislativo Regional n.º 27/2003//A, de 9 de Junho, as seguintes:
+
+a) Sarcoidose;
+
+b) Doença de Hansen;
+
+c) Tumores malignos;
+
+d) Hemopatias graves;
+
+e) Doenças graves e invalidantes do sistema central e periférico e dos órgãos dos sentidos;
+
+f) Cardiopatias reumatismais crónicas graves;
+
+g) Hipertensão arterial maligna;
+
+h) Cardiopatias isquémicas graves;
+
+i) Coração pulmonar crónico;
+
+j) Cardiomiopatias graves;
+
+k) Acidentes vasculares cerebrais com acentuadas limitações;
+
+l) Vasculopatias periféricas graves;
+
+m) Doença pulmonar crónica obstrutiva grave;
+
+n) Hepatopatias graves;
+
+o) Nefropatias crónicas graves;
+
+p) Doenças difusas do tecido conectivo;
+
+q) Espondilite anquilosante;
+
+r) Artroses graves invalidantes.
+
+2. É revogado o Despacho Normativo n.º 175/94, de 18 de Agosto.
+
+3. O presente despacho entra em vigor no dia imediato ao da sua publicação.
+
+23 de Junho de 2003. - O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses. - O Secretário Regional dos Assuntos Sociais, Francisco Manuel Coelho Lopes Cabral.

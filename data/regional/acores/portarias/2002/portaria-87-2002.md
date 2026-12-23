@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '990'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-037-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/87-2002-31098870
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/87-2002-31098870
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9c18ff48b2a75b1d1c8993d94e98c8cf725212c6a4a15a82809d3fc1529abba0
+  source_sha256: 961998bf1ef54e1c004eb06cd95c771b6b552604cbc5d0a3f2015bfe818cc74b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:39Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 87/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-037-S0.pdf)
+
+Em conformidade com as cláusulas do Capítulo V dos Acordos de Cooperação celebrados em 1982, entre a Direcção Regional da Saúde e os Institutos das Irmãs Hospitaleiras do Sagrado Coração de Jesus e de São João de Deus, tem-se procedido anualmente à actualização dos valores a pagar pelas diárias de internamento em regime de pensionistas de enfermaria dos utentes ao Serviço Regional de Saúde.
+
+O valor da diária pelo internamento em regime de pensionistas de enfermaria é determinado em processo negocial, tendo em consideração a apreciação das contas de exercícios anteriores e a sua evolução, do orçamento do respectivo ano e das disponibilidades financeiras do Serviço Regional de Saúde.
+
+As diárias de internamento continuarão a ser dissociadas da despesa gerada com investimento e beneficiação, em instalações e equipamentos, de forma a clarificar-se objectivamente as despesas correntes efectivas da prestação de cuidados de saúde, no âmbito da psiquiatria.
+
+As intervenções promovidas pelos Institutos das Irmãs Hospitaleiras do Sagrado Coração de Jesus e de São João de Deus, no âmbito do investimento e beneficiação em instalações ou equipamento, na Região Autónoma dos Açores, poderão ser contempladas no Plano de Investimentos, carecendo para o efeito, de prévia apreciação da Direcção Regional de Saúde e do Instituto de Gestão Financeira da Saúde dos Açores.
+
+Fica assegurado que os valores transferidos do Orçamento da Região Autónoma dos Açores, incluindo os referentes a investimentos, são integralmente despendidos em benefício dos utentes da Região.
+
+Assim, ao abrigo do disposto na alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo Regional, pelos Secretário Regional da Presidência para as Finanças e Planeamento e dos Assuntos Sociais, o seguinte:
+
+1.º) O valor da diária pelo internamento em regime de pensionistas de enfermaria, a pagar aos Institutos das Irmãs Hospitaleiras do Sagrado Coração de Jesus e de São João de Deus, no âmbito da prestação de cuidados de saúde psiquiátrica nos Açores, é fixado em vinte e sete euros, setenta e cinco cêntimos (• 27,75).
+
+2.º) O valor referido no artigo anterior produz efeitos a partir de 1 de Janeiro do corrente ano.
+
+3.º) É revogada a Portaria n.º 60/2001, de 27 de Setembro.
+
+Secretário Regional da Presidência para as Finanças e Planeamento e Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 28 de Agosto de 2002.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - A Secretária Regional dos Assuntos Sociais, Maria Fernanda da Silva Mendes.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '231'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/49-1984-30972034
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/49-1984-30972034
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c4222af8c0f1b3771044ac26775e0fe71a6a720fcca8ed9c4e086acf09d17974
+  source_sha256: 31318438895c38d118271852975397858359ff8ffb888cde19ec1761bed2cfc8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:21Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 49/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-013-S0.pdf)
+
+Considerando o disposto no nº 2 do Artigo 6º do Decreto Regulamentar Regional nº 34/81/A, de 18 de
+
+ulho:
+
+Os Secretários Regionais das Finanças e do Comércio e Indústria, no uso dos poderes que lhes confere o nº 1 do Artigo 6º do Estatuto da Empresa de Electricidade dos Açores, E.P. (Decreto Regulamentar Regional nº 34/81/A, de 18 de Julho), decidem:
+
+Aumentar o capital estatutário da E,D,A, — E.P. de 1 035 113 124440 (um bilião trinta e cinco milhões cento e treze mil cento e vinte e quatro escudos e quarenta centavos) para 1 592 005 141$90 (um bilião quinhentos e noventa e dois milhões cinco mil cento e quarenta e um escudos e noventa centavos), pela incorporação de 556 892 017$50 (quinhentos e cinquenta e seis milhões oitocentos e noventa e dois mil e dezassete escudos e cinquenta centavos) no Capital Estatutário existente, representando este valor a soma das comparticipações pagas à EDA — E.P. até
+
+31.12.83, pelo Governo Regional e por outras entidades públicas, contabilizadas na rubrica comparticipações de Reserva para Investimento, com as dotações feitas à mesma Reserva no exercício de 1983.
+
+Secretarias Regionais das Finanças e do Comércio e Indústria,21 de Março de 1984. — Q Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

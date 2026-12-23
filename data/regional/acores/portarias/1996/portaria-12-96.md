@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '171'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-1996-30921468
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-1996-30921468
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 37b522b293f1083fa21bc917388ab501898e239e425e63963c12896717315661
+  source_sha256: a094e39557af6fe1a69a927e8a2fd31695f10320092cf333986828a71d2da3f5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:42Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-010-S0.pdf)
+
+Na sequência do disposto no Decreto-Lei n.º 138/89, de 28 de Abril e nas Portarias provenientes da administração
+
+central n.ºs 425/89 e 55/90, de 12 de Junho de 23 de Janeiro, respectivamente, veio a Portaria n.º 31/92, de 9 de Julho, das Secretarias Regionais da Administração Interna, das Finanças e Planeamento, e da Economia adaptar o conteúdo daqueles normativos à configuração própria dos órgãos competentes da administração regional autónoma.
+
+Desde então ocorreram dois factos de relevo que implicam um reajustamento do disposto na referida Portaria n.º 31/92.
+
+Por um lado, entrou em vigor um novo Código da Estrada que alterou na generalidade a natureza jurídica dos processos relacionados com as infracções às suas normas, que têm agora natureza contraordenacional ou, excepcionalmente criminal. Por outro lado, foi posto em funcionamento a partir de Junho do corrente ano o Fundo Regional dos Transportes, organismo dotado de autonomia administrativa e financeira, com atribuições relevantes na área dos transportes.
+
+Deste modo, torna-se necessário rever as equiparações orgânicas estabelecidas e os valores percentuais fixados na Portaria n.º 31/92, de modo a clarificar o regime em causa e adaptá-lo à realidade presente.
+
+Nestes termos, ao abrigo da alínea b) do artigo 96.8, alíneas 9) e h) do artigo 56.º e 73.º do Estatuto e do ponto 2 da Resolução n.º 228/95, de 28 de Dezembro.
+
+Manda o Governo da Região Autónoma dos Açores, pelas Secretarias Regionais das Finanças, Planeamento e Administração Pública e da Habitação, Obras Públicas, Transportes e Comunicações, o seguinte:
+
+1. Daimportância das coimas e multas cobradas por infracções às disposições do Código da Estrada, aprovado pelo Decreto-Lei n.º 114/94, de 3 de Maio, respectivo regulamento e demais legislação
+
+complementar sobre trânsito e actividade transportadora, 40% constitui receita da Região Autónoma dos Açores;
+
+2. Dos restantes 60% da importância referida no número anterior, 36% deverá ser entregue ao Comando Regional da Polícia de Segurança Pública em conta própria para o efeito, e 24% constituem receita própria do Fundo Regional dos Transportes;
+
+3. Para efeitos do disposto nos números anteriores o Fundo Regional dos Transportes, como entidade cobradora das receitas em causa, remeterá para as contas dos Comandos Regionais da Polícia de Segurança Pública e para o Orçamento da Região Autónoma dos Açores, através dos serviços competentes da Secretaria Regional das Finanças, Planeamento e Administração Pública, as importâncias respectivas.
+
+4. A presente portaria produz efeitos a partir de 1 de Janeiro de 1996.
+
+Secretarias Regionais das Finanças, Planeamento e Administração Pública e da Habitação, Obras Públicas, Transportes e Comunicações.
+
+Assinada em 21 de Dezembro de 1995.
+
+A Secretária Regional das Finanças, Planeamento e Administração Pública, Berta Maria Correia de Almeida de Melo Cabral. - O Secretário Regional da Habitação, Obras Públicas, Transportes e Comunicações, Jaime Carvalho de Medeiros.

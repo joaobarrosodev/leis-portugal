@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '904'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/292-1995-30919057
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/292-1995-30919057
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bf708f44120988a790596a4c653c8ad60cc7e715dee8ac7ff0e140f8f1b7272a
+  source_sha256: 5bb7c367ac81a11f91315c29b28eb7b5227733a4f9d030df6dbaa2fe5e30954f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:25Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 292/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-051-S1.pdf)
+
+Considerando que o Decreto-Lei n.º 215/95, de 22 de Agosto, veio alterar o n.º 2 do artigo 26.º do Decreto-Lei n.º 498/88, de 30 de Dezembro, tornando obrigatório o recurso a provas de conhecimentos nos concursos de ingresso, sem prejuízo de utilização de outros métodos de selecção;
+
+Considerando que a Resolução n.º 101/94, de 18 de Agosto, não previa a utilização da prova de conhecimentos, como método de selecção a usar nos concursos de ingresso para ecónomo e pessoal auxiliar,
+
+Tendo em conta a necessária compatibilização daquele normativo com o Despacho Normativo n.º 117/84, de 31 de Julho, que regula os concursos de ingresso e acesso do quadro de pessoal da Secretaria Regional da Saúde e Segurança Social, importa proceder à regulamentação das provas de conhecimentos para lugares de ingresso daquelas carreiras;
+
+Os Secretários Regionais das Finanças, Planeamento e Administração Pública e da Saúde e da Segurança Social, apro-vam, ao abrigo do disposto no n.º 1 do artigo 2.º do Decreto Legislativo Regional n.º 3/94/A, de 29 de Janeiro, o programa de provas de conhecimentos a utilizar nos concursos para os lugares de ingresso nas carreiras de ecónomo, auxiliar administrativo e motorista do Instituto de Gestão de Regimes e Segurança Social e serviços dependentes, anexo ao presente despacho normativo do qual faz parte integrante.
+
+O presente despacho normativo entra em vigor na data da sua publicação.
+
+11 de Dezembro de 1995. - À Secretária Regional das Finanças, Planeamento e Administração Pública, Berta Maria Correia de Almeida de Melo Cabral. - O Secretário Regional da Saúde e Segurança Social, António Manuel Goulart Lemos de Menezes.
+
+Anexo
+
+Programa da prova de conhecimentos
+
+do concurso de ingresso para pessoal auxiliar
+
+A prova de conhecimentos nos concursos externos de ingresso de pessoal auxiliar, engloba duas provas escritas, cotações de zero a vinte, com duração máxima de uma hora cada:
+
+Auxiliar administrativo
+
+1 - Prova de composição, sobre o tema relacionado com as respectivas funções;
+
+a) Resumo do texto dado.
+
+2 - Prova de cálculo matemático:
+
+a) Resolução sobre problemas simples;
+
+b) Operações elementares com números inteiros.
+
+Ecónomo
+
+1 - Noções referentes à lei orgânica do serviço a que se destina;
+
+2- Noções gerais sobre as funções de ecónomo - (questões relativas a higiene do refeitório, elaboração de uma requisição).
+
+3 - Prova de matemática:
+
+a) Operações elementares com números inteiros,
+
+b) Resolução sobre problemas simples.
+
+Motorista
+
+- Prova escrita com duração de uma hora, constando de:
+
+1 - Língua portuguesa
+
+a) Composição;
+
+b) Resumo de um texto;
+
+2 - Noções sobre mecânica, manutenção de automóveis e código de estrada.

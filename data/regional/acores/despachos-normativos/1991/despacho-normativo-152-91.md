@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '604'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-034-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/152-1991-30951463
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/152-1991-30951463
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7aecb7afe0d07f9b0d6a1ee31e7ac817fba0229c0aba3eb812711c0a0e313939
+  source_sha256: 40a6a4727d61c5009b2ec5db26161f4f67b8a33d5eefeb19e9962db539ebc433
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,89 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:34Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 152/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-034-S0.pdf)
+
+Tendo em conta as alterações introduzidas do quadro de pessoal do Serviço Regional de Protecção Civil dos Açores pelo Decreto Regulamentar Regional n.º 32/90/A, de 10 de Outubro, torna-se necessário alterar o Regulamento dos concursos para lugares de ingresso e acesso do quadro de pessoal deste Serviço, aprovado pelo Despacho Normativo n.º 57/84, de 22 de Maio.
+
+Nestes termos, ao abrigo do n.º 2 do artigo 4.º do Decreto Legislativo Regional nº 18/87/A, de 18 de Novembro é aprovado o seguinte:
+
+Artigo 1.º - Os artigos 6.º e 35.º do Despacho Normativo n.º 57/84, de 22 de Maio passam a ter a seguinte redacção:
+
+###### Artigo 6.º — Pessoal técnico-profissional
+
+Compete genericamente a cada uma das categorias de pessoal técnico-profissional:
+
+a) Operador de Telecomunicações - Organizar e assegurar as ligações inerentes ao funcionamento do SRPCA em toda a Região. Procader ao levantamento de todos os meios de telecomunicações existentes, em estreita colaboração com os organismos próprios, participando nos estudos a elaborar. Efectuar os trabalhos de manutenção das redes rádio. Fazer a exploração diária da rede rádio de protecção civil a fim de verificar a sua operacionalidade e transmissão de casos de serviço.
+
+b) Técnico auxiliar de relações públicas - Colaborador e executar acções nas áreas de organização e planeamento de seminários, visitas, exposições e outros actos de divulgação, informação e recolha de dados sobre protecção civil.
+
+Artigo 35.2
+
+Operador de emergência, operador de telecomunicações e técnico auxiliar de relações públicas
+
+1 - Os métodos de selecção a utilizar nos concursos para provimento de operador de emergência de 3.2 classe, operador de telecomunicações de 2.º classe e de técnico auxiliar de relações públicas de 2.º classe são os seguintes:
+
+a) Prova de conhecimentos ou avaliação curricular;
+
+b) Entrevista ou exame psicológico.
+
+2 - Na avaliação curricular de operador de emergência de
+
+3.2 classe e técnico auxiliar de relações públicas de 2.2 classe ponderar-se-ão:
+
+a) Habilitação académica;
+
+b) Formação profissional complementar.
+
+3 - Na avaliação curricular do operador de telecomunicações de 2. classe ponderar-se-ão:
+
+a) Habilitação académica;
+
+b) Nota final do estágio.
+
+4 - A ordenação final dos candidatos resultará da média aritmética simples das classificações obtidas nas duas provas.
+
+Artigo 2.º - Ao capítulo Il do Despacho Normativo n.º 57/84 de 22 de Maio é aditado o artigo 6.-A com a seguinte redacção:
+
+Antigo 6.3-A
+
+Pessoal de emergência
+
+Compete genericamente ao operador de emergência:
+
+O estudo e execução de tarefas relacionadas com a área de emergência, inventariação de meios de saúde e logística, acção de estruturação e formação de unidades de socorro e apoio à divisão de formação, estudos e investigação do SRPCA.
+
+Artigo 3.º - Ao capítulo IV, do Despacho Normativo n.º 57/184, de 22 de Maio é aditada a Secção IV com a seguinte redacção:
+
+SECÇÃO IV
+
+Selecção para a categoria de acesso
+
+Artigo 40.2
+
+Operador de emergência
+
+O método de selecção a utilizar nos concursos de acesso na carreira de operador de emergência é a avaliação curricular.
+
+Artigo 4º - Os artigos 402, 41º é 42º do Despacho Normativo n.º 57/84, de 22 de Maio passam a artigos 41.º, 42.2 e 43º respectivamente.
+
+Artigo 5.º - O presente diploma entre em vigor na data da sua publicação.
+
+2 de Agosto de 1991. - O Secretário Regional da Administração Interna, Carlos Henrique da Costa Neves.

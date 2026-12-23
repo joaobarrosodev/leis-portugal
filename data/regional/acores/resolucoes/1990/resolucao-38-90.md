@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '173'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/38-1990-30934305
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/38-1990-30934305
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8a881ec9f583b8c4afbc456893abd230a7423ca26339ba39a3e112df0f7e8ec3
+  source_sha256: 2f979f7a832d0432c04894bc5d0965b7067fadbf427e2b93e89359084793d159
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:53Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 38/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-012-S0.pdf)
+
+Ao abrigo do disposto no artigo 56.º alínea d), do Estatuto Politico- Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+Autorizar o Secretário Regional da Educação e Cultura à transferir para o Fundo Regional de Acção Social Escolar, durante o ano económico de 1990, por duodécimos, a dotação de 647.931.000$, inscrita no capítulo 02, divisão 01, código 04.00.00 transferências correntes 04.01.02 fundos autónomos, do orçamento da Secretaria Regional da Educação e Cultura -— Centro Comum da Direcção Regional de Administração Escolar.
+
+Aprovada em Conselho, Angra do Heroísmo, 21 de Fevereiro de 1990. - O Presidente do Governo, João
+
+Bosco Mota Amaral.

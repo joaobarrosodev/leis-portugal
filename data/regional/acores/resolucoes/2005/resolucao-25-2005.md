@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '68'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-005-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/25-2005-31223970
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/25-2005-31223970
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 82781d6bd412f4ab83875207ec49ca846013402e2fc4d7400e0f8741c5ef3cea
+  source_sha256: 45b91452f0294ba5fc4a93ffe08e9d73acb348a20a5ec21cb0dd205ca8e744b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:03Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 25/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-005-S0.pdf)
+
+Considerando que o Sistema Integrado de Abastecimento de Água ao Perímetro de Ordenamento Agrário de Feteira//Castelo Branco, na ilha do Faial, só poderá servir cabalmente o fim a que se destina, com a conclusão de todas as obras que integram o referido sistema;
+
+Considerando que as alterações ocorridas na implantação dos Reservatórios-Lagoa do sistema acima identificado conduziram à definição de pontos diferentes dos inicialmente previstos no projecto, bem como à alteração da localização da ETA e dos reservatórios do Cangueiro;
+
+Considerando, ainda, que atendendo às alterações verificadas, houve necessidade de proceder à reformulação do Programa de Concurso e Cadernos de Encargos existentes.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto na alínea e) do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro, mantido em vigor por força do disposto no n.º 1 do artigo 15.º da Lei n.º 79/98, de 24 de Novembro, em conjugação com o preceituado nos artigos 4.º e 27.º, e do n.º 1 do artigo 79.º do Decreto-Lei n.º 197/99, de 8 de Junho, e dos artigos 47º, n.º 1 e n.º 2, 48.º, n.º 1, n.º 2 alínea a) e n.º 3, 59.º, 60.º e 62.º do Decreto-Lei n.º 59/99, de 2 de Março, o Governo Regional resolve o seguinte
+
+1. Autorizar a abertura de um concurso público para adjudicação da empreitada de construção de dois reservatórios de 1000 m3 cada, de uma conduta telescópica em PVC para abastecimento de água, e de uma ETA, designada para efeitos de concurso por «Sistema Integrado de Abastecimento de Água ao Perímetro de Ordenamento Agrário da Feteira//Castelo Branco – Faial», pelo preço base de €2.487.119,33 (dois milhões, quatrocentos e oitenta e sete mil e cento e dezanove euros e trinta e três cêntimos), e com o prazo de execução de dez meses;
+
+2. Aprovar o programa de concurso e caderno de encargos, e delegar competências no Presidente do Instituto Regional de Ordenamento Agrário para proceder à nomeação das comissões de acompanhamento do concurso;
+
+3. Os encargos decorrentes da presente empreitada serão suportados por conta das dotações afectas ao Capítulo 40 – Despesas do Plano, Programa 1 -
+
+- Fomento Agrícola, Projecto 1.1 – Infra-estruturas Agrícolas, Acção 1.1.1 – Abastecimento de Água, Rubrica 07.01.07, do Orçamento do Instituto Regional do Ordenamento Agrário;
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Angra do Heroísmo, 20 de Janeiro de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

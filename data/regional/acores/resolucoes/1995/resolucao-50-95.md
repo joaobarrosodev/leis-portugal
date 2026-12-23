@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '268'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/50-1995-30928713
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/50-1995-30928713
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 85ab0bf5a0c5184f5ab068befa48c734b7b23f8a87b9337823d51bc8ddd65420
+  source_sha256: 9b6f621c977bf84a1cbb1f97f435b97b05675fe50efad6ba9aa03be1de84f969
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:16Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 50/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-015-S0.pdf)
+
+A empreitada de concepção, projecto e construção da Escola Secundária Geral e Básica da Madalena, foi adjudicada pelo Governo, através da Resolução n.º 69/92, de 23 de Abril, à empresa Tecnovia, SA, pelo montante de 737 818 581$, acrescido de IVA e pelo prazo de 24 meses.
+
+Os trabalhos foram iniciados em 27 de Julho de 1992, os quais foram objecto do contrato n.º 15/92, de 21 de Julho.
+
+Contudo, as restrições orçamentais do Plano de 1993 motivaram grandes perturbações no ritmo dos trabalhos, pelo que o adjudicatário, em conformidade com o Decreto-Lei n.º 235/86, de 18 de Agosto, reclamou uma indemnização por danos emergentes e lucros cessantes, atendendo aos muito baixos rendimentos da sua produção.
+
+O respectivo processo, devidamente documentado, apresentado pelo adjudicatário, foi objecto de avaliação pela Comissão de Acompanhamento e Avaliação desta empreitada, que o considerou em condições de ser objecto de decisão superior, para efeitos de aprovação.
+
+Assim, ao abrigo da alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro, e nos termos do Decreto-Lei n.º 235/86, de 18 de Agosto, o Governo resolve:
+
+1- Autorizar o pagamento, no montante de 60 854 0008, sem IVA, à empresa Tecnovia, SA, referente aos sobrecustos emergentes do anormal andamento de execução da empreitada de concepção, projecto e construção da Escola Secundária Geral e Básica da Madalena.
+
+2- Apresente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Angra do Heroísmo, 22 de Março de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

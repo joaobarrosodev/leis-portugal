@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '232'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-024-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/61-1982-30993920
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/61-1982-30993920
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 729bd4c813efcf1ffb478a0ea16f4c77cdb33f78245cc518863ee801354ad188
+  source_sha256: 75262d2834b50a2690753a0d250ca3bc1f215e0b15f6a00fb6695989901d4701
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:53Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 61/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-024-S0.pdf)
+
+Considerando o interesse da maior flexibilidade e operacionalidade na distribuição das casas já reservadas, nomeadamente. através da Resolução n.º 9/82, publicada no Jornal Oficial. I Série. de 9 de Março.
+
+Assim o Govemo resolve que a Resolução n.º 9/82. publicada no Jornal Oficial. I Série, de 9 de Março, passa a ter a seguinte redacção: -
+
+«São reservados na Ilha Terceira para habitação de funcionários e agentes sem agregado familiar, nos termos do n.º 1 da Portaria n.º 3/82, publicada no Jornal Oficial, I
+
+" Série. de 24 de Fevereiro, um andar tipo 3 do bloco «E» da
+
+Praceta Gago Coutinho e Sacadura Cabral, e dois andares tipo T3 do bloco «D» da Avenida Tenente Coronel José Agostinho, em Angra do Heroísmo.»
+
+Aprovada em Conselho, em 16 de Junho de 1982. — O Presidente do Governo Regional, João Bosco Mota Amaral.

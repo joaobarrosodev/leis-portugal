@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2375'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-118-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-118-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/109-2010-31761222
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/109-2010-31761222
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-118-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1a9589043086dd692b1eee894262d24689a9fc6ecd1f6577610149196a6a65f5
+  source_sha256: cc6b3803e4e22cea13912e521e9dca1751043f56a91e52177e37247ed3f46e7d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,97 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 4
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:28Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 109/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-118-S0.pdf)
+
+Considerando que a eficácia e a eficiência na gestão dos recursos humanos assumem, cada vez mais, um papel de extrema importância na gestão organizacional.
+
+Considerando que a gestão daqueles recursos deve ser uma das prioridades dos gestores, em particular dos gestores públicos e, nesse sentido, o profundo conhecimento das competências individuais e organizacionais afigura-se como essencial.
+
+Considerando também que com os meios tecnológicos actualmente disponíveis os gestores podem ter, em cada momento, um retrato fiel das competências que necessitam.
+
+Considerando que a racionalização e optimização dos recursos materiais, técnicos e financeiros são um desiderato do X Governo Regional dos Açores e decorrem do regime consagrado aquando da criação do Ficheiro Central de Pessoal, instituído pelo Decreto Legislativo Regional nº 9/87/A, de 23 de Junho.
+
+Com base nestas premissas, pretende implementar-se na Administração Regional Autónoma dos Açores o Sistema Integrado de Gestão de Recursos Humanos da Administração Regional dos Açores (SIGRHARA), que tem por objectivo a criação de um banco central de dados que suporta o Ficheiro Central de Pessoal, com a informação respeitante aos seus recursos humanos, nomeadamente toda a informação pessoal e profissional dos seus trabalhadores, a fim de garantir o processamento centralizado de vencimentos e a gestão dos Quadros Regionais de Ilha.
+
+Nos termos do artigo 11.º do Decreto Legislativo Regional n.º 9/87/A, de 23 de Junho, o Conselho do Governo resolve:
+
+###### Artigo 1.º — Objecto
+
+A presente resolução cria o Sistema Integrado de Gestão de Recursos Humanos da Administração Regional dos Açores (adiante designado por SIGRHARA) de modo a garantir que, através de uma única aplicação informática, instalada na Vice-Presidência do Governo, em Angra do Heroísmo, se possa assegurar todas as funcionalidades do Ficheiro Central de Pessoal, designadamente o processamento centralizado dos vencimentos dos recursos humanos afectos aos seguintes departamentos:
+
+Presidência do Governo;
+
+Vice-Presidência do Governo;
+
+Secretaria Regional da Educação e Formação;
+
+Secretaria Regional da Ciência, Tecnologia e Equipamentos;
+
+Secretaria Regional da Economia;
+
+Secretaria Regional do Trabalho e Solidariedade Social;
+
+Secretaria Regional da Saúde;
+
+Secretaria Regional da Agricultura e Florestas;
+
+Secretaria Regional do Ambiente e Mar.
+
+###### Artigo 2.º — Âmbito
+
+1 - A presente resolução aplica-se aos serviços e organismos da Administração Regional, incluindo os institutos públicos regionais nas modalidades de serviços personalizados ou de fundos públicos.
+
+2 - A presente resolução aplica-se ainda:
+
+a)s Centros de Saúde, Centro de Oncologia dos Açores e Hospitais, EPE;
+
+b)os estabelecimentos de ensino integrados no Sistema Educativo Regional.
+
+###### Artigo 3.º — Competências dos Serviços
+
+1 – Aos serviços a que respeita o n.º 1 do artigo 1.º da presente resolução compete:
+
+a)ceder via browser ao SIGRHARA;
+
+b)proceder ao carregamento e manutenção da informação de cadastro e assiduidade dos recursos humanos a eles afectos, até ao dia 14 de cada mês;
+
+c)fectuar a validação e autorização dos respectivos documentos de despesa e o envio dos mesmos para as entidades competentes, designadamente serviços da Contabilidade Pública, Caixa geral de Aposentações, ADSE, Sindicatos.
+
+2 – Aos serviços referidos na alínea a) do n.º 2 do artigo 1.º da presente resolução compete o envio da informação relativa aos recursos humanos a eles afectos, via webservice, com uma periodicidade mensal.
+
+3 – Aos serviços mencionados na alínea b) do n.º 2 do artigo 1.º da presente resolução compete, até serem objecto de integração no SIGRHARA, o envio da informação relativa aos recursos humanos a eles afectos, através de ficheiro em formato XML, com uma periodicidade mensal.
+
+###### Artigo 4.º — Competências do BackOffice do SIGRHARA
+
+1 - Ao BackOffice do SIGRHARA compete:
+
+a)assegurar a manutenção da aplicação informática;
+
+b)dar apoio técnico, incluindo formação, aos departamentos governamentais;
+
+c)proceder ao processamento mensal centralizado dos vencimentos, no dia 15 de cada mês;
+
+d)criar os documentos de despesa e remetê-los aos respectivos departamentos para efeitos de validação, no dia 16 de cada mês;
+
+e)enviar para a Direcção Regional do Orçamento e Tesouro, no dia 16 de cada mês, os ficheiros de informação da despesa para efeitos de pagamento.
+
+2 – O BackOffice do SIGRHARA funciona na dependência da Direcção Regional de Organização e Administração Pública.
+
+Aprovada em Conselho do Governo Regional, nas Velas – São Jorge, em 10 de Julho de 2010. – O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

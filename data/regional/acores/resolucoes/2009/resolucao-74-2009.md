@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '930'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-058-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-058-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/74-2009-31617394
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/74-2009-31617394
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-058-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7cf074a0ae3336b8971150df043f56c57f3bcde2e78e17c6304b8e9049405076
+  source_sha256: 799d1e3fb7072a9a64ed380f565f874d83e3459b596c272253203fd0f750e9c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:08Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 74/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-058-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária do lote de terreno n.º 95, com área de 981,00 m2, destinado a construção urbana, sito à Vila de Rabo de Peixe, concelho de Ribeira Grande, inscrito na respectiva matriz predial urbana no artigo 3354, e descrito na Conservatória do Registo Predial de Ribeira Grande sob n.º 3254/Rabo de Peixe;
+
+Considerando o pedido de cedência do referido lote terreno formulado pelo Município de Ribeira Grande, com vista à construção e exploração de um equipamento destinado a formação profissional, denominado por “Centro de Artes e Ofícios”;
+
+Considerando que, por motivo de interesse público, os bens imóveis do domínio privado da Região Autónoma dos Açores são susceptíveis de cedência, a título definitivo e gratuito, nos termos do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio;
+
+Considerando que, nos termos da alínea a) do n.º 2 do artigo 6.º do diploma anteriormente referido, constitui motivo de interesse público a afectação de bens imóveis a fins relacionados com a educação, ensino, cultura e desporto.
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e dos artigos 6.º a 9.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1. Autorizar a cedência, a título definitivo e gratuito, do lote de terreno n.º 95, com área de 981,00 m2, destinado a construção urbana, sito à Vila de Rabo de Peixe, concelho de Ribeira Grande, inscrito na respectiva matriz predial urbana no artigo 3354, e descrito na Conservatória do Registo Predial de Ribeira Grande sob o n.º 3254/Rabo de Peixe, ao Município de Ribeira Grande, com vista à construção e exploração de um equipamento destinado a formação profissional, denominado por “Centro de Artes e Ofícios”.
+
+2. O bem imóvel referido no número anterior fica sujeito às restrições previstas nas alíneas a),
+
+b) e c) do artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, as quais deverão constar do auto de cessão, que será lavrado pelo notário privativo da Secretaria Regional da Ciência, Tecnologia e Equipamentos.
+
+3. Delegar no Vice-Presidente do Governo Regional os poderes necessários para praticar o acto de autorização a que se refere a alínea b) do artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio.
+
+4. Conferir ao Secretário Regional da Ciência, Tecnologia e Equipamentos, com a faculdade de subdelegar, os poderes necessários para, em nome e em representação da Região Autónoma dos Açores, outorgar o auto de cessão.
+
+5. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas – São Jorge, em 26 de Março de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

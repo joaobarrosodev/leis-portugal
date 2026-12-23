@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '251'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/13-2000-31057295
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/13-2000-31057295
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 321f124a48b81fce0788fadf5b69a5154e912f54882ee12aba0bf9297beee8be
+  source_sha256: 46ae6c5de4a0bda0b251b918a0d782d75680c0842869f958588f0d36fdae3f4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:46Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 13/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-005-S0.pdf)
+
+A utilização da Base das Lajes, na ilha Terceira, em consequência do Acordo de Cooperação e Defesa entre os Estados Unidos da América e Portugal, pelas forças militares norte-americanas, tem constituído desde o seu início, com diferentes intensidades, um factor de influência económica, social e cultural nos Açores, particularmente na ilha Terceira.
+
+Desde meados da década de 1980, altura em que a Região beneficiava de contrapartidas financeiras com um peso significativo no orçamento regional, os efeitos da presença norte-americana, não obstante a continuidade da sua influência no mercado de trabalho, na economia local e em aspectos especificos e circunscritos de colaboração, têm vindo a decrescer nos seus aspectos mais positivos ao mesmo tempo que relevam algumas das suas sequelas.
+
+À circunstância do Acordo em vigor poder ser revisto aconselha um trabalho prévio e imediato de consensualização nos Açores quanto aos objectivos negociáveis a prosseguir, envolvendo as instituições e sectores com maior conexão com os objectivos em vista.
+
+Não obstante tais negociações não estarem formal ou informalmente abertas, o Governo Regiona! e o Governo da República — este último, através do Ministério dos Negócios Estrangeiros — concordaram num processo de consultas, especialmente no que concerne à avaliação da execução do Acordo em vigor
+
+Porém. para alêm desse trabalho, importa recensear, com coerência e consciência da posição do interesse regional na dimensão do Acordo em causa, as áreas e pretensões estruturantes dos Açores em futuras negociações de revisão ou aprofundamento do actual Acordo.
+
+Assim, nos termos do disposto na alinea ? do artigo 227º da Constituição da República e no uso das competências que lhe são conferidas pelas alíneas ) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Écriada a Comissão Preparatória destinada a recensear as áreas e posições estruturantes da Região, em futuras negociações de revisão ou apro-fundamento do actual Acordo de Cooperação e Defesa entre os Estados Unidos da América e Portugal na utilização da Base das Lajes, dela fazendo parte:
+
+a) Secretário Regional da Economia, que presidirá à Comissão;
+
+b) Assessor do Presidente do Governo Regional para a Cooperação Externa;
+
+c) Assessor do Presidente do Governo Regional para a Ciência e Tecnologia;
+
+d) Personalidade de reconhecido mérito, designada pelo Presidente do Governo Regional;
+
+e) Director Regional do Desenvolvimento Agrário;
+
+À) Adjunto do Secretário Regional da Educação e Assuntos Sociais;
+
+9) Representante da Associação de Municípios da
+
+h) Representante da Câmara do Comércio e Indústria dos Açores;
+
+) Representante da Federação Agrícola dos Açores;
+
+à Representante da Comissão Representativa dos Trabalhadores Portugueses ao serviço das FEU-SAÇORES;
+
+k) Representante designado pelas associações ambientais da Ilha Terceira.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Angra do Heroismo, 25 de Janeiro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

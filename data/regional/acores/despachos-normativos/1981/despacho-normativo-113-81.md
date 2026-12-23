@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '335'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-044-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/113-1981-31004513
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/113-1981-31004513
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: be0d908bf35869d3757d5517f442364beb7153e44f6affeb07d009bbd6dcb93f
+  source_sha256: e2736822d1c0e85c0113ca143e9be4a6c454f02bd231c441b5be27d11c8bd71f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:15Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 113/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-044-S0.pdf)
+
+Nos termos do art.º 54.º do Decreto n.º 412 — G/75, de 7 de Agosto, aplicado por força da alínea c) do quadro do pessoal a que se refere o art.º 38.º do Decreto Regulamentar Regional n.º 28/81/A, de 2 de Maio.
+
+Determina-se que sejam atribuídas gratificações fixas e permanentes ao pessoal da Direcção dos Serviços de Fiscalização, cujas categorias e respectivos montantes a seguir se indicam:
+
+1 — Inspectores e subinspectores 1 500$00
+
+2 — Assistentes de zona, chefes de brigada, agentes fiscais de 3.2, 2.2 1.º classe e auxiliares técnicos de colheitas de 2.º classe, de 1.3 classe e principal 1 350800
+
+Mais se determina que sejam abonadas aquelas gratificações ao pessoal contratado que esteja a desempenhar as mencionadas funções,
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, 2 de Nóvembro de 1981. — O Secretário Regional das Finanças, Raúl Gomes dos Santos. — O Secretário Regional: do Comércio e Indústria, Arérico Natalino de Viveiros.

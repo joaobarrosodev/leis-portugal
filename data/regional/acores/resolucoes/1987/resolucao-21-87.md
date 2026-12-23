@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '34'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/21-1987-30953031
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/21-1987-30953031
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 76ef6dabc3707e6f01702a2ed276701f16235e819d3c887cc0d3c1561e9fa545
+  source_sha256: a9f91c97d534a89130433d58583a321d7c971203d28a88258a79282e9ff3198f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:21Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 21/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-004-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional nº. 3/84/A, de 13 de Janeiro congelou as admissões para os lugares dos quadros ou além dos mesmos de pessoal não vinculado à Administração Regional;
+
+Considerando que o mesmo diploma prevê que a referida admissão pode ser descongelada por serviços ou organismos;
+
+Considerando que a Resolução nº. 25/86, de 25 de Fevereiro permite o descongelamento caso a caso, pelo Conselho do Governo, tendo em vista as admissões para quadros;
+
+Considerando que no Quadro de Pessoal dos Serviços Médico-Sociais de Ponta Delgada existe um lugar vago nacategoria de Motorista, estando as necessidades permanentes dos serviços a serem asseguradas por pessoal contratado;
+
+Nestes termos, o Governo resolve, ao abrigo do ne. 2 da Resolução nº. 25/86, de 25 de Fevereiro, o seguinte:
+
+É descongelada e autorizada a admissão de pessoal não vinculado para 1 lugar do Quadro dos Serviços Médico-Sociais de Ponta Delgada da categoria de motorista de 2?. classe.
+
+Aprovada em Conselho, Horta, 22 de Janeiro de 1987 — O Presidente do Governo - João Bosco Mota Amaral.

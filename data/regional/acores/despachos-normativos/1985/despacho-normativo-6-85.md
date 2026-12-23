@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '12'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-1985-30969984
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-1985-30969984
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 34f6cea543e1b4ef7604eeb27908daf8f1a305402d619d54a2d4dbe3c69fb5da
+  source_sha256: a8721cd194ac7576cf6b198b46f342721ce86f154e43641520b2384da9ee22b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:10Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 6/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-004-S0.pdf)
+
+Considerando a necessidade de um acompanhamento mais frequente, por parte do S.R.E.C., na gestão do Fundo Regional de Fomento do Desporto;
+
+Considerando a instalação e funcionamento, a curto prazo, do Tribunal de Contas na R.A.A.:
+
+De acordo com o previsto no artigo 14º. do D.R.R. nº.
+
+10/80/A. de 12 de Março, determino o seguinte:
+
+I. A autorização de pagamento de despesas através
+
+do Fundo Regional de Fomento do Desporto só é concedida desde que a factura esteja devidamente visada pelos três elementos que integram o Conselho Administrativo do referido Fundo.
+
+2. Para efeito do disposto no número anterior, deverá ser marcada uma reunião semanal ou quinzenal, a fim de, nessa ocasião, serem levantados, apreciados e resolvidos todos os assuntos relacionados com o Fundo, bem como a autorização de pagamento das despesas efectuadas ou a efectuar.
+
+3. A reunião referida no número anterior só podera funcionar desde que se verifique a presença dos três elementos do Conselho Administrativo.
+
+4. Da reunião prevista no ponto 2 deverá ser elaborada uma acta, que depois de lida será assinada assinada pelos elementos presentes à reunião, da qual posteriormente será remetida cópia ao Gabinete do Secretário Regional da Educação e Cultura.
+
+Secretaria Regional da Educação e Cultura, 8 de Janeiro de 1985. — O Secretário Regional da Educação e Cultura, António Maria de Omelas Ourique Mendes
+
+—m 1.0.0
+
+\=. wWwll]JJJN—o
+
+DN

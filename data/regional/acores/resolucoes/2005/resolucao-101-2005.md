@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '612'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-024-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/101-2005-31271213
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/101-2005-31271213
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 860340dba3dc8e2ad122de753965b0abb6d14eb9aa1ae5112bffccbafdc3f508
+  source_sha256: c665611490ab40761198c01196fb3666393266deaab7bf9b1ee6f186fbac4f54
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:09Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 101/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-024-S0.pdf)
+
+Encontrando-se prevista a fixação de um limite orçamental para os apoios financeiros a conceder, anualmente, no âmbito do SIDEL – Subsistema para o Desenvolvimento Local, a selecção dos projectos apresentados àquele subsistema do SIDER tem como referência aquele limite;
+
+Considerando que, face ao elevado número de projectos apresentados nas primeira e segunda fases de candidatura ao SIDEL, permanecem muitos projectos sem aprovação;
+
+Considerando ainda que se torna desejável reforçar a dotação orçamental afecta àquelas fases, como forma de aumentar a taxa de aprovação dos referidos projectos;
+
+Nos termos da alínea z) do artigo 60.º do Estatuto Político--Administrativo, o Conselho do Governo resolve:
+
+1. Reforçar em € 3.000.000,00 (três milhões de euros) o limite orçamental estabelecido para a concessão de apoios financeiros na primeira e segunda fase de candidatura ao SIDEL, ao abrigo do n.º 1 do artigo
+
+9.º do Decreto Regulamentar Regional n.º 6/2001//A, de 6 de Junho.
+
+2. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 3 de Junho de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

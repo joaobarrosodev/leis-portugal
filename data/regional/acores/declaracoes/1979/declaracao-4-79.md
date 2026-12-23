@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '247'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/4-1979-31001506
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/4-1979-31001506
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f0e8f9b645bd121ccf517fe8cbe7a5cd1f160131b855d047b5926b5f9c64e631
+  source_sha256: c5718109871957220b1c764300adeed8ee98b7163535b7c55479b6453e960c5b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:40Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 4/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-029-S0.pdf)
+
+Para os devidos efeitos se declara que os n.ºs 2 e 6 da Portaria n.º 39,79, foram publicados no Suplemento do
+
+«JORNAL OFICIAL», | Série, n.º 12, de 29 de Maio, -
+
+com inexactidões, que ora se rectificam. Assim, onde se lê:
+
+2— O leite de consumo em natureza acima referido deverá apresentar na venda ao público o teor butiroso de 2,5% permitindo-se uma tolerância até 10%.
+
+\+— Os preços máximos de venda ao público do leite ultrapasteurizado para consumo na Região são os seguintes: .
+
+. 8$60
+
+— Embalagem de 1/2 litro .. .
+
+. 16$50
+
+— Embalagem de 1 litro
+
+deverá ler-se:
+
+2— O leite de consumo em natureza acima referido deverá apresentar na venda ao público o teor butiroso de 2,5%, permitindo-se uma tolerância de 0,1% para o mínimo de matéria gorda.
+
+6 — Os preços máximos de venda ao público do leite ultrapasteurizado para consumo na Região são os seguintes:
+
+— Embalagem de 1/2 litro
+
+— Embalagem de 1 litro .
+
+Secretarias Regionais das Finanças, da Agricultura e Pescas e do Comércio e Indústria, 18 de Outubro de 1979. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros. — O Secretário Regional da Agricultura e Pescas, Ezequiel de Melo Moreira da Silva .

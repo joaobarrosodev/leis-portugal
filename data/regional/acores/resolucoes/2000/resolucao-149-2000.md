@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '862'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-037-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-2000-31091890
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-2000-31091890
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 99d0fcaccaf338cd6a306347d476b4c5393630c6790efffef04739b6e8d2f00d
+  source_sha256: 6c592058aaa5b2037bd4c514ccf74393f89d533a16110db72ec45a24c5aabb3c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:20Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 149/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-037-S0.pdf)
+
+Considerando a política de habitação do VII Governo Regional no âmbito de apoio à habitação a custos controlados;
+
+Considerando que a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos procedeu à abertura de um concurso destinado à cedência de terrenos sitos ao Loteamento da Região Autónoma dos Açores, na Abelheira, freguesia de Fajã de Baixo em Ponta Delgada, que constituem os lotes numerados de 1 a 10 com a área total de 2.191,60 m2, destinados à construção de habitação a custos controlados:
+
+Considerando que, de harmonia com o resultado do concurso supra referido, foi por Despacho do Secretário Regional da Habitação e Equipamentos de nove de Junho do ano curso, autorizada a cedência dos terrenos acima identificados à Ediçor, Edificadora Açoreana SA;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Ratificar o Despacho do Secretário Regional da Habitação e Equipamentos de nove de Junho do ano em curso, exarado na informação n.º 218 H/DSPI, de 6 de Junho do mesmo ano.
+
+2. Autorizar a celebração do contrato de cedência nos termos do disposto no ponto 2 das Cláusulas Gerais do Caderno de Encargos patenteado no concurso para cedência do terreno em causa, cuja minuta deverá ser previamente aprovada pelo Secretário Regional da Habitação e Equipamentos.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 25 de Julho de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

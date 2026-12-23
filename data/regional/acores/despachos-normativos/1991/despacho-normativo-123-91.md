@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '496'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/123-1991-30951433
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/123-1991-30951433
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 77024aa84b5f97da6389b729511eb5e171177fa5c751f224c1025dc8cf059c25
+  source_sha256: 6b82a1244a4901e5e9958b072b7bcd00e8d01d42153e70e3b5590a052658e1e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:32Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 123/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-026-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, artigo 11.º, do Decreto Regulamentar Regional n.º 1/91/A, de 12 de Janeiro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor, da Secretaria Regional
+
+da Juventude e Recursos Humanos:
+
+ERR E
+
+\* x
+
+\*
+
+ADE. CAP. HDIV.SOV.: A CE. nro DESIGNACAO \* INSCRICOES & ANULACDES \* “ \* : \* (CONTOS) \* (CONTOS) +
+
+DA O A A ASSAD DONE Ada DAR ia
+
+\* \*
+
+, , \* \* \* +
+
+\* ce \* \* : SECRETARIO REGIONAL CW JUVENTUDE E RECURSOS HUMANOS : + 1 \* \*
+
+: o3 x \* \* DIRECCAO REGIONAL DOS ASSUNTOS LABORAIS + x h + \* \*
+
+\* + oz \* x UIRECCAO DE SERVICOS DO TRABALHO \* \* \* \* \* \* \* \* \*
+
+\+ \* \* 07.00.00 b! AQUISICAO DE BENS DE CAPITAL: \* \* “ \* \* \* 07.01.00 % INVESTIMENTOS: \* \* \*
+
+\* \* \* 07.01.08 X\* MAQUINARIA E EQUIPAMENTO \*I 1 980 + \* \* + \* 07.01.09 \* OUTROS INVESTIMENTOS x b] 4 080 + . + + \*
+
+\* \* \* \* \* \* \*
+
+\* \* \* h) Dl
+
+% \* TOTAL DA TRANSFERENCIA O \*
+
+PARANA RN rs
+
+27 de Maio de 1991. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.

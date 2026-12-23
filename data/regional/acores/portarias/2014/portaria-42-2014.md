@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1323-1324
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-075-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-075-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/42-2014-59191109
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/42-2014-59191109
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-075-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fc1d5e0f85a834ff883dbb3a4b030ead765df7f9b2b85406db159135c71ad1c6
+  source_sha256: a7b018697dba4299e64f4883e5115e83538ef1d13fcfffe787ff57e0ab55bd9d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:22Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 42/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-075-S0.pdf)
+
+Na Região Autónoma dos Açores, à semelhança do resto País, regista-se um elevado número de jovens desempregados, sendo intenção deste Governo estimular e incentivar o espirito empreendedor destes jovens dotando-os de instrumentos que possibilitem a sua inserção profissional;
+
+A importância de abranger os jovens residentes nos concelhos de menor densidade populacional, através da operacionalização de uma ação conjunta entre o Governo e o Poder Local, pode contribuir para o desenvolvimento e sucesso Socioprofissional dos mesmos, bem como o próprio desenvolvimento económico local e regional.
+
+Assim, ao abrigo do disposto nas alíneas a) e d) do artigo 90º, do nº 4º do artigo 91º ambos do Estatuto-Politico Administrativo da Região Autónoma dos Açores, na alínea j) do artigo 2º do Decreto Regulamentar Regional nº7/2013/A, de 6 maio, manda o Governo Regional dos Açores, pelo Vice-Presidente do Governo Regional o seguinte:
+
+1 - Criar um projeto que se designa por IDEIAJOVEM INVEST.
+
+2 - O IDEIAJOVEM INVEST tem como objetivo promover e apoiar a implementação da ideia/projeto de negócio ou intervenção local.
+
+3 - O IDEIAJOVEM INVEST destina-se a jovens desempregados com idades compreendidas entre 20 e 29 anos inscritos nas Agências de Emprego da Região Autónoma dos Açores, a jovens inscritos na plataforma GARANTIA JOVEM, bem como a jovens que realizaram Estagiar L e T, e cujo estágio não foi prorrogado.
+
+4 - Pela participação no IDEIAJOVEM INVEST os jovens beneficiam de um prémio no valor máximo de €900,00, sendo este atribuído em duas tranches de €400,00 e €500,00, respetivamente, podendo a última tranche ser majorada em 10%, no caso de projetos vencedores.
+
+5 - Os regulamentos que se tornem necessários à execução do presente projeto são objeto de despacho da diretora regional competente em matéria de emprego.
+
+6 - Os encargos decorrentes da atribuição dos prémios são suportados pelo orçamento do Fundo Regional do Emprego.
+
+7 - O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Vice-Presidência do Governo, Emprego e Competitividade Empresarial.
+
+Assinada em 30 de junho de 2014.
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha Ávila.

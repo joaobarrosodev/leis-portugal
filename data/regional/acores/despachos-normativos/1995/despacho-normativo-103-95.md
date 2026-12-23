@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '275'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/103-1995-30900549
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/103-1995-30900549
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7aacee1cca3ee430171485389aa65e68d4fd31ae8b579e1d81acb64468284466
+  source_sha256: 1caca508d2884c61e28d5bf63df293c0a0b250b32d87b170070cf58d8582679c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:04Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 103/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-016-S0.pdf)
+
+Nos termos do artigo 2.º do Decreto Legislativo Regional n.º 1/94/A, de 25 de Janeiro, e ao abrigo do disposto no n.º 3 do artigo 4.º do Decreto Legislativo Regionat n.º 36/88/A, de 28 de Novembro, mantido em vigor pelo Decreto Legislativo Regional n.º 1/93/A, de 5 de Janeiro, por proposta dos Secretários Regionais das Finanças, Planeamento e Administração Pública e da tutela, determino:
+
+1- A aprovação dos orçamentos, para 1994, dos seguintes serviços autónomos:
+
+Organismo
+
+Escola Superior
+
+de Enfermagem
+
+de Ponta Delgada
+
+Universidade
+
+dos Açores
+
+Receita Despesa
+
+Orçamento
+
+Correntes Capital Contas Correntes Capital Contas de Ordem de Ordem
+
+1.º supl. - 12757 - 60 000 - - 12757 - 60 000 -
+
+4.º supl. - 43068 - 67 646 22 402 - 43 068 - 67 646 22 402
+
+2 - A aprovação dos orçamentos privativos para 1994, dos seguintes serviços de saúde:
+
+——————— eee re rm
+
+Estabelecimento Orçamento Receita Despesa
+
+Fundos Próprios Fundos Alheios Total
+
+Hospital da Horta 1.º supl. 40 424 33 000 73 424
+
+Hospital de Ponta Delgada 1.º supl. 622 447 9 340 631 787 Hospital de Angra do Heroismo 1.º supl. 74 197 29 918 104 115 Centro Saúde de Velas 1.º supl. - 22 349 8575 -13774 Centro Saúde Praia da Vitória 1.º supl. 81 719 - 247 731 - 166012 Centro Saúde da Povoação 1.º supl, 7 390 88 147 95 537 Centro Saúde Vila do Porto 1.º supl. 304 597 - 50 204 254 393 Centro Saúde Calheta - São Jorge 1.º supt. 24 495 -21 604 2891 Centro Saúde da Madalena 1.º supl. 11 445 - 548 10 897 Centro Saúde São Roque do Pico 1.º supl. 384 346 - 53 310 331 036 Centro de Saúde da Horta 1.º supl. 77 208 - 77 208 Centro Saúde de Vila Franca 1.º supl, 71143 23 120 94 263 Centro Saúde da Ribeira Grande 1.º supl. 60 898 47 582 108 480 Centro Saúde de Nordeste 2º supl. 2903 - 2 903
+
+—————— ee re
+
+19 de Dezembro de 1994. - O Presidente do Governo, João Bosco Mota Amaral.

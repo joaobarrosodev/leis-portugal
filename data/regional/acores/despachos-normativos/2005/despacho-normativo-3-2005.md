@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '31'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2005-31223958
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/3-2005-31223958
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: eb7f114debc7d36953d84eb2405fc58db87028bc283d42652762a49b4d1bbd27
+  source_sha256: f8577badf1b4cd0849164e4a1dbcc992ded48ac25105a043bdcf8e793fcb9e1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:02Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 3/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-003-S0.pdf)
+
+Considerando a importância que reveste a reorganização departamental em termos de melhor potenciar os espaços
+
+físicos dos vários serviços e organismos da Administração Regional, para que de uma forma consistente possam prestar um serviço de qualidade, mantendo o nível de desempenho exigido;
+
+Considerando ser imprescindível definir uma série de políticas estruturantes ao nível do aproveitamento dos espaços e da rentabilização dos recursos, com o objectivo de conferir uma maior funcionalidade à Administração Regional;
+
+Considerando que existem serviços instalados em imóveis arrendados, que acarretam encargos com assinalável impacto orçamental;
+
+Considerando, nestes termos, a necessidade em conceber e executar um plano de reorganização geral das instalações físicas dos serviços e organismos públicos regionais, que permita salvaguardar os interesses da Região;
+
+Assim, no uso das competências conferidas pelas disposições conjugadas das alíneas b), q) e r) do artigo 60., 1. parte do n. 1 do artigo 65., do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do n. 1 do artigo 5. e, ainda, nos termos do n.º 1 do artigo 9., ambos do Decreto Regulamentar Regional n. 38-A/2004/A, de 11 de Dezembro, determino:
+
+1. Delegar no Secretário Regional da Presidência a incumbência de conceber e executar um plano de reorganização geral dos serviços e organismos da Administração Regional dos Açores, em termos de instalações físicas.
+
+2. Sem prejuízo dos procedimentos estabelecidos na lei, designadamente das disposições constantes do decreto regulamentar regional que põe em execução o orçamento da Região, tendo em vista uma adequada gestão dos direitos de arrendamento de que a Região seja titular, carece de prévia autorização do Secretário Regional da Presidência:
+
+a) A celebração de contratos de arrendamento de imóveis para instalação de serviços ou organismos da Administração Regional;
+
+b) Qualquer alteração aos contratos de arrendamento, inclusivé a sua cessação por acordo, por resolução, por denúncia, ou por outras causas determinadas na lei.
+
+3. As mudanças de instalações de serviços e organismos da Administração Regional, ainda que para edifícios propriedade da Região, bem como a alienação ou arrendamento de edifícios públicos regionais, carecem igualmente de autorização prévia do Secretário Regional da Presidência.
+
+4. O presente despacho normativo entra imediatamente em vigor.
+
+6 de Janeiro de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

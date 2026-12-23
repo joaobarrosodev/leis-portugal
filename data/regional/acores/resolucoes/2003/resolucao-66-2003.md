@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '814'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/66-2003-31148294
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/66-2003-31148294
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 471930e24a7641600ba4972ca0f616938c01a8458cd96ef367f0e171b6744d35
+  source_sha256: eece06353be5a77910102af1b72694e9f56d946590eaf4efcbac1c1a782735ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:40Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 66/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf)
+
+Considerando que, pela Resolução n.º 180/2000, de 12 de Outubro, foi autorizada a cedência dos lotes de terreno, com os n.ºs 106 e 107 do Loteamento da Região Autónoma dos Açores, sito ao Caminho da Levada, ao Patronato de São Miguel, para construção de estruturas destinadas à creche e jardim de infância daquela instituição;
+
+Considerando que, de acordo com o estipulado no n.º 4 da citada resolução, e na cláusula segunda do auto de cessão, celebrado a 20 de Dezembro de 2000, já decorreu o prazo fixado para o começo das obras, sem que, no entanto, estas se tivessem iniciado;
+
+Considerando que o cumprimento do prazo fixado para a conclusão das obras fica, também, irremediavelmente prejudicado pela situação anteriormente descrita;
+
+Considerando que o referido auto de cessão prevê a possibilidade destes prazos serão prorrogados mediante requerimento do cessionário;
+
+Considerando o interesse público subjacente à construção das mencionadas estruturas, associado ao facto do cessionário, no ano transacto, ter requerido a prorrogação dos prazos supra referidos, prevendo o arranque das obras no corrente ano, após o lançamento do respectivo concurso público.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+RAA – Custos estimados de tratamento de resíduos hospitalares perigosos
+
+6 - Procedimento de revisão
+
+Após avaliação e aprovação pelas entidades competentes, o Plano Estratégico dos Resíduos Hospitalares dos Açores deve constituir um referencial para a implementação das Bases Estratégicas e do Plano de Acção nele estabelecidas.
+
+Como instrumento dinâmico e motor da alteração de comportamentos e da instalação de infraestruturas, o próprio Plano deve, todavia, permitir incorporar as alterações significativas que aquela implementação vier a determinar nos Açores, bem como os requisitos de protecção ambiental que vierem a ser materializados em novos diplomas legais, nacionais ou comunitários, e os resultados do desenvolvimento de novas tecnologias neste domínio específico.
+
+Atendendo ao facto de a legislação fundamental relevante estar publicada e efectivamente operacional na Região Autónoma dos Açores desde há cerca de cinco anos e considerando o estado de desenvolvimento da sua implementação, traduzido no presente documento, considera-se que há um significativo esforço a fazer, nos próximos anos, para aproximar as instituições e os cidadãos do cumprimento dos requisitos legais e para dotar os Açores com as infraestruturas de tratamento, valorização e eliminação necessárias, tanto mais que a alteração de comportamentos envolve sempre uma adaptação, de carácter não imediato, das pessoas e das organizações em que se inserem.
+
+A revisão do Plano deve efectuar-se cinco anos após a sua aprovação, de modo a avaliar-se o sucesso ou insucesso das acções e medidas anteriormente preconizadas.
+
+A revisão do Plano deve ser coordenada pela Direcção Regional do Ambiente e envolver directamente, além desta entidade, a Direcção Regional de Saúde e a Direcção Regional do Desenvolvimento Agrário.
+
+Com base nos relatórios anuais de avaliação da implementação do Plano, aquelas entidades deverão elaborar um documento correspondente à versão revista do Plano e submetê-lo a consulta pública, integrando posteriormente no referido documento as alterações que se revelarem convenientes na sequência dessa consulta.
+
+O texto final do Plano revisto que vier a ser aprovado em Conselho de Governo seguirá trâmites legais idênticos aos deste Plano.

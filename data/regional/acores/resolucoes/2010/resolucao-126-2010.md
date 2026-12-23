@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2961'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-146-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-146-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/126-2010-31761267
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/126-2010-31761267
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-146-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bfe55527799331a3fadc14ad5219b7eb8cbeea7936bdda9eef6422fbae7b3af2
+  source_sha256: 83225369d078de290f9e10382aa91ec87d326a02f95310c4bc1d1047a8ca65cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:29Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 126/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-146-S0.pdf)
+
+Considerando os objectivos do Governo Regional de prosseguir as intervenções que visam o desenvolvimento social e cultural da Região;
+
+Considerando que se encontram concluídos os procedimentos necessários para que se proceda ao lançamento do concurso público com vista à adjudicação da empreitada designada “Arquipélago – Centro de Artes Contemporâneas”;
+
+Considerando que a despesa prevista tem enquadramento orçamental nas Orientações de Médio Prazo para os anos de 2011 e 2012;
+
+Considerando que importa flexibilizar e imprimir celeridade aos mecanismos de decisão dos procedimentos concursais para adjudicação de bens e serviços e, consequentemente, às competências que, em função da matéria, se mostrem adequadas para o efeito;
+
+Assim, no uso das competências conferidas pelas alíneas d) e e) do nº 1 do artigo 90º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto na alínea e) do nº 1 do artigo 20º do Decreto Legislativo Regional nº 25/2009/A, de 30 de Dezembro e da alínea a) do nº 1 do artigo 16º do Decreto Regulamentar Regional nº 2/2010/A,
+
+de 27 de Janeiro, e de acordo com o preceituado na alínea b) do artigo 19º, nº 1 do artigo 36º, artigos 38º e 43º, nº 1 do artigo 47º e nº 1 do artigo 67º, todos do Código dos Contratos Públicos, aprovado pelo Decreto-Lei nº 18/2008, de 29 de Janeiro, alterado e republicado pelo Decreto-Lei nº 278/2009, de 2 de Outubro, adaptado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 34/2008/A, de 28 de Julho, alterado e republicado pelo Decreto Legislativo Regional n.º 15/2009/A, de 6 de Agosto, e no artigo 35º do Código do Procedimento Administrativo, o Conselho do Governo resolve:
+
+1 - Autorizar a abertura do concurso público com vista à adjudicação da empreitada designada “Arquipélago – Centro de Artes Contemporâneas”, pelo preço base de €12.980.000€ (doze milhões novecentos e oitenta mil euros), acrescidos de IVA à taxa legal em vigor;
+
+2 - Delegar competências no Director Regional da Cultura para aprovar os elementos que servem de base ao concurso, nomear o júri do concurso, bem como para praticar todos os actos subsequentes atinentes a este procedimento que, nos termos da lei, sejam cometidos à entidade adjudicante, com excepção da adjudicação;
+
+3 - A presente resolução produz efeitos imediatos.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 1 de Setembro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,11 @@ publication:
   series: I
   supplement: null
   pages: 3357-3366
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2018/12/20/117343684.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -48,18 +47,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/29-2018-117343684
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:19:25Z'
+  retrieved_at: '2026-12-23T01:21:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a94927ea07d7301b2a7b5aca290ec4469c40cfe06aed9d3aac1a3addfc6ddef8
+  source_sha256: 827cbe90c910cf3e533623f5126d4e70875d815442ce3a8bdb8b9bcdf6909f60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:19:25Z'
+  generated_at: '2026-12-23T01:21:04Z'
   notes: null
 reuse:
   status: permitted
@@ -75,15 +74,33 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:25Z'
+  checked_at: '2026-12-23T01:21:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Despacho Normativo n.º 29/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Despacho Normativo n.º 29/2018 de 20 de dezembro de 2018
+
+
+
+Nos termos do n.º 2 do artigo 24.º da Lei n.º 79/98, de 24 de novembro, é publicada em anexo a Conta Provisória da Região Autónoma dos Açores, respeitante ao 3.º Trimestre de 2018.
+
+19 de dezembro de 2018. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro. - O Vice-Presidente do Governo Emprego e Competitividade Empresarial, Sérgio Humberto Rocha de Ávila.
+
+Anexos
+Anexo Mapa I
+Anexo Quadro I
+Anexo Quadro II
+Anexo Quadro III
+Anexo Quadro IV
+Anexo Quadro V
+Anexo Quadro VI
+Anexo Quadro VII
+
+[Aceder ao PDF]

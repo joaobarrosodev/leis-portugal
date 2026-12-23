@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '362'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-007-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/14-2007-31379889
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/14-2007-31379889
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6e13bc2a22590ea52c5e4810ac3dca5ff897f432c21aece2964a8ddcbc201935
+  source_sha256: b42110c3622103243e72ae295d5d8db032677c0bd03a9126f7b7dfb9a5590a73
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:34Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 14/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-007-S0.pdf)
+
+Considerando que a Resolução do Governo Regional n.º 3/2006, de 12 de Janeiro, rectificada pela Declaração n.º 5/2006, de 18 de Maio, atribuiu uma ajuda de 1.25€, por mil litros de leite, às indústrias de lacticínios das ilhas São Miguel, Terceira e Faial, de forma a comparticipar nos custos da energia eléctrica inerente à laboração, referentes ao período de 1 de Janeiro a 31 de Dezembro do ano 2004;
+
+Considerando que se mantêm os pressupostos da Resolução n.º 3/2006, de 12 de Janeiro de 2006.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Manter o sistema de ajuda de 1,247 € por mil litros de leite, às indústrias de lacticínios das ilhas São Miguel, Terceira e Faial, de forma a comparticipar nos custos da energia eléctrica inerente à laboração, reportando-se ao período de 1 de Janeiro a 31 de Dezembro de 2006.
+
+2. Os encargos inerentes à presente ajuda serão suportados pelo Programa 08 – Apoio à Transformação e Comercialização de Produtos Agro-pecuários, Projecto 08.01, Transformação e Comercialização, Acção 03 – Apoio ao Escoamento dos Produtos Agro-alimentar do Orçamento Privativo do Instituto de alimentação e Mercados Agrícolas.
+
+3. A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 1 de Fevereiro de 2007. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

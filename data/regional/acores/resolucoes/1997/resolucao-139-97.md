@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '424'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/139-1997-30909134
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/139-1997-30909134
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4ebcb66d3e5bdce36e69eb2fd91b095e8abd3c9002e1c05a4eefdf706edc2705
+  source_sha256: fe41785d765b50c5090c430e707f1a4de71e112255566d5b9569598da2f46ec2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:05Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 139/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf)
+
+O Decreto Legislativo Regional n.º 1/96/A, de 4 de Janeiro, estabelece que o financiamento das actividades do Conselho Regional de Concertação Social seja regulamentado por Resolução do Conselho do Govemo Regional. Tal foi feito pela Resolução n.º 280/96, de 17 de Outubro, diploma que dadas as alterações da orgânica govemamental necessita de revisão.
+
+Por outro lado, importa assegurar a independência das entidades que integram o Conselho, clarificando os objectivos do financiamento e simplificando a sua forma de pagamento.
+
+Centro de Gestão Financeira Total
+
+de Segurança Social
+
+Assim, ao abrigo do disposto no n.º 2 do artigo 17.º do Decreto Legislativo Regional n.º 1/96/A, de 4 de Janeiro, e nos termos da alínea c) do artigo 56.º do Estatuto Político Administrativo da Região Autónoma dos Açores o Govemo resolve:
+
+1- Os meios financeiros necessários ao Conselho Regional de Concertação Social, adiante designado por Conselho, são inscritos em verba afecta ao Gabinete do Secretário Regional da Educação e Assuntos Sociais.
+
+2- As despesas com deslocações e estadias incorridos pelos parceiros sociais representados, quando directa e exclusivamente relacionadas com as reuniões do Conselho e suas Comissões, são reembolsáveis mediante a entrega na Secretaria
+
+Regional da Educação e Assuntos Sociais dos originais dos comprovativos dessas despesas.
+
+3- Como forma de atenuar os custos pessoais resultantes da participação em actividades do Conselho, os representantes dos parceiros sociais recebem uma senha de presença pela sua participação.
+
+4- Ovalor da senha de presença será fixado anualmente por portaria conjunta do Presidente do Govemo Regional e dos Secretários Regionais da Presidência para as Finanças e Planeamento e da Educação e Assuntos Sociais.
+
+5- É revogada a Resolução n.º 280/96, de 17 de Outubro.
+
+6- A presente resolução entra em vigor com a publicação do Orçamento da Região Autónoma dos Açores para 1997.
+
+Aprovada em Conselho do Governo Regional, Povoação, 4 de Julho de 1997. - O Presidente do Govemo Regional, Carlos Manuel Martins do Vale César.

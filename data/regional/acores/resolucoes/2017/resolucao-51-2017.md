@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 1266-1268
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-057-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-057-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/51-2017-107105278
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/51-2017-107105278
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-057-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4d03d393dba53c48dfd12be5a22a7bf117753be743b29b694d0ba6c551336954
+  source_sha256: 2725c304bd06cea6de79f849e92f528422ce19d8add1af9198b01b387fa7b7b9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,91 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:01Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 51/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-057-S0.pdf)
+
+A Saudaçor – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A. é uma pessoa colectiva de direito público de natureza empresarial, que tem por missão a prestação de serviços de interesse económico geral na área da saúde, sendo seu objeto principal o planeamento e a gestão do sistema regional de saúde e dos respectivos sistemas de informação, infra-estruturas e instalações.
+
+Considerando que o financiamento em causa destina-se à reestruturação do passivo.
+
+Considerando que a operação em apreço não origina um aumento do passivo da empresa.
+
+Considerando que o pedido de concessão de Aval está instruído com os elementos exigidos pelos artigos 7.º, 8.º e 9.º, do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, que estabelece o regime de concessão de avales da Região Autónoma dos Açores.
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a concessão de um aval à Saudaçor – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A., no montante total de € 160.000.000,00 dividido em 2 emissões de obrigações com subscrição particular, nas condições constantes das fichas técnicas anexas à presente resolução, da qual fazem parte integrante.
+
+2 - A presente resolução produz efeitos à data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, a 13 de junho de 2017. - O Presidente do Governo Regional, .
+
+Vasco Ilídio Alves Cordeiro
+
+FICHAS TÉCNICAS
+
+EMISSÃO DE OBRIGAÇÕES
+
+SAUDAÇOR - 2017 / 2019
+
+Emitente: Saudaçor - Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A.
+
+Modalidade: Emissão de obrigações com subscrição particular
+
+Montante da Emissão: €70.000.000,00 (setenta milhões de euros)
+
+Data da subscrição: 20 de junho de 2017
+
+Reembolso: O reembolso será efetuado ao par na data de pagamento de juros que ocorre em 20 de dezembro de 2019.
+
+Taxa de juro: A taxa de juro nominal aplicável a cada um dos períodos de juros será variável e igual à “Euribor 6 meses” (floor de 0%), cotada no segundo “Dia Útil TARGET” imediatamente anterior à data de início de cada período de juros, acrescida de uma margem.
+
+Margem: A margem será de 2,75% ao ano.
+
+Covenants: Pari Passu, Cross Default, Negative Pledge e Ownership
+
+Líder: Millennium Investment Banking
+
+Lei aplicável: Lei Portuguesa
+
+Garantia: Aval da Região Autónoma dos Açores
+
+EMISSÃO DE OBRIGAÇÕES
+
+SAUDAÇOR - 2017 / 2022
+
+Emitente: Saudaçor - Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A.
+
+Modalidade: Emissão de obrigações com subscrição particular
+
+Montante da Emissão: €90.000.000,00 (noventa milhões de euros)
+
+Data de Subscrição: 20 de junho de 2017
+
+Reembolso: O reembolso será efetuado ao par na data de pagamento de juros que ocorre em 20 de junho de 2022.
+
+Taxa de juro: A taxa de juro nominal aplicável a cada um dos períodos de juros será variável e igual à “Euribor 6 meses” (floor de 0%), cotada no segundo “Dia Útil TARGET” imediatamente anterior à data de início de cada período de juros, acrescida de uma margem.
+
+Margem: a margem será de 3,5% ao ano.
+
+Covenants: Pari Passu, Cross Default, Negative Pledge e Ownership
+
+Líder: Millennium Investment Banking
+
+Lei aplicável: Lei Portuguesa
+
+Garantia: Aval da Região Autónoma dos Açores

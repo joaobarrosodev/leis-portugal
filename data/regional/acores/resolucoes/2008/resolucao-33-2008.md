@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '775'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-045-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/33-2008-31489048
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/33-2008-31489048
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4ec18ba3f60090982b362a2d5477b9283d2bf34f11fee15c2753d1130f4cfcc3
+  source_sha256: 6230479fc2f4c5868e3ddf723c0e51a1c065d1bdd9d73b525337a5a835864939
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:50Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 33/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-045-S0.pdf)
+
+Considerando a importância histórica, económica, social e cultural que reveste o sector vitivinícola na Região e o reforço que se tem verificado na consolidação das estratégias integradas no sector;
+
+Considerando a importância, a par da modernização das unidades de transformação, das acções de promoção de vinhos com denominação de origem, das acções de reestruturação e modernização das explorações vitícolas e da valorização das áreas vitícolas, da construção de um laboratório que possa assegurar o adequado acompanhamento e aconselhamento do sector de forma a serem cumpridos cabalmente os objectivos definidos pelo IX Governo Regional para o sector vitivinícola regional;
+
+Considerando estarem concluídas as peças processuais que servirão de base ao procedimento concursal com vista a encontrar o empreiteiro co-contratante que irá proceder à construção do Laboratório Regional de Enologia.
+
+Considerando, que o valor estimado para efeitos de concurso é de € 986.836,31 (novecentos e oitenta e seis mil, oitocentos e trinta e seis euros e trinta e um cêntimos) e o prazo máximo de execução da empreitada é de 365 dias (trezentos e sessenta e cinco dias), e que a verba prevista executar em 2008 tem cabimento no Capitulo 40, Divisão 07, Subdivisão 07.02, Rubrica 07.01.03 do Orçamento da Região para o ano em curso.
+
+Considerando, por outro lado, que a delegação de competências é um instrumento de desconcentração administrativa por excelência, e a necessidade de conferir maior flexibilidade e agilidade ao procedimento concursal em causa;
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º 1 e do n.º 2 do artigo 18º e do artigo 20.º do Decreto Legislativo Regional n.º 30/2007/A, de 27 de Dezembro, da alínea a) do nº 1 do artigo 17.º do Decreto Regulamentar Regional n.º 1/2008/A, de 28 de Janeiro, dos artigos 35.º e 36.º do Código de Procedimento Administrativo, dos artigos 4.º, 27.º e do n.º 1 do artigo 79.º do Decreto-Lei n.º 197/99, de 8 de Junho e, ainda, nos nºs 1 e 2 do artigo 47.º, na alínea a) do nº 2 do artigo 48º, nos artigos 59.º, 60.º e 62.º, 116º e nos nºs 1 e 4 do artigo 120º, todos do Decreto-Lei n.º 59/99, de 2 de Março, o Conselho do Governo resolve:
+
+1. Autorizar a abertura de um concurso público com vista à adjudicação da empreitada de construção do Laboratório Regional de Enologia, com o valor estimado de € 986.836,31 (novecentos e oitenta e seis mil, oitocentos e trinta e seis euros e trinta e um cêntimos), e o prazo máximo de execução 365 (trezentos e sessenta e cinco dias);
+
+2. Delegar competências no Secretário Regional da Agricultura e Florestas, para aprovar o processo de concurso e nomear as respectivas comissões de acompanhamento, aprovar a minuta do contrato a celebrar e nele outorgar em representação da Região, bem como para praticar todos os restantes actos atinentes a este procedimento que, nos termos da lei, sejam cometidos à entidade adjudicante, nestes se incluindo o de adjudicação e de autorização da realização da correspondente despesa.
+
+3. A presente Resolução produz efeitos a partir do dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, na Madalena - Pico, em 12 de Fevereiro de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: 457-457
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-1993-30923988
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/36-1993-30923988
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0f80ec9577f925ef31413f7963962229535b8895ef597603b1b267af1716706b
+  source_sha256: 048ff0d30ea4523cecc811854a0eca607e828f34d5161bead475af72d36ec8be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:59Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 36/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf)
+
+A natureza da doença oncológica e a capacidade que a modema medicina tem de intervir nos diferentes níveis, quer na prevenção, detecção precoce, tratamento e seguimento dos doentes, implica qe se cre o Registo Oncológico da Região Autónoma dos Açores (RORA).
+
+Da colheita rigorosa dos dados passar-se-á à análise e interpretação ds resultados, de modo a serem lançadas as acções mais pertinentes e ajustadas à realidade regional, o que se traduzirá por melhor gestão dos recursos existentes e um maior benefício para a população.
+
+O Centro de Oncologia dos Açores tem como uma das atribuiões principais a promoção de um registo da doença oncológica a Região - alínea c) do nº 1 do artigo 32 do Decreto Regional n.2 7/79/A, de 24 de Abril.
+
+Assim, ao abrigo do disposto na alínea 9) do n.º 1 do artigo
+
+229.º da Constituição, manda o Govemo da Região Autónoma dos Açores pelo Secretário Regional da Saúde e Segurança Social, o seguinte:
+
+12 É criado o Registo Oncológico da Região Autónoma dos Açores (RORA).
+
+2º O RORA é um registo de base populacional e fica sediado no Centro de Oncologia dos Açores.
+
+3.º O RORA é coordenado pelo director do Centro de Oncologia dos Açores e pelos membros do grupo de trabalho (GT-COA), criado por despacho
+
+do Secretário Regional da Saúde e Segurança Social, publicado no Joma! Oficial, 1 série, nº 16, de 21 de Abril de 1992.
+
+42 O RORA disporá das informações colhidas nos hospitais, centros de saúde, instituições privadas e conservatórias do registo civil.
+
+5.2 Nos hospitais será criado um Registo Oncolóligo (RO) de base hospitalar que será coordenado pelo médico responsável pela unidade ou serviço de Hemato-Oncologia.
+
+6.º Em cada centro de saúde será designado pelo respectivo director, o médico responsável pelas informações a fomecer ao RORA.
+
+7.º As insiituições privadas de saúde e os médicos em exercício liberal da profissão deverão ser sensibilizados pelos coordenadores do RORA, para prestarem colaboração na colheita de dados sobre doentes oncológicos.
+
+82 A coordenação do RORA, definirá o modelo dos impressos de recolha de dados, bem como os respectivos circuitos e periodicidade.
+
+9.2 Compete à coordenação do RORA elaborar o relatório anual com base nas informações colhidas.
+
+10.2 A coordenação do RORA deve reunir com os médicos responsáveis dos centros de saúde pelo menos duas vez por ano.
+
+11.2 Os coordenadores do RORA deverão reunir pelo menos quatro vezes por ano.
+
+12.2 A implantação do RORA e a afectação dos meios humanos e técnicos de apoio serão da responsabilidade dos orgãos de gestão das instituições de saúde onde se localizem.
+
+132 Na tramitação da informação será garantida a salvaguarda, nos termos da lei, do sigilo profissional inerente à situação clínica dos doentes.
+
+Secretaria Regional da Saúde e Segurança Social.
+
+Assinada em 30 de Abril de 1992.
+
+O Secretário Regional da Saúde e Segurança Social, António Manuel Goulart Lemos de Menezes.
+
+Suplementos
+
+Foi publicado um suplemento ao Joma! Oficial, | série, nº 24, de 17 de Junho de 1998, inserindo o seguinte:

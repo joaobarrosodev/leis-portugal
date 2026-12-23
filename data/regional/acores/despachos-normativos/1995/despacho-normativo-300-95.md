@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '928'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/300-1995-30919586
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/300-1995-30919586
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: aa3e48fb8f373869e368ecb6f19d4b506a578f37d509851068e7647b27eaec91
+  source_sha256: 9dbf518bc7f1b55502f3b7b68748d69d97ad225bcae72afe7d307baabfa283ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:27Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 300/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf)
+
+A Resolução n.º 46/94, de 24 de Março, criou um sistema de ajudas ao saneamento financeiro das pequenas empresas regionais comerciais e industriais, regulamentadas pela Portarian.º 11/94, de 5 deMaio, com as alterações introduzidas pela Portaria n.º 43/94, de 18 de Agosto.
+
+De acordo com o n.º 2 do ponto 4.º da Portaria n.º 11/94, de 5 de Maio, com a redacção da Portaria n.º 43/94, de 18 de Agosto, a taxa limite para-efeitos do cálculo da ajuda é fixada anualmente por despacho do Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia.
+
+Considerando que na actual situação do mercado de capitais as taxas de juros praticadas se situam ainda em níveis relativamente elevados para a maioria das empresas.
+
+Assim, nos termos do n.º 2 do ponto 4.º da Portaria n.º 11//94, de 5 de Maio, com a redacção que lhe foi atribuído pela Portaria n.º 43/94, de 18 de Agosto, determino o seguinte:
+
+A ajuda a atribuir durante o ano de 1996 é fixada em função da taxa da Associação Portuguesa de Bancos (APB), a 180 dias, deduzida de um ponto percentual, em vigor na data de início de contagem de juros.
+
+21 de Dezembro de 1995. - O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Silva.

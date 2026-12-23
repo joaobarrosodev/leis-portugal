@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2783'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-148-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-148-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/118-2008-31544828
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/118-2008-31544828
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-148-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5af95baee814784af0193c11526c6545947e075183fea40703bb1a8b70b1f1d6
+  source_sha256: 5efca9b2b595f635a8e64c57cefdc974eb9e84930bc487b1228609e6c8621810
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:58Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 118/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-148-S0.pdf)
+
+A Região Autónoma dos Açores é proprietária de um imóvel sito na Rua da Conceição, em Santa Cruz das Flores, onde funciona a Casa Museu Pimentel de Mesquita, inscrito na respectiva matriz predial sob o artigo 666 e descrito na Conservatória do Registo Predial de Santa Cruz das Flores sob o n.º 0042/161196;
+
+Considerando que decorrem trabalhos de reformulação do Museu das Flores, ficando o referido imóvel subaproveitado;
+
+Considerando, finalmente, que a Direcção Regional da Cultura propõe que o imóvel em causa seja cedido, a título definitivo e gratuito, ao Município de Santa Cruz das Flores para funcionamento da Biblioteca Municipal daquele concelho;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 1 do artigo 7.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, sob proposta do Vice-Presidente do Governo Regional, o Conselho do Governo resolve:
+
+1 – Autorizar a cedência, a título definitivo e gratuito, ao Município de Santa Cruz das Flores, nos termos do artigo 6.º e seguintes do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, de um imóvel sito na Rua da Conceição, em Santa Cruz das Flores, inscrito na respectiva matriz predial sob o artigo 666 e descrito na Conservatória do Registo Predial de Santa Cruz das Flores sob o n.º 0042/161196;
+
+2 – O imóvel cedido fica sujeito às restrições ao direito de propriedade previstas no artigo 8.º do Decreto Legislativo Regional referido no número anterior,
+
+3 – A cedência ora autorizada destina-se à instalação da Biblioteca Municipal de Santa Cruz das Flores, revertendo para o património da Região Autónoma dos Açores se não for utilizado para aquele fim;
+
+4 – O auto de cessão será elaborado pela Direcção de Serviços do Património e constitui título bastante para efeitos de registo.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 21 de Julho de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

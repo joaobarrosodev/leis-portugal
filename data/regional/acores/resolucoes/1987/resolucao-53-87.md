@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '87'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/53-1987-30961898
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/53-1987-30961898
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e4497134d819ffa3ae529e2b91f5dd7da88126d25f02c31eaf796a18ecf9d9d6
+  source_sha256: 3f7d35ebf201e88353433a67d796899fe1e60812c6c6624d83228c507eda694e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:24Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 53/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-008-S0.pdf)
+
+Considerando a necessidade que a Secretaria Regional da Agricultura e Pescas tem em celebrar um contrato com a empresa especializada de serviços no âmbito da construção naval;
+
+Nos termos do disposto nos artigos 20º. e 17º., ns. 4, alínea a) do Decreto Regulamentar Regional nº, 41/86/A, de 31 de Dezembro.
+
+O Governo Regional resolve:
+
+- Autorizar a dispensa de realização de concurso público e/ou limitado para o fornecimento dos servi ços de construção naval a prestar à Secretaria Regional da Agricultura e Pescas;
+
+-— Adjudicar à RINAVE PORTUGUESA - REGIS-TRO INTERNACIONAL NAVAL, SARL, pela importância de 7.200.000$00 (sete milhões duzentos mil escudos) o fornecimento daqueles serviços;
+
+- Que o pagamento da importância atrás referenciada seja efectuada através de 4 prestações trimestrais de
+
+1.800.000800 (um milhão oito centos milescudos) cada;
+
+- “Autorizar o pagamento de 1.000.000$00 (um milhão de escudos) por serviços a prestar que ultrapassem o âmbito da proposta apresentada.
+
+Aprovada em Conselho, Angra do Heroismo, 18
+
+de Fevereiro de 1987 - O Presidente do Governo
+
+- João Bosco Mota Amaral.

@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '240'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/53-1984-30972053
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/53-1984-30972053
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7ed201687bce9e3d7f96fa22067eef7fc8b7c29db4f4059204fcf777953eb018
+  source_sha256: 122a9b10009fb1ffad50a2aa67d2a3a47a293ede2483b580fc4076230016f4f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:21Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 53/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf)
+
+Considerando que a Secretaria Regional do Equipamento Social tem necessidade de admitir pessoal que assegure o cumprimento das suas atribuições:
+
+Considerando a proposta de descongelamento apresentada pela referida Secretaria Regional:
+
+Assim, determina-se, ao abrigo da alínea b) do nº 2, do artigo 2º do Decreto Legislativo Regional nº 3/84/A, de 13 de Janeiro, o seguinte:
+
+1 — É descongelada a admissão de pessoal não vinculado para os seguintes lugares dos quadros, ou além dos mesmos, da Secretaria Regional do Equipamento Social:
+
+a) De fiscal técnico de obras públicas;
+
+b) De topógrafos;
+
+c) De desenhadores;
+
+d) De ajudante experimentador;
+
+e) De pessoal operário especializado e não especializado:
+
+f) De condutor de máquinas pesadas;
+
+9) De fiscal de obras públicas;
+
+h) De guarda hidráulico;
+
+i) De operador de reprografia
+
+2 — O presente descongelamento é válido durante o periodo de 1 ano, a contar da data da publicação do presente despacho.
+
+Presidência do Governo, Secretarias Regionais das Finanças, da Administração Pública e do Equipamento Social, 2 de Abril de 1984. — O Presidente do Governo Regional, João Bosco Mota Amaral. — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — O Secretário Regional da Administração Pública, Carlos Henrique Botelho Neves. — O Secretário Regional do Equipamento Social, Victor Manuel Lemos Macedo da
+
+ilva.

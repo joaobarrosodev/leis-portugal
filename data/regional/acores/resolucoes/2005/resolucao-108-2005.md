@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '644'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/108-2005-31271246
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/108-2005-31271246
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b9c25f888689b5118cf0b74fb1221d63f44cbb973f6510d43bedcf7a829e6f5a
+  source_sha256: db8d3ed3765cf6d149c3a59c8630c50c5521aa0c28c201ecc5fbf72c3831373a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:10Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 108/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-027-S0.pdf)
+
+Pela Resolução n.º 35/2001, de 12 de Abril, o Fundo Regional de Apoio às Actividades Económicas foi autorizado a suportar os encargos com o transporte marítimo de mercadorias entre as ilhas Flores e Corvo;
+
+Considerando que, nos termos do n.º 11 da mencionada Resolução aquele Fundo Regional paga, no máximo, € 76,60 por cada tonelada transportada, valor esse que não é actualizado desde 2001;
+
+Considerando que importa actualizar aquele montante, tendo em conta o aumento dos custos inerentes ao transporte de mercadorias entre as ilhas Flores e Corvo;
+
+Considerando que é atribuição do Fundo Regional de Apoio às Actividades Económicas, nos termos da alínea b) do artigo 2.º do Decreto Legislativo Regional n.º 31/2002/A, de 17 de Julho, apoiar e custear as políticas de abastecimento de bens essenciais à população das diferentes ilhas dos Açores;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. O n.º 11 da Resolução n.º 35/2001, de 12 de Abril, passa a ter a seguinte redacção:
+
+“ 11. Por cada tonelada de mercadoria transportada das Flores para o Corvo, o Fundo Regional
+
+de Apoio às Actividades Económicas pagará
+
+€ 81,00 (oitenta e um euros).”.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 21 de Junho de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

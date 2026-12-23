@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1092'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-030-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/65-2004-31200511
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/65-2004-31200511
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e9173fc2bfee7944c59e823381612c16ad6ac6fa58a370eff4b95c205b4cadbe
+  source_sha256: 14dcfaaf836ead3dd1bab7c253ee2cf70112eab7e7810601492c0b4b20d2d27c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,57 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:57Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 65/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-030-S0.pdf)
+
+Considerando a Portaria n.º 43/2003, de 22 de Maio, com as alterações introduzidas pela Portaria nº45/2003, de 12 de Junho, que aprovou o Regulamento de Aplicação da Acção
+
+2.1.6 - Catástrofes Naturais, da Medida 2.1 - Promoção do Desenvolvimento Sustentado das Zonas Rurais, do Programa Operacional para o Desenvolvimento Económico e Social dos Açores - PRODESA;
+
+Considerando a necessidade de introduzir algumas alterações à referida Portaria;
+
+Assim, ao abrigo do disposto na alínea a) do artigo 60º. do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 3 do artigo 2.º do Decreto Legislativo Regional n.º 10/2001/A, de 22 de Junho, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+São alterados os artigos 4.º e 5.º da Portaria n.º 43/2003, de 22 de Maio, com as alterações introduzidas pela Portaria n.º45/2003, de 12 de Junho, que aprovou o Regulamento de Aplicação da Acção 2.1.6 - Catástrofes Naturais, da Medida
+
+2.1 - Promoção do Desenvolvimento Sustentado das Zonas Rurais, do Programa Operacional para o Desenvolvimento Económico e Social dos Açores – PRODESA, que passam a ter a seguinte redacção:
+
+“Artigo 4.º
+
+Beneficiários
+
+Podem beneficiar no presente regime de ajudas os agricultores em nome individual ou colectivo, associações de produtores e entidades públicas.
+
+Artigo 5.º
+
+Condições de acesso
+
+2 – As explorações devem cumprir as normas comunitárias relativas ao ambiente, higiene e bem estar animal.
+
+###### Artigo 2.º — Produção de efeitos
+
+O presente diploma produz efeitos à data da entrada em vigor da Portaria n.º 43/2003, de 22 de Maio.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 5 de Julho de 2004.
+
+O Secretário Regional da Agricultura e Pescas, Vasco Ilídio Alves Cordeiro.

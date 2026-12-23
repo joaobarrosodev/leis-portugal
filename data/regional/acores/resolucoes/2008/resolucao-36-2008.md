@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '789'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-046-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/36-2008-31489051
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/36-2008-31489051
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8a8039c34204386e63574cb37132713d801313ad08eeb18cf568be5c09aeec25
+  source_sha256: abe21721f6dd763a2444e718320cf92d45b032407021d56de690e7b3210bd1ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:50Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 36/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-046-S0.pdf)
+
+O Instituto de Gestão Financeira da Saúde da Região Autónoma dos Açores, foi transformado em sociedade anónima de capitais exclusivamente públicos, designada por SAUDAÇOR – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A., pelo Decreto Legislativo Regional n.º 41/2003/A, de 6 de Novembro.
+
+O diploma supra referido fixou como missão daquela sociedade, entre outras, a prestação de serviços de interesse económico geral na área da saúde, o planeamento e a gestão do sistema regional de saúde e dos respectivos sistemas de informação, infra-estruturas e instalações, bem como a realização de obras de construção, de conservação, de recuperação e de reconstrução de unidades e serviços de saúde.
+
+Para execução dos objectivos daquela sociedade, é fundamental dotá-la recursos económicos essenciais à prossecução dos fins que originaram sua constituição.
+
+Assim, nos termos das alíneas b), z) e aa) do artigo 60º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+– Autorizar o Secretário Regional dos Assuntos Sociais a transferir para a SAUDAÇOR – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, SA, de acordo com o regime de duodécimos, a dotação de €201.035.662 (duzentos e um milhões, trinta e cinco mil, seiscentos e sessenta e dois euros), ou a que resultar de eventuais revisões, inscrita no Orçamento da Região Autónoma dos Açores para o ano de 2008, da rubrica “Serviço Regional de Saúde”, Departamento 07, Capítulo 04, Divisão 01, Código 04.01.01, alínea a), do Orçamento para 2008, da Secretaria Regional dos Assuntos Sociais – Serviço Regional de Saúde, ao abrigo do artigo 18º da Lei nº 79/98, de 24 de Novembro, em conjugação com o disposto na alínea e) do artigo 18º do Decreto Legislativo Regional nº 30/2007/A, de 27 de Dezembro.
+
+Aprovada em Conselho do Governo Regional, na Madalena - Pico, em 12 de Fevereiro de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '591'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/172-1985-30988914
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/172-1985-30988914
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dd805de40f2775ac516ba50ddc8211d80660d5dde7667e28776c418efc7a6826
+  source_sha256: 37a46171c84c0090cf13fb9c3117cb32803dcfc68f6770ef16d63a98636f13fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:38Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 172/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-040-S0.pdf)
+
+Considerando que o Decreto Legislativo Regional nº = SERIE NUMERO 40
+
+3/84/A, de 13 de Janeiro, congelou as admissões para Os lugares do quadro ou além dos mesmos, de nessoal não vinculado à Administração Regional;
+
+Considerando que se torna necessário dotar o Novo Hospital da Horta das condições mínimas necessárias ao seu normal funcionamento;
+
+Considerando que as referidas condições se predem com a admissão de pessoal em algumas áreas de serviço, designadamente nas carreiras de pessoal operário e de secretário-recencionista.
+
+Nestes termos. ao abrigo do nº. 2 da Resolução nº.
+
+98/85. de 19 de Junho, o Governo resolve:
+
+Descongelar e autorizar a admissão de pessoal nao vinculado para os lugares do Mapa de pessoal do Novo Hospital da Horta:
+
+a) das categorias de fogueiro, ajudante de fogueiro, electricista, ajudante de electricista e ajudante de serralheiro mecânico, da carreira de pessoal operário qualificado:
+
+b) da carreira de secretário-recepcionista.
+
+Aprovada em Conselho, em 9 de Outubro de 1985. —
+
+O Presidente do Governo Regional, João Bosco Mota Amaral.

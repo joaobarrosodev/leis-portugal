@@ -23,12 +23,13 @@ publication:
   series: II
   supplement: null
   pages: 22-23
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2009-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2009-002-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10-2009-31949875
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10-2009-31949875
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2009-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 77b902d1ec90df78dedb0191666248ae22718e76e8481640c96d8275ae5f4b28
+  source_sha256: 1f536915f3a3087a3e8837c39f6099b4fc5f8e719a1a7278daf7ab0c3490f473
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:08Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 10/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2009-002-S0.pdf)
+
+Considerando a construção de novo Complexo Desportivo na Escola Básica Integrada de Rabo de Peixe, na Ribeira Grande, em S. Miguel;
+
+Considerando que as escolas não estão vocacionadas para a gestão de complexos desportivos com esta tipologia e dimensão;
+
+Assim, em cumprimento do disposto no artigo 54.º do Decreto Regulamentar Regional n.º 2/2007/A, de 30 de Janeiro e Decreto Regulamentar n.º 15/2007/A, de 13 de Julho, e alínea b) do artigo 60.º do Estatuto Político-Administrativo dos Açores, manda o Governo Regional, pela Secretária Regional da Educação e Formação, o seguinte:
+
+1 - O Complexo Desportivo da Escola Básica Integrada de Rabo de Peixe, na Ribeira Grande, em S. Miguel, integrado no Parque Desportivo da Ilha, fica sob administração directa dos serviços executivos periféricos da Direcção Regional do Desporto.
+
+2 - Integram o Complexo Desportivo da Escola Básica Integrada de Rabo de Peixe, as seguintes instalações:
+
+- Pavilhão Desportivo Coberto de 40m x 20m;
+
+- Piscina de 25m por 12,5m;
+
+- Ginásio de 27m x 18m x 7m;
+
+- Espaços exteriores e outras instalações
+
+3 de Dezembro de 2008. – A Secretária Regional da Educação e Formação, Maria Lina Pires Sousa Mendes.

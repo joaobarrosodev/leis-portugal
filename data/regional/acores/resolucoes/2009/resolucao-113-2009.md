@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2046'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-101-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-101-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/113-2009-31649982
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/113-2009-31649982
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-101-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b6def51dff48f173bb74f04596b28bfb715452711fd1524be21074c781aff903
+  source_sha256: 98e382f34d83d7e335a49299ebd27be744db6d12707c9097b68765116ebdf03f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:12Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 113/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-101-S0.pdf)
+
+Pela Resolução n.º 102/2005, de 16 de Junho, o Governo Regional adjudicou, na sequência de concurso público, à SATA – Gestão de Aeródromos, S.A. a concessão do serviço público aeroportuário de apoio à aviação civil nos aeródromos do Corvo, Graciosa, Pico, São Jorge e Aerogare das Flores e, nessa sequência, foi celebrado em 1 de Julho de 2005, o respectivo contrato de Concessão de Serviço Público Aeroportuário.
+
+Considerando que pela Resolução n.º 70/2008, de 21 de Maio, com as alterações introduzidas pela Resolução n.º 120/2008, de 12 de Setembro, foi aprovada a alteração ao plano de investimentos aprovado pela Resolução n.º 30/2007, de 19 de Abril, que já procedia a uma alteração à Resolução 186/2005, de 24 de Novembro, e aprovado o plano de investimentos para o ano de 2008;
+
+Considerando que se mostra necessário efectuar uma actualização dos valores estimados dos investimentos previstos e aprovados, face à conclusão e ao nível de execução daqueles,
+
+bem como proceder à aprovação do plano anual de exploração dos aeródromos Regionais apresentado pela SATA – Gestão de Aeródromos, S.A.
+
+Assim, nos termos das alíneas d) e e) do nº 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Aprovar o plano anual de exploração dos aeródromos Regionais apresentado pela SATA – Gestão de Aeródromos, S.A., integrando os investimentos em execução desde 2005, de acordo com o Anexo à presente Resolução, da qual faz parte integrante, sendo o valor estimado global dos investimentos de €36.856.840,00 (trinta e seis milhões, oitocentos e cinquenta e seis mil, oitocentos e quarenta euros e sessenta e oito cêntimos).
+
+2 - Incumbir a SATA – Gestão de Aeródromos, S.A. de realizar os investimentos referidos no número anterior, nos termos da cláusula 11.º e do n.º 5 da cláusula 7.ª do “Contrato de concessão do serviço público aeroportuário de apoio à aviação civil, nos aeródromos do Corvo, Graciosa, Pico, São Jorge e Aerogare das Flores”, celebrado em 1 de Julho de 2005.
+
+3 - Delegar no Conselho de Administração da SATA, Gestão de Aeródromos, S.A. todas as competências necessárias à condução dos procedimentos para a realização dos investimentos referidos no número anterior, em tudo o que se não encontre por lei ou regulamento reservado ao Governo Regional, ao abrigo do disposto no artigo 109.º n.º 1 do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro.
+
+4 - Autorizar, na parte não comparticipada por Fundos Comunitários, a transferência para a SATA – Gestão de Aeródromos, S.A. dos montantes necessários à realização dos investimentos constantes do plano de investimentos referidos no n.º 1, nos termos de um protocolo a celebrar entre aquela sociedade e a Secretaria Regional da Economia, ao abrigo do disposto na alínea e) do n.º 1 do artigo 18.º do Decreto Legislativo Regional n.º 30/2007/A, de 27 de Dezembro, conjugado com o n.º 5 da cláusula 7.ª do contrato de concessão do serviço público aeroportuário de apoio à aviação civil.
+
+5 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 25 de Junho de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

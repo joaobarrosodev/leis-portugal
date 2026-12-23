@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '610'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-018-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/84-1999-31018901
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/84-1999-31018901
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d05533100199c2dfc6dc1ab1e205aacd7845320eff76e9400e40d44b70b85054
+  source_sha256: 8efd6094fb4fbe54f8f73e8ae3d4eb10f85ba1f2ce62d1f3576643ac8ecc441c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:34Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 84/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-018-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de um prédio urbano sito à Rua do Saco, 14, freguesia da Matriz, no concelho da Horta, ilha do Faial, não descrito na Conservatória do Registo Predial da Horta e inscrito na respectiva matriz predial urbana com o artigo 477;
+
+Considerando que o prédio supra identificado se encontra devoluto;
+
+Considerando, ainda, a solicitação da Sociedade Grémio Artista Faialense, no sentido de lhes ser feita a cedência do imóvel em questão, para instalação da sua sede social;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto--Político Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência, a título definitivo e gratuito, à Sociedade Grémio Artista Faialense, do prédio urbano sito à Rua do Saco, 14, freguesia da Matriz, concelho da Horta, com a superfície coberta de 176 m2 e quintal com a área de 113 m2, não descrito na Conservatória do Registo Predial da Horta e inscrito na respectiva matriz predial urbana com o artigo 477, nas seguintes condições:
+
+a) O prédio cedido destina-se exclusivamente à instatação da sede social da Sociedade Grémio Artista Faialense, não podendo ser afecto a qualquer outro fim, que não o referido;
+
+b) A cessionária terá de ocupar o imóvel ora cedido no prazo máximo de um ano;
+
+cj O não cumprimento do disposto nas alíneas anteriores determina a reversão do imóvel em questão para a Região Autónoma dos Açores, o que será determinado por despacho conjunto dos Secretários Regionais da Presidência para as Finanças e Planeamento e da Habitação e Equipamentos.
+
+2. Delegar, nos Directores Regionais do Orçamento e Tesouro e das Obras Públicas e Transportes Terrestres, ou em quem eles designarem, poderes para outorgar no auto de cessão, em nome e representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho do Governo, Horta, 20 de Abril de 1999. - O Presidente do Governo, Em Exercício, Roberto de Sousa Rocha Amaral.

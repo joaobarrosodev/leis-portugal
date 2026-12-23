@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '218'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/50-1982-30993900
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/50-1982-30993900
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4f0ea2be4ed18709f1c80ad686d843fc06ec833f2a04da63f15b12623e6fa707
+  source_sha256: e202fb6a05d122ef71379bfbb5de2c7850c60af15ab173ab93f0cb54c627d14e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:25Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 50/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-022-S0.pdf)
+
+Ao abrigo da alínea c) do n.º 1 do artigo 1.º do Decreto--Lei n.º 338/19. de 25 de Agosto conjugada com o disposto no artigo 61.º do Decreto-Lei n.º 580/80. de 31 de Dezembro determino:
+
+1. As regras a aplicar ao concurso documental para o recrutamento de orientadores pedagógicos. previstos no n.º
+
+4 do artigo 33º do DecretoLei n.º 580/80
+
+de 31 de Dezembro, para a Região Autónoma dos Açores. são os constantes do presente despacho.
+
+2. A Direcção Regional de Administração Escolar publicará no Jornal Oficial o aviso de abertura, no qual constarão as regras de apresentação das candidaturas de admissão e as respectivas disciplinas por níveis de ensino.
+
+3. O pérfil. formação. experiência e regras de ordenação dos candidatos são os constantes dos números 3 a 13 do Despacho n.º 20/81. publicado no Diário da República, II Série. n.º 63, de 17 de Março de 1981
+
+O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.
+
+€ethvmiQWlWT]lNtoW] aaa

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '685'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/108-2000-31086581
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/108-2000-31086581
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e160bdc0360e428548db60f0230ba93ef4dbc01ec80cd02b22f446d6fa7586c6
+  source_sha256: a40f9aa2a62eddaa3438b843f9a43c3ed41a9ead1b69cf2be26b4dc81f7a6c76
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,221 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 18
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:46Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 108/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-031-S0.pdf)
+
+O Despacho Normativo n.º 236/99, de 14 de Outubro, criou, no âmbito do Programa Social de Ocupação de Adultos, PROSA, um regime de ocupação temporária de trabalhadores desempregados dirigido a quem tivesse exercido actividade docente no ano lectivo de 1998/1999 e se encontrasse desempregado. Tal regime cessaria com a criação de mecanismos de protecção social no desemprego aplicáveis àqueles trabalhadores. Pelo Decreto-Lei n.º 67/2000, de 16 de Abril, foi efectivamente criado um regime de protecção social no desemprego para alguns desses trabalhadores, não abrangendo contudo um elevado número de casos, já que a maioria dos desempregados não é detentora de habilitação própria ou profissional e não cumpre os requisitos temporais impostos por aquele diploma.
+
+Assim sendo, permanecem em relação a esses trabalhadores as condições que determinaram a criação daquele regime específico de ocupação, já que ficam numa situação de risco relativamente à sua estabilidade familiar e inserção social, pelo que se torna necessária a manutenção de uma alternativa, ainda que provisória, que abranja todas estas situações tal como já se enconira regulamentado para outros desempregados sem protecção social específica.
+
+Nos termos do disposto nas alíneas e) e f) do n.º 4 do artigo 2.º do Decreto Regional n.º 16/82/A, de 9 de Agosto, ao abrigo do disposto no n.º 5 da Resolução n.º 42/98, de 19 de Fevereiro, determino o seguinte:
+
+###### Artigo 1.º — Objecto
+
+1- O presente despacho normativo regulamenta o disposto na Resolução n.º 42/98, de 19 de Fevereiro, criando um sub--programa destinado especificamente a desempregados que tenham exercido funções docentes em escolas integradas na rede pública da Região Autónoma dos Açores e não se encontrem abrangidos por qualquer mecanismo de protecção social no desemprego.
+
+###### Artigo 2.º — Conceito e âmbito
+
+1- Entende-se por actividade ocupacional, para efeitos do presente despacho, a ocupação temporária de desempregados em tarefas que satisfaçam necessidades colectivas.
+
+2 - À actividade ocupacional não pode consistir no preenchimento de um posto de trabalho existente.
+
+3 - As actividades ocupacionais são realizadas no âmbito de projectos a promover por entidades públicas ou privadas sem fins lucrativos, a que se refere o artigo seguinte.
+
+###### Artigo 3.º — Entidades promotoras
+
+Podem candidatar-se à execução de projectos de actividades ocupacionais do PROSA, no âmbito deste regulamento, as entidades públicas ou privados sem fins lucrativos, nomeadamente:
+
+a) Instituições particulares de solidariedade social e santas casas da misericórdia;
+
+b) Clubes desportivos e associações recreativas e culturais;
+
+c) Autarquias locais;
+
+d) Serviços públicos dependentes da administração central e regional autónoma.
+
+###### Artigo 4.º — Destinatários e pedido de integração
+
+1- Podem ser integrados em projectos ocupacionais criados ao abrigo do regime estabelecido pelo presente despacho normativo os trabalhadores desempregados que cumpram cumulativa-mente as seguintes condições:
+
+a) Não estejam abrangidos por qualquer forma de protecção social no desemprego;
+
+b) Não exerçam qualquer outra actividade remunerada;
+
+c) Tenham exercido funções docentes, qualquer que tenha sido o horário praticado e a habilitação profissional e académica de que sejam detentores, em escolas públicas da Região Autónoma dos Açores;
+
+od) Tenham cessado o seu contrato com a escola há menos de 60 dias à data do requerimento de integração;
+
+e) Aceitem participar, na Região Autónoma dos Açores, num programa ocupacional organizado nos termos do presente regulamento.
+
+2 - O pedido de integração é feito, por requerimento dirigido ao Director Regional da Juventude, Emprego e Formação Profissional, até 60 dias após o termo do vínculo contratual com a escola.
+
+###### Artigo 5.º — Projectos
+
+1 - São apoiados os projectos que se destinem ao desenvolvimento das seguintes actividades ocupacionais:
+
+a) Apoio social na área da solidariedade social e da educação;
+
+b) Tarefas de protecção civil, nomeadamente no apoio às corporações de bombeiros;
+
+c) Promoção da saúde, através do apoio às actividades das unidades de saúde;
+
+ad) Promoção do património cultural, através de apoio às actividades dos museus e bibliotecas e conservação de. imóveis e conjuntos classificados.
+
+2 - Têm prioridade os projectos que incluam um plano de formação de base para os ocupados no âmbito das actividades a desenvolver.
+
+3 - À aprovação dos projectos está dependente da disponibilidade financeira do Gabinete de Gestão Financeira do Emprego para este programa, orçamentadas para cada ano.
+
+###### Artigo 6.º — Procedimentos
+
+1 - Os projectos são apresentados nas Agências para a Qualificação e Emprego, ou enviados por correio com aviso de recepção.
+
+2 - Os processos são instruídos com a descrição do projecto, número de desempregados a ocupar, localização, prazo de duração do projecto e termo de responsabilidade do promotor.
+
+3-À Direcção Regional da Juventude, Emprego e Formação Profissional compete a análise e selecção dos projectos.
+
+4 - À Direcção Regional da Juventude, Emprego e Formação Profissional pode solicitar elementos adicionais, considerando-se desistência do projecto se não forem apresentados no prazo de dez dias após a notificação.
+
+5 - A selecção, colocação e substituição dos desempregados a ocupar é feita pela Direcção Regional da Juventude, Emprego e Formação Profissional, de acordo com a caracterização dos desempregados inscritos e o tipo e localização dos projectos apresentados.
+
+6 - Os projectos são aprovados por despacho do Director Regional da Juventude, Emprego e Formação Profissional.
+
+7 - O despacho referido no número anterior é publicado no
+
+###### Artigo 7.º — Acordo de actividade ocupacional
+
+1- As relações entre os desempregados ocupados e as entidades promotoras são reguladas num acordo de actividade ocupacional.
+
+2 - Do acordo de actividade ocupacional constará designadamente:
+
+a) Identificação das partes;
+
+b) As condições de desempenho da actividade, englobando o seguro de acidentes de trabalho;
+
+c) Duração da actividade;
+
+d) A indicação do local e horário em que se realiza a actividade;
+
+e) Montante do subsídio ocupacional;
+
+f) Obrigação do promotor pagar a compensação pecuniária no caso do Gabinete de Gestão Financeira do Emprego o não fazer por facto imputável ao promotor;
+
+9) Outros direitos e deveres recíprocos.
+
+3 - À actividade ocupacional é prestada em horário diurno ou nocturno, com a duração de 35 horas semanais.
+
+4 - As entidades promotoras não podem exigir dos ocupados o desempenho de tarefas que não se integrem nos projectos aprovados.
+
+5 - O acordo de actividade ocupacional não gera nem titula relações de trabalho subordinado, caducando com o termo do projecto no âmbito do quat foi celebrado.
+
+###### Artigo 8.º — Cessação do acordo
+
+1- A relação entre a entidade promotora e o desempregado ocupado cessa quando:
+
+a) Termine a execução do projecto;
+
+b) O desempregado ocupado obtenha ou recuse emprego conveniente através da Agência para a Qualificação e Emprego;
+
+c) O desempregado ocupado inicie ou recuse acções de formação profissional promovidas pela Direcção Regional da Juventude, Emprego e Formação Profissional;
+
+d) O desemprego ocupado utilize meios fraudulentos nas suas relações com a administração regional ou com a entidade promotora.
+
+2- À violação de qualquer obrigação por parte do desempregado ocupado ou pelo promotor que, nos termos das relações de trabalho subordinado pudesse fundamentar a rescisão do contrato, confere ao lesado a faculdade de obter a cessação do acordo mediante parecer favorável da Direcção Regional da Juventude, Emprego e Formação Profissional.
+
+###### Artigo 9.º — Duração e renovação
+
+1- Os projectos de actividades ocupacionais têm a duração indicada pelas respectivas entidades promotoras, não podendo exceder doze meses.
+
+2 - O período previsto no número anterior pode ser prorrogado até perfazer dezoito meses, mediante solicitação fundamentada das entidades promotoras, com uma antecedência de 30 dias em relação ao termo de execução do projecto.
+
+3 - À renovação do acordo é obrigatoriamente comunicada por escrito aos desempregados ocupados abrangidos pelo projecto, com a antecedência mínima de oito dias em relação ao termo do respectivo prazo, sob pena de caducidade.
+
+###### Artigo 10.º — Subsídio ocupacional
+
+1- O subsídio mensal dos desempregados ocupados é de montante igual ao valor do salário mínimo mais elevado em vigor na Região Autónoma dos Açores e será suportado pelo Gabinete de Gestão Financeira do Emprego.
+
+2 - As entidades promotoras deverão, até ao 5.º dia do mês seguinte àquele a que dizem respeito, enviar os mapas de assiduidade ao Gabinete de Gestão Financeira do Emprego.
+
+3 - O pagamento do subsídio é efectuado directamente aos ocupados, nos cinco dias seguintes à data da recepção pelo Gabinete de Gestão Financeira do Emprego do mapa de assiduidade.
+
+4 - O promotor fica obrigado a pagar a compensação pecuniária, no caso do Gabinete de Gestão Financeira do Emprego não o fazer por facto imputável ao promotor, nomeadamente por incumprimento do prazo estabelecido no n.º 2 do presente artigo.
+
+###### Artigo 11.º — Segurança social
+
+1 - Os desempregados ocupados inseridos nos projectos ocupacionais ficam obrigatoriamente abrangidos pelo regime geral de segurança social dos trabalhadores por conta de outrém.
+
+2 - Às contribuições para a segurança social respeitantes aos desempregados ocupados são por si suportadas, através da dedução no subsídio mensal que lhes for pago.
+
+3 - As contribuições para segurança social respeitantes às entidades promotoras são por elas suportadas.
+
+###### Artigo 12.º — Seguro
+
+Os desempregados ocupados são abrangidos por um seguro de acidentes de trabalho a contratar pelas entidades promotoras e cujos encargos são por elas suportados.
+
+###### Artigo 13.º — Assiduidade
+
+1- A assiduidade consiste na presença efectiva do ocupado no loca! onde se desenvolve a actividade, durante o período a que está obrigado.
+
+2 - O desempregado ocupado dispõe de dois dias por mês para efectuar diligências de procura de emprego, devendo comprovar a efectivação das mesmas, sem prejuízo do direito de descanso semanal legalmente estabelecido.
+
+3 - O desempregado ocupado beneficia do direito a dispensa estabelecido por lei para participar em actividades de carácter cívico, mediante prévia autorização do Director Regional da Juventude, Emprego e Formação Profissional.
+
+4 - Qualquer outra falta do ocupado é vaiorada nos termos das relações subordinadas de trabalho, determinando a perda da compensação pecuniária.
+
+###### Artigo 14.º — Acompanhamento e fiscalização
+
+1- A Direcção Regional da Juventude, Emprego e Formação Profissional acompanha o desenvolvimento dos projectos
+
+ocupacionais através dos métodos considerados adequados, de modo a verificar, nomeadamente:
+
+GB SÉRIE - N.º 31 - 3-8-2000
+
+a) Se a actividade ocupacional constante do projecto não consiste na ocupação, ainda que transitória, de postos de trabalho existentes e que podem ser preenchidos no mercado de trabalho;
+
+b) Se os desempregados ocupados estão afectados a fins diferentes dos acordados por parte das entidades promotoras.
+
+2 - Colaboram com a Direcção Regional da Juventude, Emprego e Formação Profissional no acompanhamento e fiscalização a Inspecção Regional do Trabalho e o Gabinete de Gestão Financeira do Emprego.
+
+3 - Anualmente é elaborado um relatório de execução do programa.
+
+###### Artigo 15.º — Incumprimento
+
+1 - O incumprimento injustificado das obrigações das entidades promotoras implica a suspensão da comparticipação financeira do Gabinete de Gestão Financeira do Emprego e a exclusão dessas entidades da promoção de projectos de actividades ocupacionais, sem prejuízo da responsabilidade contra-ordenacional ou criminal a que houver lugar.
+
+2 - A duração da exclusão referida no número anterior será fixada, por despacho do Director Regional da Juventude, Emprego e Formação Profissional, entre um a três anos, em função da gravidade do incumprimento.
+
+###### Artigo 16.º — Execução do programa
+
+1- O Secretário Regional competente em matéria de emprego emitirá os despachos necessários à boa execução do presente despacho normativo.
+
+2 - À Direcção Regional da Juventude, Emprego e Formação Profissional elaborará as orientações internas que se tornem necessárias à execução do programa.
+
+###### Artigo 17.º — Norma transitória
+
+Os desempregados que à data de entrada em vigor do presente despacho normativo se encontrem inseridos em projectos ocupacionais aprovados ao abrigo do disposto no Despacho Normativo n.º 236/99, de 14 de Outubro, podem optar pela permanência nesses projectos, até perfazer dezoito meses efectivos de inserção, qualquer que seja a sua habilitação ou tempo de serviço.
+
+###### Artigo 18.º — Revogação e entrada em vigor
+
+1 - São revogados o Despacho Normativo n.º 236/99, de
+
+14 de Outubro, e o Despacho Normativo n.º 302/99, de 9 de Dezembro.
+
+2 - O presente despacho normativo entra em vigor no dia imediato ao da sua publicação.
+
+27 de Julho de 2000. - O Secretário Regional da Educação e Assuntos Sociais, José Gabrieldo Alamo Meneses.

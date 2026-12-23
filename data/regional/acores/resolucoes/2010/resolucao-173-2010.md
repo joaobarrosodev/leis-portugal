@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '3852'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-192-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-192-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-2010-31778161
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/173-2010-31778161
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-192-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9b4cd56b64c0af6599992e2742ccfb9b31512ad857fbe9b2aa70610803755e05
+  source_sha256: 445b64012a6c60659ac8d0aa5c0aff767bed46709631c436b2ae2c5ec0cf639e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:33Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 173/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-192-S0.pdf)
+
+Considerando o regime da cooperação técnica e financeira entre a administração regional e a administração local, aprovado pelo Decreto Legislativo Regional n.º 32/2002/A, de 8 de Agosto;
+
+Considerando que nos termos da alínea a) do n.º 1 do artigo 3.º podem ser celebrados contratos de cooperação técnica e financeira entre a administração regional e as autarquias locais na realização de investimentos de âmbito das competências das autarquias locais;
+
+Considerando que a grande reparação de edifícios escolares, propriedade dos municípios, incluindo a alteração global das instalações eléctricas e de telecomunicações e as intervenções necessárias à adequação do edifício às tecnologias de informação e comunicação, bem como a substituição de coberturas e instalação de vedações, pode ser objecto de cooperação financeira directa, de acordo com a alínea d) do n.º 1 do artigo 4.º, a alínea b) do artigo 6.º e alíneas b) e d) do n.º 1 e n.º 3 do artigo 15.º, todos do mencionado diploma;
+
+Considerando a candidatura seleccionada pela Secretaria Regional da Educação e Formação à cooperação financeira directa relativamente à remodelação da Escola EB1/JI do Capelo, concelho da Horta;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Aprovar a inclusão do investimento constante do quadro anexo à presente Resolução, da qual faz parte integrante, no programa de cooperação financeira directa, encargo suportado pela dotação do Plano afecto à Secretaria Regional da Educação e Formação: Capítulo 40, Programa 01, Projecto 01.01, Acção 01.01.02/B - “Construção, reparação e remodelação do parque escolar do 1º ciclo (DLR 32/2002/A)”, Classificação Económica 08.05.02Y.
+
+2. Prever que a comparticipação financeira do Governo Regional no empreendimento abrangido pela presente Resolução, corresponderá a € 8.820,76 (oito mil, oitocentos e vinte euros e setenta e seis cêntimos), o que equivale a 25% do valor total do investimento.
+
+3. Estabelecer que a concretização da comparticipação prevista nesta Resolução fica dependente da celebração de contrato ARAAL entre a Administração Regional Autónoma, representada pela Vice-Presidência do Governo Regional, a Secretaria Regional da Educação e Formação e a Câmara Municipal da Horta.
+
+4. A presente Resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 8 de Dezembro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexo
+
+Cooperação Financeira Directa

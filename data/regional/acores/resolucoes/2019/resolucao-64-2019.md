@@ -19,17 +19,16 @@ official_date: '2019-04-29'
 publication_date: '2019-05-07'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 53/2019, de 2019-05-07, Pág. 1552 - 1552
-  number: 53/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 53, de 2019-05-07, Pág. 1552 - 1552
+  number: '53'
   series: I
   supplement: null
   pages: 1552-1552
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/05/07/122239328.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -50,18 +49,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/64-2019-122239328
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:26Z'
+  retrieved_at: '2026-12-23T01:21:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5e2f8a5da9b8bf22582ecdac0c9dff702203b7e7c097376c55e97de5dbe950ed
+  source_sha256: e8606aa7c74586aca3eb81ff7132cd0678246b9d4e31871a3c66bc720b2eba05
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:26Z'
+  generated_at: '2026-12-23T01:21:59Z'
   notes: null
 reuse:
   status: permitted
@@ -77,15 +76,31 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:26Z'
+  checked_at: '2026-12-23T01:21:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 64/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 64/2019 de 7 de maio de 2019
+
+Considerando que a promoção do destino Açores é de importância decisiva junto dos seus principais mercados turísticos, nomeadamente junto do mercado do Reino Unido, dada a sua proximidade geográfica e o facto de representar o maior mercado turístico em Portugal;
+
+Considerando que o Turismo é uma indústria extremamente competitiva, dinâmica e globalizada, importando reforçar continuamente a imagem do turismo dos Açores através de ações de comunicação do destino, nomeadamente, campanhas de marketing e de publicidade, em especial nos meios digitais;
+
+Considerando que o mercado do Reino Unido é identificado no Plano Estratégico e de Marketing do Turismo dos Açores (PEMTA) como um mercado de aposta, com elevado potencial de consumo, caracterizado pela elevada dimensão populacional, consideráveis fluxos de saída do país e por um PIB per capita elevado.
+
+Assim, nos termos das alíneas a), d) e l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas do artigo 44.º e seguintes do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 4/2015, de 7 de janeiro, da alínea e) do n.º 1 e do n.º 2 do artigo 26.º do Decreto Legislativo Regional n.º 1/2019/A, de 7 de janeiro, da alínea a) do n.º 1 do artigo 16.º do Decreto Regulamentar Regional n.º 1/2019/A, de 24 de janeiro, e, ainda, das alíneas c) do n.º 1 e e) do n.º 2 do artigo 16.º, dos artigos 36.º, 38.º e 109.º, todos do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, e das alíneas b) do n.º 1 e e) do n.º 2 do artigo 14.º, e do n.º 1 do artigo 15.º do regime jurídico dos contratos públicos na Região Autónoma dos Açores, aprovado pelo Decreto Legislativo Regional n.º 27/2015/A, de 29 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a abertura de concurso público, com publicidade internacional, com vista à celebração de um contrato de aquisição de serviços para promoção turística do destino Açores junto do mercado externo do Reino Unido, com a duração estimada de dezassete meses e o preço base estimado de € 1.380.000,00 (um milhão, trezentos e oitenta mil euros), acrescido de IVA à taxa legal em vigor.
+
+2 - Delegar na Secretária Regional da Energia, Ambiente e Turismo, com a faculdade de subdelegar, com exclusão, quanto a esta, da adjudicação, as competências para aprovar as peças do procedimento, nomear o júri e mandar publicar o anúncio de abertura do concurso público, proceder à audiência prévia dos concorrentes e à adjudicação, aprovar a minuta do contrato a celebrar e nele outorgar em representação da Região Autónoma dos Açores, bem como praticar todos os demais atos atinentes ao procedimento que, nos termos da lei, sejam cometidos à entidade adjudicante.
+
+3 - A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto, em 29 de abril de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

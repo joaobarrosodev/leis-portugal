@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '240'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/90-1995-30921413
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/90-1995-30921413
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d525bef011241f5ac7485ca2b0f3e91dc6f8258087fff1372564d2ab6fe40b78
+  source_sha256: 1c82ab3d434accf87268ae2f00a625fed3d66b5e7693520974e514498e931098
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,149 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:54Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 90/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-014-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 2/95/A de 6 de Fevereiro e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Educação e Cultura:
+
+-" - REFORÇOS ”
+
+DESIGNAÇÕES = ANLLAÇÕES e
+
+\= INSCRIÇÕES 1: -
+
+SECRETARIA REGIONAL DA EDUCAÇÃO E CULTURA
+
+GABINETE DO SECRETARIO
+
+PR
+
+CENTRO COMUM DO GABINETE DO SECRETARIO
+
+DESPESAS COM O PESSOAL -
+
+GBONOS VARIAVEIS OU EVENTUAIS:
+
+GRATIFICAÇÕES VARIAVEIS OU EVENTUAIS MOPAS EXTRADRDINARIAS
+
+z 009
+
+1 2 000
+
+GABINETE ZONA CLASSIFICADA DE ANGRA DO MERDISMO
+
+DESPESAS COM O PESSOAL :
+
+ABONOS VARIAVEIS OU EVENTUAIS:
+
+GRATIFICAÇÕES VARIAVEIS OU EVENTUAIS HORAS EXTRADRDINARIAS
+
+DIRECÇÃO REGIONAL DE EDUCAÇÃO FISICA E DESPORTOS
+
+CENTRO COMUM DA DIRECÇÃO REGIONAL DE EDUCAÇÃO FISICA E DESPORTOS
+
+DESPESAS COM O PESSOAL :
+
+REMUNERAÇÕES CERTAS E PERMANENTES:
+
+PESSOAL DOS QUADROS
+
+ABONOS VARIAVEIS OU EVENTUAIS:
+
+OUTROS ABONOS EM NUMERARIO OU ESPECIE ADICIONAL A REMUNERAÇÃO DE 2%
+
+era
+
+RO RO O
+
+DIRECÇÃO REGIONAL DOS ASSUNTOS CULTURAIS
+
+BIBLIDTECA PUBLICA E ARQUIVO DE ANGRA DO HEROISHO
+
+DESPESAS COM O PESSOAL :
+
+REMUNERAÇÕES CERTAS E PERMANENTES:
+
+PESSOAL DOS QUADROS
+
+PESSOAL ALEM DOS QUADROS '
+
+PESSOAL EM QUALQUER OUTRA SITUAÇÃO
+
+01.01.00
+
+e1.07.61
+
+c1.G:.C2
+
+c1.0:.66
+
+MUSEU DA HORTA
+
+DESPESAS COM O PESSOAL :
+
+REMUNERAÇÕES CERTAS E PERMANENTES:
+
+PESSOAL DOS QUADROS
+
+SEGURANÇA SCCIAL :
+
+ENCARGOS COM A SAUDE
+
+PRESTAÇÕES COMPLEMENTARES
+
+AQUISIÇÃO DE BENS DE CAPITAL:
+
+INVESTIMENTOS:
+
+MATERIAL DE INFORMATICA
+
+se
+
+ze
+
+I aso
+
+SECRETARIA REGIONAL DA EDUCAÇÃO E CULTURA
+
+DIRECÇÃO REGIONAL DOS ASSUNTOS CULTURAIS
+
+na
+
+co MUSEU DA HORTA
+
+AQUISIÇÃO DE BENS DE CAPITA:
+
+INVESTIMENTOS:
+
+OUTROS INVESTIMENTOS
+
+RENA)
+
+07.01.00
+
+€7.01.09
+
+ummaun
+
+3s0
+
+\= ”
+
+- TOTAL DA ALTERAÇÃO NR. CIZ =
+
+8 de Fevereiro de 1995. - O Secretário Regional das Finanças, Planeamento e Administração Pública, Joaquim José Santos de Bastos e Silva.

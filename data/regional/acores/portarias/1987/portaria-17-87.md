@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '215'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1987-30962704
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1987-30962704
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 89143e6be723c5e4afd5588427a736d5231473531f34ceb2a54e083dfac01612
+  source_sha256: 18d21cde52e25f21c179b795dca54b0d46c9f11f4dbf753f87008e2e06f85532
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,49 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:50Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-016-S0.pdf)
+
+Porque se continuam a verificar iguais razões motivadoras da concessão de apoios estimulantes do emprego de sementes híbridas na cultura do milho;
+
+Manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais das Finanças e da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+Será concedido um subsídio a fundo perdido no montante de 60$00 (sessenta escudos), por quilo de semente certificada de milho híbrido, para as varicdades indicadas pela Direcção Regional da Agricultura.
+
+###### Artigo 2.º
+
+O presente subsídio será concedido, no correntcano, apenas para o período que decorre entre 1 de Março e 15 de Maio.
+
+###### Artigo 3.º
+
+O processamento deste subsídio será efectuado pela Direcção Regional da Agricultura, através das Associações de Agricultores
+
+###### Artigo 4.º
+
+Os encargos decorrentes da aplicação do disposto no presente diploma serão suportados por conta das verbas inscritas no Programa 29 -Modernização das Estruturas Agrícolas, do Plano de Investimentos da Secretaria Regional da Agricultura e Pescas.
+
+###### Artigo 5.º
+
+O presente diploma produz efeitos a partir de 1 de Março do corrente ano.
+
+Secretarias Regionais das Finanças e da Agricultura c Pescas, 30 de Março de 1987 - O Secretário Regional das Finanças - Álvaro Cordeiro Dâmaso - O Scecretirio Regional da Agricultura e Pescas - Adolfo
+
+rio Regional da Agricultura e Pescas - Adolfo Ribeiro Lima.

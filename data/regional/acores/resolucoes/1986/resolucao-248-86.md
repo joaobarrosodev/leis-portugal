@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '884'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/248-1986-30982013
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/248-1986-30982013
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8a96899c405197d6b4a64030ce1ec1e3ff83a7c686d8239b2c8745abc78cea9a
+  source_sha256: 881d752f0cf5c08bde7ad6750d2fd99c31614c20d7a00ffc3d2bf0304bed6576
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:03Z'
+  checked_at: '2026-12-23T01:22:52Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 248/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-045-S0.pdf)
+
+Tendo em conta que a Agricultura e as Pescas ab-Sorvem grande número de trabalhadores na Região, e dada a sua sazonalidade regista-se uma significativa diminuição nos trabalhos nos meses de Dezembro a Fevereiro. .
+
+Considerando que, a acrescer a rarefação das tarefas agrícolas, as intempéries que se registam na altura vêm aumentar ainda mais a desocupação de trabalhadores daqueles ramos de actividade, arrastando-se para uma situação de desemprego temporário com graves consequências sociais & económicas que se repercutem no seio das suas familias.
+
+Para o efeito importa implementar um «Programa de Ocupação de Emergência» em zonas rurais mais carecidas, que minimize e obvie as situações descritas, de modo que se encontre ocupação tanto quanto possível ao maior número de casos registados, visando a angariação de meios de subsistência para os agregados familiares a que pertencem.
+
+Considerando que tal actuação se insere nos objectivos referidos na Política Regional do Emprego, nomeadamente no Decreto Regulamentar Regional nº.
+
+3586/A, de 30 de Setembro que no seu artº. 24º. alínea
+
+d) confere a Divisão de Promoção do Emprego da Direcção Regional do Emprego e Formação Profissional da Secretaria Regional do Trabalho a competência de «intervir em situações de risco iminente de desemprego, desenvolvendo as acções oportunas e necessárias».
+
+O Governo Regional, nos termos do Decreto Regionai nº. 3/82/A, de 4 de Março, ao abrigo do artigo 3º. do Decreto Regulamentar Regional nº. 41/82/A, de acordo com a citada alínea d) do artigo 24º. do Decreto Regulamentar Regional nº. 35/86/A, de 30 de Setembro, e para efeitos do disposto no artigo 7º. do Decreto Regional nº. 6/82/A, de 9 de Agosto, resolve:
+
+1º. — Autorizar o Secretário Regional do Trabalho, através do Gabinete Regional de Gestão do Fundo de Desemprego, a conceder apoios financeiros sob forma de subsídios não reembolsável a atribuir a Autarquias que procedem a ocupação de desempregados provenientes das situações acima descritas, em zonas rurais mais carecidas, até ao montante de Esc.
+
+15.000.000$00 (quinze milhões de escudos)
+
+dos quais 4.000.000$00 pelo Orçamento de 1986 e os restantes 11.000.000800 pelo Orçamento de 1987.
+
+2º. — Autorizar o Secretário Regional dos Assuntos Sociais através do Orçamento Autónomo da Segurança Social a comparticipar ate ao montante de 3.700.000$00 (três milhões e setecentos mil escudos), verba que se destina a fazer face a contribuições para a taxa social na parte que respeita a entidade patronal:
+
+3º. — Na determinação e caracterização dos casos a contemplar ficara incumbida a Divisão de Promoção do Emprego da Direcção Regional do Emprego e Formação Profissional:
+
+4º. — O esquema de apoios finar ceiros referido constituirá uma acção temporária e eventual que terá início a 9 de Dezembro de 1986 e terminará a 27 de Fevereiro de 1987:
+
+5º. — A atribuição e determinação das condições específicas a observar para a entrega dos valores serão objecto de despacho do Secretário Regional do Trabalho.
+
+6º. — As orientações referentes a comparticipação referida em 2 serão objecto de despacho do Secretário Regional dos Assuntos Sociais.
+
+Aprovada em Conselho. Ponta Delgada, 24 de Outubro de I986. — O Presidente do Governo, João Bosco Mota Amaral.

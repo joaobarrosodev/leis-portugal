@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '390'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-009-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-009-S1.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-a-2003-31139181
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/6-a-2003-31139181
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-009-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9480e184935c3427ffad96d9dde55fad805e921d83998af1f5f4daa09e1b118f
+  source_sha256: 5be3b0bf2e087060e6b87bad39e1ef557877a174ffbe07dc15d565798c015e5b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:52Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 6-A/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-009-S1.pdf)
+
+O preço dos combustíveis têm incidência no custo de vida das populações, razão pela qual o Governo Regional tem procurado que sejam os mais baixos possíveis.
+
+Considerando as variações do preço do petróleo no mercado internacional, como consequência dos preparativos para uma guerra no Iraque, justifica-se proceder a um ajustamento no Preço Máximo de Venda ao Público de alguns combustíveis.
+
+Assim, nos termos conjugados do artigo 3.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de Março, n.º 1.º da Portaria n.º 13/2002, de 7 de Fevereiro, e n.º 7 do n.º 2.º da Resolução n.º 186-B/2002, de 19 de Dezembro, determino:
+
+1. Fixar os seguintes preços máximos de venda ao público dos combustíveis líquidos:
+
+a) Gasolina com teor de chumbo igual ou inferior a 0,013g por litro, classificada pelos códigos da Nomenclatura Combinada (NC)
+
+2710 11 41, 2710 11 45 e 2710 11 49 – 0,958 por litro, fornecida nos postos de abastecimento;
+
+b) Gasolina com aditivo substituto do chumbo, classificada pelos códigos NC 2710 11 51 e 2710 11 59 - 0,998 por litro, fornecida nos postos de abastecimento;
+
+c) Gasóleo, classificado pelo código NC 2710 19 41, 2710 19 45 e 2710 19 49 0,629 por litro, fornecido a granel ou em taras, nos postos de abastecimento;
+
+d) Fuelóleo para a produção de electricidade, fornecido a granel nas instalações das companhias distribuidoras em cada ilha:
+
+São Miguel – 0,255 /kg
+
+Terceira – 0,286 /kg
+
+Pico – 0,289 /kg
+
+Faial – 0,276 /kg
+
+e) Fuelóleo para outros consumos – 0,253 por quilograma, fornecido a granel nas instalações das companhias distribuidoras em cada ilha;
+
+f) Petróleo iluminante – 0,608 por litro, fornecido a granel ou em taras, nos postos de revenda;
+
+g) Petróleo carburante – 0,608 por litro, fornecido a granel ou em taras, nos postos de revenda.
+
+2. Fixar os seguintes preços máximos de venda ao público dos gases de petróleo liquefeitos:
+
+a) Butano em garrafas – 0,769 por quilograma, ao público, no estabelecimento do revendedor;
+
+b) Butano em garrafas – 0,819 por quilograma, ao público, no local de consumo;
+
+c) Butano canalizado – 0,769 por quilograma, no local de consumo;
+
+d) Butano a granel – 0,714 por quilograma, ao público, nas instalações dos industriais.
+
+3. Os preços referidos nos números anteriores já incluem o Imposto sobre o Valor Acrescentado (IVA).
+
+4. É revogado o Despacho Normativo n.º 5-A/2003, de 30 de Janeiro.
+
+5. Os referidos preços vigoram na Região Autónoma dos Açores, a partir das zero horas do dia 1 de Março de 2003.
+
+25 de Fevereiro de 2003. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.

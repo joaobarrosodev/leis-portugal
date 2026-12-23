@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '534'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-033-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-033-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1989-30944635
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1989-30944635
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-033-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 324ccde9f57cf4805791664c1f658fd1b771a77c1bb9180d993e84ed5fb427ab
+  source_sha256: 09f220350ae884a5922cb40854f090ea42823c5b13dcd33ee88a78c577b1f5a4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,61 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:42Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 55/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-033-S1.pdf)
+
+Tendo-se verificado um aumento do preço do leite à produção, na ilha de São Miguel, a partir do dia 1 de Abril, sem que contudo tenha havido um aumento do-preço ao consussidor, torna-se imperioso alterar alguns valores previstos na Portaria n.º 80/88, de 31 de Outubro.
+
+Nestes termos, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais das Fi - manças e Planeamento, da Agricultura e Pescas e da Economia, ao abrigo da alínea d), do artigo 229.º da Constituição, o seguinte:
+
+###### Artigo 1.º
+
+O leite crú vendido ao público nos postos de recep — ção de leite, terá o preço máximo de 43$/litro.
+
+###### Artigo 2.º
+
+As entidades que procedem à embalagem de leite de consumo (comum tratado e/ou pasteurizado)
+
+receberão um subsídio no valor de 18$33/litro de leite, a partir de 1 de Abril de 1989, a suportar pelo Fundo Regional de Abastecimento.
+
+###### Artigo 3.º
+
+LO) regime previsto na presente portaria aplica-se apenas à ilha de São Miguel.
+
+###### Artigo 4.º
+
+Fica revogada a Portaria n.º 80/88, de 31 de Outubro.
+
+###### Artigo 5.º
+
+Este diploma produz efeitos a partir de 1 de Abril de 1989.
+
+Secretarias Regionais das Finanças e Planeamento, da Agricultura e Pescas e da Economia.
+
+Assinada em 4 de Agosto de 1989.
+
+O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. - O Secretário Regional da Agriculturae Pescas, Adolfo Ribeiro Lima.
+
+- O Secretário Regional da Economia, Álvaro Cordeiro Dâmaso.
+
+ENTUR
+
+“ms
+
+Depósito legal nº 28190/89

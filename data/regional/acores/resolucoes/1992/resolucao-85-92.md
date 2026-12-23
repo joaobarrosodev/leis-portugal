@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '354'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/85-1992-30940434
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/85-1992-30940434
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f6a814082c275541f26faa8ec753b261f5cfff954f9cadf3bcfe500165c80879
+  source_sha256: fc719eba66a1df4451a0525a3d7ba270e94e4ee4205670b783eac2e1be2ba090
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:27Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 85/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-019-S0.pdf)
+
+Em virtude de dificuldades supervenientes, de ordem orçamental, surgidas no sector da Educação, impõe-se alterar a redacção do n.º 3 da Resolução n.º 37/91, de 12 de Março.
+
+Assim, no uso da faculdade conferida pelo artigo 56.8, alínea o), do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com o artigo 3.º do Decreto-Lei n.º 31/84, de 21 de Janeiro, o Governo resolve:
+
+1- Alteraro nº 3 da Resolução n.º 37/91, de 12 de Março, cuja redacção, passa a ser a seguinte:
+
+“3 - O capital social mínimo da cooperativa será de 35 000 contos, representado por títulos de 500$00, cada um, subscrevendo a parte pública 50 000 títulos, por intermédio das Secretarias Regionais da Juventude e Recursos Humanos, da Agricultura e Pescas e do Turismo e Ambiente, em partes iguais, cabendo a cada departamento governamental 16 667 títulos”.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Ponta Delgada, 22 de Abril de 1992, - O Presidente do Governo, João Bosco Mota Amaral.

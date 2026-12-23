@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '540'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-034-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-034-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/58-1989-30945185
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/58-1989-30945185
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-034-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2c016a64e39cb1b7541538eadc433625a9bb18212fb772ddc35378e2dffa33ba
+  source_sha256: ae874841a72905ae759eef4eec6d884e0fa5b49ffe5b48aea1bd6a8cf177e2cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:43Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 58/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-034-S0.pdf)
+
+Considerando que os custos das matérias primas para a produção de álcool sofreram alterações significativas;
+
+Considerando que se torna necessário ajustar os preços de venda do álcool emface ao agravamento dos custos de produção.
+
+Nestes termos, manda o Governo da Região Autónoma, pelo Secretário Regionalda Economia, ao abrigo da alínea g) do artigo 229.2 da Constituição:
+
+1.º Na Região Autónoma dos Açores, os os por litro de álcool etílico, por grupo de compradores, são os seguintes:
+
+COMPRADORES
+
+. ÁLCOOL
+
+PRÉ-EMBALADO
+
+2.2 O preço de venda de álcool desnaturado a granel é fixado em 79$ por litro.
+
+3.º Apenas é permitida a comercialização e venda ao público de álcool pré-embalado.
+
+4.º O preço de venda ao público de álcool forma-se pela aplicação da margem de 15% para o retalhista a incidir sobre o preço de aquisição acrescido do Imposto sobre o Valor Acrescentado.
+
+S.º São incluídas no Grupo A: as farmácias, drogarias e as entidades não incluídas nos grupos Be C.
+
+a) São incluídos no grupo B: os Hospitais, as casas de saúde e similares administradas pelo Estado, pessoas colectivas de utilidade pública administrativa, e os laboratórios;
+
+b) São incluídos no Grupo C: os fabricantes de bebidas espirituosas de origem não vínica incluídas nos Grupos A e B da Contribuição Industrial, os fabricantes de perfume, cosméticos e outros produtos de higiene pessoal, instalações frigoríficas, fabricantes de produtos químicos, de tinta e vernizes, e ainda as industrias utilizadoras de álcool como matéria subsidiária na sua actividade.
+
+6.º Fica revogada a Portaria de 9-B/89, de 28 de Fevereiro.
+
+7.2 Esta Portaria entraem vigor no dia 9 de Agosto.
+
+Secretaria Regional da Economia.
+
+Assinada em 9 de Agosto de 1989.
+
+O Secretário Regional da Economia, Alvaro Cordeiro Dâmaso.
