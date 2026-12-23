@@ -81,7 +81,7 @@ derived_material:
     do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:47:59Z'
+  checked_at: '2026-12-23T15:44:49Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -91,7 +91,7 @@ validation:
 
 > Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/01/01400/01460146.pdf)
 
-Tendo a direcção da Escola Naval proposto que fósse nomeado o escrevente da mesma Escola José Augusto Leonardo Júnior para o cargo de arquivista da Escola Náutica, por o achar nas condições de desempenhar o referido cargo;
+Tendo a direcção da Escola Naval proposto que fósse nomeado o escrevente da mesma Escola J... A... L... J... para o cargo de arquivista da Escola Náutica, por o achar nas condições de desempenhar o referido cargo;
 
 Usando da faculdade que me confere o n.º 2.º do 'artigo 2.º do deereto m.º 12:740, de 26 do Nóvembro de 1926, sob proposta dos Ministros de todas as Repartições: .
 
