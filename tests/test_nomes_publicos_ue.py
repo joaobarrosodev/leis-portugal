@@ -32,6 +32,8 @@ def public() -> publicos.PublicNames:
         ("entre X... Y..., J. M. Dado, e outros", "Dado"),  # idem, depois de duas iniciais
         ("(despacho de 22 de junho, Kokottin/Comissão, C-1/03)", "Kokottin"),  # apelido de um juiz a dar nome a um processo
         ("o recorrente Kokottin, residente", "Kokottin"),
+        ("sob a presidência do Sr. Campo, então diretor", "Campo"),  # idem, depois de um tratamento
+        ("ouvido o advogado-geral, Quintavella alegou", "Quintavella"),
     ],
 )
 def test_o_que_nao_se_prova_sai(public, text, gone):
@@ -49,6 +51,9 @@ def test_o_que_nao_se_prova_sai(public, text, gone):
         "o juiz Kokottin",
         "composto por J. Kokottin e K. Lenaertsen",
         "Kokottin Lenaertsen Mengozzo",  # as assinaturas
+        "as conclusões do advogado-geral Quintavella",
+        "## Conclusões da advogada‑geral\n\n## Otokar Quintavella",
+        "Acrescentaríamos que é assim. Afastarei a acusação. Baseastes a decisão. Releiamo-lo",
         "a Quintavella GmbH",
         "a marca «Quintavella»",
         "o município de Quintavella",

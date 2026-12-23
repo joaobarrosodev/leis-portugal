@@ -39,8 +39,14 @@ _FOREIGN_WORD = re.compile(
 )
 _AFTER_INITIAL = re.compile(rf"(?<!\w)[{base._U}]\.\.\.{base._GAP}$")
 _AFTER_TWO_INITIALS = re.compile(rf"(?:^|[,;(\n]{base._GAP}?|\be{base._GAP})[{base._U}]\.{base._GAP}?[{base._U}]\.{base._GAP}$")
+_AFTER_TITLE = re.compile(rf"\b(?:[SD]r(?:\.ª|\.as|a\.|as\.|s\.|\.)|Prof\.)\s+(?:{base._PART}\s+)*$")
 _OFFICE = re.compile(r"(?i:ju[ií]z|advogad[oa][-‑]geral|president|relator|secretári|escrivã|chanceler)")
 _INITIAL = re.compile(rf"(?<!\w)([{base._U}])[{base._L}]{{0,2}}\.(?:[ \-‑]?[{base._U}][{base._L}]{{0,2}}\.)*{base._GAP}?(?:{base._PART}{base._GAP})*$")
+# «as conclusões do advogado-geral Kokottin», e o cabeçalho das conclusões, com o nome na linha a seguir.
+_ADVOCATE = re.compile(
+    rf"(?i:advogad[oa]s?[\s#]*[-‑–]?[\s#]*gera(?:l|is))[\s#]*(?:(?i:sir|sr\.|sra\.|sr\.ª)[\s#]*)?(?:(?:{base._ANY}|{base._PART}|[{base._U}]\.)[\s]+){{0,3}}$"
+)
+_VERB = re.compile(r"\w{3,}(?:[aei](?:rei|reis|remos|ríamos)|[aei]stes|[áéí]mos|[aeo]mos)(?:-\w+)*|\w{3,}-(?:me|nos|vos|lhes?|l?[oa]s?|se)")
 _CASE_AGAINST = re.compile(r"/(?:Comissão|Conselho|Parlamento|Tribunal|Alta Autoridade|IHMI|EUIPO|BCE|SEAE)")
 
 
@@ -85,6 +91,8 @@ class PublicNames:
         if base._ORG.fullmatch(plain) or plain in base._PROFESSIONS or _FOREIGN_WORD.fullmatch(plain):
             return "instituição"
         if not self.is_surname(plain):
+            if _VERB.fullmatch(plain):
+                return "comum"
             if plain in self.places:
                 return "terra"
             if base.key(plain) in self.firms:
@@ -152,11 +160,14 @@ class PublicNames:
             word = match.group(0)
             if len(word) < 3 or word in ("Del", "Los", "Las", "Van", "Von", "Der") or any(start <= match.start() < end for start, end in kept):
                 continue
+            if _ADVOCATE.search(text[max(0, match.start() - 70) : match.start()]):
+                continue
             proof = self.proof(word)
             # Depois de uma inicial cortada («A... Schule»), uma palavra que também é apelido não se prova pela lista.
             follows = proof not in ("", "revisto", "país", "instituição") and (
                 self.is_surname(word) and bool(_AFTER_INITIAL.search(text[max(0, match.start() - 6) : match.start()]))
                 or proof == "comum" and self.lowercase.get(word.lower(), 0) < 100 and base.key(word) not in self.officers and bool(_AFTER_TWO_INITIALS.search(text[max(0, match.start() - 12) : match.start()]))
+                or self.lowercase.get(word.lower(), 0) < 100 and bool(_AFTER_TITLE.search(text[max(0, match.start() - 25) : match.start()]))
                 or bool(weak) and re.fullmatch(base._GAP, text[weak[-1][0].end() : match.start()]) is not None and self.lexicon.is_first(weak[-1][0].group(0))
             )
             if proof == "membro":

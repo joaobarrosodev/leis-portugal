@@ -121,7 +121,15 @@ Na 4.ª, os três são os arguidos de uma lista (dois têm apelidos que também 
 
 O preço da segunda regra é cortar nomes públicos. Na 4.ª amostra cortou 81 palavras em 34 documentos, e a maior parte (cerca de 54) era claramente pública (localidades, firmas, instituições, palavras estrangeiras). Essas juntaram-se à lista, e passou a cortar-se também o apelido que vem depois de duas iniciais. Estas duas mudanças são posteriores à leitura e não foram medidas.
 
+#### As conclusões
+
+As 1.717 conclusões do Tribunal de Justiça traduzidas limparam-se a 23/12/2026 com as mesmas duas regras. Como citam muitos autores, processos e palavras estrangeiras, a segunda regra cortava a mais. Guardaram-se 100 ao acaso (semente 3101) e leram-se, nas outras, as 1.622 palavras cortadas. Juntaram-se à lista revista cerca de 660 nomes públicos, e passou a provar-se público o nome do advogado-geral que vem logo a seguir ao cargo e o verbo na primeira pessoa ou na segunda do plural. O que ainda se corta são sobretudo autores de obras e processos citados pelo nome da parte.
+
+Das 100 guardadas, três já tinham servido para afinar as regras, em inglês, e não contam. Nas outras 97, com a mesma forma de contar, 5 ficaram com um apelido de um particular (intervalo de confiança de 95 %: entre cerca de 2 % e 12 %) e 4 com uma terra que pode ligar-se a uma pessoa (entre cerca de 1 % e 10 %). Sem a segunda regra, seriam 12 com um apelido. Os cinco são três processos citados pelo nome da parte (dois deles estrangeiros ou mal lidos na digitalização), um diretor da Comissão, que se contou por prudência, e um comerciante que pode ser firma.
+
+Depois da leitura, passou a cortar-se também a palavra pouco comum que vem a seguir a «Sr.» ou «Dr.». Tirou mais 15 nomes das conclusões e 7 dos acórdãos, quase todos de pessoas, e fecha um dos cinco casos. Não foi medido numa amostra nova.
+
 ## O que falta
 
-- Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda ficam apelidos. Falta limpar as traduções das conclusões, e as outras, quando estiverem feitas. Nada se publica antes disso e do sim do João.
+- Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda ficam apelidos. Falta limpar as traduções do Tribunal Geral, da Função Pública e dos despachos, quando estiverem feitas. Nada se publica antes disso e do sim do João.
 - A tradução, que o João decidiu a 23/12/2026 avançar já, como passo separado: guarda-se sempre o original, e a tradução fica marcada como automática e não oficial.
