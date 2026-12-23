@@ -38,15 +38,15 @@ Acórdãos, recolha completa de 23/12/2026 (o catálogo também traz sumários e
 
 | Tribunal | Acórdãos | Em português | Só em inglês | Só noutra língua | Sem ficheiro no CELLAR |
 |---|--:|--:|--:|--:|--:|
-| Tribunal de Justiça | 15.534 | 12.706 | 2.076 | 752 | 0 |
+| Tribunal de Justiça | 15.534 | 12.705 | 2.076 | 753 | 0 |
 | Tribunal Geral | 10.058 | 4.383 | 1.880 | 2.482 | 1.313 |
 | Tribunal da Função Pública | 720 | 243 | 56 | 420 | 1 |
-| **Total** | **26.312** | **17.332** | **4.012** | **3.654** | **1.314** |
+| **Total** | **26.312** | **17.331** | **4.012** | **3.655** | **1.314** |
 
-- Dos 17.332 em português, 1.036 são abreviados: nenhuma das línguas vistas traz a fundamentação.
-- Dos 3.654 só noutra língua, 1.701 estão em francês.
+- Dos 17.331 em português, 1.036 são abreviados: nenhuma das línguas vistas traz a fundamentação.
+- Dos 3.655 só noutra língua, 1.702 estão em francês.
 - Em 1.142 dos que ficaram noutra língua há um texto oficial português abreviado, guardado em `resumo_pt`.
-- Por traduzir: 7.666 acórdãos, 327,5 milhões de caracteres (62,6 milhões do Tribunal de Justiça).
+- Por traduzir: 7.667 acórdãos, 327,5 milhões de caracteres (62,6 milhões do Tribunal de Justiça).
 
 Despachos e conclusões, recolha completa do mesmo dia:
 
@@ -62,13 +62,43 @@ Despachos e conclusões, recolha completa do mesmo dia:
 - Dos 3.057 só noutra língua, 942 estão em francês.
 - Por traduzir: 4.559 despachos (96,8 milhões de caracteres) e 1.717 conclusões (43,9 milhões).
 
-Ao todo são 45.212 documentos: 29.448 em português, 13.942 por traduzir (468,2 milhões de caracteres) e 1.822 sem ficheiro no CELLAR.
+Ao todo são 45.212 documentos: 29.447 em português, 13.943 por traduzir (468,2 milhões de caracteres) e 1.822 sem ficheiro no CELLAR.
 
 «Só em inglês» e «só noutra língua» dizem a língua escolhida pela regra acima. Em 298 dos acórdãos que ficaram noutra língua há um ficheiro inglês, mas mais curto do que a regra pede.
 
 - O CELLAR responde HTTP 202 sem dados quando recebe pedidos a mais. O coletor espera e repete, e para ao fim de três listagens recusadas seguidas.
 
+## Dois textos trocados na fonte
+
+No CELLAR, o texto inglês do acórdão 65/69 e o português do 262/87 são os de outros processos. Encontraram-se ao comparar o número do processo na abertura com o do título, em todos os acórdãos e despachos: os outros casos em que os números não batiam são gralhas, processos apensos ou recursos. As conclusões não foram vistas. O coletor salta estes dois ficheiros (`SWAPPED_AT_SOURCE`) e usa a língua seguinte: o 65/69 ficou em francês e o 262/87 em inglês, abreviado.
+
+## A limpeza dos nomes
+
+`leis-portugal anonimizar-tjue` (`src/leis_portugal/services/anonimizacao_tjue.py`) grava uma cópia limpa em `recolhas/tjue-limpo/` e não altera os originais. A limpeza das decisões portuguesas não serve aqui: estes textos vêm em muitas línguas e, até 2018, com os nomes das partes por extenso.
+
+- **Aprende primeiro com a recolha inteira:** quem são os juízes e advogados-gerais (pela composição do tribunal), que partes de cada processo são pessoas e quais são empresas (pelo título e pelo texto).
+- **Depois tira de cada texto:** as partes que são pessoas, os advogados e agentes, as testemunhas e funcionários, os nomes de particulares nas citações de outros processos, os contactos, as moradas, a residência e as datas de nascimento. Os nomes ficam pelas iniciais («J... V...»).
+- **Ficam:** juízes, advogados-gerais e secretários, empresas e instituições, e os autores de obras citadas.
+- **Na dúvida corta.** Por isso desaparecem alguns nomes de empresas, marcas e terras, e também os nomes de particulares por que certos acórdãos são conhecidos. O número do processo e o ECLI ficam sempre.
+
+A pasta `substituicoes/` tem os nomes originais e nunca sai da máquina.
+
+### O que ainda escapa
+
+Leram-se amostras ao acaso, cada uma de documentos que não tinham servido para afinar as regras. Conta-se o documento em que ficou pelo menos um apelido de um particular (advogados e agentes incluídos; autores de obras não). A leitura foi feita pelo Claude, com a ajuda de uma lista das palavras com maiúscula pouco comuns, por isso é um limite inferior.
+
+| Amostra | n | Documentos com um apelido que escapou |
+|---|--:|--:|
+| 1.ª (semente 777) | 100 | cerca de 21 |
+| 2.ª (semente 888) | 100 | cerca de 17 |
+| 3.ª (semente 999) | 100 | 13 |
+| 4.ª (semente 1234), a versão final | 100 | 11 |
+
+Depois de cada leitura corrigiram-se as regras e limpou-se tudo de novo, por isso cada número vale só para a versão que se leu. Com n=100, os 11 da versão final querem dizer entre cerca de 6 % e 19 % (intervalo de confiança de 95 %), e a diferença entre a 3.ª e a 4.ª amostra pode ser só acaso.
+
+Na 4.ª amostra, o que escapou foi quase tudo de três tipos: partes de outros processos citadas só pelo apelido, agentes e advogados com o apelido ou a inicial que a regra toma por outra coisa (um deles tem o apelido de um juiz), e nomes declinados noutra língua. As regras não foram mexidas depois desta leitura.
+
 ## O que falta
 
-- A limpeza de nomes, contactos e identificadores (`leis-portugal anonimizar`) e a medição do que escapa. Os acórdãos trazem nomes de pessoas singulares, sobretudo os mais antigos. Nada se publica antes disso e do sim do João.
+- Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda ficam apelidos. Falta também limpar as traduções. Nada se publica antes disso e do sim do João.
 - A tradução, que o João decidiu a 23/12/2026 avançar já, como passo separado: guarda-se sempre o original, e a tradução fica marcada como automática e não oficial.

@@ -52,6 +52,9 @@ _LANGUAGE = "http://publications.europa.eu/resource/authority/language/"
 # Por ordem de preferência quando não há português nem inglês completos (a língua do processo vem antes).
 OTHER_LANGUAGES = ("FRA", "SPA", "ITA", "DEU", "NLD")
 TEXT_FORMATS = ("xhtml", "html", "fmx4", "txt")
+# Ficheiros do CELLAR que trazem o texto de outro processo (visto a 23/12/2026): o inglês do 65/69 é o do 65/79, e o
+# português do 262/87 é o do 274/87. Usa-se outra língua.
+SWAPPED_AT_SOURCE = {("61969CJ0065", "ENG"), ("61987CJ0262", "POR")}
 # Abaixo disto um texto português pode ser só o objeto e a decisão: compara-se com o inglês.
 SHORT_TEXT = 8000
 # Abaixo disto também o inglês pode ser um resumo: compara-se com a língua do processo e o francês.
@@ -420,6 +423,8 @@ class TjueClient:
 
     def text(self, celex: str, language: str, formats: dict[str, list[str]]) -> Text | None:
         """O texto numa língua, no primeiro formato que o tiver; o PDF só quando não há outro."""
+        if (celex, language) in SWAPPED_AT_SOURCE:
+            return None
         pdf = sorted(name for name in formats if name.startswith("pdf"))
         for name in [*(item for item in TEXT_FORMATS if formats.get(item)), *pdf[:1]]:
             urls = formats[name]
