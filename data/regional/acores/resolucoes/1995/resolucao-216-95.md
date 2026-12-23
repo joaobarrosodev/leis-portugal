@@ -100,7 +100,7 @@ Considerando, por outro lado que, após o processo de alienação, têm vindo a 
 
 Considerando que, a consagração de uma regra geral e abstracta que permita isso, poderá criar injustiças em termos comparativos, pelo que será de optar pela solução caso a caso;
 
-Considerando, ainda, que, relativamente ao proprietário da habitação sita à Avenida D. João Ill, 17, 4.º andar, esquerdo, em Ponta Delgada, se verifica a inadequação da mesma ao seu agregado familiar,
+Considerando, ainda, que, relativamente ao proprietário da habitação sita à [morada], em Ponta Delgada, se verifica a inadequação da mesma ao seu agregado familiar,
 
 Considerando que aquela habitação foi adquirida, pelo então seu inquilino, e agora proprietário, em 16 de Janeiro de 1991;
 
@@ -112,7 +112,7 @@ Considerando, por último, que existe já um comprador para a habitação em cau
 
 Assim, no uso dos poderes conferidos pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
 
-1- Autorizar o proprietário do apartamento sito à Avenida D. João Hi, 17, 4.º andar, esquerdo, em Ponta Delgada, adquirido à Região Autónoma dos Açores em 16 de Janeiro de 1991, a vender o-mesmo, com antecipação em 45 dias, relativamente ao prazo fixado pelo n.º 2 da Resolução n.º 252/87, de 25 de Agosto. .
+1- Autorizar o proprietário do apartamento sito à [morada], em Ponta Delgada, adquirido à Região Autónoma dos Açores em 16 de Janeiro de 1991, a vender o-mesmo, com antecipação em 45 dias, relativamente ao prazo fixado pelo n.º 2 da Resolução n.º 252/87, de 25 de Agosto. .
 
 2. Apresente resolução entra imediatamente em vigor.
 

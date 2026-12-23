@@ -101,11 +101,9 @@ EXPROPRIAÇÕES
 
 iai
 
-VISAO GANELOS VEMA DE MENFIES
+[nome]
 
-AXMANDO VERA DE LENESES TOSFE
-
-MESA PREDUL dºE
+[nome] [nome] dºE
 
 ia nº 47
 
