@@ -117,3 +117,32 @@ def test_grava_marca_e_retoma(tmp_path):
     assert registos["document/22"]["projeto"] and not registos["document/20"]["projeto"]
     assert registos["document/20"]["pagina_do_dr"] and registos["document/20"]["alertas_dados_pessoais"]
     assert registos["document/20"]["id"] == "pt:camara:exemplo:document/20"
+
+
+def test_paginacao_dentro_de_nav_tambem_se_segue():
+    """Peniche, Murtosa e Santa Cruz da Graciosa têm as páginas seguintes num `<nav>`."""
+    seguinte = f"{LISTA}?folder_id=202&list_of=documents&page_documents=2&page_folders=1"
+    paginas = {
+        f"{BASE}/robots.txt": "",
+        LISTA: f'<nav><a href="/outra">Menu</a></nav><nav class="pagination"><a href="{seguinte}"></a></nav>',
+        seguinte: TAXAS_2,
+    }
+    http = FakeHttp(paginas)
+    assert [item.doc_id for item in camaras.CamarasClient(http).listing(SITE)] == ["document/21"]
+    assert not any("outra" in url for url in http.pedidos)
+
+
+def test_lista_que_e_uma_pasta_so_desce_e_junta_as_outras_paginas():
+    """Vagos, Mogadouro e Vimioso: a pasta de cima tem atas e concursos, que não se recolhem."""
+    pasta, outra = f"{BASE}/documentos?folders_list_8_folder_id=62", f"{BASE}/pages/9"
+    paginas = {
+        f"{BASE}/robots.txt": "",
+        pasta: """<a href="/documentos?folders_list_8_folder_id=57">Voltar</a><a href="/documentos/atas">Atas</a>
+        <a class="folder" href="/documentos?folders_list_8_folder_id=65">Mercado</a>""",
+        f"{BASE}/documentos?folders_list_8_folder_id=65": TAXAS_2,
+        outra: CONSULTA,
+    }
+    site = camaras.Site("exemplo", "Município de Exemplo", pasta, outras=(outra,))
+    http = FakeHttp(paginas)
+    listados = {item.doc_id: item.pasta for item in camaras.CamarasClient(http).listing(site)}
+    assert listados == {"document/22": None, "document/21": "Mercado"}
