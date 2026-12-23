@@ -42,6 +42,11 @@ def register(commands) -> None:
         default=[],
         help="Ficheiros .jsonl.gz com traduções (celex, texto_pt). Só estes se limpam, para <saida>/traducoes; a recolha tem de já ter sido limpa.",
     )
+    parser.add_argument(
+        "--particulares",
+        type=Path,
+        help="Com --traducoes: particulares encontrados à mão, uma linha «celex<tab>palavra» («*» para todos os documentos). Tem nomes reais: fica fora do git.",
+    )
     parser.set_defaults(handler=run)
 
 
@@ -163,7 +168,8 @@ def _run_translations(args, context) -> int:
             for line in handle:
                 lowercase.update(word for word in _WORD.findall(json.loads(line)["texto_pt"]) if word.islower())
     reviewed, places = (publicos.read_list((CONFIG / name).read_text(encoding="utf-8")) for name in ("nomes-publicos-ue.txt", "terras-ue.txt"))
-    _public = publicos.PublicNames(_lexicon, reviewed, places, lowercase)
+    private = publicos.read_private(args.particulares.read_text(encoding="utf-8")) if args.particulares else None
+    _public = publicos.PublicNames(_lexicon, reviewed, places, lowercase, private)
     target, target_log = args.saida / "traducoes", registry / "traducoes"
     target.mkdir(exist_ok=True)
     target_log.mkdir(exist_ok=True)

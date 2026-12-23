@@ -89,3 +89,31 @@ def test_as_listas_nao_tem_apelidos_de_config():
     surnames = {limpeza.key(name) for name in publicos.read_list((CONFIG / "apelidos.txt").read_text(encoding="utf-8"))}
     places = publicos.read_list((CONFIG / "terras-ue.txt").read_text(encoding="utf-8"))
     assert places and not {limpeza.key(place) for place in places} & surnames
+
+
+def test_private_names_read_by_hand_are_cut_despite_the_proof(public):
+    text = "Em Pontalva, o Sr. Lagoverde, da Euratom"
+    assert public.clean(text, "61990CC0099")[0] == text
+    public.private = publicos.read_private("# nota\n61990CC0099\tPontalva\n*\tLagoverde\n")
+    assert public.clean(text, "61990CC0099")[0] == "Em P..., o Sr. L..., da Euratom"
+    assert public.clean(text, "61990CC0100")[0] == "Em Pontalva, o Sr. L..., da Euratom"
+
+
+def test_private_list_needs_celex_and_word():
+    with pytest.raises(ValueError, match="celex"):
+        publicos.read_private("Lagoverde\n")
+
+
+@pytest.mark.parametrize(
+    ("text", "expected"),
+    [
+        ("a recorrente nasceu em 1922 em Bruxelas e casou", "a recorrente nasceu em 1922 em ... e casou"),
+        ("vivia com a mãe em Bruxelas desde 1970", "vivia com a mãe em ... desde 1970"),
+        ("reside em Bruxelas (Bélgica)", "reside em ... (Bélgica)"),
+        ("nasceu em França", "nasceu em França"),
+        ("reside em Estados-Membros diferentes", "reside em Estados-Membros diferentes"),
+        ("votou em Bruxelas", "votou em Bruxelas"),
+    ],
+)
+def test_the_town_where_someone_was_born_or_lives_is_cut(public, text, expected):
+    assert public.clean(text, "61990CC0099")[0] == expected

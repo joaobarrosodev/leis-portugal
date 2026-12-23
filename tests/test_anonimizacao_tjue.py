@@ -211,7 +211,7 @@ def test_comando_limpa_as_traducoes_para_outro_ficheiro(tmp_path):
     with gzip.open(translated, "wt", encoding="utf-8") as handle:
         handle.write(json.dumps({"celex": "61990CJ0010", "texto_pt": "Vossbergh, com Tavernelli.", "lingua_origem": "ENG"}) + "\n")
     before = translated.read_bytes()
-    args = SimpleNamespace(entrada=source, saida=target, processos=1, sem_ner=True, traducoes=[translated])
+    args = SimpleNamespace(entrada=source, saida=target, processos=1, sem_ner=True, traducoes=[translated], particulares=None)
     with pytest.raises(SystemExit, match="Falta a limpeza"):
         anonimizar_tjue.run(args)
     anonimizar_tjue.run(SimpleNamespace(**{**vars(args), "traducoes": []}))

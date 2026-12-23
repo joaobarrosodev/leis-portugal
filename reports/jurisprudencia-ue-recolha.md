@@ -141,7 +141,22 @@ Depois da leitura corrigiram-se os dois primeiros casos e uma morada («resident
 
 Duas execuções seguidas sobre os acórdãos deram textos diferentes em 23 dos 2.829. Nos 12 que se viram, quase todas as diferenças eram firmas e instituições cortadas numa e não na outra. A causa não foi procurada.
 
+#### Leitura à mão do que sobra
+
+Como as regras deixaram de baixar o número, a 23/12/2026 leu-se a lista das palavras com maiúscula que sobravam nas 4.546 traduções (18.614 palavras diferentes) e fez-se uma segunda procura, à parte, por partes de processos, processos citados, iniciais, títulos e nomes completos. Encontraram-se cerca de 50 particulares, quase todos em processos citados pelo apelido, em processos antigos de funcionários ou com o mesmo apelido de um juiz. Cortam-se por uma lista feita à mão (`--particulares`), que tem nomes reais e por isso fica fora do git.
+
+Juntou-se também uma regra: sai a terra a seguir a «nasceu em», «reside em» e «vivia em», e fica o país. Ao todo são mais 404 cortes, em 114 documentos.
+
+| Amostra ao acaso | O que mede | Com nome de um particular | Com terra de nascimento ou de residência |
+|---|---|--:|--:|
+| 100, semente 7717 | documentos deixados fora da leitura à mão: só as regras | 4 | 1 |
+| 100, semente 6613 | documentos nunca lidos por inteiro, depois da leitura à mão e da regra nova | 1 | 1 |
+
+Os intervalos de confiança de 95 % para os nomes são de cerca de 1 % a 10 % na primeira e de 0 % a 5 % na segunda. Sobrepõem-se: a descida é provável, mas não está provada com 100 documentos. Contou-se com rigor: na primeira, dois dos quatro casos são discutíveis (clientes de uma fábrica com nome de pessoa e o título de um deputado europeu), e o único da segunda também (um importador tratado só pelo apelido).
+
+Quem leu foi sempre o Claude, a partir de listas de nomes e não do texto corrido, por isso os números são um limite inferior. Os casos das duas amostras e as terras de residência que se encontraram com uma procura parecida foram cortados depois, sem nova medição.
+
 ## O que falta
 
-- Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda ficam apelidos. Falta limpar as traduções do Tribunal Geral, da Função Pública e dos despachos, quando estiverem feitas. Nada se publica antes disso e do sim do João.
+- Baixar o que escapa na limpeza de nomes: pelo critério do projeto só pode ficar um primeiro nome solto, e ainda pode ficar algum apelido. Falta limpar as traduções do Tribunal Geral, da Função Pública e dos despachos, quando estiverem feitas. Nada se publica antes disso e do sim do João.
 - A tradução, que o João decidiu a 23/12/2026 avançar já, como passo separado: guarda-se sempre o original, e a tradução fica marcada como automática e não oficial.

@@ -52,6 +52,12 @@ _ROLE = re.compile(
 )
 _TRADE = re.compile(r"\b(?:grossista|retalhista|comerciante|revendedora?|agricultora?)(?: \w+ad[oa])?\s+$")
 _HOME_AFTER_CUT = re.compile(r"\b(?:residentes?|domiciliad[oa]s?) (?:em|no|na) \.\.\., $")
+_NOT_A_PLACE = {"Estado", "Estados", "Estado-Membro", "Estados-Membros", "Comunidade", "União", "Direito", "Tribunal", "Comissão", "Inglaterra", "Escócia"}
+# «nasceu em 1922 em Fulanópolis», «vivia com a mãe em Fulanópolis»: a terra onde alguém nasceu ou vive sai; o país fica.
+_LIVED = re.compile(
+    rf"(?P<label>\b(?:nasceu|nascid[oa]s?|resid(?:em?|iam?|iu|iram)|viv(?:em?|iam?|eu|eram)|moravam?)(?: (?:[{base._L}]+|\d{{4}})){{0,5}}? em (?:[{base._L}]+ d[aeo] )?)"
+    rf"(?P<place>(?:Ste?\. ?)?{_ANY}(?:[ \-‑/](?:(?:{base._PART}|sur|am|an|bei|lez|lès)[ \-‑])*{_ANY})*)"
+)
 _SURNAME_PART = re.compile(rf"{base._GAP}(?:d[aei]l(?:la|lo)?|v[ao]n|de la){base._GAP}")
 # O nome de um processo citado: «Fulano v Beltrano», «processo 12/75, Fulano», «Fulano/Hauptzollamt».
 _CASE_BEFORE = re.compile(
@@ -71,8 +77,11 @@ _CASE_AGAINST = re.compile(r"/(?:Comissão|Conselho|Parlamento|Tribunal|Alta Aut
 class PublicNames:
     """O que prova que uma palavra com maiúscula é pública."""
 
-    def __init__(self, lexicon: base.Lexicon, reviewed: Iterable[str], places: Collection[str], lowercase: Mapping[str, int]) -> None:
+    def __init__(
+        self, lexicon: base.Lexicon, reviewed: Iterable[str], places: Collection[str], lowercase: Mapping[str, int], private: Mapping[str, Collection[str]] | None = None
+    ) -> None:
         reviewed = set(reviewed)
+        self.private = private or {}
         self.lexicon, self.lowercase = lexicon, lowercase
         self.reviewed = {name for name in reviewed if re.fullmatch(r"[\w\-‑'’]+", name)}
         phrases = sorted(reviewed - self.reviewed, key=len, reverse=True)
@@ -220,14 +229,39 @@ class PublicNames:
         spans = {match.span() for match, follows in weak if follows or match.group(0) not in elsewhere}
         return sorted(spans | {match.span() for match in _WORD.finditer(text) if match.group(0) in named})
 
+    def read_as_private(self, text: str, celex: str) -> list[tuple[int, int]]:
+        """Onde estão os particulares encontrados à mão, que se cortam sem olhar a provas."""
+        names = {*self.private.get("*", ()), *self.private.get(celex, ())}
+        return [match.span() for match in _WORD.finditer(text) if match.group(0) in names]
+
     def clean(self, text: str, celex: str) -> tuple[str, list[base.Change]]:
         changes, pieces, last = [], [], 0
-        for start, end in self.unproven(text, celex):
+        for start, end in sorted({*self.unproven(text, celex), *self.read_as_private(text, celex)}):
             change = base.Change("por provar", text[start:end], base.initials(text[start:end]))
             changes.append(change)
             pieces += [text[last:start], change.replacement]
             last = end
-        return "".join([*pieces, text[last:]]), changes
+
+        def home(match: re.Match[str]) -> str:
+            place = match.group("place")
+            if base._is_country(place) or not set(base._tokens(place)).isdisjoint(_NOT_A_PLACE):
+                return match.group(0)
+            changes.append(base.Change("residência", place, "..."))
+            return match.group("label") + "..."
+
+        return _LIVED.sub(home, "".join([*pieces, text[last:]])), changes
+
+
+def read_private(text: str) -> dict[str, set[str]]:
+    """Lista de particulares, uma linha «celex<tab>palavra»; com «*» em vez do celex, a palavra corta-se em todos os documentos."""
+    found: dict[str, set[str]] = {}
+    for line in text.splitlines():
+        if line.strip() and not line.startswith("#"):
+            celex, _, word = line.strip().partition("\t")
+            if not word:
+                raise ValueError("Lista de particulares: cada linha tem de ser «celex<tab>palavra».")
+            found.setdefault(celex, set()).add(word)
+    return found
 
 
 def read_list(text: str) -> set[str]:
