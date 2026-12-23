@@ -130,6 +130,8 @@ def interrupted_by_colophon(text: str) -> bool:
 
 def clean_lines(text: str) -> list[str]:
     text = without_colophon(text.rstrip())
+    # O nome do jornal, em itálico, sai do PDF na linha a seguir: «II Série do , declara-se / Jornal Oficial».
+    text = re.sub(r"\bdo (,[^\n]*)\n(Jornal Oficial)(?=\n)", r"do \2\1", text)
     lines = [re.sub(r"[ \t\u00a0]+", " ", line).strip() for line in text.replace("\f", "\n").splitlines()]
     return [line for line in lines if not (line and _FURNITURE.match(line))]
 

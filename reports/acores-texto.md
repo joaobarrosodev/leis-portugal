@@ -132,7 +132,24 @@ Ressalvas: a procura parte de uma lista de nomes próprios, por isso não vê um
 
 ## O que falta decidir
 
-1. **Publicar os prontos?** São texto de OCR até 2001. A sugestão é começar por 2002 a 2025 (4.654 atos, texto do próprio PDF) e, antes de 2002, dizer em cada registo que o texto vem de OCR.
+1. **Publicar os prontos:** decidido a 23/12, todos, com aviso de OCR nos digitalizados (abaixo).
 2. **Os 5.013 por rever:** ficam só com os metadados enquanto não forem vistos.
 3. **Os 273 textos do DRE** continuam por aplicar (acima). Onde houver os dois, vale o do DRE.
 4. **As condições do site:** leu-se o `robots.txt`; os termos não, porque a página está atrás da verificação. O artigo 16.º do Decreto Legislativo Regional n.º 25/2003/A diz que a edição é «um serviço público, de acesso universal e gratuito», e os textos legais não são protegidos pelo direito de autor (artigo 8.º, n.º 1, do CDADC). O João decidiu a 22/12 não pedir uma cópia ao Jornal Oficial.
+
+## Pôr o texto nos registos (23/12)
+
+`scripts/joacores_preparar.py` faz a lista e `leis-portugal collect joacores --aplicar FICHEIRO` grava-a. Dos 12.351 prontos saem 290 para que o DRE já tem texto (234 a aplicar, 56 por rever) e 13 em que uma segunda procura encontrou particulares ou dados deles. Ficam 12.048: 7.684 de OCR e 4.364 com o texto do próprio PDF.
+
+Experimentado numa cópia dos registos dos Açores: 12.048 gravados, validação sem erros, e uma segunda execução não muda nada. O `data/` ainda não foi mexido.
+
+- **Formato:** as linhas do jornal juntam-se em parágrafos, e os artigos ficam em cabeçalhos, como nos registos do DRE. Os artigos de outro diploma citados numa alteração ficam como texto.
+- **Artigos:** 1.884 atos têm cabeçalhos de artigo. Em 109 a numeração não segue a ordem, por citações sem aspas ou números mal lidos pelo OCR. Não foram corrigidos à mão.
+- **Nomes:** a procura de particulares foi repetida no texto final, porque juntar as linhas pode juntar um nome partido. A regra marcou 43 atos, vistos um a um: num deles o nome era de um particular e nos outros de titulares de cargos ou de empresas. Viram-se também os nomes desculpados por caberem no de um titular conhecido, quando não estavam junto de um cargo: saíram mais 12 atos (um dono de prédio, um vizinho, firmas em nome próprio e dois com a residência de um titular). Os 13 continuam só com os metadados. É uma regra com listas de nomes, não uma leitura integral.
+- **Leitura:** vistos 16 atos já formatados. Os quadros ficam uma linha por célula ou por linha do jornal, e o OCR deixa algum lixo no fim de atos de 1977 a 1981.
+
+Antes, em todos: «O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.» Depois, no Despacho Normativo n.º 55/2011:
+
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-106-S0.pdf)
+>
+> Os preços dos combustíveis têm incidência no custo de vida das populações, razão pela qual o Governo Regional tem procurado que sejam os mais baixos possíveis.

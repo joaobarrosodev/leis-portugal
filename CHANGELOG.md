@@ -4,6 +4,14 @@ Alterações ao formato dos dados, aos comandos e aos ficheiros gerados que poss
 
 O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_document.schema.json) (`schema_version: '1.0'`). Uma alteração incompatível ao esquema muda a versão e fica assinalada aqui como **incompatível**.
 
+## 2026-12-23
+
+### Jornal Oficial dos Açores: texto dos números completos
+- `collect joacores --aplicar FICHEIRO` (novo) põe o texto do número completo do jornal nos registos em que o DRE não tem texto nem PDF. `publication.pdf_url`, `source.content_url` e `integrity.source_sha256` passam a ser os do PDF **do número inteiro**, e não só do ato.
+- Cada um destes registos diz de onde vem o texto, no corpo, em `notes` e em `validation.warnings`: «Texto obtido por OCR do PDF oficial» nos números digitalizados, «Texto tirado do PDF do número completo» nos outros.
+- Uma recolha posterior do DRE que continue sem texto não o apaga; se o DRE passar a ter o texto, vale o do DRE.
+- O `data/` só muda quando a lista for aplicada no checkout principal.
+
 ## 2026-12-22
 
 ### Atos da UE: a recolha por datas relê os dias anteriores
