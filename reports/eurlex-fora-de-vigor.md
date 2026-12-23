@@ -1,6 +1,6 @@
 # Atos da UE em falta no acervo (23/12/2026)
 
-Regulamentos, diretivas e decisões (CELEX `3AAAA[RLD]NNNN`) que o CELLAR tem e o acervo não. Lista feita com `leis-portugal collect eurlex-lista`. Nada foi ainda recolhido para o `data/`.
+Regulamentos, diretivas e decisões (CELEX `3AAAA[RLD]NNNN`) que o CELLAR tem e o acervo não. Lista feita com `leis-portugal collect eurlex-lista`. Os textos já foram descarregados, para fora do repositório. Nada entrou ainda no `data/`.
 
 ## Quantos e em que língua
 
@@ -28,7 +28,7 @@ Amostras ao acaso dos atos em falta, a 23/12/2026:
 - **65 em português, até 6 por década e formato** (35 com HTML e 30 só com PDF, de 1953 a 2001): todos os ficheiros se descarregaram e nenhum trazia só o título. Os 30 PDF trazem texto pesquisável, também os digitalizados, com o reconhecimento de texto feito pela fonte (pelo menos 1.219 caracteres por página). Viu-se o tamanho, o início e o fim de cada um; não se comparou com a página.
 - **200 descarregados com o coletor** (100 em português e 100 nas outras línguas): nenhuma falha e nenhum PDF sem texto.
 - **O HTML antigo perdeu quadros.** Em 11 dos 56 com HTML em português, no lugar do quadro ou da figura está só uma marca (`>POSIÇÃO NUMA TABELA>`, `>PIC FILE=`). Nesses o coletor guarda também o texto do PDF.
-- **O reconhecimento de texto tem erros** («n?» por «n.º», espaços a mais nos números), e as páginas do PDF trazem às vezes o fim do ato anterior ou o início do seguinte. Falta o passo que corta o ato e o passa a artigos.
+- **O reconhecimento de texto tem erros** («n?» por «n.º», espaços a mais nos números), e as páginas do PDF trazem às vezes o fim do ato anterior ou o início do seguinte. O coletor corta o ato pelo título e passa-o a artigos (ver «O que se descarregou»).
 
 ## Vigência
 
@@ -43,13 +43,37 @@ Amostras ao acaso dos atos em falta, a 23/12/2026:
 - Por isso, um ato com a marca e sem vigência indicada fica como `not_in_force`, com uma nota que diz de onde vem o estado.
 - Os 5.822 sem nenhuma indicação ficam como `unknown`, e a pesquisa já avisa quando a vigência é desconhecida. Não se dá como revogado o que a fonte não diz.
 
-## A descarga
+## O que se descarregou (23/12/2026)
 
-- **Tempo:** 0,65 s por ato e por sessão (n = 200, duas sessões em paralelo). Para tudo, cerca de 24 horas de uma sessão, 12 com duas.
-- **Limite da fonte:** com três ou quatro consultas de lista em paralelo, o CELLAR respondeu duas vezes HTTP 202, sem dados. Com uma, nunca. O coletor espera e repete, e a descarga deve correr com duas sessões no máximo.
-- **Espaço:** cerca de 0,7 GB guardados (7,8 KB por ato em português e 2,9 KB nos outros, comprimidos). Passam pela rede uns 25 GB de PDF e HTML; dos PDF guarda-se o texto, o endereço e o SHA-256.
-- **Por traduzir:** 59.695 atos, com uma média de 5.768 caracteres (n = 100; erro-padrão 1.141; mediana 3.600). São cerca de 340 milhões de caracteres, entre 210 e 480 milhões. Destes atos, 44.359 (74 %) têm a marca `EPH`.
+Descarregaram-se os **131.748** atos com ficheiro e já fora de vigor ou sem vigência indicada (os 131.853 menos 82 sem ficheiro e 23 em vigor), sem nenhuma falha por resolver. Releram-se todos pelo mesmo caminho da recolha normal:
 
-## Antes de entrar no repositório
+| | Atos |
+|---|--:|
+| Em português | 72.053 |
+| Em inglês | 44.481 |
+| Em francês | 15.213 |
+| Em alemão | 1 |
+| Com texto | 131.627 |
+| … dos quais com o texto tirado do PDF | 84.684 |
+| Só com a ligação ao PDF (não tem texto, ou não se encontrou nele o título do ato) | 121 |
+| Com texto, mas sem as imagens do original | 41 |
 
-Há atos com nomes de pessoas (sanções, nomeações). Os textos ficam fora do repositório até passarem pela limpeza e se medir o que escapa. Não se contou ainda quantos são.
+- **O texto dos PDF tem erros de leitura**, que se avisam em cada registo e não se corrigem. O corte pelo título não se comparou com a página, ato a ato: viram-se amostras.
+- **Tempo:** cerca de 7 h 30 min, das 04:29 às 12:00 UTC, com a fonte em baixo duas vezes. Correram no máximo quatro sessões, com as consultas de metadados feitas uma a uma: com várias em paralelo, o CELLAR respondia HTTP 202, sem dados, ou demorava mais de um minuto.
+- **Espaço:** 512 MB comprimidos. Dos PDF guardam-se as linhas de texto com a posição, o endereço e o SHA-256.
+- **Por traduzir:** 59.695 atos, 44.359 deles com a marca `EPH`.
+
+## Nomes de pessoas
+
+Os textos ficam fora do repositório até se tratarem os nomes. Procuraram-se em todos os textos:
+
+| Marca | Atos |
+|---|--:|
+| Data de nascimento, documento de identificação, forma de tratamento com nome, nomeação, correio eletrónico ou telefone | 2.676 |
+| Um de 141 nomes próprios comuns, seguido de apelido e fora das assinaturas | 2.196 |
+| **Pelo menos uma das duas** | **4.325** |
+| Nenhuma | 127.423 |
+
+- O caso mais grave são as listas de sanções, com datas de nascimento e números de passaporte (18 atos com documentos). Os mais comuns são contactos de concursos de ajuda alimentar e nomeações para comités.
+- Muitas marcas são falsas: vitelos «born on», a ilha de Jan Mayen, variedades de maçã, vinhas e empresas com nome de pessoa.
+- **Ressalva:** nos 127.423 não se encontrou nada, mas a procura não vê nomes fora da lista, nem os que o reconhecimento estragou. Não se fez uma leitura por amostra desses atos.

@@ -192,13 +192,13 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
 - **2.ª Série de tipos que a atualização diária não pede, por decidir (João):** portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série, e o catálogo dos Açores, só entram com `collect dre --missing`. A 23/12 recolheram-se os que faltavam desde 27/10. Ficaram de fora 104 que o DR publica com nomes de pessoas (`reports/dre-2serie-com-nomes.jsonl`). Pôr estes tipos na atualização diária publicava esses nomes todos os dias. As deliberações, que já lá estão, também os trazem.
 - **Texto mudado por causa de dados pessoais (23/12):** o nome do recorrente no Acórdão n.º 405/2004 passou a iniciais, e saiu o endereço de correio de um trabalhador em avisos de Pombal. Cada registo di-lo em `notes`. Recolher outra vez estes registos repõe o original.
 
-## Atos da UE já fora de vigor: lista e coletor prontos, por descarregar (23/12)
+## Atos da UE já fora de vigor: descarregados, por gravar (23/12)
 
-Faltam 131.853 atos (`reports/eurlex-fora-de-vigor.md`): 72.076 com texto em português, 44.481 em inglês e 15.214 quase só em francês.
+Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em português, 44.481 em inglês, 15.213 em francês e um em alemão. Os textos estão fora do repositório.
 
-- **Regra do João (23/12):** português quando existe; senão, a versão inglesa, traduzida depois. Os que nem inglês têm ficam em francês até ele decidir.
-- **Descarga:** `collect eurlex-lote`, com duas sessões no máximo, depois de acabar a recolha do Tribunal de Justiça da UE, que usa a mesma fonte.
-- **Falta:** cortar os atos do texto dos PDF, limpar os nomes de pessoas e medir o que escapa, e só depois gravar no `data/`. A tradução espera pela proposta com o custo.
+- **Regra do João (23/12):** português quando existe; senão, a versão inglesa, traduzida depois. Os que nem inglês têm ficaram em francês, à espera da palavra dele.
+- **Nomes:** 4.325 atos têm marcas de pessoas e ficam retidos. Nos outros 127.423 falta uma leitura por amostra antes de publicar.
+- **Falta:** essa leitura, a gravação no `data/` pelo checkout principal e a tradução, que corre à parte.
 
 ## Numeração dos artigos
 
