@@ -66,7 +66,7 @@ Ressalvas:
 
 ## Digitalizações e dados pessoais
 
-A 23/12/2026 passaram-se a texto as digitalizações e cortaram-se os dados de particulares nos 4.678 documentos. Os 3.700 limpos estão em `data/municipios/` desde esse dia, com o sim do João; os restantes não estão no repositório.
+A 23/12/2026 passaram-se a texto as digitalizações e cortaram-se os dados de particulares nos 4.678 documentos. Estão em `data/municipios/` desde esse dia, com o sim do João, os 3.700 limpos e 792 dos retidos, já corrigidos; os restantes não estão no repositório.
 
 **Digitalizações.** Dos 815 documentos com menos de 86 palavras, leram-se 756 por OCR (Tesseract, português; 8.042 páginas) e 49 eram ficheiros Office. Ficaram 10 por ler: 5 PDF estragados na origem e 5 desenhos, vídeos ou arquivos. Releram-se também 150 em que o PDF trazia o texto estragado. A medida da qualidade é só a parte das palavras que também aparecem noutras câmaras: mediana de 93 % (n = 701). Não se comparou o OCR com o original, e os números podem ter erros.
 
@@ -89,15 +89,15 @@ A tabela é a da primeira passagem.
 
 | Resultado | Documentos |
 |---|--:|
-| Corrigidos, por publicar | 793 |
+| Corrigidos e publicados | 792 |
 | Retidos: continuam mal lidos | 27 |
-| Retidos: são sobre pessoas (candidatos, reclamações, atas) | 16 |
+| Retidos: são sobre pessoas (candidatos, reclamações, atas, pedidos de proprietários) | 17 |
 | Sem texto útil (sobretudo plantas) | 61 |
 
-Nos 793, leram-se os nomes completos sem cargo público à vista e os apelidos isolados que as regras assinalaram. Eram lugares, autores citados, figuras históricas e titulares de cargos, salvo restos de duas assinaturas mal lidas, que se cortaram. Em 30 excertos tirados à sorte não apareceu nenhum nome de particular.
+Nos 792, leram-se os nomes completos sem cargo público à vista e os apelidos isolados que as regras assinalaram. Eram lugares, autores citados, figuras históricas e titulares de cargos, salvo restos de duas assinaturas mal lidas, que se cortaram. Em 30 excertos tirados à sorte não apareceu nenhum nome de particular.
 
 Ressalvas:
 - Isto não prova que a taxa seja zero. A lista só vê nomes próprios conhecidos: um nome raro, um apelido sozinho ou um nome mal lido pelo OCR pode ter ficado, e os apelidos isolados só se procuraram por regras.
 - Ficaram alguns nomes próprios sozinhos.
-- Em alguns dos 793 ainda há bocados de atos de outras entidades, já sem os nomes, quando o recorte não era seguro.
+- Em alguns dos 792 ainda há bocados de atos de outras entidades, já sem os nomes, quando o recorte não era seguro.
 - Corta-se a mais: algumas terras, plantas e programas com nome de pessoa saíram como `[nome]`. Não se mediu quanto.
