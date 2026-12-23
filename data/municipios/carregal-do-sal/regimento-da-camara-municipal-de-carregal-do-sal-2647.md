@@ -195,7 +195,7 @@ horas, podendo a Câmara Municipal deliberar o seu prolongamento pelo período q
 
 8 — Os cidadãos que assistam online e estejam interessados em intervir no espaço
 especialmente a estes destinado, terão de fazer inscrição prévia, através de formulário
-disponibilizado em https://servicosonline.cm-carregal.pt/ ou por email jorge.figueiredoçyemcarregal.pt, até às 12h30 do dia da reunião, de harmonia com as disposições deste Regimento.
+disponibilizado em https://servicosonline.cm-carregal.pt/ ou por email [nome]çyemcarregal.pt, até às 12h30 do dia da reunião, de harmonia com as disposições deste Regimento.
 
 9 — Os cidadãos que se apresentem à reunião de Câmara, podem, se assim o
 entenderem, colocar as suas questões, de harmonia com as disposições deste Regimento.
@@ -383,7 +383,7 @@ https://servicosonline.cm-carregal.pt/ ou:
 
 a) No Gabinete de Apoio à Presidência;
 b) Através do telefone número [número];
-c) Por email para jorge.figueiredo(vem-carregal.pt
+c) Por email para [nome](vem-carregal.pt
 
 3 — O período de intervenção aberto ao público, referido no n.º 1 deste artigo, será
 distribuído pelos inscritos, não podendo, porém, exceder cinco minutos por munícipe/cidadão.
@@ -744,7 +744,7 @@ horas, podendo a Câmara Municipal deliberar o seu prolongamento pelo período q
 
 8 — Os cidadãos que assistam online e estejam interessados em intervir no espaço
 especialmente a estes destinado, terão de fazer inscrição prévia, através de formulário
-disponibilizado em https://servicosonline.em-carregal.pt/ ou por email jorge.figueiredo(memcarregal.pt, até às 12h30 do dia da reunião, de harmonia com as disposições deste Regimento.
+disponibilizado em https://servicosonline.em-carregal.pt/ ou por email [nome](memcarregal.pt, até às 12h30 do dia da reunião, de harmonia com as disposições deste Regimento.
 
 9 — Os cidadãos que se apresentem à reunião de Câmara, podem, se assim o
 entenderem, colocar as suas questões, de harmonia com as disposições deste Regimento.
@@ -933,7 +933,7 @@ https://servicosonline.cm-carregal.pt/ ou:
 
 a) No Gabinete de Apoio à Presidência;
 b) Através do telefone número [número];
-c) Por email para jorge.figueiredo(yem-carregal.pt
+c) Por email para [nome](yem-carregal.pt
 
 3 — O período de intervenção aberto ao público, referido no n.º 1 deste artigo, será
 distribuído pelos inscritos, não podendo, porém, exceder cinco minutos por munícipe/cidadão.

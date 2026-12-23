@@ -97,7 +97,7 @@ durante as horas normais de expediente (das 09:00H às 16:00H), e no Portal do M
 www.cm-nazare.pt.
 Qualquer interessado pode apresentar, durante o período de consulta pública, por escrito,
 sugestões sobre quaisquer questões que possam ser consideradas relevantes no âmbito do presente procedimento, conforme disposto no n.º 2 do citado artigo 101.º do Novo Código do Procedimento Administrativo, sendo que as sugestões/contribuições deverão ser dirigidas para o e -mail
-grabriela.carreira@cm-nazare.pt.
+[nome]@cm-nazare.pt.
 4 de agosto de 2022. — O Presidente da Câmara Municipal da Nazaré, Walter Manuel Cavaleiro
 Chicharro.
 315588398
