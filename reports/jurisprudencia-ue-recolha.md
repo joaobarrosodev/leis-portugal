@@ -2,7 +2,7 @@
 
 Decisão do João a 23/12/2026: recolher os acórdãos do Tribunal de Justiça da UE e, para tudo o que for europeu, usar a versão portuguesa quando existe. Quando não existe, recolhe-se a inglesa, que se traduz depois.
 
-O coletor é o `leis-portugal collect tjue` (`src/leis_portugal/sources/tjue.py`). A fonte é o CELLAR, a mesma dos atos da UE, com até 4 sessões em paralelo e 0,2 s entre pedidos. Grava em `recolhas/tjue/`, fora do `data/` e do git, e guarda os ficheiros recebidos em `recolhas/tjue/bruto/`, para se converter de novo sem voltar a pedir.
+O coletor é o `leis-portugal collect tjue` (`src/leis_portugal/sources/tjue.py`). A fonte é o CELLAR, a mesma dos atos da UE, com até 4 sessões em paralelo e 0,3 s entre pedidos. Grava em `recolhas/tjue/`, fora do `data/` e do git, e guarda os ficheiros recebidos em `recolhas/tjue/bruto/`, para se converter de novo sem voltar a pedir.
 
 ## O catálogo não diz se o texto português está completo
 
