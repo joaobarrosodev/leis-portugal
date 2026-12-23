@@ -79,3 +79,42 @@ def test_se_os_cortes_nao_encaixam_fica_o_texto_anterior_e_um_aviso(repo_root: P
     resultado = acervo.save(_record(), "# Ato\n\nRedação diferente, com Zulmira Xarepe.\n")
     assert "Xarepe" not in path.read_text(encoding="utf-8")
     assert CUTS_KEPT_WARNING in resultado.warnings
+
+
+def test_nova_recolha_nao_repoe_o_nome_no_titulo_nem_nos_rotulos(repo_root: Path):
+    def record(nome: str) -> LegalRecord:
+        relation = {"type": "amends", "target": "pt:dre:1", "label": f"Contrato com {nome}, professora"}
+        dados = record_dict(ID, title=f"Contrato com {nome}, professora", summary=f"Nomeia {nome}, professora", relationships=[relation])
+        return LegalRecord.from_dict(dados)
+
+    acervo = Acervo(repo_root)
+    path = acervo.save(record("[nome]"), "# Ato\n\nNomeia [nome], professora.\n").path
+    acervo.save(record("Zulmira Xarepe"), "# Ato\n\nNomeia Zulmira Xarepe, professora.\n")
+    assert "Xarepe" not in path.read_text(encoding="utf-8")
+
+
+def test_novo_historico_nao_repoe_o_nome(repo_root: Path):
+    acervo = Acervo(repo_root)
+    path = acervo.save(_record(), "# Ato\n\nTexto.\n").path
+
+    def historico(texto: str) -> dict:
+        return {"id": ID, "versions": [], "fragments": {"1": {"heading": "Ato", "markdown": texto}}}
+
+    acervo.write_history(path, historico("Nomeia [nome], professora."))
+    acervo.write_history(path, historico("Nomeia Zulmira Xarepe, professora."))
+    assert "Xarepe" not in acervo.history_path(path).read_text(encoding="utf-8")
+
+
+def test_uma_nota_curricular_cortada_inteira_nao_volta():
+    assert repor_cortes("Nomeia.\n\nNasceu em 1970 e estudou.\n", "Nomeia.\n\n[…]\n") is None
+
+
+def test_repor_cortes_em_linhas_iguais_fora_das_marcas():
+    servido = "Zulmira Xarepe, vogal.\nBelmiro Quintela, vogal.\na) Um critério\n\nO Presidente, Zulmira Xarepe."
+    limpo = "[nome], vogal.\n[nome], vogal.\na) Um critério\n\nO Presidente, Zulmira Xarepe."
+    assert repor_cortes(servido, limpo) == limpo
+
+
+def test_repor_cortes_procura_a_partir_do_sitio_onde_vai():
+    servido = "a) Um critério\nJúri:\na) Zulmira Xarepe"
+    assert repor_cortes(servido, "a) Um critério\nJúri:\na) [nome]") == "a) Um critério\nJúri:\na) [nome]"

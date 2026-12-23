@@ -249,6 +249,7 @@ def limpar_registo(
 
 
 _MARK = re.compile(r"\[(?:nome|número|morada|data)\]")
+_CUT_CV = re.compile(r"(?m)^\[…\]\s*$")
 _MAX_CUT = 250
 
 
@@ -271,28 +272,46 @@ def _cut_like(served: str, clean: str) -> list[tuple[str, str]] | None:
 def repor_cortes(served: str, clean: str) -> str | None:
     """O texto que a fonte serve, com os cortes que o texto já gravado tem. None se não for possível repô-los todos.
 
-    Cada linha com uma marca procura na fonte a linha igual a ela fora das marcas. O que lá estava no lugar da marca sai
-    também das outras linhas. Assim não é preciso guardar em lado nenhum a lista do que se cortou."""
+    Cada linha com uma marca procura na fonte a linha igual a ela fora das marcas, a partir do sítio onde o texto gravado
+    vai, porque há linhas iguais fora das marcas (as listas de nomes). O que lá estava no lugar da marca sai também das
+    linhas novas; as que o texto gravado já tem ficam como estão. Assim não é preciso guardar em lado nenhum a lista do
+    que se cortou."""
+    if len(_CUT_CV.findall(clean)) > len(_CUT_CV.findall(served)):
+        return None  # uma nota curricular cortada inteira: não há linha igual por onde a voltar a encontrar
     if not _MARK.search(clean):
         return served
     if len(_MARK.findall(served)) >= len(_MARK.findall(clean)):
         return served  # não vem da fonte: é o texto já cortado, com mais cortes
-    lines = served.split("\n")
-    known = set(lines)
+    lines, clean_lines = served.split("\n"), clean.split("\n")
+    where: dict[str, list[int]] = {}
+    for index, line in enumerate(lines):
+        where.setdefault(line, []).append(index)
+    used: set[int] = set()
     removed: set[tuple[str, str]] = set()
-    for line in clean.split("\n"):
-        if not _MARK.search(line) or line in known:
+    position = 0
+    for line in clean_lines:
+        if not line.strip():
             continue
-        for index, candidate in enumerate(lines):
-            values = _cut_like(candidate, line)
+        same = next((index for index in where.get(line, ()) if index >= position and index not in used), None)
+        if same is not None:
+            used.add(same)
+            position = same + 1
+            continue
+        if not _MARK.search(line) or line in where:
+            continue
+        for index in (*range(position, len(lines)), *range(position)):
+            values = None if index in used else _cut_like(lines[index], line)
             if values is not None:
                 lines[index] = line
+                used.add(index)
                 removed.update(values)
+                position = index + 1
                 break
         else:
             return None
-    text = "\n".join(lines)
+    kept = set(clean_lines)
     for value, mark in sorted(removed, key=lambda item: -len(item[0])):
         if " " in value.strip() and not _MARK.search(value):
-            text = re.sub(rf"(?<!\w){re.escape(value.strip())}(?!\w)", mark, text)
-    return text
+            pattern = re.compile(rf"(?<!\w){re.escape(value.strip())}(?!\w)")
+            lines = [line if line in kept else pattern.sub(mark, line) for line in lines]
+    return "\n".join(lines)
