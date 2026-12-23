@@ -1,0 +1,308 @@
+{"municipio": "Abrantes", "enderecos": ["cm-abrantes.pt"], "plataforma": "joomla"}
+{"municipio": "Águeda", "enderecos": ["cm-agueda.pt"], "plataforma": "wiremaze"}
+{"municipio": "Aguiar da Beira", "enderecos": ["cm-aguiardabeira.pt"], "plataforma": "joomla"}
+{"municipio": "Alandroal", "enderecos": ["cm-alandroal.pt"], "plataforma": "wordpress"}
+{"municipio": "Albergaria-a-Velha", "enderecos": ["cm-albergaria.pt"], "plataforma": "wiremaze"}
+{"municipio": "Albufeira", "enderecos": ["cm-albufeira.pt"], "plataforma": "drupal"}
+{"municipio": "Alcácer do Sal", "enderecos": ["cm-alcacerdosal.pt"], "plataforma": "liferay"}
+{"municipio": "Alcanena", "enderecos": ["cm-alcanena.pt"], "plataforma": "joomla"}
+{"municipio": "Alcobaça", "enderecos": ["cm-alcobaca.pt"], "plataforma": "upload_files"}
+{"municipio": "Alcochete", "enderecos": ["cm-alcochete.pt"], "plataforma": "por identificar"}
+{"municipio": "Alcoutim", "enderecos": ["cm-alcoutim.pt"], "plataforma": "upload_files"}
+{"municipio": "Alenquer", "enderecos": ["cm-alenquer.pt"], "plataforma": "upload_files"}
+{"municipio": "Alfândega da Fé", "enderecos": ["cm-alfandegadafe.pt"], "plataforma": "wiremaze"}
+{"municipio": "Alijó", "enderecos": ["cm-alijo.pt"], "plataforma": "wiremaze"}
+{"municipio": "Aljezur", "enderecos": ["cm-aljezur.pt"], "plataforma": "aspx"}
+{"municipio": "Aljustrel", "enderecos": ["mun-aljustrel.pt"], "plataforma": "upload_files"}
+{"municipio": "Almada", "enderecos": ["cm-almada.pt"], "plataforma": "drupal"}
+{"municipio": "Almeida", "enderecos": ["cm-almeida.pt"], "plataforma": "wordpress"}
+{"municipio": "Almeirim", "enderecos": ["cm-almeirim.pt"], "plataforma": "joomla"}
+{"municipio": "Almodôvar", "enderecos": ["cm-almodovar.pt"], "plataforma": "por identificar"}
+{"municipio": "Alpiarça", "enderecos": ["cm-alpiarca.pt"], "plataforma": "joomla"}
+{"municipio": "Alter do Chão", "enderecos": ["cm-alter-chao.pt"], "plataforma": "por identificar"}
+{"municipio": "Alvaiázere", "enderecos": ["cm-alvaiazere.pt"], "plataforma": "wiremaze"}
+{"municipio": "Alvito", "enderecos": ["cm-alvito.pt"], "plataforma": "upload_files"}
+{"municipio": "Amadora", "enderecos": ["cm-amadora.pt"], "plataforma": "joomla"}
+{"municipio": "Amarante", "enderecos": ["cm-amarante.pt"], "plataforma": "por identificar"}
+{"municipio": "Amares", "enderecos": ["cm-amares.pt"], "plataforma": "por identificar"}
+{"municipio": "Anadia", "enderecos": ["cm-anadia.pt"], "plataforma": "wiremaze"}
+{"municipio": "Angra do Heroísmo", "enderecos": ["angradoheroismo.pt", "cmah.pt"], "plataforma": "wordpress"}
+{"municipio": "Ansião", "enderecos": ["cm-ansiao.pt"], "plataforma": "por identificar"}
+{"municipio": "Arcos de Valdevez", "enderecos": ["cmav.pt"], "plataforma": "wiremaze"}
+{"municipio": "Arganil", "enderecos": ["cm-arganil.pt"], "plataforma": "wordpress"}
+{"municipio": "Armamar", "enderecos": ["cm-armamar.pt"], "plataforma": "wiremaze"}
+{"municipio": "Arouca", "enderecos": ["cm-arouca.pt"], "plataforma": "wiremaze"}
+{"municipio": "Arraiolos", "enderecos": ["cm-arraiolos.pt"], "plataforma": "por identificar"}
+{"municipio": "Arronches", "enderecos": ["cm-arronches.pt"], "plataforma": "upload_files"}
+{"municipio": "Arruda dos Vinhos", "enderecos": ["cm-arruda.pt"], "plataforma": "aspx"}
+{"municipio": "Aveiro", "enderecos": ["cm-aveiro.pt"], "plataforma": "wiremaze"}
+{"municipio": "Avis", "enderecos": ["cm-avis.pt"], "plataforma": "wordpress"}
+{"municipio": "Azambuja", "enderecos": ["cm-azambuja.pt"], "plataforma": "joomla"}
+{"municipio": "Baião", "enderecos": ["cm-baiao.pt"], "plataforma": "wiremaze"}
+{"municipio": "Barcelos", "enderecos": ["cm-barcelos.pt"], "plataforma": "wordpress"}
+{"municipio": "Barrancos", "enderecos": ["cm-barrancos.pt"], "plataforma": "upload_files"}
+{"municipio": "Barreiro", "enderecos": ["cm-barreiro.pt"], "plataforma": "wordpress"}
+{"municipio": "Batalha", "enderecos": ["cm-batalha.pt"], "plataforma": "por identificar"}
+{"municipio": "Beja", "enderecos": ["cm-beja.pt"], "plataforma": "aspx"}
+{"municipio": "Belmonte", "enderecos": ["cm-belmonte.pt"], "plataforma": "wordpress"}
+{"municipio": "Benavente", "enderecos": ["cm-benavente.pt"], "plataforma": "por identificar"}
+{"municipio": "Bombarral", "enderecos": ["cm-bombarral.pt"], "plataforma": "aspx"}
+{"municipio": "Borba", "enderecos": ["cm-borba.pt"], "plataforma": "wordpress"}
+{"municipio": "Boticas", "enderecos": ["cm-boticas.pt"], "plataforma": "por identificar"}
+{"municipio": "Braga", "enderecos": ["cm-braga.pt"], "plataforma": "por identificar"}
+{"municipio": "Bragança", "enderecos": ["cm-braganca.pt"], "plataforma": "wiremaze"}
+{"municipio": "Cabeceiras de Basto", "enderecos": ["cabeceirasdebasto.pt"], "plataforma": "por identificar"}
+{"municipio": "Cadaval", "enderecos": ["cm-cadaval.pt"], "plataforma": "aspx"}
+{"municipio": "Caldas da Rainha", "enderecos": ["cm-caldas-rainha.pt", "mcr.pt"], "plataforma": "por identificar"}
+{"municipio": "Calheta", "enderecos": ["cmcalheta.pt"], "plataforma": "joomla"}
+{"municipio": "Calheta (São Jorge)", "enderecos": ["cm-calheta.pt"], "plataforma": "upload_files"}
+{"municipio": "Câmara de Lobos", "enderecos": ["cm-camaradelobos.pt"], "plataforma": "aspx"}
+{"municipio": "Caminha", "enderecos": ["cm-caminha.pt"], "plataforma": "wiremaze"}
+{"municipio": "Campo Maior", "enderecos": ["cm-campo-maior.pt"], "plataforma": "joomla"}
+{"municipio": "Cantanhede", "enderecos": ["cm-cantanhede.pt"], "plataforma": "por identificar"}
+{"municipio": "Carrazeda de Ansiães", "enderecos": ["cm-carrazedadeansiaes.pt"], "plataforma": "wiremaze"}
+{"municipio": "Carregal do Sal", "enderecos": ["cm-carregal.pt"], "plataforma": "wiremaze"}
+{"municipio": "Cartaxo", "enderecos": ["cm-cartaxo.pt"], "plataforma": "aspx"}
+{"municipio": "Cascais", "enderecos": ["cascais.pt", "cm-cascais.pt"], "plataforma": "drupal"}
+{"municipio": "Castanheira de Pera", "enderecos": ["cm-castanheiradepera.pt"], "plataforma": "por identificar"}
+{"municipio": "Castelo Branco", "enderecos": ["cm-castelobranco.pt"], "plataforma": "por identificar"}
+{"municipio": "Castelo de Paiva", "enderecos": ["cm-castelo-paiva.pt"], "plataforma": "por identificar"}
+{"municipio": "Castelo de Vide", "enderecos": ["cm-castelo-vide.pt"], "plataforma": "upload_files"}
+{"municipio": "Castro Daire", "enderecos": ["cm-castrodaire.pt"], "plataforma": "joomla"}
+{"municipio": "Castro Marim", "enderecos": ["cm-castromarim.pt"], "plataforma": "por identificar"}
+{"municipio": "Castro Verde", "enderecos": ["cm-castroverde.pt"], "plataforma": "upload_files"}
+{"municipio": "Celorico da Beira", "enderecos": ["cm-celoricodabeira.pt"], "plataforma": "wordpress"}
+{"municipio": "Celorico de Basto", "enderecos": ["mun-celoricodebasto.pt"], "plataforma": "por identificar"}
+{"municipio": "Chamusca", "enderecos": ["cm-chamusca.pt"], "plataforma": "por identificar"}
+{"municipio": "Chaves", "enderecos": ["chaves.pt"], "plataforma": "wiremaze"}
+{"municipio": "Cinfães", "enderecos": ["cm-cinfaes.pt"], "plataforma": "joomla"}
+{"municipio": "Coimbra", "enderecos": ["cm-coimbra.pt"], "plataforma": "wordpress"}
+{"municipio": "Condeixa-a-Nova", "enderecos": ["cm-condeixa.pt"], "plataforma": "por identificar"}
+{"municipio": "Constância", "enderecos": ["cm-constancia.pt"], "plataforma": "joomla"}
+{"municipio": "Coruche", "enderecos": ["cm-coruche.pt"], "plataforma": "por identificar"}
+{"municipio": "Corvo", "enderecos": ["cm-corvo.pt"], "plataforma": "joomla"}
+{"municipio": "Covilhã", "enderecos": ["cm-covilha.pt"], "plataforma": "por identificar"}
+{"municipio": "Crato", "enderecos": ["cm-crato.pt"], "plataforma": "wordpress"}
+{"municipio": "Cuba", "enderecos": ["cm-cuba.pt"], "plataforma": "joomla"}
+{"municipio": "Elvas", "enderecos": ["cm-elvas.pt"], "plataforma": "wordpress"}
+{"municipio": "Entroncamento", "enderecos": ["cm-entroncamento.pt"], "plataforma": "joomla"}
+{"municipio": "Espinho", "enderecos": ["espinho.pt", "portal.cm-espinho.pt"], "plataforma": "por identificar"}
+{"municipio": "Esposende", "enderecos": ["cm-esposende.pt", "municipio.esposende.pt"], "plataforma": "wiremaze"}
+{"municipio": "Estarreja", "enderecos": ["cm-estarreja.pt"], "plataforma": "por identificar"}
+{"municipio": "Estremoz", "enderecos": ["cm-estremoz.pt"], "plataforma": "por identificar"}
+{"municipio": "Évora", "enderecos": ["cm-evora.pt"], "plataforma": "por identificar"}
+{"municipio": "Fafe", "enderecos": ["cm-fafe.pt"], "plataforma": "por identificar"}
+{"municipio": "Faro", "enderecos": ["cm-faro.pt"], "plataforma": "upload_files"}
+{"municipio": "Felgueiras", "enderecos": ["cm-felgueiras.pt"], "plataforma": "por identificar"}
+{"municipio": "Ferreira do Alentejo", "enderecos": ["ferreiradoalentejo.pt"], "plataforma": "wordpress"}
+{"municipio": "Ferreira do Zêzere", "enderecos": ["cm-ferreiradozezere.pt"], "plataforma": "por identificar"}
+{"municipio": "Figueira da Foz", "enderecos": ["cm-figfoz.pt"], "plataforma": "wiremaze"}
+{"municipio": "Figueira de Castelo Rodrigo", "enderecos": ["cm-fcr.pt"], "plataforma": "wordpress"}
+{"municipio": "Figueiró dos Vinhos", "enderecos": ["cm-figueirodosvinhos.pt"], "plataforma": "joomla"}
+{"municipio": "Fornos de Algodres", "enderecos": ["cm-fornosdealgodres.pt"], "plataforma": "wordpress"}
+{"municipio": "Freixo de Espada à Cinta", "enderecos": ["cm-freixoespadacinta.pt"], "plataforma": "por identificar"}
+{"municipio": "Fronteira", "enderecos": ["cm-fronteira.pt"], "plataforma": "joomla"}
+{"municipio": "Funchal", "enderecos": ["cm-funchal.pt", "funchal.pt"], "plataforma": "wordpress"}
+{"municipio": "Fundão", "enderecos": ["cm-fundao.pt"], "plataforma": "joomla"}
+{"municipio": "Gavião", "enderecos": ["cm-gaviao.pt"], "plataforma": "wordpress"}
+{"municipio": "Góis", "enderecos": ["cm-gois.pt"], "plataforma": "wiremaze"}
+{"municipio": "Golegã", "enderecos": ["cm-golega.pt"], "plataforma": "por identificar"}
+{"municipio": "Gondomar", "enderecos": ["cm-gondomar.pt"], "plataforma": "wordpress"}
+{"municipio": "Gouveia", "enderecos": ["cm-gouveia.pt"], "plataforma": "wordpress"}
+{"municipio": "Grândola", "enderecos": ["cm-grandola.pt"], "plataforma": "wiremaze"}
+{"municipio": "Guarda", "enderecos": ["mun-guarda.pt"], "plataforma": "por identificar"}
+{"municipio": "Guimarães", "enderecos": ["cm-guimaraes.pt"], "plataforma": "wiremaze"}
+{"municipio": "Horta", "enderecos": ["cmhorta.pt"], "plataforma": "joomla"}
+{"municipio": "Idanha-a-Nova", "enderecos": ["cm-idanhanova.pt"], "plataforma": "aspx"}
+{"municipio": "Ílhavo", "enderecos": ["cm-ilhavo.pt"], "plataforma": "wiremaze"}
+{"municipio": "Lagoa (Açores)", "enderecos": ["lagoa-acores.pt"], "plataforma": "aspx"}
+{"municipio": "Lagoa (Algarve)", "enderecos": ["cm-lagoa.pt"], "plataforma": "wiremaze"}
+{"municipio": "Lagos", "enderecos": ["cm-lagos.pt"], "plataforma": "por identificar"}
+{"municipio": "Lajes das Flores", "enderecos": ["cmlajesdasflores.pt"], "plataforma": "por identificar"}
+{"municipio": "Lajes do Pico", "enderecos": ["cm-lajesdopico.pt"], "plataforma": "upload_files"}
+{"municipio": "Lamego", "enderecos": ["cm-lamego.pt"], "plataforma": "joomla"}
+{"municipio": "Leiria", "enderecos": ["cm-leiria.pt"], "plataforma": "wiremaze"}
+{"municipio": "Lisboa", "enderecos": ["cm-lisboa.pt", "informacao.lisboa.pt", "lisboa.pt"], "plataforma": "typo3"}
+{"municipio": "Loulé", "enderecos": ["cm-loule.pt"], "plataforma": "upload_files"}
+{"municipio": "Loures", "enderecos": ["cm-loures.pt"], "plataforma": "aspx"}
+{"municipio": "Lourinhã", "enderecos": ["cm-lourinha.pt"], "plataforma": "upload_files"}
+{"municipio": "Lousã", "enderecos": ["cm-lousa.pt"], "plataforma": "aspx"}
+{"municipio": "Lousada", "enderecos": ["cm-lousada.pt"], "plataforma": "wiremaze"}
+{"municipio": "Mação", "enderecos": ["cm-macao.pt"], "plataforma": "joomla"}
+{"municipio": "Macedo de Cavaleiros", "enderecos": ["cm-macedodecavaleiros.pt"], "plataforma": "wiremaze"}
+{"municipio": "Machico", "enderecos": ["cm-machico.pt"], "plataforma": "por identificar"}
+{"municipio": "Madalena", "enderecos": ["cm-madalena.pt"], "plataforma": "por identificar"}
+{"municipio": "Mafra", "enderecos": ["cm-mafra.pt"], "plataforma": "wiremaze"}
+{"municipio": "Maia", "enderecos": ["cm-maia.pt"], "plataforma": "wiremaze"}
+{"municipio": "Mangualde", "enderecos": ["cmmangualde.pt"], "plataforma": "wordpress"}
+{"municipio": "Manteigas", "enderecos": ["cm-manteigas.pt"], "plataforma": "wordpress"}
+{"municipio": "Marco de Canaveses", "enderecos": ["cm-marco-canaveses.pt"], "plataforma": "por identificar"}
+{"municipio": "Marinha Grande", "enderecos": ["cm-mgrande.pt"], "plataforma": "wiremaze"}
+{"municipio": "Marvão", "enderecos": ["cm-marvao.pt"], "plataforma": "wordpress"}
+{"municipio": "Matosinhos", "enderecos": ["cm-matosinhos.pt"], "plataforma": "wiremaze"}
+{"municipio": "Mealhada", "enderecos": ["cm-mealhada.pt"], "plataforma": "upload_files"}
+{"municipio": "Meda", "enderecos": ["cm-meda.pt"], "plataforma": "wiremaze"}
+{"municipio": "Melgaço", "enderecos": ["cm-melgaco.pt"], "plataforma": "wiremaze"}
+{"municipio": "Mértola", "enderecos": ["cm-mertola.pt"], "plataforma": "por identificar"}
+{"municipio": "Mesão Frio", "enderecos": ["cm-mesaofrio.pt"], "plataforma": "wiremaze"}
+{"municipio": "Mira", "enderecos": ["cm-mira.pt"], "plataforma": "drupal"}
+{"municipio": "Miranda do Corvo", "enderecos": ["cm-mirandadocorvo.pt"], "plataforma": "upload_files"}
+{"municipio": "Miranda do Douro", "enderecos": ["cm-mdouro.pt"], "plataforma": "wordpress"}
+{"municipio": "Mirandela", "enderecos": ["cm-mirandela.pt"], "plataforma": "wiremaze"}
+{"municipio": "Mogadouro", "enderecos": ["mogadouro.pt"], "plataforma": "wiremaze"}
+{"municipio": "Moimenta da Beira", "enderecos": ["cm-moimenta.pt"], "plataforma": "wiremaze"}
+{"municipio": "Moita", "enderecos": ["cm-moita.pt"], "plataforma": "wiremaze"}
+{"municipio": "Monção", "enderecos": ["cm-moncao.pt"], "plataforma": "upload_files"}
+{"municipio": "Monchique", "enderecos": ["cm-monchique.pt"], "plataforma": "upload_files"}
+{"municipio": "Mondim de Basto", "enderecos": ["municipio.mondimdebasto.pt"], "plataforma": "joomla"}
+{"municipio": "Monforte", "enderecos": ["cm-monforte.pt"], "plataforma": "joomla"}
+{"municipio": "Montalegre", "enderecos": ["cm-montalegre.pt"], "plataforma": "wiremaze"}
+{"municipio": "Montemor-o-Novo", "enderecos": ["cm-montemornovo.pt"], "plataforma": "aspx"}
+{"municipio": "Montemor-o-Velho", "enderecos": ["cm-montemorvelho.pt"], "plataforma": "joomla"}
+{"municipio": "Montijo", "enderecos": ["mun-montijo.pt"], "plataforma": "por identificar"}
+{"municipio": "Mora", "enderecos": ["cm-mora.pt"], "plataforma": "wordpress"}
+{"municipio": "Mortágua", "enderecos": ["cm-mortagua.pt"], "plataforma": "wiremaze"}
+{"municipio": "Moura", "enderecos": ["cm-moura.pt"], "plataforma": "wordpress"}
+{"municipio": "Mourão", "enderecos": ["cm-mourao.pt"], "plataforma": "por identificar"}
+{"municipio": "Murça", "enderecos": ["cm-murca.pt"], "plataforma": "wiremaze"}
+{"municipio": "Murtosa", "enderecos": ["cm-murtosa.pt"], "plataforma": "wiremaze"}
+{"municipio": "Nazaré", "enderecos": ["cm-nazare.pt"], "plataforma": "wiremaze"}
+{"municipio": "Nelas", "enderecos": ["cm-nelas.pt"], "plataforma": "por identificar"}
+{"municipio": "Nisa", "enderecos": ["cm-nisa.pt"], "plataforma": "joomla"}
+{"municipio": "Nordeste", "enderecos": ["cmnordeste.pt"], "plataforma": "wordpress"}
+{"municipio": "Óbidos", "enderecos": ["cm-obidos.pt"], "plataforma": "wiremaze"}
+{"municipio": "Odemira", "enderecos": ["cm-odemira.pt"], "plataforma": "wiremaze"}
+{"municipio": "Odivelas", "enderecos": ["cm-odivelas.pt"], "plataforma": "wiremaze"}
+{"municipio": "Oeiras", "enderecos": ["cm-oeiras.pt", "oeiras.pt"], "plataforma": "aspx"}
+{"municipio": "Oleiros", "enderecos": ["cm-oleiros.pt"], "plataforma": "por identificar"}
+{"municipio": "Olhão", "enderecos": ["cm-olhao.pt"], "plataforma": "upload_files"}
+{"municipio": "Oliveira de Azeméis", "enderecos": ["cm-oaz.pt"], "plataforma": "por identificar"}
+{"municipio": "Oliveira de Frades", "enderecos": ["cm-ofrades.com", "cm-ofrades.pt"], "plataforma": "por identificar"}
+{"municipio": "Oliveira do Bairro", "enderecos": ["cm-olb.pt"], "plataforma": "wiremaze"}
+{"municipio": "Oliveira do Hospital", "enderecos": ["cm-oliveiradohospital.pt"], "plataforma": "joomla"}
+{"municipio": "Ourém", "enderecos": ["cm-ourem.pt", "ourem.pt"], "plataforma": "joomla"}
+{"municipio": "Ourique", "enderecos": ["cm-ourique.pt"], "plataforma": "upload_files"}
+{"municipio": "Ovar", "enderecos": ["cm-ovar.pt"], "plataforma": "upload_files"}
+{"municipio": "Paços de Ferreira", "enderecos": ["cm-pacosdeferreira.pt"], "plataforma": "joomla"}
+{"municipio": "Palmela", "enderecos": ["cm-palmela.pt"], "plataforma": "wiremaze"}
+{"municipio": "Pampilhosa da Serra", "enderecos": ["cm-pampilhosadaserra.pt"], "plataforma": "wiremaze"}
+{"municipio": "Paredes", "enderecos": ["cm-paredes.pt"], "plataforma": "wiremaze"}
+{"municipio": "Paredes de Coura", "enderecos": ["cm-paredes-coura.pt", "paredesdecoura.pt"], "plataforma": "wordpress"}
+{"municipio": "Pedrógão Grande", "enderecos": ["cm-pedrogaogrande.pt"], "plataforma": "joomla"}
+{"municipio": "Penacova", "enderecos": ["cm-penacova.pt"], "plataforma": "joomla"}
+{"municipio": "Penafiel", "enderecos": ["cm-penafiel.pt"], "plataforma": "wordpress"}
+{"municipio": "Penalva do Castelo", "enderecos": ["cm-penalvadocastelo.pt"], "plataforma": "wordpress"}
+{"municipio": "Penamacor", "enderecos": ["cm-penamacor.pt"], "plataforma": "wiremaze"}
+{"municipio": "Penedono", "enderecos": ["cm-penedono.pt"], "plataforma": "wiremaze"}
+{"municipio": "Penela", "enderecos": ["cm-penela.pt"], "plataforma": "por identificar"}
+{"municipio": "Peniche", "enderecos": ["cm-peniche.pt"], "plataforma": "wiremaze"}
+{"municipio": "Peso da Régua", "enderecos": ["cm-pesoregua.pt"], "plataforma": "wiremaze"}
+{"municipio": "Pinhel", "enderecos": ["cm-pinhel.pt"], "plataforma": "wordpress"}
+{"municipio": "Pombal", "enderecos": ["cm-pombal.pt"], "plataforma": "wordpress"}
+{"municipio": "Ponta Delgada", "enderecos": ["cm-pontadelgada.pt"], "plataforma": "wiremaze"}
+{"municipio": "Ponta do Sol", "enderecos": ["cm-pontadosol.pt"], "plataforma": "joomla"}
+{"municipio": "Ponte da Barca", "enderecos": ["cmpb.pt"], "plataforma": "por identificar"}
+{"municipio": "Ponte de Lima", "enderecos": ["cm-pontedelima.pt"], "plataforma": "wiremaze"}
+{"municipio": "Ponte de Sor", "enderecos": ["cm-pontedesor.pt"], "plataforma": "wordpress"}
+{"municipio": "Portalegre", "enderecos": ["cm-portalegre.pt"], "plataforma": "wordpress"}
+{"municipio": "Portel", "enderecos": ["cm-portel.pt"], "plataforma": "por identificar"}
+{"municipio": "Portimão", "enderecos": ["cm-portimao.pt"], "plataforma": "joomla"}
+{"municipio": "Porto", "enderecos": ["cm-porto.pt"], "plataforma": "por identificar"}
+{"municipio": "Porto de Mós", "enderecos": ["municipio-portodemos.pt"], "plataforma": "wiremaze"}
+{"municipio": "Porto Moniz", "enderecos": ["portomoniz.pt"], "plataforma": "joomla"}
+{"municipio": "Porto Santo", "enderecos": ["cm-portosanto.pt"], "plataforma": "wordpress"}
+{"municipio": "Póvoa de Lanhoso", "enderecos": ["mun-planhoso.pt", "povoadelanhoso.pt"], "plataforma": "joomla"}
+{"municipio": "Póvoa de Varzim", "enderecos": ["cm-pvarzim.pt"], "plataforma": "por identificar"}
+{"municipio": "Povoação", "enderecos": ["cm-povoacao.pt"], "plataforma": "joomla"}
+{"municipio": "Praia da Vitória", "enderecos": ["cmpv.pt"], "plataforma": "por identificar"}
+{"municipio": "Proença-a-Nova", "enderecos": ["cm-proencanova.pt"], "plataforma": "aspx"}
+{"municipio": "Redondo", "enderecos": ["cm-redondo.pt"], "plataforma": "wordpress"}
+{"municipio": "Reguengos de Monsaraz", "enderecos": ["cm-reguengos-monsaraz.pt"], "plataforma": "wordpress"}
+{"municipio": "Resende", "enderecos": ["cm-resende.pt"], "plataforma": "wordpress"}
+{"municipio": "Ribeira Brava", "enderecos": ["cm-ribeirabrava.pt"], "plataforma": "por identificar"}
+{"municipio": "Ribeira de Pena", "enderecos": ["cm-rpena.pt"], "plataforma": "por identificar"}
+{"municipio": "Ribeira Grande", "enderecos": ["cm-ribeiragrande.pt"], "plataforma": "wordpress"}
+{"municipio": "Rio Maior", "enderecos": ["cm-riomaior.pt"], "plataforma": "joomla"}
+{"municipio": "Sabrosa", "enderecos": ["sabrosa.pt"], "plataforma": "wiremaze"}
+{"municipio": "Sabugal", "enderecos": ["cm-sabugal.pt"], "plataforma": "wordpress"}
+{"municipio": "Salvaterra de Magos", "enderecos": ["cm-salvaterrademagos.pt"], "plataforma": "joomla"}
+{"municipio": "Santa Comba Dão", "enderecos": ["cm-santacombadao.pt"], "plataforma": "upload_files"}
+{"municipio": "Santa Cruz", "enderecos": ["cm-santacruz.pt"], "plataforma": "joomla"}
+{"municipio": "Santa Cruz da Graciosa", "enderecos": ["cm-graciosa.pt"], "plataforma": "wiremaze"}
+{"municipio": "Santa Cruz das Flores", "enderecos": ["cmscflores.pt"], "plataforma": "por identificar"}
+{"municipio": "Santa Maria da Feira", "enderecos": ["cm-feira.pt"], "plataforma": "liferay"}
+{"municipio": "Santa Marta de Penaguião", "enderecos": ["cm-smpenaguiao.pt"], "plataforma": "wordpress"}
+{"municipio": "Santana", "enderecos": ["cm-santana.com"], "plataforma": "joomla"}
+{"municipio": "Santarém", "enderecos": ["cm-santarem.pt"], "plataforma": "joomla"}
+{"municipio": "Santiago do Cacém", "enderecos": ["cm-santiagocacem.pt"], "plataforma": "wordpress"}
+{"municipio": "Santo Tirso", "enderecos": ["cm-stirso.pt"], "plataforma": "wiremaze"}
+{"municipio": "São Brás de Alportel", "enderecos": ["cm-sbras.pt"], "plataforma": "upload_files"}
+{"municipio": "São João da Madeira", "enderecos": ["cm-sjm.pt"], "plataforma": "por identificar"}
+{"municipio": "São João da Pesqueira", "enderecos": ["sjpesqueira.pt"], "plataforma": "wiremaze"}
+{"municipio": "São Pedro do Sul", "enderecos": ["cm-spsul.pt"], "plataforma": "joomla"}
+{"municipio": "São Roque do Pico", "enderecos": ["cm-saoroquedopico.pt"], "plataforma": "por identificar"}
+{"municipio": "São Vicente", "enderecos": ["cm-saovicente.pt"], "plataforma": "wordpress"}
+{"municipio": "Sardoal", "enderecos": ["cm-sardoal.pt"], "plataforma": "joomla"}
+{"municipio": "Sátão", "enderecos": ["cm-satao.pt"], "plataforma": "wiremaze"}
+{"municipio": "Seia", "enderecos": ["cm-seia.pt"], "plataforma": "wordpress"}
+{"municipio": "Seixal", "enderecos": ["cm-seixal.pt"], "plataforma": "drupal"}
+{"municipio": "Sernancelhe", "enderecos": ["cm-sernancelhe.pt"], "plataforma": "joomla"}
+{"municipio": "Serpa", "enderecos": ["cm-serpa.pt"], "plataforma": "upload_files"}
+{"municipio": "Sertã", "enderecos": ["cm-serta.pt"], "plataforma": "joomla"}
+{"municipio": "Sesimbra", "enderecos": ["cm-sesimbra.pt", "sesimbra.pt"], "plataforma": "wiremaze"}
+{"municipio": "Setúbal", "enderecos": ["mun-setubal.pt"], "plataforma": "wordpress"}
+{"municipio": "Sever do Vouga", "enderecos": ["cm-sever.pt"], "plataforma": "wiremaze"}
+{"municipio": "Silves", "enderecos": ["cm-silves.pt"], "plataforma": "upload_files"}
+{"municipio": "Sines", "enderecos": ["mun-sines.pt", "sines.pt"], "plataforma": "wiremaze"}
+{"municipio": "Sintra", "enderecos": ["cm-sintra.pt"], "plataforma": "por identificar"}
+{"municipio": "Sobral de Monte Agraço", "enderecos": ["cm-sobral.pt"], "plataforma": "wordpress"}
+{"municipio": "Soure", "enderecos": ["cm-soure.pt"], "plataforma": "wordpress"}
+{"municipio": "Sousel", "enderecos": ["cm-sousel.pt"], "plataforma": "wordpress"}
+{"municipio": "Tábua", "enderecos": ["cm-tabua.pt"], "plataforma": "por identificar"}
+{"municipio": "Tabuaço", "enderecos": ["cm-tabuaco.pt"], "plataforma": "wiremaze"}
+{"municipio": "Tarouca", "enderecos": ["cm-tarouca.pt"], "plataforma": "wiremaze"}
+{"municipio": "Tavira", "enderecos": ["cm-tavira.pt"], "plataforma": "wordpress"}
+{"municipio": "Terras de Bouro", "enderecos": ["cm-terrasdebouro.pt"], "plataforma": "joomla"}
+{"municipio": "Tomar", "enderecos": ["cm-tomar.pt"], "plataforma": "joomla"}
+{"municipio": "Tondela", "enderecos": ["cm-tondela.pt"], "plataforma": "joomla"}
+{"municipio": "Torre de Moncorvo", "enderecos": ["cm-moncorvo.pt"], "plataforma": "wiremaze"}
+{"municipio": "Torres Novas", "enderecos": ["cm-torresnovas.pt"], "plataforma": "joomla"}
+{"municipio": "Torres Vedras", "enderecos": ["cm-tvedras.pt"], "plataforma": "por identificar"}
+{"municipio": "Trancoso", "enderecos": ["cm-trancoso.pt"], "plataforma": "wordpress"}
+{"municipio": "Trofa", "enderecos": ["mun-trofa.pt"], "plataforma": "upload_files"}
+{"municipio": "Vagos", "enderecos": ["cm-vagos.pt"], "plataforma": "wiremaze"}
+{"municipio": "Vale de Cambra", "enderecos": ["cm-valedecambra.pt"], "plataforma": "wiremaze"}
+{"municipio": "Valença", "enderecos": ["cm-valenca.pt"], "plataforma": "por identificar"}
+{"municipio": "Valongo", "enderecos": ["cm-valongo.pt"], "plataforma": "wiremaze"}
+{"municipio": "Valpaços", "enderecos": ["valpacos.pt"], "plataforma": "wiremaze"}
+{"municipio": "Velas", "enderecos": ["cmvelas.pt"], "plataforma": "wordpress"}
+{"municipio": "Vendas Novas", "enderecos": ["cm-vendasnovas.pt"], "plataforma": "wordpress"}
+{"municipio": "Viana do Alentejo", "enderecos": ["cm-vianadoalentejo.pt"], "plataforma": "por identificar"}
+{"municipio": "Viana do Castelo", "enderecos": ["cm-viana-castelo.pt"], "plataforma": "wordpress"}
+{"municipio": "Vidigueira", "enderecos": ["cm-vidigueira.pt"], "plataforma": "por identificar"}
+{"municipio": "Vieira do Minho", "enderecos": ["cm-vminho.pt"], "plataforma": "por identificar"}
+{"municipio": "Vila de Rei", "enderecos": ["cm-viladerei.pt"], "plataforma": "joomla"}
+{"municipio": "Vila do Bispo", "enderecos": ["cm-viladobispo.pt"], "plataforma": "upload_files"}
+{"municipio": "Vila do Conde", "enderecos": ["cm-viladoconde.pt"], "plataforma": "wiremaze"}
+{"municipio": "Vila do Porto", "enderecos": ["cm-viladoporto.pt"], "plataforma": "por identificar"}
+{"municipio": "Vila Flor", "enderecos": ["cm-vilaflor.pt"], "plataforma": "wiremaze"}
+{"municipio": "Vila Franca de Xira", "enderecos": ["cm-vfxira.pt"], "plataforma": "wiremaze"}
+{"municipio": "Vila Franca do Campo", "enderecos": ["cmvfc.pt"], "plataforma": "wordpress"}
+{"municipio": "Vila Nova da Barquinha", "enderecos": ["cm-vnbarquinha.pt"], "plataforma": "joomla"}
+{"municipio": "Vila Nova de Cerveira", "enderecos": ["cm-vncerveira.pt"], "plataforma": "wiremaze"}
+{"municipio": "Vila Nova de Famalicão", "enderecos": ["cm-vnfamalicao.pt", "famalicao.pt"], "plataforma": "por identificar"}
+{"municipio": "Vila Nova de Foz Côa", "enderecos": ["cm-fozcoa.pt"], "plataforma": "joomla"}
+{"municipio": "Vila Nova de Gaia", "enderecos": ["cm-gaia.pt"], "plataforma": "por identificar"}
+{"municipio": "Vila Nova de Paiva", "enderecos": ["cm-vnpaiva.pt"], "plataforma": "joomla"}
+{"municipio": "Vila Nova de Poiares", "enderecos": ["cm-vilanovadepoiares.pt"], "plataforma": "joomla"}
+{"municipio": "Vila Pouca de Aguiar", "enderecos": ["cm-vpaguiar.pt"], "plataforma": "wordpress"}
+{"municipio": "Vila Real", "enderecos": ["cm-vilareal.pt"], "plataforma": "joomla"}
+{"municipio": "Vila Real de Santo António", "enderecos": ["cm-vrsa.pt"], "plataforma": "upload_files"}
+{"municipio": "Vila Velha de Ródão", "enderecos": ["cm-vvrodao.pt"], "plataforma": "aspx"}
+{"municipio": "Vila Verde", "enderecos": ["cm-vilaverde.pt"], "plataforma": "liferay"}
+{"municipio": "Vila Viçosa", "enderecos": ["cm-vilavicosa.pt"], "plataforma": "por identificar"}
+{"municipio": "Vimioso", "enderecos": ["cm-vimioso.pt"], "plataforma": "wiremaze"}
+{"municipio": "Vinhais", "enderecos": ["cm-vinhais.pt"], "plataforma": "wiremaze"}
+{"municipio": "Viseu", "enderecos": ["cm-viseu.pt"], "plataforma": "joomla"}
+{"municipio": "Vizela", "enderecos": ["cm-vizela.pt"], "plataforma": "wordpress"}
+{"municipio": "Vouzela", "enderecos": ["cm-vouzela.pt"], "plataforma": "wordpress"}
