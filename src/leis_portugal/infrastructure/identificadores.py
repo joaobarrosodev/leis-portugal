@@ -43,7 +43,7 @@ _NUMBERS = [
     ),
     # A validade e a emissão do documento só servem para o identificar.
     re.compile(
-        r"(?i)(\[número\][^.;\n\[]{0,25}?\b(?:válid[oa]\s+at[ée]|emitid[oa]\s+(?:em|a)|de)\s+)(\d{1,2}(?:[./,-]\d{1,2}[./,-]\d{2,4}|\s+de\s+[a-zç]+\s+de\s+\d{4}))"
+        r"(?i)(\[número\](?:[^.;\n\[]{0,25}?\b(?:válid[oa]\s+at[ée](?:\s+em)?|emitid[oa]\s+(?:em|a))|,?\s+de)\s+)(\d{1,2}(?:[./,-]\d{1,2}[./,-]\d{2,4}|\s+de\s+[a-zç]+\s+de\s+\d{4}))"
     ),
 ]
 _DAY = r"\d{1,2}(?:\s?[./-]\s?\d{1,2}\s?[./-]\s?\d{2,4}|\.?º?\s+(?:de\s+)?[a-zA-Zç]+,?\s+(?:de\s+)?\d{4})"
