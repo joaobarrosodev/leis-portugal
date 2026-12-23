@@ -187,6 +187,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("pasta", type=Path)
     parser.add_argument("--maquina", default="0/1", help="k/n: faz as partes cujo número a dividir por n dá resto k")
+    parser.add_argument("--ajuda", help="k/n: máquina a mais; faz as partes pela ordem contrária, sem as que outra já começou")
     parser.add_argument("--processos", type=int, default=os.cpu_count() or 2)
     args = parser.parse_args()
     machine, machines = map(int, args.maquina.split("/"))
@@ -196,7 +197,13 @@ def main() -> None:
         total = args.pasta / "total.txt"
         parts = sorted(path.stem[6:] for path in args.pasta.glob("parte-*.ok"))
         mine = [n for n in parts if int(n) % machines == machine and not (args.pasta / f"lido-{n}.json.gz").exists()]
+        if args.ajuda:
+            helper, helpers = map(int, args.ajuda.split("/"))
+            missing = [n for n in reversed(parts) if not (args.pasta / f"lido-{n}.json.gz").exists()]
+            missing = [n for n in missing if not (args.pasta / f"a-ler-{n}").exists()]
+            mine = [n for n in missing if int(n) // 6 % helpers == helper] or missing[helper:]
         if mine:
+            (args.pasta / f"a-ler-{mine[0]}").touch()
             part(args.pasta, mine[0], args.processos)
         elif total.exists() and len(parts) >= int(total.read_text()):
             print("FIM", flush=True)
