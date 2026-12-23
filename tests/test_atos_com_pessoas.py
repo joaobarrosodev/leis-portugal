@@ -280,3 +280,8 @@ def test_quem_nao_exerce_o_cargo_sai(text, expected):
 )
 def test_expressoes_de_tabelas_que_parecem_nomes_ficam(text: str) -> None:
     assert atos_com_pessoas.clean(text)[0] == text
+
+
+def test_o_nome_da_linha_de_cima_nao_se_junta_ao_do_titular_do_cargo() -> None:
+    text = "Voto de louvor - Zulmira Xarepe\nBelmiro Quintela, Presidente da Câmara Municipal de Beja, torna público."
+    assert atos_com_pessoas.clean(text)[0] == text.replace("Zulmira Xarepe", "[nome]")
