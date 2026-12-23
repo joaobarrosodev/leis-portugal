@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:98058
 title: Autorização da CNPD n.º 11958/2016
 short_title: null
-summary: Medicos e Dentistas Clinica Dra. Anabela Fernandes Antunes — Prescrição medicamentosa eletrónica
+summary: Medicos e Dentistas Clinica Dra. [nome] — Prescrição medicamentosa eletrónica
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Medicos e Dentistas Clinica Dra. Anabela Fernandes Antunes'
+- 'Entidade: Medicos e Dentistas Clinica Dra. [nome]'
 - 'Texto obtido por OCR em 5 de 5 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ Processo n.º 14837/2016 | 1 f
 DE PROTECCAO DE DADOS
 AUTORIZAÇÃO N.º 11958/201%
 I - O Pedido
-Médicos e Dentistas - Clínica Dra Anabela Fernandes Antunes notificou à Comissão
+[nome] notificou à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de prescrição eletrónica de medicamentos.
 Como dados pessoais registados apenas são indicados dados pessoais e dados clinicos.
 Os dados são recolhidos de forma direta e presencial.
@@ -142,7 +142,7 @@ Portaria.
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n° 67/98, de 26 de outubro, alterada pela Lei n.° 103/2015, de 24 de agosto, a Comissão Nacional de
 Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Médicos e Dentistas - Clínica Drª Anabela Fernandes Antunes
+Responsável: [nome]
 Finalidade: prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: os dados enunciados no artigo 9.° n.º 1 da
 Portaria n.º 224/2015, de 27 de julho, alterada pela Portaria n.º 417/2015, de 4 de dezembro, e pela Portaria n.° 138/2016, de 13 de maio

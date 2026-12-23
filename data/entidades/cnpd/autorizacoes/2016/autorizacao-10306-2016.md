@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:96386
 title: Autorização da CNPD n.º 10306/2016
 short_title: null
-summary: Clinica medica e dentaria dra susana martins — Autorização Clinica medica e dentaria dra susana martins
+summary: Clinica medica e dentaria dra [nome] — Autorização Clinica medica e dentaria dra [nome]
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Clinica medica e dentaria dra susana martins'
+- 'Entidade: Clinica medica e dentaria dra [nome]'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 15314/ 2016
 AUTORIZAÇÃO N.º 10306/ 2016
-Clinica medica e dentaria dra susana martins notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de Gestão dos meios da empresa dos trabalhadores.
+Clinica medica e dentaria dra [nome] notificou um tratamento de dados pessoais decorrente do controlo de utilização para fins privados das tecnologias de informação e comunicação, com a finalidade de Gestão dos meios da empresa dos trabalhadores.
 Foi declarado:
  Ser objeto de controlo o telemóvel/;
  Que tem trabalhadores abrangidos por especial obrigação de sigilo (Profissionais de saúde/);
@@ -92,13 +92,12 @@ Decorrem ainda os seguintes limites específicos em função do meio objeto de c
 Comunicações Telefónicas
 - Nas situações de faturação detalhada o registo deve ser efetuado com a eliminação dos últimos quatro dígitos.
 Assim, com os limites fixados e com os fundamentos constantes na Deliberação n.º 1638/2013, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, alínea a), 29.º e 30.º, n.º 1.º da LPD, nos seguintes termos:
-Responsável Clinica medica e dentaria dra susana martins
+Responsável Clinica medica e dentaria dra [nome]
 Finalidade Gestão dos meios da empresados trabalhadores 1 Disponível em http://www.cnpd.pt/bin/orientacoes/Delib_controlo_comunic.pdf
 
 Categoria de dados pessoais tratados - Identificação do utilizador;
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto:Avenida das forcas armadas 61 1600-177
-Lisboa
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto:[morada]
 Comunicação de Dados Não há
 Interconexões Não há
 Fluxo transfronteiriço para países terceiros Não há

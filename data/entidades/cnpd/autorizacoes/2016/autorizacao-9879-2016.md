@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:96045
 title: Autorização da CNPD n.º 9879/2016
 short_title: null
-summary: LILIANA & ANA PIRES DOS SANTOS — Gestão de processos clínicos e prescrição eletrónica
+summary: '[nome] — Gestão de processos clínicos e prescrição eletrónica'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LILIANA & ANA PIRES DOS SANTOS'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -80,7 +80,7 @@ COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 9879/2016
 I - O Pedido
-Liliana e Ana Pires dos Santos, Lda, notificou à Comissão Nacional de Protecção de
+[nome], Lda, notificou à Comissão Nacional de Protecção de
 Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de processos clínicos e prescrição eletrónica de medicamentos.
 Como dados pessoais registados apenas são indicados dados de identificação e dados de saúde.
 Os dados são recolhidos de forma direta, presencialmente e mediante preenchimento de impresso.
@@ -143,7 +143,7 @@ DE PROTECÇAO DE DADOS
 III - Conclusão
 Nestes termos e ao abrigo do disposto nos artigos 7.° n.º 4 e 30.° da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015, de 24 de agosto, a Comissão Nacional de
 Protecção de Dados autoriza o tratamento notificado, consignando o seguinte:
-Responsável: Liliana e Ana Pires dos Santos, Lda
+Responsável: [nome], Lda
 Finalidade: gestão de processos clínicos e prescrição eletrónica de medicamentos
 Categorias de dados pessoais tratados: dados de identificação e dados de saúde e os demais dados enunciados no artigo 9.º n.º 1 da Portaria n.º 224/2015, de 27 de julho, alterada pela Portaria n.º 417/2015, de 4 de dezembro, e pela Portaria n.° 138/2016, de 13 de maio
 Comunicação de dados: à ACSS, I.P.
