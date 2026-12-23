@@ -18,6 +18,7 @@ RAIZ = """
 <nav><a href="/cmexemplo/uploads/document/file/1/menu.pdf">Do menu</a></nav>
 <ul class="folders"><li><a class="folder" href="/municipe/regulamentos?folders_list_7_folder_id=10"> Taxas </a></li>
 <li><a class="folder" href="/municipe/regulamentos?folders_list_7_folder_id=11">Regulamentos em consulta pública</a></li></ul>
+<a href="/municipe/regulamentos/cemiterio">Cemitério</a>
 <a href="/noticias?folder_id=99">Outra página</a>
 <a href="https://outro.pt/cmoutro/uploads/document/file/5/x.pdf">Outro site</a>
 <a href="/cmexemplo/uploads/writer_file/document/20/feiras.pdf"><span>Regulamento das Feiras</span></a>
@@ -29,7 +30,9 @@ TAXAS = """
 """
 TAXAS_2 = '<a href="/cmexemplo/uploads/document/file/21/agua.pdf">Tarifário da Água</a>'
 CONSULTA = '<a href="/cmexemplo/uploads/document/file/22/novo.pdf">Regulamento do Cemitério</a>'
+CEMITERIO = '<a href="/cmexemplo/uploads/document/file/22/novo.pdf">Regulamento do Cemitério</a><a href="/cmexemplo/uploads/document/file/23/crematorio.pdf">Regulamento do Crematório</a>'
 PAGINAS = {
+    f"{BASE}/municipe/regulamentos/cemiterio": CEMITERIO,
     f"{BASE}/robots.txt": "# User-agent: *\n# Disallow: /",
     LISTA: RAIZ,
     f"{LISTA}?folders_list_7_folder_id=10": TAXAS,
@@ -69,7 +72,7 @@ def fake_pdf(monkeypatch):
 def test_percorre_pastas_e_paginacao_sem_sair_da_lista():
     http = FakeHttp(PAGINAS)
     listados = {item.doc_id: item for item in camaras.CamarasClient(http).listing(SITE)}
-    assert set(listados) == {"writer_file/20", "document/20", "document/21", "document/22"}
+    assert set(listados) == {"writer_file/20", "document/20", "document/21", "document/22", "document/23"}
     assert listados["writer_file/20"].titulo == "Regulamento das Feiras" and listados["writer_file/20"].pasta is None
     assert listados["document/20"].pasta == "Taxas"
     assert listados["document/21"].pasta == "Taxas"  # a página seguinte herda a pasta
@@ -109,7 +112,7 @@ def test_grava_marca_e_retoma(tmp_path):
     store = JsonlStore(tmp_path, key="doc_id")
     primeiro = camaras.collect(camaras.CamarasClient(FakeHttp(PAGINAS)), store, ["exemplo"], limit=2)
     segundo = camaras.collect(camaras.CamarasClient(FakeHttp(PAGINAS)), store, ["exemplo"])
-    assert (primeiro.saved, segundo.saved, segundo.skipped) == (2, 2, 2)
+    assert (primeiro.saved, segundo.saved, segundo.skipped) == (2, 3, 2)
     registos = {r["doc_id"]: r for r in map(json.loads, store.path("exemplo").read_text(encoding="utf-8").splitlines())}
     assert registos["document/22"]["projeto"] and not registos["document/20"]["projeto"]
     assert registos["document/20"]["pagina_do_dr"] and registos["document/20"]["alertas_dados_pessoais"]

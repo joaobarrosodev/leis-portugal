@@ -3,7 +3,7 @@
 Pelo levantamento de 23/12/2026 (`reports/camaras-levantamento.md`), 77 das 308 câmaras têm endereços
 desta plataforma. A página dos regulamentos tem sempre as mesmas peças:
 
-- as pastas são ligações para a própria página com `folders_list_<n>_folder_id=<id>`;
+- as pastas são ligações para a própria página com `folders_list_<n>_folder_id=<id>`, ou páginas abaixo dela;
 - as páginas seguintes de uma pasta são ligações com `folder_id=<id>&page_documents=<p>`;
 - os documentos estão em `/<câmara>/uploads/document/file/<id>/<nome>` ou
   `/<câmara>/uploads/writer_file/document/<id>/<nome>`.
@@ -59,13 +59,17 @@ SITES: dict[str, Site] = {
     site.slug: site
     for site in (
         Site("caminha", "Município de Caminha", "https://www.cm-caminha.pt/viver/documentacao/regulamentos"),
-        Site("leiria", "Município de Leiria", "https://www.cm-leiria.pt/apoio-ao-municipe/regulamentos-municipais"),
+        Site("leiria", "Município de Leiria", "https://www.cm-leiria.pt/apoio-ao-municipe/balcao-virtual/documentos/regulamentos-municipais"),
         Site("montalegre", "Município de Montalegre", "https://www.cm-montalegre.pt/cidadao/balcao-online/regulamentos"),
         Site(
             "odivelas", "Município de Odivelas",
             "https://www.cm-odivelas.pt/transparencia-e-participacao/documentos-e-informacao-publica/regulamentos-e-normativos",
         ),
         Site("palmela", "Município de Palmela", "https://www.cm-palmela.pt/balcao-unico/regulamentos"),
+        Site(
+            "ponta-delgada", "Município de Ponta Delgada",
+            "https://www.cm-pontadelgada.pt/municipe/regulamentos-codigos-regimentos-e-formularios/regulamentos",
+        ),
         Site("vinhais", "Município de Vinhais", "https://www.cm-vinhais.pt/balcao-virtual/normas-e-regulamentos"),
         Site(
             "agueda", "Município de Águeda",
@@ -125,12 +129,13 @@ _GAZETTE = re.compile(r"Di[áa]rio\s+da\s+Rep[úu]blica\s*,?\s*(?:[-–—]\s*)?
 GAZETTE_HEAD = 1500
 
 
-def parse_page(content: str, url: str) -> tuple[list[Listed], list[str]]:
+def parse_page(content: str, url: str, lista: str | None = None) -> tuple[list[Listed], list[str]]:
     """Os documentos de uma página da lista e as ligações para as pastas e páginas seguintes."""
     soup = BeautifulSoup(content, "html.parser")
     for tag in soup(["script", "style", "nav", "header", "footer"]):
         tag.decompose()
     host = urlsplit(url).netloc
+    below = urlsplit(lista or url).path.rstrip("/") + "/"  # há câmaras com uma página por tema, abaixo da lista
     documents: dict[str, Listed] = {}
     following: list[str] = []
     for link in soup("a", href=True):
@@ -142,7 +147,10 @@ def parse_page(content: str, url: str) -> tuple[list[Listed], list[str]]:
         if _DOCUMENT.search(parts.path):
             if label and target not in documents:
                 documents[target] = Listed(url=target, titulo=label, pasta=None)
-        elif any(_FOLDER_KEY.match(key) for key in parse_qs(parts.query)) and _same_list(url, parts.path):
+        elif parts.path.startswith(below) or (
+            any(_FOLDER_KEY.match(key) for key in parse_qs(parts.query)) and _same_list(url, parts.path)
+        ):
+            target = target.partition("#")[0]
             if target not in following:
                 following.append(target)
     return list(documents.values()), following
@@ -197,7 +205,7 @@ class CamarasClient:
             if visited > MAX_PAGES:
                 raise MetadataError(f"{site.slug}: mais de {MAX_PAGES} páginas na lista de regulamentos")
             content = self._get(url).text
-            documents, following = parse_page(content, url)
+            documents, following = parse_page(content, url, site.lista)
             for item in documents:
                 if item.doc_id not in seen_documents:
                     seen_documents.add(item.doc_id)

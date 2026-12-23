@@ -36,6 +36,8 @@ Tentou-se abrir diretamente os sites de 14 câmaras. Em cada um dos dez da Wirem
 
 `leis-portugal collect camaras` (`src/leis_portugal/sources/camaras.py`), um pedido a cada 2 segundos por câmara, em Caminha, Montalegre, Palmela e Vinhais: 262 documentos, 0 falhas, 209 com texto suficiente para comparar. Os outros 53 são PDF sem texto extraível, à partida digitalizações, que precisam de OCR.
 
+No mesmo dia recolheram-se também Leiria (122 documentos, 4 ligações mortas no site), Odivelas (87) e Ponta Delgada (136, 1 falha): 607 documentos em sete câmaras. A comparação abaixo é só das quatro primeiras. A Maia não tem uma página única de regulamentos, e fica por recolher.
+
 ## Quanto já está no acervo
 
 Comparou-se o texto de cada documento com os textos do DR do mesmo município (Série II, emissor «Município de» ou «Câmara Municipal de»), por sequências de 6 palavras. «Já temos»: 60 % ou mais das sequências estão num só diploma nosso. «Em parte»: de 20 % a 60 %, em geral outra versão. Os limiares não foram validados por leitura. Os dados do DR são os do `main` em 575dfba744, antes da entrada dos 432 diplomas soltos de 23/12.
