@@ -22,6 +22,7 @@ from leis_portugal.domain.history import FRAGMENT_BLOCK_BYTES, FRAGMENT_BLOCK_SC
 from leis_portugal.domain.identifiers import parse_celex, slugify
 from leis_portugal.domain.record import SOURCE_GAP_PREFIX, LegalRecord, Relationship, merge_relationships
 from leis_portugal.errors import InvalidRecord, StorageError
+from leis_portugal.infrastructure.clean_summaries import apply_clean_summary, load_clean_summaries
 from leis_portugal.infrastructure.config import load_document_types
 from leis_portugal.infrastructure.manual_texts import ManualText, apply_manual_text, load_manual_texts
 from leis_portugal.infrastructure.markdown import read_markdown_record, read_record_id, render_markdown, write_if_changed
@@ -116,6 +117,7 @@ class Acervo:
         self.schema = SchemaValidator(self.root)
         self._index = index
         self._manual_texts: dict[str, ManualText] | None = None
+        self._clean_summaries: dict[str, str] | None = None
         self._lock = threading.Lock()
         self._path_locks: dict[Path, threading.Lock] = {}
         self._path_locks_lock = threading.Lock()
@@ -284,10 +286,17 @@ class Acervo:
             self._manual_texts = load_manual_texts(self.root)
         return self._manual_texts
 
+    def clean_summaries(self) -> dict[str, str]:
+        """Os sumários sem dados de particulares (`reports/sumarios-sem-particulares.jsonl`), lidos uma vez."""
+        if self._clean_summaries is None:
+            self._clean_summaries = load_clean_summaries(self.root)
+        return self._clean_summaries
+
     def write(self, record: LegalRecord, body: str, path: Path) -> bool:
         """Valida e grava tal como está (sem juntar com o existente), salvo o texto de um registo da
-        lista de textos manuais, que é sempre o transcrito."""
+        lista de textos manuais, que é sempre o transcrito, e o sumário de um da lista de sumários limpos."""
         body = apply_manual_text(record, body, self.manual_texts())
+        body = apply_clean_summary(record, body, self.clean_summaries())
         self.validate(record)
         changed = write_if_changed(path, render_markdown(record.to_dict(), body))
         self.remember(record.id, path)
@@ -327,6 +336,7 @@ class Acervo:
 
         # O texto transcrito do PDF oficial prevalece sobre o que a fonte serve (`reports/textos-manuais.jsonl`).
         body = apply_manual_text(record, body, self.manual_texts())
+        body = apply_clean_summary(record, body, self.clean_summaries())
         if policy.enrich:
             policy.enrich(record, body)
         changed = write_if_changed(target, render_markdown(record.to_dict(), body))

@@ -6,6 +6,10 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 
 ## 2026-12-23
 
+### Sumários sem dados de particulares
+- `reports/sumarios-sem-particulares.jsonl` (novo) tem o sumário a gravar em 289 registos dos Açores, com `[nome]`, `[morada]` ou `[número]` no lugar do que se cortou. O `summary` destes registos deixa de ser igual ao da fonte, e o texto perde os mesmos dados. `notes` diz que houve cortes.
+- A lista aplica-se a cada gravação: uma nova recolha não volta a pôr os dados. O `data/` só muda com `scripts/aplicar_sumarios_limpos.py`, no checkout principal.
+
 ### Portarias da 2.ª Série de 2015 a 2021
 - 3.882 portarias que faltavam, porque os sitemaps do DRE não as listam. Em 7, os nomes de particulares passaram a iniciais e o registo di-lo em `notes`. Ficam de fora 1.546 (`reports/serie-ii-por-recolher.md`).
 

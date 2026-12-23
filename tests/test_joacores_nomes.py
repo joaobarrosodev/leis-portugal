@@ -5,6 +5,7 @@ from __future__ import annotations
 import pytest
 
 from leis_portugal.services import anonimizacao
+from leis_portugal.services import joacores_nomes as nomes
 from leis_portugal.services.joacores_nomes import joined, known_holders, private_only, scan
 
 
@@ -87,3 +88,64 @@ def test_dados_pessoais_de_quem_tem_cargo():
 def test_casa_atribuida_a_alguem():
     assert ("residencia" in [kind for kind, _ in _kinds("Atribuir ao Licenciado Zulmo Xarepe o apartamento T2, 3.º Esquerdo.")]) is True
     assert _kinds("Atribuir à Câmara Municipal da Horta uma habitação para a escola.") == []
+
+
+HOLDERS = {"fulgêncio xarepe ventura"}
+
+
+def _clean(text: str, known: set[tuple[str, str]] = frozenset()) -> str | None:
+    return nomes.clean(text, lambda _: [], HOLDERS, set(known))[0]
+
+
+def test_limpeza_corta_o_particular_e_deixa_quem_assina():
+    text = (
+        "O Governo resolve ceder a António Silva Pereira, casado, residente na Rua do Zambujo, n.º 9, um lote de terreno.\n"
+        "O Presidente do Governo Regional, Fulgêncio Xarepe Ventura."
+    )
+    # Os pares conhecidos vêm dos atos já prontos, que trazem quem assina. Sem eles, o resultado dependia de outro teste
+    # ter carregado antes as listas de nomes.
+    clean = _clean(text, {("fulgêncio", "xarepe"), ("xarepe", "ventura")})
+    assert "A... S... P..." in clean
+    assert "Silva" not in clean and "Zambujo" not in clean
+    assert "Fulgêncio Xarepe Ventura" in clean
+
+
+def test_limpeza_corta_o_nome_que_o_ocr_estragou():
+    clean = _clean("É atribuído um subsídio a Zulrno Silva Costa, da Vila Franca.", {("vila", "franca")})
+    assert "Silva" not in clean and "Costa" not in clean
+    assert "Vila Franca" in clean
+
+
+def test_limpeza_corta_o_apelido_em_maiusculas_ao_lado_das_iniciais():
+    clean = _clean("DR. J... H... DE COSTA e M... Silva Pereira.")
+    assert not {"COSTA", "Silva", "Pereira"} & set(clean.replace(".", " ").split())
+
+
+def test_limpeza_corta_o_vizinho_com_o_apelido_em_minusculas():
+    clean = _clean("Prédio de António Silva Pereira, a confrontar: Norte – Estrada Regional; Sul – António rocha Zambujo.")
+    assert "Zambujo" not in clean and "Estrada Regional" in clean
+
+
+def test_limpeza_corta_a_casa():
+    clean = _clean("Vende-se a António Silva Pereira a moradia sita à Rua do Zambujo, n.º 9.")
+    assert "Zambujo" not in clean
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Titulares inscritos na matriz: António Silva Pereira.",
+        "António Silva Pereira, 12 Zambujo Street, Lawrence.",
+        "Lote 1: J o ã o X arepe; lote 2: M aria X arepe; lote 3: R ui Z ambujo.",
+    ],
+)
+def test_mapas_de_proprietarios_e_letras_espacadas_ficam_retidos(text: str):
+    assert _clean(text) is None
+
+
+def test_curriculo_nao_se_limpa():
+    assert _clean("Nomeia António Silva Pereira.\nEstado civil: solteiro\nLicenciado em Engenharia.") is None
+
+
+def test_titulares_so_com_o_nome_completo():
+    assert nomes.exact_holders({"fulgêncio xarepe ventura": 5, "fulgêncio xarepe": 9, "zulmo do xarepe": 2}) == HOLDERS

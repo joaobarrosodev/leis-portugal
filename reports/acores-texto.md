@@ -133,7 +133,7 @@ Ressalvas: a procura parte de uma lista de nomes próprios, por isso não vê um
 ## O que falta decidir
 
 1. **Publicar os prontos:** decidido a 23/12, todos, com aviso de OCR nos digitalizados. Aplicados no mesmo dia (abaixo).
-2. **Os 5.013 por rever:** ficam só com os metadados enquanto não forem vistos.
+2. **Os 5.013 por rever:** 2.329 estão limpos por regra (no fim), por publicar. Os outros ficam só com os metadados.
 3. **Os 273 textos do DRE** foram aplicados a 23/12 (acima). Onde houver os dois, vale o do DRE. Os outros 91 continuam por rever.
 4. **As condições do site:** leu-se o `robots.txt`; os termos não, porque a página está atrás da verificação. O artigo 16.º do Decreto Legislativo Regional n.º 25/2003/A diz que a edição é «um serviço público, de acesso universal e gratuito», e os textos legais não são protegidos pelo direito de autor (artigo 8.º, n.º 1, do CDADC). O João decidiu a 22/12 não pedir uma cópia ao Jornal Oficial.
 
@@ -153,3 +153,37 @@ Antes, em todos: «O DRE não tem o texto deste diploma nem o PDF; este registo 
 > Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-106-S0.pdf)
 >
 > Os preços dos combustíveis têm incidência no custo de vida das populações, razão pela qual o Governo Regional tem procurado que sejam os mais baixos possíveis.
+
+## Limpar os atos por rever (23/12)
+
+`scripts/joacores_limpar.py` troca os nomes de particulares por iniciais e os números e moradas por reticências, até uma leitura nova não encontrar ninguém. Ficam os titulares de cargos públicos que assinam ou que já se conhecem dos atos prontos. **Nada disto está publicado.**
+
+| | Atos |
+|---|--:|
+| Limpos | 2.329 (577 de 1977-1987, 963 de 1988-2001, 789 de 2002-2025) |
+| Retidos: OCR ilegível, onde um nome estragado não se reconhece | 2.451 |
+| Retidos: currículos, mapas de proprietários, moradas de emigrantes, nomes que sobram | 233 |
+| **Total** | **5.013** |
+
+**Fugas.** Cada versão da regra foi medida em atos tirados ao acaso, com outra semente, a ver todas as palavras com maiúscula que uma lista de nomes e apelidos reconhece. Cada fuga encontrada deu uma correção: apelidos com o nome próprio mal lido pelo OCR, letras espaçadas nos mapas de expropriação, moradas nos Estados Unidos e no Canadá, apelidos em maiúsculas. Na última amostra (400 atos, 200 de PDF e 200 de OCR) havia 1 fuga, o nome de um vizinho com um apelido em minúscula. Foi corrigida e tem teste, mas a versão final não foi medida outra vez.
+
+Ressalvas:
+- A procura vê só palavras das listas: um nome que o OCR estragou por completo pode ter passado. Não foi uma leitura integral.
+- Ficam os nomes de empresas, mesmo os que são o nome de alguém («… & Filhos, Lda.»), e a rua ou a matriz de prédios sem dono à vista.
+- **A regra corta a mais:** lugares, festas, plantas e escolas com nome de pessoa também passam a iniciais, e num calendário venatório ou de touradas isso estraga o texto.
+- O sumário destes atos vem do DRE e já está publicado; não foi tratado aqui.
+
+As regras novas foram também passadas aos 12.048 textos já escolhidos: saíram os três com a morada de uma casa ligada a uma pessoa (acima).
+
+## Sumários com dados de particulares (23/12)
+
+Os sumários vêm do DRE e já eram públicos antes de haver texto. Muitos dizem a quem foi dada uma casa, um empréstimo ou uma licença, e alguns dizem onde fica a casa.
+
+- **Procura:** nos 28.353 registos dos Açores com sumário, 994 tinham um nome por reconhecer ou uma casa. Uma segunda procura, mais larga, juntou 368. Leu-se o trecho à volta de cada nome (Claude, uma só leitura); nas 368, só depois de tirar os casos que uma regra dava por lugares ou cargos.
+- **Cortados:** 289. São 31 de casas, 75 de apoios, terrenos e heranças, 56 de contratos com pessoas em nome próprio, 125 de pessoal sem cargo de chefia e 2 com um número de identificação.
+- **Ficam:** membros do Governo, diretores, delegados, chefes de gabinete, representantes e administradores nomeados, empresas com forma jurídica (Lda., S.A.), escolas, ruas e prédios classificados com nome de pessoa. Na dúvida cortou-se.
+- **No texto:** 82 dos 289 têm texto com os mesmos dados, que saem também, mesmo quando o texto traz o nome por inteiro. Quem assina fica.
+- **Ensaio numa cópia dos 289 registos:** 289 mudados, nenhum dos nomes cortados do sumário ficou no texto, e a segunda corrida não muda nada. **O `data/` não mudou.**
+- **Já publicado:** os 289 estão na exportação de 27/11 do GitHub. No índice do Hugging Face estão 84, segundo a cópia local da versão de 18/12, que é a última publicada; o alojamento não foi consultado.
+- **Não visto:** os sumários do resto do acervo. A 2.ª Série nacional tem atos do mesmo género.
+- **Limite:** a lista cobre os casos encontrados. Um nome que nenhuma das duas procuras reconheceu continua lá.
