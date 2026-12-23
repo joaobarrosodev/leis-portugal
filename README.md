@@ -10,7 +10,7 @@ O objetivo é tornar o ordenamento jurídico português mais acessível, pesquis
 
 ### O que este repositório junta
 
-- **Cobertura histórica:** a 1.ª Série do Diário da República desde 1833, praticamente completa face aos sitemaps do DRE, mais os diplomas regionais dos Açores e da Madeira.
+- **Cobertura histórica:** a 1.ª Série do Diário da República desde 1833, praticamente completa, mais os diplomas regionais dos Açores e da Madeira.
 - **Direito da UE ao lado do nacional:** cerca de 55 mil atos, 96 % dos que estão em vigor, ligados às leis portuguesas que os transpõem.
 - **Decisões:** 29 mil acórdãos do Tribunal Constitucional e 122 mil decisões da CNPD, com as declarações de inconstitucionalidade com força obrigatória geral ligadas ao diploma.
 - **Relações e versões:**
@@ -59,8 +59,8 @@ Para o RAG fora do MCP, use o id de cada diploma como identificador e o `legal_s
 
 | | |
 |---|---|
-| Registos | ~460 mil: ~375 mil da legislação nacional (1.ª Série desde 1833, praticamente completa face aos sitemaps do DRE, e parte da 2.ª Série), ~32 mil regionais (Açores e Madeira, incluindo o catálogo do Jornal Oficial dos Açores) e ~55 mil atos da UE (96 % dos que estão em vigor) |
-| Texto | ~364 mil com texto pesquisável; ~70 mil só com o PDF oficial (sobretudo 1910–1959, digitalizações); ~27 mil só com metadados, porque a fonte não tem texto nem PDF |
+| Registos | ~460 mil: ~375 mil da legislação nacional (1.ª Série desde 1833, praticamente completa, e parte da 2.ª Série), ~32 mil regionais (Açores e Madeira, incluindo o catálogo do Jornal Oficial dos Açores) e ~55 mil atos da UE (96 % dos que estão em vigor) |
+| Texto | ~378 mil com texto pesquisável; ~70 mil só com o PDF oficial (sobretudo 1910–1959, digitalizações); ~15 mil só com metadados, porque a fonte não tem texto nem PDF |
 | Versões | ~10 mil diplomas e atos com o histórico de versões (`.versoes.json`) e consulta do texto numa data (`version-at`) |
 | Texto em vigor consolidado pelo leis-portugal | mais de 2,6 mil diplomas que o DRE dá como alterados mas não consolida: alterações aplicadas por regras ou por um LLM e verificadas às cegas por outro modelo; marcados como **sem valor oficial** (ver [`consolidacao/`](consolidacao/README.md)) |
 | Relações | ~1,42 milhões de relações registadas (alterações, revogações, retificações, citações, transposições), segundo a contagem em [`reports/COBERTURA.md`](reports/COBERTURA.md) |
@@ -434,7 +434,7 @@ Os metadados de cada ficheiro estão no cabeçalho YAML (esquema em [`schemas/`]
 | ELI | `identifiers.eli` | Só quando o DRE ou o EUR-Lex o atribuem; o CELEX em `identifiers.celex` |
 | Versão | `version`, `version_history` | Consolidada, original ou consolidada pelo leis-portugal |
 
-- **O `legal_status` é `unknown` em cerca de 205 mil dos 461 mil registos** (sobretudo diplomas antigos e da 2.ª Série), porque a fonte não diz se estão em vigor. Num RAG, trate `unknown` como «verificar», e não como «em vigor».
+- **O `legal_status` é `unknown` em cerca de 204 mil dos 462 mil registos** (sobretudo diplomas antigos e da 2.ª Série), porque a fonte não diz se estão em vigor. Num RAG, trate `unknown` como «verificar», e não como «em vigor».
 - **O ELI existe em cerca de 92 mil dos 406 mil registos portugueses.** O DRE não o atribui aos diplomas antigos.
 - **Índice mestre leve:** `leis-portugal export` gera `exports/catalogo.jsonl.gz`, com cerca de 12 MB para o acervo inteiro. Tem uma linha por registo, com o id, o título, o tipo, o número, a data, o estado, a qualidade do texto, o ELI, a ligação oficial e o caminho do ficheiro. Serve para filtrar e descarregar só os ficheiros que interessam, com `git sparse-checkout` ou pelo URL `raw` de cada caminho. O workflow [`exportacao.yml`](.github/workflows/exportacao.yml) publica-o num GitHub Release, junto com o SQLite e o Parquet, quando é corrido à mão.
 - Filtre por `text_quality = 'texto'` para indexar só documentos com texto (os restantes têm só o PDF oficial ou só os metadados).
@@ -509,14 +509,20 @@ A cobertura é medida a partir dos próprios dados por `leis-portugal reports`, 
 
 ### Cobertura em percentagem (12 de novembro de 2026, 2h)
 
-**Legislação portuguesa, face aos sitemaps do DRE** (comparação de 27/10/2026, `collect dre --missing`, em `reports/dre_sitemap_coverage.json`):
+**Legislação portuguesa.** Os sitemaps do DRE não listam tudo o que o Diário da República publicou (visto a 23/12/2026), por isso não servem de total. A cobertura mede-se numa amostra: os atos que o próprio Diário lista em dias ao acaso, procurados no acervo.
 
-| O quê | No repositório | No DRE | % |
-|---|--:|--:|--:|
-| Tipos principais: leis, decretos-leis, portarias, decretos, resoluções, despachos normativos, decretos regionais… (39 tipos) | 268.444 | 268.476 | **99,99 %** |
-| 2.ª Série: despachos, avisos, editais, deliberações, regulamentos… (10 tipos; comparação de 13/11/2026 nos cinco recolhidos por inteiro) | 116.876 | 810.091 | **14,4 %** |
+| O quê | Amostra | Atos na amostra | No acervo |
+|---|---|--:|--:|
+| 1.ª Série, tipos principais: leis, decretos-leis, portarias, decretos, resoluções… (39 tipos) | 96 dias, de 1911 a 2026 | 623 | 623 |
+| 2.ª Série, os mesmos tipos | 121 números, de 1980 a 2026 | 437 | 317 |
+| das quais, portarias | | 230 | 175 |
+| das quais, declarações de retificação | | 190 | 125 |
 
-Cinco tipos da 2.ª Série estão completos face aos sitemaps do DRE desde 13/11/2026: regulamentos, editais, deliberações, declarações e acordos coletivos de trabalho (109.596 de 109.603; os 7 em falta foram publicados durante a recolha e entram com a atualização diária). Dos outros, despachos e avisos (cerca de 700 mil), só há os que um diploma do acervo cita ou altera, e os regulamentos que os municípios de Ourém, Pombal e Vila de Rei publicam como avisos. Os sitemaps não listam tudo o que o DR publicou: a 23/12/2026, 107 de 177 atos destes três municípios encontrados na pesquisa do DR não estavam neles.
+Na 1.ª Série não faltava nenhum. São dias inteiros e não atos soltos, e a amostra não cobre os anos antes de 1911: não prova que não falte nada. Na 2.ª Série, as portarias em falta são quase todas de 2015 a 2019 (faltam 47 de 49).
+
+Face aos sitemaps, o acervo tinha 268.444 dos 268.476 documentos listados nos tipos principais (27/10/2026, `collect dre --missing`, em `reports/dre_sitemap_coverage.json`) e 116.876 dos 810.091 listados nos dez tipos sobretudo da 2.ª Série. A segunda conta está muito abaixo do que falta: na amostra, os sitemaps listam cerca de 1 em cada 14 avisos de 2000 a 2019 (ver [`reports/serie-ii-por-recolher.md`](reports/serie-ii-por-recolher.md)). O total da 2.ª Série está a ser contado, número a número. De 2015 a 2021 já está: em 1.827 dias úteis, faltam 5.428 das 5.477 portarias, 7.291 das 7.299 declarações de retificação e cerca de 230 mil avisos e despachos.
+
+Desde 13/11/2026 o acervo tem quase todos os regulamentos, editais, deliberações, declarações e acordos coletivos de trabalho que os sitemaps listam (109.596 de 109.603). Na amostra dos números do Diário estavam os 135 regulamentos, as 42 declarações e os 4 acordos, mas só 200 de 208 editais e 178 de 255 deliberações. Dos despachos e avisos, só há os que um diploma do acervo cita ou altera, e os regulamentos que os municípios de Ourém, Pombal e Vila de Rei publicam como avisos: 107 dos 177 atos destes três municípios encontrados na pesquisa do DR não estavam nos sitemaps.
 
 **Regras gerais na 2.ª Série.** Amostras de 100 documentos ao acaso por tipo, lidas e classificadas à mão (13/11/2026):
 
@@ -599,7 +605,7 @@ Medição às cegas, 1983–2015 (13/11/2026), com o mesmo método (outro modelo
 
 "Responde a" é a parte das perguntas com resposta a que o sistema responde; nas outras diz "não sei". Todas as medições usam a reescrita da pergunta em consulta jurídica (menos a de diplomas alterados) e foram feitas com sessões do Claude, não com a API.
 
-**Leitura.** Para a legislação portuguesa principal, a coleção está completa face ao DRE. As lacunas estão no texto (um quarto dos nacionais só em PDF), na 2.ª Série, no texto em vigor de metade dos diplomas alterados sem consolidação oficial e na vigência de muitos diplomas, que o DRE não indica. Na jurisprudência, só há os acórdãos do Tribunal Constitucional (os do STJ e do STA, não). A legislação local resume-se aos regulamentos, editais e deliberações municipais publicados na 2.ª Série do DR; os que os municípios só publicam no seu sítio não estão no acervo.
+**Leitura.** Para a legislação portuguesa principal, a 1.ª Série está praticamente completa. As lacunas estão no texto (um quarto dos nacionais só em PDF), na 2.ª Série, no texto em vigor de metade dos diplomas alterados sem consolidação oficial e na vigência de muitos diplomas, que o DRE não indica. Na jurisprudência, só há os acórdãos do Tribunal Constitucional (os do STJ e do STA, não). A legislação local resume-se aos regulamentos, editais e deliberações municipais publicados na 2.ª Série do DR; os que os municípios só publicam no seu sítio não estão no acervo.
 
 ## Qualidade e validação
 
@@ -692,6 +698,14 @@ leis-portugal collect dre --missing --workers 6
 ```
 
 A verificação conta, para cada tipo do vocabulário (`config/document_types.yml`), quantos documentos o DRE lista, quantos estão no acervo e quantos faltam, e grava as contagens em `reports/dre_sitemap_coverage.json` (resumidas em `COBERTURA.md`). Com `--dry-run` só conta. Os tipos sobretudo da 2.ª Série (despachos, avisos, editais, deliberações…, listados em `sitemap_optional`) são contados mas só recolhidos com `--all` ou quando indicados em `--types` (p. ex. `--types lei,decreto-lei`). Os documentos que não foi possível recolher ficam em `reports/dre_missing_failures.jsonl`. Se a recolha for interrompida, basta correr o mesmo comando: só recolhe o que continua em falta.
+
+Os sitemaps deixam de fora muitos atos da 2.ª Série. O índice da 2.ª Série lê o sumário de cada número do Diário (tipo, emissor, sumário e caminho de cada ato) e só depois se pedem os textos, pelas classes que se querem. Escreve em `recolhas/dr-serie2/`, fora do git, porque os sumários e os textos trazem nomes de particulares:
+
+```bash
+leis-portugal collect dre-serie2 indice --from 2000-01-01   # retoma onde parou; --fins-de-semana lê os sábados e domingos
+leis-portugal collect dre-serie2 contar                      # quantos atos por classe, no acervo e em falta
+leis-portugal collect dre-serie2 textos --classes regras     # o texto dos atos em falta dessa classe; --tipos portaria limita aos tipos indicados
+```
 
 Recolher os diplomas que outros documentos do acervo referem (por id do DRE, ELI ou número) e que ainda não têm registo — encontrados nos mesmos sitemaps:
 

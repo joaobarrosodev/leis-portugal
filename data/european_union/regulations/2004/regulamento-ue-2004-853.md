@@ -976,6 +976,14 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:121643158:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:124283171:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:129413446:por
   label: null
   source: null

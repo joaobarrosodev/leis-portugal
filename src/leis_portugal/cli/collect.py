@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-lista | eurlex-lote | eurlex-lote-gravar | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores"""
+"""collect dre | eurlex | eurlex-lista | eurlex-lote | eurlex-lote-gravar | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores | dre-serie2"""
 
 from __future__ import annotations
 
@@ -22,6 +22,7 @@ from leis_portugal.services.eurlex import EurLexIngestion
 from leis_portugal.services.referenced import missing_references, referenced_refs
 from leis_portugal.services.versions import collect_versions, entries_for_urls, merge_failures
 from leis_portugal.sources import cnpd, dgsi, joacores, joram, parlamento, tc, tcontas
+from leis_portugal.sources.dre import serie2 as dre_serie2
 from leis_portugal.sources.dre.client import DreApiError, DreClient, DreEmptyRecord, dre_id_from_ref, split_sitemap_ref
 from leis_portugal.sources.dre.consolidated import parse_sitemap
 from leis_portugal.sources.pdftext import extractor_available
@@ -361,6 +362,37 @@ def register(commands) -> None:
     )
     joram_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos PDF tem cada ano.")
     joram_parser.set_defaults(handler=collect_joram)
+
+    serie2_parser = sources.add_parser(
+        "dre-serie2",
+        help="Ler o índice da 2.ª Série do DR e recolher os textos para uma pasta local fora do git; não escreve no data/.",
+    )
+    serie2_parser.add_argument(
+        "fase", choices=("indice", "textos", "contar"),
+        help="indice: os atos de cada dia, sem textos; textos: os atos das classes pedidas; contar: só conta o índice já lido.",
+    )
+    serie2_parser.add_argument("--from", dest="date_from", default=None, help=f"Primeiro dia (por omissão {dre_serie2.FIRST_DAY}).")
+    serie2_parser.add_argument("--to", dest="date_to", default=None, help="Último dia (por omissão, hoje).")
+    serie2_parser.add_argument("--fins-de-semana", action="store_true", help="No índice, ler só os sábados e domingos.")
+    serie2_parser.add_argument(
+        "--classes", default=dre_serie2.RULES,
+        help=f"Nos textos, as classes a recolher, separadas por vírgulas (válidas: {','.join(dre_serie2.CLASSES)}).",
+    )
+    serie2_parser.add_argument(
+        "--tipos", default=None,
+        help="Nos textos, só estes tipos do vocabulário, separados por vírgulas (p. ex. portaria,declaracao-retificacao).",
+    )
+    serie2_parser.add_argument("--limit", type=int, default=None, help="No máximo N dias (índice) ou N atos (textos) nesta corrida.")
+    serie2_parser.add_argument("--minutos", type=float, default=None, help="Acabar a corrida ao fim destes minutos; a seguinte retoma.")
+    serie2_parser.add_argument(
+        "--saida", type=Path, default=None,
+        help="Pasta dos ficheiros JSONL (por omissão: recolhas/dr-serie2 na raiz do repositório, que o git ignora).",
+    )
+    serie2_parser.add_argument(
+        "--intervalo", type=float, default=dre_serie2.MIN_INTERVAL,
+        help=f"Segundos entre pedidos (por omissão {dre_serie2.MIN_INTERVAL:g}; não se recomenda menos).",
+    )
+    serie2_parser.set_defaults(handler=collect_dre_serie2)
 
     joacores_parser = sources.add_parser(
         "joacores",
@@ -1008,6 +1040,69 @@ def collect_joram(args) -> int:
         f"(com texto: {summary.with_text}; digitalizados: {summary.scanned}; com alertas de dados pessoais: "
         f"{summary.with_alerts}); falhas: {summary.failed} (em {folder})"
     )
+    return 1 if summary.failed and not summary.saved else 0
+
+
+def collect_dre_serie2(args) -> int:
+    from collections import Counter
+
+    from leis_portugal.domain.identifiers import pt_record_id
+    from leis_portugal.infrastructure.http import HttpClient
+    from leis_portugal.sources.dre.client import DreClient, DreSession, split_sitemap_ref
+    from leis_portugal.sources.dre.source import DreSource
+    from leis_portugal.sources.recolha_local import JsonlStore
+
+    folder = args.saida or Path(args.root) / "recolhas" / "dr-serie2"
+    start = date.fromisoformat(args.date_from) if args.date_from else dre_serie2.FIRST_DAY
+    end = date.fromisoformat(args.date_to) if args.date_to else date.today()
+    classes = [item.strip() for item in args.classes.split(",") if item.strip()]
+    unknown = [item for item in classes if item not in dre_serie2.CLASSES]
+    if unknown:
+        raise ValueError(f"Classes desconhecidas: {', '.join(unknown)} (válidas: {', '.join(dre_serie2.CLASSES)})")
+    registry = acervo(args).types
+    kinds = {item.strip() for item in args.tipos.split(",") if item.strip()} if args.tipos else None
+    if kinds and (unknown := sorted(item for item in kinds if not registry.resolve(item).known)):
+        raise ValueError(f"Tipos desconhecidos: {', '.join(unknown)}")
+    slugs = {registry.resolve(item).slug for item in kinds} if kinds else None
+    seconds = args.minutos * 60 if args.minutos else None
+    session = DreSession(HttpClient(min_interval=max(args.intervalo, 1.0), max_retries=3, max_backoff=30))
+    if args.fase == "indice":
+        summary = dre_serie2.collect_index(
+            DreClient(session), JsonlStore(folder, key="dia"), dre_serie2.publication_days(start, end, weekend=args.fins_de_semana),
+            limit=args.limit, max_seconds=seconds, progress=progress,
+        )
+        print(
+            f"Índice da 2.ª Série: {summary.saved} dia(s) gravados, com {summary.acts} atos; já gravados: {summary.skipped}; "
+            f"falhas: {summary.failed} (em {folder})"
+        )
+    else:
+        index = JsonlStore(folder, key="dia")
+        present = acervo(args).index()
+        acts = (
+            act for act in dre_serie2.read_index(index, years=set(range(start.year, end.year + 1)))
+            if start.isoformat() <= act["dia"] <= end.isoformat()
+        )
+        if args.fase == "contar":
+            counts: Counter[tuple[str, bool]] = Counter((act["classe"], pt_record_id(act["id"]) in present) for act in acts)
+            for name in dre_serie2.CLASSES:
+                print(f"{name}\tno acervo: {counts[name, True]}\tem falta: {counts[name, False]}")
+            return 0
+        wanted = (
+            act for act in acts
+            if act["classe"] in classes and pt_record_id(act["id"]) not in present
+            and (slugs is None or registry.resolve(split_sitemap_ref(act["ref"])[0]).slug in slugs)
+        )
+        summary = dre_serie2.collect_texts(
+            DreSource(registry, DreClient(session)), JsonlStore(folder, key="id"), wanted,
+            limit=args.limit, max_seconds=seconds, progress=progress,
+        )
+        print(
+            f"Textos da 2.ª Série: gravados: {summary.saved} (sem texto na fonte: {summary.without_text}); já gravados: {summary.skipped}; "
+            f"falhas: {summary.failed} (em {folder})"
+        )
+    if summary.stopped:
+        print(f"A recolha parou, para não sobrecarregar a fonte: {summary.stopped}")
+        return 1
     return 1 if summary.failed and not summary.saved else 0
 
 
