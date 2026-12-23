@@ -66,7 +66,7 @@ Ressalvas:
 
 ## Digitalizações e dados pessoais
 
-A 23/12/2026 passaram-se a texto as digitalizações e cortaram-se os dados de particulares nos 4.678 documentos. Estão em `data/municipios/` desde esse dia, com o sim do João, os 3.700 limpos e 791 dos retidos, já corrigidos; os restantes não estão no repositório.
+A 23/12/2026 passaram-se a texto as digitalizações e cortaram-se os dados de particulares nos 4.678 documentos. Estão em `data/municipios/` desde esse dia, com o sim do João, os 3.700 limpos e 820 dos retidos, já corrigidos; os restantes não estão no repositório.
 
 **Digitalizações.** Dos 815 documentos com menos de 86 palavras, leram-se 756 por OCR (Tesseract, português; 8.042 páginas) e 49 eram ficheiros Office. Ficaram 10 por ler: 5 PDF estragados na origem e 5 desenhos, vídeos ou arquivos. Releram-se também 150 em que o PDF trazia o texto estragado. A medida da qualidade é só a parte das palavras que também aparecem noutras câmaras: mediana de 93 % (n = 701). Não se comparou o OCR com o original, e os números podem ter erros.
 
@@ -90,13 +90,15 @@ A tabela é a da primeira passagem.
 | Resultado | Documentos |
 |---|--:|
 | Corrigidos e publicados | 791 |
-| Relidos ou cortados à parte, por publicar | 29 |
+| Relidos ou cortados à parte, e publicados depois | 29 |
 | Retidos: reclamações de munícipes (2) e registos de interesses de eleitos (2) | 4 |
 | Sem texto útil (sobretudo plantas) | 73 |
 
 Nos 791, leram-se os nomes completos sem cargo público à vista e os apelidos isolados que as regras assinalaram. Eram lugares, autores citados, figuras históricas e titulares de cargos, salvo restos de duas assinaturas mal lidas, que se cortaram. Em 30 excertos tirados à sorte não apareceu nenhum nome de particular.
 
 Uma procura seguinte, só em endereços de email, achou nomes de funcionários que as regras não viam porque o OCR leu mal o `@`: em 7 documentos já publicados, corrigidos no mesmo dia, e nalguns dos 791, corrigidos antes de publicar. Achou-se também um particular num quadro de lotes já publicado.
+
+Antes de publicar os últimos 29, apareceu o nome de um trabalhador num aviso de outra câmara, com um nome próprio raro que as listas não tinham. Recortaram-se dois documentos para ficar só o regulamento da própria câmara. Procuraram-se depois, nos 4.520, nomes completos pelo apelido (cerca de 180 apelidos comuns) e leram-se os que sobraram dos filtros, perto de 220: eram lugares, figuras públicas e titulares de cargos, mais uma técnica que assinava um aviso já publicado, cujo nome se cortou.
 
 Nos que estavam mal lidos, releu-se cada página de quatro formas e ficou a melhor. As páginas em que menos de 65 % das palavras são conhecidas não se publicam: levam uma nota a remeter para o original. Tirou-se por inteiro o que só identificava pessoas, como um quadro de trabalhadores e um organograma com nomes.
 
