@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10621
 title: Autorização da CNPD n.º 100/1997
 short_title: null
-summary: LAB. ANAL. DRª Mª LURDES S.CORREIA E MºMARGARIDA — Base de dados, gestão de clientes, análises laboratoriais
+summary: LAB. ANAL. DRª [nome] E [nome] — Base de dados, gestão de clientes, análises laboratoriais
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LAB. ANAL. DRª Mª LURDES S.CORREIA E MºMARGARIDA'
+- 'Entidade: LAB. ANAL. DRª [nome] E [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,8 +81,7 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS
 Proc. 188/97
-AUTORIZAÇÃO N° 100/97 1.O Laboratório de Análises Clínicas Drª Maria de Lurdes S. Correia e Mª
-Margarida Santos P. Lima, Ld" veio requerer Autorização para funcionamento do ficheiro de gestão dos clientes que pedem a realização de análises laboratoriais.
+AUTORIZAÇÃO N° 100/97 1.O Laboratório de Análises Clínicas Drª [nome] e [nome] P. Lima, Ld" veio requerer Autorização para funcionamento do ficheiro de gestão dos clientes que pedem a realização de análises laboratoriais.
 A informação de identificação do cliente é recolhida quando este se dirige ao laboratório para solicitar a realização de análises clínicas. E registado, igualmente, o nome da entidade requisitante (vg. ARS, Hospital) e o nome do médico que solicitou a anilise. É tratada automaticamente o tipo de análise requerida e, após a sua realização, são registados os resultados laboratoriais das análises efectuadas pela empresa.
 Os dados recolhidos são pertinentes, necessários e não excessivos em relação à finalidade do ficheiro (cf. art° 12° n°1 e 2 da Lei 10/91).
 Porém, porque se trata de dados sensíveis (dados de saúde), enquadráveis na previsão do art° 11° n° 1 al. b) da Lei 10/91 de 29 de Abril, na redacção da Lei 28/94 de 29 de
@@ -104,8 +103,8 @@ Os dados registados não poderão ser utilizados para finalidades diversas das d
 Dec. Do Presidente da República n° 21/93 de 9/7 in DR de 20/8/93 e art° 15° da Lei 10/91). Ou seja, não é possível o acesso de outras entidades (vg. Companhias de
 Seguros) à informação sem autorização expressa dos titulares.
 A Comissão Nacional de Protecção de Dados Pessoais Informatizados delibera autorizar, nos termos do art° 8° nº1 al. b), 17° nº2 e 18° da Lei 10/91, na redacção introduzida pela Lei 28/94 de 29 de Agosto, a manutenção do ficheiro automatizado, nos seguintes termos:
-1. Responsável : Laboratório de Análises Clínicas Dr" Maria de Lurdes S. Correia e
-M" Margarida Santos P. Lima, Ld", com sede na Calçada da Feira - Vendas Novas 4535 LOUROSA 2. Características: Computador Pessoal, isolado.
+1. Responsável : [nome]
+M" Margarida Santos P. Lima, Ld", com sede na [morada]
 3. Finalidade: Identificação de clientes, entidades requisitantes, gestão de custos e facturação, bem como o registo dos resultados dos exames/análises efectuadas.
 4. Serviços encarregados do processamento da informação: funcionários da empresa 5. Dados pessoais registados : Nome, morada, número de beneficiário, idade, sexo, entidade a que pertence, unidade de saúde, análises requeridas.
 Trata dados de saúde e, por isso, deve obter autorização dos titulares.

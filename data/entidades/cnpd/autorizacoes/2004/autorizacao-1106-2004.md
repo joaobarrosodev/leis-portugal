@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:8164
 title: Autorização da CNPD n.º 1106/2004
 short_title: null
-summary: CONSULTÓRIO DE MEDICINA DENTÁRIA DR. PAULO SÉRGIO MALÓ DE CARVALHO — Videovigilância
+summary: CONSULTÓRIO DE MEDICINA DENTÁRIA DR. [nome] — Videovigilância
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: CONSULTÓRIO DE MEDICINA DENTÁRIA DR. PAULO SÉRGIO MALÓ DE CARVALHO'
+- 'Entidade: CONSULTÓRIO DE MEDICINA DENTÁRIA DR. [nome]'
 - 'Texto obtido por OCR em 3 de 3 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -79,8 +79,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 Proc. n.° 195/04
 AUTORIZAÇÃO N. 1064
-I.1. Consultório de Medicina Dentária Dr. Paulo Maló de
-Carvalho, Lda veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar nas suas instalações - na recepção, laboratório e áreas de acesso, cofres e áreas de acesso, nos termos que identifica nos autos.
+I.1. Consultório de Medicina Dentária Dr. [nome], Lda veio notificar a esta CNPD o tratamento de videovigilância destinado a colocar nas suas instalações - na recepção, laboratório e áreas de acesso, cofres e áreas de acesso, nos termos que identifica nos autos.
 II - Apreciando e Decidindo:
 1. Através da Deliberação n.º 61/2004, de 19 de Abril(), a CNPD estabeleceu os princípios gerais e o enquadramento legal sobre o tratamento de dados de videovigilância, tendo aí definido os parâmetros gerais a que o mesmo deve obedecer.
 Destarte, qualquer apreciação jurídica sobre tal matéria deve ter necessariamente em conta o entendimento vertido nessa Deliberação, restando aferir in concreto os pressupostos aludidos na citada Deliberação da CNPD.

@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:11040
 title: Autorização da CNPD n.º 38/1997
 short_title: null
-summary: LAB. ANAL. CLI. DRª Mª DE LURDES VALENTE GONÇALVES — Base de dados, gestão de clientes, análises laboratoriais
+summary: LAB. ANAL. CLI. DRª [nome] — Base de dados, gestão de clientes, análises laboratoriais
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LAB. ANAL. CLI. DRª Mª DE LURDES VALENTE GONÇALVES'
+- 'Entidade: LAB. ANAL. CLI. DRª [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS
 Proc. N° 192/97
-AUTORIZAÇÃO N° 38/97 1. O Laboratório da Análises Clínicas Dr' Maria de Lurdes V. Gonçalves veio requerer
+AUTORIZAÇÃO N° 38/97 1. O [nome] veio requerer
 Autorização para funcionamento do ficheiro de gestão dos clientes que pedem a realização de análises laboratoriais.
 A informação de identificação do cliente é recolhida quando este se dirige ao laboratório para solicitar a realização de análises clínicas. E registado, igualmente, o nome da entidade requisitante (vg. ARS, Hospital) e o nome do médico que solicitou a análise . É tratada automaticamente o tipo de análise requerida e, após a sua realização, são registados os resultados laboratoriais das análises efectuadas pela empresa.
 Os dados recolhidos são pertinentes, necessários e não excessivos em relação à finalidade do ficheiro (cf. art° 12° n° 1 e 2 da Lei 10/91).
@@ -125,7 +125,7 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS nos seguintes termos:
 1. Responsável: Laboratório de Análises Clínicas Dr* Maria de Lurdes V.
-Gonçalves com sede na Estrada Exterior de Circunvalação n° 706 2° 4435 RIO TINTO 2. Características: Computador pessoal isolado.
+Gonçalves com sede na [morada]
 3. Finalidade : Identificação dos doentes, entidades requisitantes, gestão de custos e registo dos resultados dos exames/análise efectuadas.
 4. Serviços encarregados do processamento da informação: o responsável do ficheiro.
 5. Dados pessoais registados: Nome, idade, n° de Telefone, morada, n° utente, nome da entidade/unidade requisitante, nome do médico requisitante, análises prescritas, resultados dos exames/análises.

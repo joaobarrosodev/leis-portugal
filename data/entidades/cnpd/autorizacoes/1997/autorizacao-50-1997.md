@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:10732
 title: Autorização da CNPD n.º 50/1997
 short_title: null
-summary: LAB. AN.CLÍ. DR. JOÃO RIBEIRO E Mª GRAÇA CARDOSO — Base de dados, gestão de clientes, análises laboratoriais
+summary: LAB. AN.CLÍ. DR. [nome] — Base de dados, gestão de clientes, análises laboratoriais
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: LAB. AN.CLÍ. DR. JOÃO RIBEIRO E Mª GRAÇA CARDOSO'
+- 'Entidade: LAB. AN.CLÍ. DR. [nome]'
 - 'Texto obtido por OCR em 6 de 6 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,8 +81,7 @@ DE DADOS
 PESSOAIS
 INFORMATIZADOS
 Proc. N° 243/97
-AUTORIZAÇÃO N°5a 97 1. O Laboratório de Análises Clínicas - Dr. João Ribeiro e Dr" M" da Graça
-Cardoso Ld" veio requerer Autorização para funcionamento do ficheiro de gestão dos clientes que pedem a realização de análises laboratoriais.
+AUTORIZAÇÃO N°5a 97 1. O Laboratório de Análises Clínicas - Dr. [nome] e Dr" M" da [nome] Ld" veio requerer Autorização para funcionamento do ficheiro de gestão dos clientes que pedem a realização de análises laboratoriais.
 A informação de identificação do cliente é recolhida quando este se dirige ao laboratório para solicitar a realização de análises clínicas. E registado, igualmente, o nome da entidade requisitante (vg. ARS, Hospital) e o nome do médico que solicitou a análise . É tratada automaticamente o tipo de análise requerida e, após a sua realização, são registados os resultados laboratoriais das análises efectuadas pela empresa.
 Os dados recolhidos são pertinentes, necessários e não excessivos em relação à finalidade do ficheiro (cf. art° 12° n° 1 e 2 da Lei 10/91).
 Porém, porque se trata de dados sensíveis (dados de saúde), enquadráveis na previsão do art° 11° n° 1 al. b) da Lei 10/91 de 29 de Abril, na redacção da Lei 28/94 de 29 de
@@ -118,8 +117,7 @@ INFORMATIZADOS sensíveis, nomeadamente em relação a "diagnósticos fatais", d
 • Em relação aos resultados das análises clínicas não há qualquer justificação ou pertinência para guardar esta informação por um período superior a 3 anos.
 Admite-se que sejam guardados os dados clínicos - para efeitos de investigação e estatística - desde que não sejam identificáveis as pessoas a que respeitam (cf. art° 11° n° 2 da Lei 10/91 de 29 de Abril e art° 5° al. e) da Convenção do Conselho da Europa ratificada pelo Dec. do Presidente da República n° 21/93, in DR Iº Série de 20/8/93).
 A Comissão Nacional de Protecção de Dados Pessoais Informatizados delibera autorizar, nos termos do art° 8° n°1 al. b), 17° n° 2 e 18° da Lei 10/91, na redacção introduzida pela Lei 28/94 de 29 de Agosto, a manutenção do ficheiro automatizado, nos seguintes termos:
-1. Responsável: Laboratório de Análises Clínicas - Dr. João Ribeiro e Drª Mª da
-Graça Cardoso Ld* com sede na Rua Augusto Simões, 1430 - 1° Sala ½ - 4470MAIA 2. Características: Computador pessoal em rede.
+1. Responsável: [nome] Ld* com sede na [morada]
 3. Finalidade : Identificação dos clientes, entidades requisitantes, gestão de custos e registo dos resultados dos exames/análise efectuadas.
 4. Serviços encarregados do processamento da informação: o responsável do ficheiro.
 5. Dados pessoais registados: Nome, data de nascimento, sexo, morada, telefone, n° de beneficiário, organismo da segurança social a que pertence, nome do médico requisitante, resultados dos exames/análises.
@@ -159,7 +157,7 @@ INFORMATIZADOS dos dados - autorização para o tratamento daquela informação 
 Dec. do Presidente da República n° 21/93 de 9/7 in DR de 20/8/93 e art° 15° da Lei 10/91).
 6. Os dados administrativos e de facturação podem ser conservados, nos termos do art° 40 do Código Comercial, pelo período de 10 anos. Os resultados das análises clínicas só poderão ser conservados por um período não superior a 3 anos.
 Lisboa, 26 de Junho de 1997
-Amadeu Francisco Ribeiro Guerra (relator)
+Amadeu Francisco [nome] Guerra (relator)
 Joaquim de Seabra Lope atores
 Nuno Albuquerque Morais Sarmento
 Luís José Durão Barroso

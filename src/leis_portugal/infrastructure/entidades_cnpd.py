@@ -59,6 +59,9 @@ _SOUTH_ASIAN = frozenset(
 _STREET = r"(?:R\.|Av\.|Avª|Rua|Avenida|Travessa|Trav\.|Largo|Pra[çc]a|Praceta|Estrada|Bairro|Urbaniza[çc][ãa]o|Quinta|Beco|Alameda|Cal[çc]ada|Lugar|Caminho|S[íi]tio|Rotunda|Lote|Loja|Zona|Rossio|Parque|Casais|Casa|Passeio|Gaveto|Ava|Pereiras|Edif[íi]cio|E\.?N\.?)"
 
 
+_CLINIC = re.compile(r"(?i)\b(?:cl[íi]nicas?|consult[óo]rio|policl[íi]nica|lab(?:orat[óo]rio)?)\b")
+
+
 def _plain(word: str) -> str:
     return "".join(char for char in unicodedata.normalize("NFD", word.casefold()) if not unicodedata.combining(char)).strip(".,'’´`\"")
 
@@ -89,6 +92,13 @@ def pessoa(entidade: str, nomes_proprios: Collection[str], apelidos: Collection[
     head = _CUT_POINT.split(name)[0].strip()
     if head != name and len(head.split()) > 1 and _is_person(head, first_names, surnames):
         return head
+    # «Farmácia Exemplo (Zulmira Xarepe Ventura)» e «Clínica Dentária Dr.ª Zulmira Xarepe»
+    inside = re.search(r"\((?:de\s+)?([^()]{8,})", name, re.IGNORECASE)
+    doctor = _CLINIC.search(name) and re.search(r"(?i)\bdr[ªaº]?\.?[ªaº]?\s+([^()]{5,60})$", name)
+    for owner, least in ((inside, 3), (doctor, 2)):
+        words = [word for word in map(_plain, owner[1].split()) if word not in _LINKS] if owner else []
+        if len(words) >= least and words[0] in first_names and _is_person(owner[1].strip(), first_names, surnames):
+            return owner[1].strip()
     # «Ourivesaria Exemplo de Zulmira Xarepe Ventura», mas não «Escola Secundária de José Exemplo»
     if _plain(name.split()[0] if name else "") in first_names and _is_person(name, first_names, surnames):
         return name

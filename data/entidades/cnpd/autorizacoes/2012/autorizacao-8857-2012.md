@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49030
 title: Autorização da CNPD n.º 8857/2012
 short_title: null
-summary: Consultório Médico Dentário, Dra. Sandra Branco — Prescrição Eletrónica
+summary: Consultório Médico Dentário, Dra. [nome] — Prescrição Eletrónica
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Consultório Médico Dentário, Dra. Sandra Branco'
+- 'Entidade: Consultório Médico Dentário, Dra. [nome]'
 language: por
 version:
   kind: original
@@ -78,7 +78,7 @@ Proe. N.Q:11336/201211
 COMlssAo NACIONAL
 DEPROTECçAO DEDADOS
 AUTORIZAÇÃO N° g 8St- /2012
-I. Pedido deautorização o Consultório Médico Dentário, Ora. Sandra Branco, Lda. notificou à CNPO um tratamento dedados pessoais decorrente do registo da informação noprocesso clínico eletrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores eetapas deatendimento do utente, nasquais seincluem:
+I. Pedido deautorização o Consultório Médico Dentário, Ora. [nome], Lda. notificou à CNPO um tratamento dedados pessoais decorrente do registo da informação noprocesso clínico eletrónico de toda a informação relacionada com um episódio clínico e o acompanhamento das diferentes ações em todos os sectores eetapas deatendimento do utente, nasquais seincluem:
 a) Registo clínico;
 b) Prescrição medicamentosa através de receita eletrónica;
 c) Gestão deconsultas;
@@ -136,7 +136,7 @@ III. Decisão
 Deste modo, aCNPD autoriza otratamento de dados- d.n.o2,e n.04do artigo 7.°,aI.
 a)do n.o1do 28.°, aI.b)do n.o1do23.° eart. 30° da Lein.o67/98, de 26deOutubro-com ascondições acima referidas.
 Termos dotratamento:
-1.Responsável: Consultório Médico Dentário, Ora.Sandra Branco, Lda.
+1.Responsável: [nome].
 2. Categorias de dados pessoais tratados: n.o de processo, nome, sexo, data de nascimento, morada, estado civil, profissão, filiação, habilitações literárias, n.o de
 BI/Passaporte/Carta deCondução, NIF, n.ode utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescrito, número da Ordem dos Médicos do prescritor, código do local de prescrição e dados da receita - número da receita, data da prescrição, tipo de receita - renovável/ não renovável - notas e avaliação de enfermagem, alta, pareceres médicos, processo cirúrgico). São ainda registados os dados demarcação deconsultas edefaturação.
 3. Finalidade: Gestão do processo clínico eprescrição medicamentosa eletrónica.

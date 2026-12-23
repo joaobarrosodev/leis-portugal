@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:cnpd:49648
 title: Autorização da CNPD n.º 9512/2012
 short_title: null
-summary: Luis Pereira Electricidade e Mecanica Auto — Videovigilância - Protecção de Pessoas e bens
+summary: '[nome] Electricidade e Mecanica Auto — Videovigilância - Protecção de Pessoas e bens'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -19,7 +19,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Luis Pereira Electricidade e Mecanica Auto'
+- 'Entidade: [nome] Electricidade e Mecanica Auto'
 language: por
 version:
   kind: original
@@ -76,7 +76,7 @@ validation:
 
 Processo n.º 12688/ 2012
 AUTORIZAÇÃO N.º 9512/ 2012
-Luis Pereira Electricidade e Mecanica Auto, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço Rua Alberto uSerpa, num.26 2855-126 corroios
+[nome], notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço [morada]
 O sistema é composto por 2 câmaras, colocadas nos seguintes locais:
 Zonas internas de circulação/ Recepção/ Pontos de acesso a partir do exterior/
 Há visualização das imagens em tempo real.
@@ -94,11 +94,11 @@ O tratamento de dados pessoais efetuado no âmbito da videovigilância enquadra-
 vida privada, previsto no n.º 2 do artigo 7º da Lei n.º 67/98, de 26 de Outubro. O artigo 13.º do
 Decreto-Lei n.º 35/2004, de 21 de Fevereiro, constitui o fundamento que legitima a instalação destes sistemas.
 Assim, com os limites fixados, autoriza-se o tratamento notificado ao abrigo do disposto nos artigos 7.º, n.º 2, 28.º n.º 1, al. a), 29.º e 30.º, n.º 1.º da Lei 67/98, de 26 de Outubro, nos seguintes termos:
-Responsável Luis Pereira Electricidade e Mecanica Auto
+Responsável [nome] Electricidade e Mecanica Auto
 Finalidade Proteção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação pedido por escrito ao responsavel de segurança ao responsável no seguinte endereço/contacto:Rua Alberto uSerpa, num.26 2855-126 corroios
+Por solicitação pedido por escrito ao responsavel de segurança ao responsável no seguinte endereço/contacto:[morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

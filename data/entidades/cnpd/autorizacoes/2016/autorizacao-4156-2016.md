@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:cnpd:90188
 title: Autorização da CNPD n.º 4156/2016
 short_title: null
-summary: 'Joana Rita Guarda da Venda Rodrigues — Tratamento de dados pessoais para elaborar estudo intitulado "Tornar-se mãe
-  de um segundo filho: a experiência vivida da mulher"…'
+summary: '[nome] — Tratamento de dados pessoais para elaborar estudo intitulado "Tornar-se mãe de um segundo filho: a experiência
+  vivida da mulher"…'
 jurisdiction: regulator
 territory: null
 document_type: autorizacao-cnpd
@@ -20,7 +20,7 @@ entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Entidade: Joana Rita Guarda da Venda Rodrigues'
+- 'Entidade: [nome]'
 - 'Texto obtido por OCR em 4 de 4 página(s) (digitalização): pode ter erros de reconhecimento.'
 language: por
 version:
@@ -81,7 +81,7 @@ COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 415 6 12016
 I. Pedido
-Joana Rita Guarda da Venda Rodrigues, no âmbito de Doutoramento em Enfermagem pela Universidade de Lisboa em parceria com a escola Superior de Enfermagem de
+[nome], no âmbito de Doutoramento em Enfermagem pela Universidade de Lisboa em parceria com a escola Superior de Enfermagem de
 Lisboa, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de elaborar um estudo intitulado ¿Tornar-se mãe de um segundo filho: a experiência vivida da mulher".
 O estudo tem como finalidade compreender a experiência vivida das mulheres que se tornam mães de um segundo filho e desse modo contribuir para o desenvolvimento do conhecimento que sustenta a disciplina de enfermagem.
 As participantes no estudo serão mulheres, mães de um segundo filho com idade até 24 meses que frequente uma creche na região de Lisboa ou Leiria. A investigadora solicitará autorização prévia da direção das creches.
@@ -120,7 +120,7 @@ A informação tratada é recolhida de forma lícita (cf. alínea a) do n.° 1 d
 LPD), para finalidades determinadas, explícitas e legítimas (cf. alínea b) do mesmo artigo).
 III. Conclusão
 Em face do exposto, a CNPD autoriza o tratamento de dados pessoais supra apreciado, nos termos do n.º 2 do artigo 7.°, da alínea a) do n.° 1 do artigo 28.° e do n.º 1 do artigo 30.° da LPD, consignando-se o seguinte:
-Responsável pelo tratamento: Joana Rita Guarda da Venda Rodrigues;
+Responsável pelo tratamento: [nome];
 Finalidade: estudo intituladoTornar-se mãe de um segundo filho: a experiência vivida da mulher";
 Categoria de Dados pessoais tratados: habilitações literárias; ocupação profissional;
 idade materna; história obstétrica coabitantes; descrição de situação na qual tenha vivido a experiência; descrição de episódio significativo da experiência; experiência voz;
