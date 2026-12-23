@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/426-1915-410555
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/426-1915-410555
+  content_url: https://files.diariodarepublica.pt/1s/1915/07/14700/06840684.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:07:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a27164ee4dfc6f187b3f7742fe164d0dc95d5ff16971dadef5f8129b238aa92c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:07:46Z'
+  checked_at: '2026-12-23T19:04:07Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 426
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/07/14700/06840684.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/07/14700/06840684.pdf)
+
+: Existindo no arquivo da Câmara Municipal de Viana. do Castelo um livro de actas das sessões do ano de 1580, contendo informações de grande valor histórico relativas * à vião do P... do Crato, e sendo conveniente reproduzi-las : : SS
+
+Manda o Govêrno da República Portuguesa, pelo Ministro de Instrução Pública, que o Director Geral da' Justiça .e dos Cultos do Ministério da Justica, Dr. J... C..., seja encarregado de receber da Câmara Municipal de Viana do Castelo o mencionado livro, que restituirá logo que esteja concluída a: reprodução.
+
+Dada nos Paços do Govôrno da República, c publicada em 29 de, Julho de 1915.— 0 Ministro de Instrução Pública, João Lopes du Silva Martins Júnior. |

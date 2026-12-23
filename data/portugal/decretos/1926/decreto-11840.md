@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11840-1926-154254
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11840-1926-154254
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/14300/06900690.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:50:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1aa28af84a0e7b2f10d8d1be1f4b89d557d2e5540a5e2c69a6da26288ac144a9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:50:08Z'
+  checked_at: '2026-12-23T19:04:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11840
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14300/06900690.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/14300/06900690.pdf)
+
+Considerando que a actual Câmara Municipal do Porto, por não estar integrada no pensamento que foz eclodir e triunfar o movimento nacional, não pode convir à actual situnção política :
+
+Em nome da Nação, o Govêrno da Ropública Portaguesa decreta, para valer como lei, o seguinto:
+
+Artigo 1.º E dissolvida a actual Câmara Municipal do Pôrto o a sua comissão exeentiva, sendo substituída pela seguinte comissão: presidente, R... A... P..., coronel de infantaria; vogais: A... S... R..., tenente-coronel médico, comandante do 3.º grupo desaúdo; A... D... S..., tenente-coronel de artilharia n.º 6, congenheiro civil; A... J... A... V..., major de infantaria n.º 18; P... C... A... P..., major de engenharia, inspector de fortificações e obras militares; C... A... F... H..., capitão de infantaria n.º 831; J... G... S... B..., capitão da administração militar; A... A... G..., capitão de artilharia n.º 6, engenheiro civil, e A... F... S..., tenente de infantaria n.º 31, arquitecto.
+
+Art. 2.º À comissão de que trata o artigo antecedente terá as mesmas atribuições excentivas e deliberativas que por lei competem aos corpos administrativos e funcionará até a posse da câmara que fôr eleita.
+
+Art. 8.º Fica revogada a legislação em contrário. Determina se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 5 de Julho de 1926. — Manuel de Olireira Gomes da Costa — A... Claro — Manuel Rodrigues Júnior — Filomeno da Câmara Melo Cabral — Jaime Afreixo — antónio Oscar de Fragoso Carmona — Abilio Augusto Valdês de Passos e Sousa — Armando Jlumberto da Gama Ochoa — Artur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+L... DD DOT

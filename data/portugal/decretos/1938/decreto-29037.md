@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29037-1938-350701
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29037-1938-350701
+  content_url: https://files.diariodarepublica.pt/1s/1938/10/23100/13771377.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:01:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1db1647ba62b41ea733409a3664111fc96f9d0c863238855f0c70d83f191e090
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:01:35Z'
+  checked_at: '2026-12-23T19:05:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29037
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/10/23100/13771377.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1938/10/23100/13771377.pdf)
+
+Considerando o pedido feito ao Govêrno;
+
+Ouvido o Conselho do Serviço Técnico Aduaneiro; Usando da faculdade conferida pelo n.º'3.º do artigo 109.º da. Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º E autorizada à importação, sob regime de draubaque, da li em rama, suja, destinada a exportação depois de ter sido transformada em lã penteada, em mecha. :
+
+Art. 2.º Por cada d0 quilogramas de lã penteada, em mecha, exportada serão restituídos os direitos corres-: pondentes a 100 quilogramas de li em rama, suja, importada.
+
+Art. 3.º O Ministro do Comércio o Indústria, ouvida a Federação Nacional dos Industriais de Lanifícios, tomará adequadas medidas de fiscalização para evitar a exportação de lis nacionais penteadas em lugar das estrangeiras importadas. '
+
+Art. 4.º À Já importada ao abrigo do disposto no artigo 1.º é aplicável, em tudo p mais não previsto no presente decreto, o estabelecido na legislação geral relativa a draubaques. '
+
+Publique-se e cumpra-se como nêle se contém.
+
+Pagos do G... da República, 4 de Outubro de 1938. -— Axróxio Uscar DE FRAGosOo CARMONA — A... O... Salazar -— J... P... da. C... Leite,

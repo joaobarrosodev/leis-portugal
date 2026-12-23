@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4974-1918-182003
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4974-1918-182003
+  content_url: https://files.diariodarepublica.pt/1s/1918/11/25000/19431943.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:27:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 55b2f23014336590186b0295f7d0348def39f0ff075f61c01862b1ae0967c9a7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:27:14Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4974
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/25000/19431943.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/25000/19431943.pdf)
+
+Atendendo ao que propôs o governador geral da província de Moçambique no sentido de ser olevado a comarca o julgado municipal do Chai-Chai, criado pelo deereto n.º 306, de 8 do Fevereiro de 1915, e ao parecer favorável do Conselho Coloniak sôbre o assunto ;
+
+Considerando ser vantajoso que os negócios judiciais do distrito de Gaza sejam tratados na respectiva sede;
+
+Usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa:
+
+Hoi por bem, sob proposta do Secretário do Estado das Colônias, decretar o seguinte:
+
+Artigo 1.º E criada no distrito administrativo do (Gaza uma comarca do 2.º classe com sede na vila Chai-Chai, ficando extinto o actual julgado do mesmo nome,
+
+Art. 2.º À área da nova comarca de Gaza será a do extinto julgado, sendo o pessoal e os respectivos venci- mentos idênticos aos das outras comarcas da mesma província, exceptuadas as de L... M... B...,
+
+Art. 3.º Fica revogada a legislação em contrário. O Secretário de Estado das Colónias o faça publicar. Paços do (kovêrno da República, 7 de Novembro de 1918. — Srnónio Pais — Alexandre José Botelho de Vusconcelos e Sá.

@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8125-1922-543753
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8125-1922-543753
+  content_url: https://files.diariodarepublica.pt/1s/1922/05/08500/04360437.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:35:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9ec57e0d56be418bef44d88ca1fa3a8081c3686df2b38283e3a90e79dd90e694
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:35:13Z'
+  checked_at: '2026-12-23T19:04:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8125
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/08500/04360437.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/08500/04360437.pdf)
+
+A J... N... G... V... G..., consti-. tuídos em sociedade sob .a firma comercial Gouveia .& Gonçalves, foi por decreto n.º 6:605, de 10 de Maio de 1920, concedido explorar, pelo prazo de vinte anos, três estabelecimentos a construir no muro de suporte o sub-. -solo do adro da Igreja de Bemfica (Lisboa), nas condições exaradas nesse decreto. :
+
+A mesma sociedade, em seu requerimento de 3 de Feverciro do ano corronte, alegando grande excesso de despesa efectiva sôbre a primitivamente calculada para as obras a realizar, veio pedir:
+
+«) Que scju consentida a formação duma sociedade por cotas;
+
+b) Que seja prorrogado por mais dezanove anos o prazo da concessão feita pelo citado decreto n.º 6:605.
+
+Ofereco a firma requerente, durante o prazo da prorrogação, a renda de 603 mensais durante os primeiros dez anos, e a do 705 mensais nos novo restantes. . o
+
+Considerando a conveniência que resulta da referida concessão, e que o motivo alegado justifica o pedido dos requerentes; . .
+
+Sob proposta do Ministro da Justiça e dos Cultos é ouvida a Comissão Central de Execução da Lei da Separação: , tlei por bem decretar que seja autorizada a mesma Comissão Central a prorrogar por dezanove anos, contados do têrmo da concessão feita pelo decreto n.º 6:605, de 10 de Muio de 1920, o prazo desta, reduzindo-se a prorrogação a.escritura pública, em que outorgam a referida Comissão Central, directamente ou pela sua delegada no respectivo bairro, e a sociedade requorente, mantendo-se em vigor as cláusulas e cundições exaradas. na escritura da primeira concessão, na parte não modificada pelas cláusulas constantes dêsto decreto e que da nova escritura devem ficar fazendo parte, a saber:
+
+1.º A renda mensal durante o prazo da prorrogação será de 603 durante os primeiros dez anos e do 706 durante os restantes nove anos; . a
+
+2.*'"Podos os direitos e obrigações da actual sociedade concessionária, bem como os restantes da prorrogação, serão transferidos para a sociedado por cotas que vier a ser organizada;
+
+3.º Todas as condições da concessão primitiva, com o aditamento das expressas neste decreto, são aplicáveis a todo o tempo da prorrogação;
+
+4.º A actual sociedade ou a que vier a constituir-se obriga-so a manter os estabelecimentos, interior e exteriormento, on bom estado de conservação, limpeza e segurança ;
+
+5.* Quando a Comissão Central verificar que não é cumprida a condição 4.º, avisará a concessionária para procedor às necessárias obras dentro do prazo que ela lhe marcar e, findo êsto sem que as obras estejum feitrs, rescindirá o contrato, sem indemuização alguma, ou mandará fazer as obras por sua conta, devendo, porém, 2 importância delas ser paga pela concessionária à Comissão Central no prazo de trinta dias da aprosentação da conta, sob pena também do rescisão do contrato, sem indemnização alguma o sem prejuízo do dircito, para a Comissão Central, dc roaver judicialmente a importância gasta;
+
+6.º 1 autorizada a referida sociedade comercial Gouveia & G... a constitoir uma sociedade por cotas que aceite expressamente as cláusulas e condições oxpressas no decreto n.º 6:605 e as cláusulas da escritura lavrada em exccução deste decreto ;
+
+1.º Ao processo da concessão serão juntos um trabalho da nova escritura pública, o oportunamente o trabalho da escritura pela qual venha a constituir-se a nova sociedade.
+
+Paços do Govêrno da República, 4 de Maio de 1922. — ANTÓNIO José DE ALMÉIDA — João Catanho de Meneses.

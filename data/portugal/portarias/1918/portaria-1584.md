@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1584-1918-181855
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1584-1918-181855
+  content_url: https://files.diariodarepublica.pt/1s/1918/11/24100/19131914.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:05:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 889cf24f5bc46688ab10de84472867639f440c566178f90c28654a3b922f85ae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:05:43Z'
+  checked_at: '2026-12-23T19:05:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1584
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/24100/19131914.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/24100/19131914.pdf)
+
+Manda o Govêrno da República Portuguosa, pelo Socretário do Estado do Trabalho, autorizar, como requea a tt at [7 ——————————— ——— ——————— e ae em rou, a Companhia de Seguros Garantia, com sede no Pôrto, a substituir dez obrigações serteadas para. amortização do Empréstimo Português de 41/ por cento de 1891 (Tabacos), com os n.º* 263:881 a 263:890, que fazem parto do depósito n.º 11:515, efoctuada em 30 de Qutabro de 1908 na delegação da Caixa Geral de Depósitos no Pôrto, por títulos do mesmo tipo o valor, com os n.º* 61:300, 207:435 a 207:437 e 263:925 a 263:930.
+
+Paços do Govgrno da República, 5 de Novembro de 1918. — O Secretário de Estado do Trabalho, Henrique Forbes de Bessa.
+
+Tao
+
+Direcção Geral de Minas e Serviços Geológicos Por despacho do S. Ex.” o Secretário de Estado do Trabalho, de 6 do corrente, e para cumprimento do artigo 2.º do decreto n.º 3:931, de 14 de Março de 1918, se publica a tabela anexa estabelecendo os preços de venda para minérios de volfrâmio:
+
+Preços de venda dos minérios de volfrâmio
+
+| de mindr nbr de minérios de minérios tendo menos tendo maiy Percentagros em ácido tângstiea de 2,5 por cento | de 8,5 por cento de crtanho ' deestanho Francos Francos GO. ...llc 100 100 65. ..lllcl 110 110 6501 ..cccccc cc. 110,03 11003 66. cl. 113 113 BT... 116 116
+
+PPP 119 119 69...cccccc cs. 122 122
+
+Ml.c lc. 125 125
+
+TOOL clic. 130,03 125,03 A... RR RA 133 128
+
+PP 136 131
+
+Direcção Geral de Minas co Serviços Geológicos, 6 de Novembro de 1918. — Pelo Engenheiro Director Geral, António Ribeiro de Paiva Mordo.
+
+LOSGDSICICICSCICICSCSCICICOCOS OCS SECRETARIA DE ESTADO DOS ABASTECIMENTOS
+
+Direcção Geral das Subsistências
+
+Por ter saído com inexnetidões, novamente se publica o seguinte decreto:

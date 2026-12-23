@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2169-1916-233908
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2169-1916-233908
+  content_url: https://files.diariodarepublica.pt/1s/1916/01/00200/00030003.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:44:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e78535bfc15d41eebcb5e2b0cbc5120918daf7a457de1de965237b8f22fb6753
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:44:01Z'
+  checked_at: '2026-12-23T19:04:27Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2169
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/01/00200/00030003.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/01/00200/00030003.pdf)
+
+Atendendo a que o decreto de 19 de Março de 1914, dando à Provedoria da Assistência de Lisboa competência para as admissões, transferências e expulsões nos estabelecimentos sob a sua dependência, é omisso em pontos, que cumpre definir, não só para a manutenção do bom regime dêsses estabclecimontos, mas ainda para garantia dos interêsses dos desvalidos a seu cargo:
+
+Hei por bem, sob proposta do Ministro do Interior, decretar o seguinte:
+
+Artigo 1.º O ordenamento das saídas, por motivo justo, dos menores e adultos existentes a cargo de qualquer dos estabelecimentos, sob a dependência da Provedoria da Assistência de Lisbua, é da competência do respectivo provedor.
+
+Art. 2.º Igualmente da competência do mesmo fincionário é a transferência, para qualquer instituto adequado, dos menores que, nas classes de primeira infância, tenham atingido os sote anos, idade de tolerância nas referidas classes.
+
+Art. 3.º Os provimentos das vagas, que ocorram nos semi-internatos de Lisboa, serão feitas independentemente de concurso e à medida que tais vagas forem ocorrendo.
+
+O Ministro do Interior assim o tenha entendido e faça do AUL6.— Bernardino Machado — A... R. A... ibeiro. ma 616

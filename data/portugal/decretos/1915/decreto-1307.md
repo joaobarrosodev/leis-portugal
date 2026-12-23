@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1307-1915-284574
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1307-1915-284574
+  content_url: https://files.diariodarepublica.pt/1s/1915/02/02600/01520152.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 238782333f1b94fb8ac8cfc495ec01e4d56c729b6f15da31eee0e8e0ee3ee110
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:36Z'
+  checked_at: '2026-12-23T19:04:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1307
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/02600/01520152.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/02/02600/01520152.pdf)
+
+Atendendo às circunstâncias extraordinárias que se estão dando na província de Angola: o
+
+Hei por bom, sob proposta do Ministro das Colônias, com fundamento na. lei n.º 275, publicada em 8 de Agosto último, e tendo óuvido o Conselho de Ministros, decretar que no Ministério das Finanças seja aberto a favor do das Colónias um crédito: extraordinário da quantia de 1:300.000$, a inscrever na despesa extraordinária do orcamento do segundo dos referidos Ministórios para o presente ano económico de 1914-1915, constituindo o artigo 9.º do capítulo 4.º, sob a rubrica «Despesas a fazer por conta da colónia de Angola motivadas pelo seu estado anormal», importância que deve dar entrada na contado depósito da dita colónia, existente na Caixa Geral de De: pósitos e Instituições de Providência.
+
+O Presidente do Ministério e Ministro da Guerra e os Ministros das demais Repartições assim o tenham enten-«dido e façam executar. Dado nos Paços do Govêrno da República, e publicado em 8 de Fevereiro de 1915. — Manuel de Arriaga— Joaquim Pedro Pimenta de Castro—
+
+Perde grgraa 4,
+
+P... G... T... — Guilherme Alves Moreira — Herculano Jorge Galhardo — José Joaquim Xavier de Brito — José Jerónimo Rodrigues Monteiro — J... N... da Ponte— Teófilo José da Trindade — Manuel Goulart de Medeiros. ——aDece-—

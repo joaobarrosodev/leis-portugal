@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10083-1924-555381
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10083-1924-555381
+  content_url: https://files.diariodarepublica.pt/1s/1924/09/20600/12931293.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:46:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: d525f704db60573b3fc740d2b9d1454b8df65c868cef9fbd11cc0d33e8e9d2a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:46:02Z'
+  checked_at: '2026-12-23T19:04:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10083
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/20600/12931293.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/20600/12931293.pdf)
+
+Tendo encarecido os artigos de vestuário e todos os mais indispensáveis à vida, bem como os livros, que para os estudantes constituem uma importante despesa;
+
+Considerando que os aspirantes da Escola Militar, da Escola Naval é Éscola Auxiliar de Marinha são os únicos militares que nada beneficiaram com a publicação da lei n.º 1:452, de 20 de Julho de 1928;
+
+Considerando de toda a justiça alterar os quantitativos de melhoria fixados no decreto n.º 8:698$, de modo a tornar os aspirantes alunos também compartes dos aumentos de vencimentos dltimamente concedidos, visto já existir 0 internato na Escola Naval nas mesmas condições do da Escola Militar : .
+
+Hei por bem, usando da competência que me confere o artigo 43.º da lei n.º 1:355, de 15 de Setembro de 1922, decretar o seguinte :
+
+Artigo 1.º Os quantitativos da melhoria mensal fixados nos artigos 1.º e 2.º do decreto n.º 8:693, de 6 de Março de 1923, passam desde o dia 1 de Julho do corrente ano a ser os seguintes:
+
+Para os aspirantes alunos de todos os anos da Escola Militar, Escola Naval e Escola Auxiliar de Marinha — 3002.
+
+Art. 2.º Para Os outros vencimentos continuam em vigor as disposições do decreto n.º 8:693, de 6 de Março de 1928.
+
+Art. 3.º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham éntondido e façam executar. Prços do Govêrno da República, 11 de Setembro de 1924. — MAxvEL TEixEIRA GOves — Alfredo Rodrigues Gaspar — João Catanho de Meneses — Daniel Jusé Rodrigues — Ernesto Maria Vieira da Rocha -— Fernando Augusto Pereira da Silva — Vitorino Henriques Godinho — Henrique Sátiro Lopes Pires Monteiro — Álvaro Amtónio de Bulhão Pato — Antônio de Abranches Ferrão — Rodolfo Xavier da Silva-— António Alberto Torres Garcia.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10294-1924-559839
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10294-1924-559839
+  content_url: https://files.diariodarepublica.pt/1s/1924/11/25600/17131713.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:56:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 13214fc3448050ad572fdff396c780d89dd727d404df2cedf0348260fd902292
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:56:38Z'
+  checked_at: '2026-12-23T19:04:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10294
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25600/17131713.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/25600/17131713.pdf)
+
+* Sob proposta do Ministro da Justiça e dos Cultos e nos termos do artigo 104.º da lei de 20 de Abril de 1911: hei por bem decretar que à Janta da Freguesia de Podentes, concelho de Penela, distrito de Coimbra, gejam cedidos, a título definitivo, para instalação da sua salx de sessões, arquivo, secretaria e do pôsto do registo civil, a antiga residência paroquial e os terrenos denominados L... do Passal, que confrontam do norte com a C... P..., do sul com um valado que separa as ditas L... do Passal do adro da igreja paroquial e com o cemitério, tendo a área aproximada de 1:000 metros quadrados.
+
+A cessionária pagará, como indemnização e para os efoitos do citado artigo 104.º, à Comissão Central de Execução da Lei da Separação, por intermédio da 'sua delegada no concelho de Penela, a quantia de 1.000$, logo após a publicação dêste decreto, que será declarado sem efeito, sem que a entidade cessionária fique com direito a qualquer restituição ou indemnização, se aos bens cedidos for dada aplicação diferente da consignada.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 15 de Novembro de 1924. — MAmuEL TEIXEIRA GOMES — João Catanho de Meneses.

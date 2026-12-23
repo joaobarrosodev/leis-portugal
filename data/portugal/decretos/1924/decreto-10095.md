@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10095-1924-555409
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10095-1924-555409
+  content_url: https://files.diariodarepublica.pt/1s/1924/09/20900/13241324.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:46:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 87a2d95d29b4ac67b55485a9caa5462527b76623af4fefa880ed91aadf51d92d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:46:08Z'
+  checked_at: '2026-12-23T19:04:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10095
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/20900/13241324.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/09/20900/13241324.pdf)
+
+“- Considerando que na armada existem especialidades «une demandam uma grande preparação em Cursos espe-«<L... e técnicos, para as quais convém atrair o maior número de praças após a sua obrigação de. serviço, 'CUrsos «que requerem muito tempo para se adquirirem; .. - Considerando que para a defesa nacionsi, no queitoca aos serviços da armada, é de absoluta necessidade procurar-se manter no efectivo dessas especialidades o nús mero de praças preciso para a boa e completa regalaridade dêsses serviços ;
+
+Considerando que o serviço de segurança é daqueles que requerem uma máxima dedicação pela ordem pública, serviço 8sse que é cheio de perigos e que exige uma abnegação extraordinária por parte dos seus agentes ;
+
+Considerando que o serviço fiscal é de entre todos um dos que mais concorrem para a boa execução de todos eles, já por acautelar- as receitas do Estado, já por promover a normalização dos serviços públicos, o que exige também por parte dos seus agentes um alto grau de abnegação e de honestidade; e
+
+Atendendo a que só se poderão atingir tais objectivos remunerando-se convenientemente o pessoal encarregado de tais serviços de defesa, de polícia e de fiscalização:
+
+Hei por bem, usando da autorização concedida ao Govêrno pela alínea 5) do artigo 16.º da lei n.º 1:668, de 9 do corrente mês, e sob proposta do Presidente do Ministério e Ministro do Interior.e dos Ministros das Finanças e da Marinha, decretar o segninte:
+
+Artigo 1.º As percentagens à aplicar aos vencimentos das praças abaixo indicadas, da armada, guarda fiscal e guarda nacional republicana, para o cálculo de melhoria de vencimentos, passam a ser as seguintes:
+
+Armada a) Classes de aviação, submersíveis, fogo, telegrafistas, artilheiros, torpedeiros, instrutores gerais e manobra: '
+
+Cabos, primeiros e segundos marinheiros, fogueiros e chegadores. . . cu cc cc cr 65 " b) Ontras glasses:
+
+Cabos, primeiros e segundos marinheiros e equiparados. cc cccacccreccra cc. 80 c) Primeiros grumetes e equiparados. . . .. 50
+
+Guarda fiscal
+
+Primeiros e segundos cabos e soldados. . . ... 56
+
+Guarda nacional republicana
+
+Primeiros e segundos cabos, soldados e equiparados 66
+
+Art. 2.º À melhoria de que trata o artigo anterior 6 abonada a partir de 1 de Julho do corrente ano.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das Finanças e da Marinha assim o tenham entendido e façam executar. Pagos do Govêrno da República, 16 de Setembro de 1924. — M... T... G...-Mes — Alfredo Rodrigues Gaspar — João Catanho de Meneses — D... J... Kodrigues — Eresto Maria Vieira da Rocha — Fernando Augusto Pereira da Silva— Vitorino Henriques Godinho — Henrique Sátiro Lopes Pires Monteiro — Álvaro António de Bulhão Pato — A... de branches F... — Rodolfo Xauier da Silva — A... . A... .... G..., o

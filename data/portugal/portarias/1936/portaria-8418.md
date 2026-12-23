@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (4 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8418-1936-691444
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8418-1936-691444
+  content_url: https://files.diariodarepublica.pt/1s/1936/04/08900/04300433.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f55a4c3dbf006bc5c92260fdc54967da43e128a1963b27fd076000ce4b7f8f90
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,104 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:32Z'
+  checked_at: '2026-12-23T19:05:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8418
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/04/08900/04300433.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/04/08900/04300433.pdf)
+
+Tornando-se necessário publicar novamente o mapa dos troços das estradas que ficam incluidas na classifcação de estradas nacionais a adicionar à tabela publicada em 29 de Maio de 1929, mapa que foi anexado ao decreto n.º 23:239, de 20 de Novembro de 1983, com a designação de «Mapa A»: manda o Govêrno da República Portuguesa, pelo Ministro das Obras Públicas e Comunicações, novamente publicar o referido «Mapa A».
+
+Ministério das Obras Públicas e Comunicações, 17 de Abril de 1936. — O Ministro das Obras Públicas e Comunicações, Joaquim José de Andrade e Silva Abranches.
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]
+
+asa»
+
+Actual designação do trôço de estrada .
+
+A... À... U... A... VM OO... ana 8 a o
+
+Nova.
+
+a o cc elTe vo xr ge pos P... da E N assado MMC
+
+PAO) dd UA tia Mi G... | Alibito o dho
+
+N. 40).
+
+Estrada para a estação da Mealhada ..
+
+Estrada para a mata do Buçaco .. ...
+
+Estrada para os banhos do Luso . ....
+
+Estrada para a Cruz Alta (Buçaco) . +...
+
+Estrada das Portas de Serpa (Buçaco). ..
+
+Oliveira de Azeméis à Farrapa (antiga E.
+
+D. 65).
+
+Estrada da Curia . cc cc
+
+Sosa à Palhaça (antiga E. D. 78)...
+
+Antiga E. D. 102 +... cce.
+
+(Palhaça).
+
+Estrada de Samodãis à Régua ......
+
+estação da Régua (E. N. 7-1.º). Antigo ramal da E. D.85. . .......
+
+8-1.
+
+Antiga E.D.95. . cc.
+
+E. N. 39-2.º).
+
+E. S. da Oliveirinha, por S. Gemil, a P... G....
+
+E. M. para a estação de Mortágua. . ...
+
+E. M. para a estação de Canas-Felgueira
+
+E. M. para a estação de Contenças e para
+
+Abranhosa-a-Velha. nhosa-a-Velha. n E. M. para a estação de Carregal do Sal. .
+
+Nabais à estação de Gouveia . +... +.
+
+E. M. para as Penhas Douradas .....
+
+de M...).
+
+Estrada para a estação do Fundão
+
+Estrada para Cantanhede . .. o.
+
+Tocha à Amicira +... ccccccc o
+
+Condeixa à estação de Taveiro . . +...
+
+Coimbra a Penela (autiga E. D. 118)
+
+Serventia para o apeadeiro dos Casais. . .
+
+Serventia para a estação de Ceira ..
+
+Estrada para o Sanatório da colónia portumansa dA tua gsl

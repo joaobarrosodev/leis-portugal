@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35475-1946-337634
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35475-1946-337634
+  content_url: https://files.diariodarepublica.pt/1s/1946/01/02100/00690069.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:37:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 42fed2b4ba617990032b8c1df1880552a9145b589421b5f2ec50b9a045b193ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:37:35Z'
+  checked_at: '2026-12-23T19:05:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35475
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/01/02100/00690069.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/01/02100/00690069.pdf)
+
+A Câmara Municipal de Ílhavo requereu o reconheci mento da utilidade pública e urgência da expropriação, que se torna necessária, dos terrenos destinados à construção, na froguesia da Gafanha da Iincarnação, de um edifício escolar do Plano dos Centenários.
+
+Correu o processo os seus devidos termos e obteve pareceres favoráveis do Consolho Superior de Obras Públicas e do Ministro da Justiça.
+
+E porque o Conselho de Ministros, pur seu despacho de 22 do corrente, reconheceu a utilidade pública e urgência da expropriação de que se trata;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º E autorizaia a Câmara Municipal de Ílhavo a expropriur, por utiiidade pública urgente e nos termos do decreto com forca de lei n.º 17:508, de 22 de Outubro de 1920, com destino à construção de um edifício escolar do Plano dos Centenários na freguesia da Gafanha da Encarnação, os seguintes lotes de terreno, sitnades na referida freguesia:
+
+a) De 582"2,50, pertencento a A... F... C... e outros. confroutundo do norte com António camarárias e do poente com o mesmo proprietário ;
+
+b) De 787"2,50, pertencente a A... F... F..., confrontando do norte com J... M... N... R... e outros, do sul com o anterior, do nascente com estrada municipal e do poente com o mesmo proprietário;
+
+c) De 825 metros quadrados, pertencente a J... M... N... R... e outros, confrontando do norte com M... N... R..., do sul com o anterior, do nascente com estrada municipal e do poente com o mesmo proprietário ;
+
+d) De 305 metros quadrados, pertencente a M... N... R..., confrontando do norte e poente com o mesmo proprietário, do sul com o anterior e do nascente com a estrada municipal.
+
+Art. 2.º A fixação dos prazos para início e conclusão das obras pertence à Direcção Geral dos Edifícios o Monumentos Nacionais, a quem incumbe a construção do edifício.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da Ropública, 29 de Janeiro de 1946. — AxTÓNIO Óscar DE Fragoso CARMONA — “Íntónio de Oliveira Salazar.

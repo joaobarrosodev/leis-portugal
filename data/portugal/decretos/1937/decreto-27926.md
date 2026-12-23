@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27926-1937-427592
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27926-1937-427592
+  content_url: https://files.diariodarepublica.pt/1s/1937/08/18000/07940794.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:26:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 20352b294c8e8f24e9215dfdbf2a8776ee07e1bd70286c929551a71c3f37451d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:26:05Z'
+  checked_at: '2026-12-23T19:05:11Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27926
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18000/07940794.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/08/18000/07940794.pdf)
+
+Considerando que, por alvará de 30 de Novembro de 1906, foi dada a I... J... C... R... a concessão de licença para explorar a nascente de águas minerais denominada Monte Banzão, situada na freguesia de Colares, concelho de Sintra, distrito de Lishoa;
+
+Considerando que o concessionário I... J... C... R... requere o abandono da concessão da referida nascente, nos termos da lei.vigente;
+
+Visto o artigo 35.º do decreto-lei n.º 15:401, de 17 de Abril de 1928;
+
+Visto o parecer do Conselho Superior de Minas e Serviços Geológicos (Secção de Hidrologia);
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo único. É declarada abandonada a concessão da nascente de águas minerais denominada Monte Banzão, situada na freguesia de Colares, concelho de Sintra, distrito de Lisboa, podendo ser novamente concedida, em conformidade com o disposto nos artigos 69.º e 70.º do decreto-lei n.º 15:401, de 17 de Abril de 1928.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 4 de Agosto de 1937. — Axvóxio Óscar DE FRAGosO CARMONA -— António de Oliveira Salazar — Pedro Teotónio Pereira.

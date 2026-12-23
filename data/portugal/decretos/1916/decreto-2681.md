@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2681-1916-259379
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2681-1916-259379
+  content_url: https://files.diariodarepublica.pt/1s/1916/10/21200/09530954.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:14:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0d18c111fc34d41a72083d1feda7199687f3d6c6217fc0fd8b30a89581a592cf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:14:21Z'
+  checked_at: '2026-12-23T19:04:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2681
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21200/09530954.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21200/09530954.pdf)
+
+Sendo de urgente necessidade que, para assegurar o bom funcionamento da administração da província de Angola, se complete a instalação das suas circunscrições civis e capitanias mores, conforme representou 0 governador geral da mesma província;
+
+Ouvido q Conselho de Ministros e
+
+Usando da taculdade concedida ao Govêrno pelo artigo 87.º da Constituição Política da República Portuguesa: hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º É autorizada no ano económico de 1916-1917 a aplicação da quantia de 1.500$ a despesas que forem necessárias para complemento da instalação das circunscrições civis e capitanias mores da província de Angola.
+
+Art. 2.º Fica revogada à legislação em contrário.
+
+O Ministro das Colónias assim o tenha entendido é faço executar. Pagos do Governo da República, 20 do Outabro de 1916. — BegxagDixo MACHADO — António José de Almeida. — tro a

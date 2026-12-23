@@ -28,7 +28,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40883-1956-298450
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40883-1956-298450
+  content_url: https://files.diariodarepublica.pt/1s/1956/11/25800/18431844.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:07:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 861400375ce1e17ec2bf29dbfc53acc41457bfd029863f3612543fdd2c74f752
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +75,74 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:07:56Z'
+  checked_at: '2026-12-23T19:05:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40883
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/11/25800/18431844.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/11/25800/18431844.pdf)
+
+Convindo fixar por forma razoável e justa a remuneração dos conservadores privativos do registo da propriedade automóvel e dos conservadores do registo predial quando tenham a seu cargo aquele serviço;
+
+Sendo necessário dotar com o pessoal que o seu movimento exige as Conservatórias Privativas do Registo da Propriedade Automóvel de Luanda e Lourenço Marques e as Conservatórias do Registo Predial das comarcas da Beira e Lourenço Marques;
+
+Sendo conveniente reduzir, por excessivo, o estágio que se vem exigindo, para a sua admissão a concurso para juízes de direito, aos delegados do procurador da República nomeados ao abrigo do Decreto n.º 35 567, de 30 de Março de 1946;
+
+Ouvido o Conselho Ultramarino e havendo urgência na publicação deste diploma;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º Os artigos 4.º e 6.º do Decreto n.º 39 281, de 2 de Junho de 1953, passam a ter a seguinte redacção:
+
+Art. 4.º Os serviços do registo da propriedade automóvel serão desempenhados, em regra, pelo conservador do registo predial da respectiva comarca, ficando os respectivos emolumentos sujeitos ao regime a que se refere o artigo 224.º do Código do Registo Predial.
+
+Art. 6.º Os conservadores privativos do registo da propriedade automóvel e seus substitutos serão remunerados pela forma prescrita, respectivamente, no artigo 26.º, n.º 1.º, e no § único do artigo 13.º do Código do Registo Predial.
+
+Art. 2.º São estabelecidos os seguintes quadros de pessoal auxiliar:
+
+1.º Na Conservatória Privativa do Registo da Propriedade Automóvel de Luanda:
+
+1 ajudante;
+
+4 aspirantes;
+
+1 dactilógrafa;
+
+1 servente de 1.º classe.
+
+2.º Na Conservatória Privativa do Registo da Propriedade Automóvel de Lourenço Marques:
+
+1 ajudante;
+
+2 aspirantes;
+
+1 dactilógrafa;
+
+1 servente de 1.º classe.
+
+Art. 3.º Os ajudantes das conservatórias privativas do registo da propriedade automóvel possuirão a habilitação do 2.º ciclo dos liceus ou equiparada e serão nomeados mediante concurso documental perante a Procuradoria da República, aberto na respectiva província, pelo prazo de trinta dias.
+
+Art. 4.º Os ajudantes das conservatórias privativas do registo da propriedade automóvel têm competência para desempenhar todo o serviço da conservatória, não podendo, todavia, assinar actos de registo, e serão Temunerados como os funcionários dos outros quadros da administração ultramarina, ficando, para tal efeito, incluídos na categoria N do artigo 90.º do Estatuto do Funcionalismo Ultramarino, aprovado pelo Decreto n.º 40 708, de 31 de Julho de 1956.
+
+Art. 5.º É criado em cada uma das Conservatórias do Registo Predial das comarcas de Lourenço Marques e Beira um lugar de aspirante.
+
+Art. 6.º Os serviços do registo comercial da comarca de Lourenço Marques passarão a ser desempenhados . pelo conservador privativo do registo da propriedade automóvel, nos termos do artigo 224.º do Código do Registo Predial.
+
+Art. 7.º É reduzido para dois anos o tempo de serviço efectivo em comarcas do ultramar que o Decreto n.º 87 741, de 20 de Janeiro de 1950, exige aos delegados do procurador da República nomeados ao abrigo do Decreto n.º 35 567, de 30 de Março de 1946, para a sua admissão a concurso para juízes de direito.
+
+Art. 8.º Ficam os Governos das províncias de Angola e Moçambique autorizados a abrir, observadas as disposições legais aplicáveis, os créditos especiais necessários para suportar os encargos resultantes da execução deste decreto, servindo de contrapartida as disponibilidades orçamentais,
+
+Publique-se e cumpra-se como nele se contém. Paços do Governo da República, 27 de Novembro de 1956. — Francisco Higino CRAavEIRO Lopes — Antómio de Oliveira Salazar — Raul Jorge Rodrigues Ventura.
+
+Para ser publicado no Boletim Oficial de todas as províncias ultramarinas. — R. Ventura.

@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/10227-1942-339656
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/10227-1942-339656
+  content_url: https://files.diariodarepublica.pt/1s/1942/10/24400/12591259.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:07:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0324c96b53ab5b5dabbd4c01c6fe92547ee21dc3a929b7fc660b6018803a0c74
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,88 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:07:18Z'
+  checked_at: '2026-12-23T19:05:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 10227
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/24400/12591259.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/24400/12591259.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mi-. nistro da Marinha, fixar a lotação do navio petroleiro S... B..., com o pessoal seguinte:
+
+, Oficiais
+
+Capitão de fragata ou capitão-tenente .. 1
+
+Capitão-tenente ou primeiro tenente. .. 1
+
+Primeiro tenente ou segundo tenente. .. 1
+
+Segundo tenente . .......... 1
+
+Segundo tenente médico. ....... 1
+
+Primeiro ou segundo tenente engenheiro maquinista. ....ccccc... 1
+
+Segundo tenente ou sub-tenente de administração naval. +. ...cccc.. 1 7
+
+1.º brigada
+
+Primeiro ou segundo sargento artilheiro 1
+
+Primeiros ou segundos artilheiros . . .. 2 3
+
+2.º brigada
+
+Primeiro sargento condutor de máquinas 1
+
+Primeiros ou segundos sargentos condutores de máquinas . ......... 3. Cabo fogueiro . ..cccclclll.
+
+Primeiros ou segundos fogueiros .... 6
+
+Grumetes fogueiros. . ........ 3
+
+Cabo torpedeiro ........... 1a
+
+Primeiros ou segundos torpedeiros ... 2
+
+Cabo telegrafista . . ......c... 1
+
+Primeiros ou segundos telegrafistas . .. 3 9
+
+3.º brigada
+
+- Primeiros ou segundos sargentos de ma- .
+
+nobra. ....ccccclcc.. 2
+
+Cabo de manobra. . ......... 1
+
+Primeiros ou segundos marinheiros (a). .
+
+Primeiros grumetes. ........cc +
+
+Primeiro ou segundo sargento enfermeiro 1
+
+Primeiro despenseiro . ........ 1
+
+Primeiro cozinheiro. ......... 1a
+
+Segundo cozinheiro . . .....c..c. 1
+
+Primeiro criado. . . ... PP |
+
+P.... .:..ccccccccc. a 17
+
+Total. . cc... 48 (a) Dois dos marinheiros deverão ser sinaleiros. . Ministério da Marinha, 21 de Outubro de 1942. —' O Ministro da Marinha, Manuel Ortins de Bettencourt.

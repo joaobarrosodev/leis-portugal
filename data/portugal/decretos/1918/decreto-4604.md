@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4604-1918-171302
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4604-1918-171302
+  content_url: https://files.diariodarepublica.pt/1s/1918/07/15700/12491249.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:17:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9b3882bcc6ce78ba145aed8d325941f54d8609605d8723a311e0d352c6f5fdd9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:17:56Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4604
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15700/12491249.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/07/15700/12491249.pdf)
+
+Considerando que os livros e outras publicações enviadas à Secretaria de Estado -do Interior, em cumpri- | mento da lei de imprensa, pela intima organização do arquivo que os recebe ficam fora do alcance dos leitores;
+
+Considerando que urge providenciar no sentido da maior valorização destas espécies; -
+
+Tendo em vista o fim altamente educativo da Biblioteca Popular de Lisboa, recentemente criada pela Secretaria de Estado da Instrução Pública;
+
+Em nome da Nação, o Governo da República Portuguesa decreta, e eu promulgo, para valer como léi, o seguinte: a
+
+Artigo 1.º Todos os exemplares de livros, revistas, ilustrações, jornais e outros trabalhos impressos que, recebidos em cumprimento da lei da imprensa, sc encontram no arquivo da Secretaria de Estado do Interior, bem como quaisquer outras publicações existentes no mesmo arquivo, € que não interessam aos serviços da mesma Secretaria, passam à Secretaria de Estado da Instrução Pública, a fim de darem entrada na Biblioteca Popular de Lisboa. .
+
+“ Art. 2.º Os exemplares de todas as publicações não periódicas que, em virtude da legislação vigente, ingressem no arquivo da Secretaria dé Estado do Interior, ficam sendo propriedade da Biblioteca Popular de Lisboa, e para cla transitarão no último dia de cada mês, depois dé devidamente registados.
+
+Art. 3.º As entradas das publicações periódicas diárias fazem-se; directamente, na Biblioteca Popular de Lisboa, c serão comunicadas mensalmente, pelo director da Biblioteca Popular de Lisboa, ao arquivista da Secretaria de Estado do Interior.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que todas as autoridades, a quem o conhecimento e a excenção do presente decreto com fórça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Secretário de Estado do Interior o faça publicar. Paços do Govêrno da República, 12 de Julho de 1918. — S... Paris. — João Tamagnini de Sousa Barbosa — Alberto Osório de Castro — Amilcar de Castro Abreu e Mota — Joaquim do Espirito Santo Lima — Joaquim Aendes do Amaral — Alexandre José Botelho de Vasconcelos e Sá-José Alfredo Mendes de Magalhães — Eenrique Forbes de Bessa — Eduardo Fernandes de Oliveira.

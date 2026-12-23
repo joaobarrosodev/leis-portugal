@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21704-1932-598518
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21704-1932-598518
+  content_url: https://files.diariodarepublica.pt/1s/1932/10/23400/19981998.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:53:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f28d1738f002167d65c03a440727f891bda13d279299cee3b16d36db4f3c033e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:53:45Z'
+  checked_at: '2026-12-23T19:05:04Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21704
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/23400/19981998.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/10/23400/19981998.pdf)
+
+Tendo surgido dúvidas sôbre a interpretação a dar quanto aos aboncs a fazer aos membros que compõem as delegações do continente e ilhas e das cólôbias que fazem parte da representação portuguesa às -Conferôn-. cias Telegráfica e Radiotelegráfica Internacionais de Madrid, a que se refere o decreto n.º 21:640, de 19: de Agosto último ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros da Querra, da Marinha, das Obras Públicas e Comunicações e das Colónias, em. aditamento ao artigo 1.º do aludido decreto n.º 21:640:
+
+Hei por bem decretar o seguinte:
+
+A ajuda de custo por deslocação a abonar aos presidentes das delegações será de 3 libras diárias e para os outros vogais de 2 libras também diárias. O funcionário J... M... V... G..., designado pela Embaixada de Portugal para fazer parto da delegação do Ministério das Colónias, como representante das administrações das colónias da Índia, Macau e. Timor, não terá direito a-ajuda de custo.
+
+As ajudas de custo serão pagas désde o dia da partida até-o dia da chegada. -
+
+Além dessa ajuda de custo, os funcionários que compõem as delegações torão direito aos seus respectivos vencimentos e transportes.
+
+Os Ministros da Guerra, da Marinha, das Obras Páblicas é Comunicações e das Colónias assim o tenham entendido e façam executar. Paços do Govêrno da República, 19 de Setembro de 1932. — AnTÓNIO ÓSCAR DE Fragoso Carmona — Daniel Rodrigues de Sousa — Antdal de Mesquita Gutmaráis — Duarte Pacheco — Manuel Rodrigues Júnior.

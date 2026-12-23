@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42776-1959-441942
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42776-1959-441942
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/29700/20852085.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:46:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c0d25a02eba8e69a10d918f94e2f487603ea2ee49cb69997076f74000c003170
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:46:10Z'
+  checked_at: '2026-12-23T19:05:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42776
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29700/20852085.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29700/20852085.pdf)
+
+Tendo sido adjudicado à firma Sociedade Luso- Eléctrica, L.ºº, com sede em L..., na C... M... A... 1... 1... 0... fornecimento de dois grupos electrogéneos Crossley-Diesel;
+
+Considerando que a despesa resultante se comporta no ano económico de 1960;
+
+Tendo em vista o disposto no artigo 22.º e seu § 1.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º E autorizado o conselho administrativo da Direcção do Serviço de Material da Força Aérea a celebrar contrato no presente ano económico com a firma Sociedade Luso-Eléctrica, L.'*, para o fornecimento de dois grupos electrogéneos Crossley-Diesel;
+
+Art. 2.º O encargo total deste contrato importa em 1:500.000$ e será liquidado no ano económico de 1960.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Dezembro d: 1959. — Américo Deus Ropricues THomaz — Antómio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — António Manuel Pinto Barbosa.

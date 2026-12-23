@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29445-1939-424917
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29445-1939-424917
+  content_url: https://files.diariodarepublica.pt/1s/1939/02/03700/01080108.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:23:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4af80bbf2371ebaf428c1b2d9091470bd51bfd13e6a4d1a5f739427c724fe80e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:23:29Z'
+  checked_at: '2026-12-23T19:05:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29445
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/02/03700/01080108.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/02/03700/01080108.pdf)
+
+A Câmara Municipal da Guarda representou ao Govêrno sôbre a conveniência de ser decretada a expropriação urgente da metade das águas da emergência chamada L... M..., situada na Q... M..., na freguesia de Vale de Estrêla, do concelho da Guarda, pertencente à viúva é herdeiros do Dr. C... M... S... S... B..., visto a expropriação da outra metade das águas haver sido ajustada amigavelmente entre a Câmara e o proprietário, capitão J... D... M... M....
+
+Às águas em questão destinam-se ao abastecimento da cidade da Guarda, prevendo-se o seu aproveitamento no projecto de melhoramentos das captações da Montanheira, aprovado pelo Govêrno e comparticipado pelo Fundo de Desemprêgo.
+
+Sendo inteiramente justa a pretensão da Câmara Municipal da Guarda, resolve o Govêrno atendê-la.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É declarada de utilidade pública urgente, nos termos e para os efeitos do artigo 2.º do decreto-lei n.º 24:859, de 7 de Javeiro de 1935, a expropriação de metade das águas da emergência chamada L... M..., com a localização definida na planta junta ao processo, situada na Q... M..., na freguesia de Vale de Estrêla, do concelho da Guarda, pertencente à viúva e herdeiros do Dr. C... M... S... S... B..., a fim de a Câmara Municipal da Guarda poder proceder aos trabalhos previstos no projecto, superiormente aprovado, da obra de melhoramento das captações da Montanheira para abastecimento de águas à cidade da Cruarda.
+
+Art. 2.º À conduta adutora das águas captadas atravessará a propriedade da viúva e herdeiros do Dr. C... M... S... S... B... pela forma prevista no respectivo projecto, sendo esta servidão regulada pelo artigo 20.º da organização dos serviços hidráulicos de 1 de Dezembro de 1892 e demais legislação aplicável.
+
+Publique-se e cumpra-se como nêle se: contém.
+
+Paços do Govêrno da República, 14 de Fevereiro de 1939. — AxróxiO Oscar DE Fragoso CARMONA — Antónto de Oliveira Saluzar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Duarte Pacheco.

@@ -27,6 +27,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11118-1925-214894
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11118-1925-214894
+  content_url: https://files.diariodarepublica.pt/1s/1925/10/21300/12721272.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:27:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 26e00c70252e5b0c9695c0a08cea5b69cfae2e294c4e5bf234bbde99dae01f38
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:27:59Z'
+  checked_at: '2026-12-23T19:04:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11118
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/21300/12721272.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/10/21300/12721272.pdf)
+
+Tendo-se a Junta Geral do distrito de Viana do Castelo responsabilizado pelas despesas .a fazer com a elevação a central do Liceu de G... V..., em V... do Castelo, estando assim cumpridas as disposições do artigo 1.º do decreto n.º 10:453, do 13 de Janeiro de 1995:
+
+Usando da faculdade que me confere o n.º 3.º do artigo 47.º da Constituição: Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro da Instrução Pública, decretar que o Liceu Nacional de Gonçalo Velho, em Viána do'Casteló, seja elevado à categoria de Liceu Central, com os cursos complementares do letras e de sciências. . -
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 3 de Outubro de 1925. ManvEL TEIXEIRA GOMES — João José da Conceição Camoesas.

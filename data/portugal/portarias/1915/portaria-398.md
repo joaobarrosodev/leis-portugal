@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/398-1915-410092
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/398-1915-410092
+  content_url: https://files.diariodarepublica.pt/1s/1915/06/12200/05750575.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:07:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb552f8b122245831a29528bbd037db5ff51a3996a7d463d5527953cc0c78214
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:07:06Z'
+  checked_at: '2026-12-23T19:05:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 398
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/12200/05750575.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/06/12200/05750575.pdf)
+
+Atendendo no que representou a Misericórdia do Pórto; Vistas as informações oficiais e o disposto no n.º 2.º do artigo 5.º do decreto de 25 de Maio de 1911:
+
+. Manda o Govêrno da República Portuguesa que a referida Misericórdia seja autorizada a aceitar o legado de 8.000$ nominais em inscrições, quo foi deixado pelo falecido bemfeitor, J... P... R..., ao Recolhimento de O... de Nossa Senhora da Esperança, administrado pela aludida instituição, e bem assim duas têrças partes dv remanescento da herança do mesmo J... P... R..., que ôste deixou à supracitada Misericórdia, nos termos das respectivas disposições testamentárias. .
+
+Dada nos Paços do Govêrno da República, e publicada em 28 de Junho do 1915. — O Ministro do Interior, José Augusto Ferreira da Silva.

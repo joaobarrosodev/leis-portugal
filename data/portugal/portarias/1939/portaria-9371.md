@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9371-1939-192780
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9371-1939-192780
+  content_url: https://files.diariodarepublica.pt/1s/1939/11/26600/11991199.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:16:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5ac43347770fea2638a2060e90b29032b19eadcb6f3ebf15007a286557a12d54
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:16:21Z'
+  checked_at: '2026-12-23T19:05:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9371
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/26600/11991199.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/11/26600/11991199.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Guerra, para conveniente execução das disposições do artigo 47.º de decreto-lei n.º 20:228, de 8 de Dezembro de 1938, de harmonia com as disposições dos artigos 252.º e 255.º do Código de Justiça Militar, que as funções de oficial de polícia judiciária da Legião Portuguesa, para o efeito do levantamento dos respectivos autos de corpo de delito a legionários, sio da competência dos oficiais do activo, da reserva, da reforma ou milicianos que prestem serviço na mesma Legião, os quais deverão dar conhecimento imediato dêsse facto aos seus respectivos comandantes distritais, que na sua qualidade de oficiais deverão remeter os autos à autoridade superior militar da região, para seu prosseguimento, nos termos do artigo 428.º do Código de Justiça Militar.
+
+Ministério da Guerra, 14 de Novembro de 1939. — O Sub-Secretário do Estado da Guerra, Fernando dos .S... C.... . '

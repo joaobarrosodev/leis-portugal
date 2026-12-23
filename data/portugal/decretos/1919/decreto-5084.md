@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5084-1919-237778
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5084-1919-237778
+  content_url: https://files.diariodarepublica.pt/1s/1919/01/00300/00190019.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:46:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 44cb5c3e99597df3008d8163c6fa71e364f22550e5f4ab6d6cb952d214826829
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:46:47Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5084
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/00300/00190019.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/01/00300/00190019.pdf)
+
+Atendendo a que cada unidade militar tom bandeira ou estandarte e sendo a guarda nacional republicana uma organização essencialmente militar, na qual constituem unidades os batalhões e os grupos de esquadrões:
+
+Em nome da Nação, o Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Cada batalhão da guarda nacional republicana terá uma bandeira, e o grupo de esquadrões da mesma guarda um estandarte, conforme o que, respectivamente para os regimentos de infantaria e cavalaria, estã estabelecido na legislação em vigor.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente deereto com fórça de lei pertencer, o cumpram e façam cumprir é guardar tam inteiramente como nele se contêm.
+
+Os Secretários de Estado de todas as Repartições o façam publicar. Paços do Govêrno da República, 27 de Novembro de 1918. — Smóxio Pais — António Bernardino Ferreira — Jorge Couceiro da Costa-—-Jeão Tamagrini de Sousa Barbosa — Altaro César de Mendonça — João do Canto e Custro Silva Antunes — Antônio Caetano de Abreu Freire Egas Moniz —Jodo Alberto Pereira de Azevedo Neves — Alexandre José Botelho de Vasconcelos e
+
+I Série —hNímero 3 MABEBETIITADTIRASMS 1 cc. 12850 “4 PENÇO UVAS CULTIVO UU ed E MI A... Semostro, cor... ses ; | cido de 301(5) de sâlo por cada um, devendo vir
+
+Do cc... 3800 |! acompanhados das respectivas importâncias. As DR A A 5550 | publicações literárias de quo se recebam É exem-
+
+| plares anenoiam-se gratuitamente.
+
+Sá-— José Alfredo Mendes de Magalhães — Henrique Fordes de Bessa— Eduardo Fernandes de Oliveira — José João Pinto da Cruz Azevedo.
+
+S... S... S...

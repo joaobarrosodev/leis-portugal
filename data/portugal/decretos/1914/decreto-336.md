@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/336-1914-663700
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/336-1914-663700
+  content_url: https://files.diariodarepublica.pt/1s/1914/02/03100/01250125.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:05:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8ac368869be19940d129ed8fd4bd7bf2816f37d78f2199c2318defc4056f21d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:05:37Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 336
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/02/03100/01250125.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/02/03100/01250125.pdf)
+
+Tendo o proprietário abaixo designado requerido, em conformidade com o artigo 29.º da parte vI do decreto de 24 de Dezembro de 1901, e 253.º do regulamento do regime florestal aprovado por decreto de 24 de Dezembro de 1908, a submissão ao regime de simples polícia florestal das suas propriedades abaixo mencionadas ;
+
+Considerando que, por parte das estações competentes, foi reconhecida a conveniência da sua sujeição Aquele regime, não só por a sua área arborizada exceder a ocupada pela cultura arvense, como para conservação e aumento da densidade do núcleo florestal já existente e arborização de terreno até hoje inculto, e sob proposta do Ministro do Fomento: :
+
+Hei por bem decretar a submissão ao regime de simples polícia florestal das herdades denominadas Vila Ruivo e Barroso, formando um agregado da: superfície de 401",72, pertencente a J... R... R... e sito no distrito de Beja, concelho de Moura, freguesia do So-. bral da Adiça.
+
+— JFste agregado, constituído por 375",96 de azinhal, 42,18 arborizados com zambujeiros, 0",68 de olival, 74,24 de mato, 72,92 de pousio, 31,46 de cultura arvense, 2»,28 ocupados por edificações, eiras e rio, tem por vedação natural em dois têrços da sua extrema pelo lado sul o curso do rio.
+
+O seu proprietário fica obrigado a arborizar no prazo 3 máximo de cinco anos toda a superfície de mato, ou sejam 7º,24, a proceder a limpezas para aumento da densidade dos 875",96 de azinhal, a conservar toda a mais arborização existente, a colocar nos limites da propriedade, e visíveis de um ponto ao outro, taboletas com letreiros indicativos da data do decreto de submissão ao regime florestal, a sujeitar-se à fiscalização do pessoal dos Serviços Florestais, e assumir o encargo de manter um guarda florestal auxiliar nomeado pelo director geral da agricultura.
+
+Para os efeitos da execução da polícia nesta propriedade, o presente decreto só surtirá efeito, decorrido o prazo de trinta dias, a contar da data da afixação dos respectivos editais regulamentares, nos lugares públicos do estilo, do concelho e da freguesia da situação da propriedade. .
+
+O Ministro do Fomento assim o tenha entendido e faça executar. Dado nos Paços do Govêrno da República, e publicado em 28 de Fevereiro de 1914.= Manuel de Arsiaga == Aquiles Gonçalves Fernandes. fa)

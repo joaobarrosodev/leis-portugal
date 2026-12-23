@@ -29,6 +29,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21431-1932-560635
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21431-1932-560635
+  content_url: https://files.diariodarepublica.pt/1s/1932/07/15200/13591359.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:58:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c5ce2e9b4eca849ddc7964a1c286f87f48d69e8fcd79048fe4fb301e4c173945
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:58:24Z'
+  checked_at: '2026-12-23T19:05:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21431
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/07/15200/13591359.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/07/15200/13591359.pdf)
+
+F... G... S... J..., guarda da polícia de segurança pública, condutor de automóvel ao serviço da mesma polícia, foi, em 10 de Agosto de 1931, condenado na pena de oito anos de prisão maior celular, seguida de doze de degrêdo, ou na alternativa de vinte e cinco de degrêdo, pelo crime de homicídio voluntário na pessoa de A... G... S..., por sentença do tribunal colectivo do 1.º juízo criminal de Lisboa.
+
+Passados meses, em seguida a novas investigações, foram pronunciadas pelos crimes de perjúrio e falsas declarações algumas testemunhas em cujo depoimento certamente se fundamentou a sentença condenatória, e foi também pronunciado J... R..., pulidor, que se nido aquele mesmo F... G... S... J....
+
+As testemunhas perjuras e outras identificaram como criminoso êste últimamente pronunciado, o que criou ao G... S... uma situação deveras delicada.
+
+Sendo de demorada e incerta aplicação o disposto no artigo 699.º do Código do Processo Penal, mas, reclamando a consciência e a justiça públicas uma determinação enérgica que restitua à liberdade, -pelo menos provisória, o condenado F... G... S... J... ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 3.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros de todas as Repartições :
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º É concedida a F... G... S... J... a suspensão da execução da sentença que o condenou no 1.º juízo criminal de Lisboa pelo crime de homicídio voluntário na pessoa de A... G... S..., devendo ser imediatamente restituído à liberdade e aguardando sem caução o julgamento de J... R..., pronunciado agora pelo mesmo crime, do declarante e das testemunhas pronunciadas por falsas declarações e perjúrio.
+
+Art. 2.º É revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam exccutar, Dado nos Paços do Govêrno da República, em 1 de Julho de 1932.— AnTÓNIO ÓSCAR DE Fragoso CARMONA — Domingos Augusto Alves da Costa Oliveira— Mário Pais de Sousa — José de Almeida Eusébio — António de Oliveira Salazar — Antônio Lopes Mateus — Luiz António de Magalhais Correia — João Antunes Quimaráis — Gustavo Cordeiro Ramos — Henrique Linhares de Lima,

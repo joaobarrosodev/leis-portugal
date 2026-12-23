@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23846-1934-463636
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23846-1934-463636
+  content_url: https://files.diariodarepublica.pt/1s/1934/05/11100/06060606.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:09:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dabadd6a26ceadf112f0d8dad3350eb4f6872ea1bbcc1bdd3380e00f02f4c0d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:09:15Z'
+  checked_at: '2026-12-23T19:05:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23846
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11100/06060606.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/05/11100/06060606.pdf)
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 108.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É cedida definitivamente à comissão administrativa da Câmara Municipal da cidade do Pórto para alinhamento de uma nova avenida na freguesia de Paranhos, do bairro oriental da mesma cidade, uma parcela de terreno do adro da igreja paroquial da referida freguesia, com a superfície total de 111 metros quadrados, como se vê da planta junta ao processo de cedência, mediante a indemnização única, para os efeitos do artigo 104.º da lei de 20 de Abril de 1911, de 850 por metro quadrado, que serão pagos à Comissão Jurisdicional dos Bens Cultuais, por intermédio da comissão sua delegada no bairro oriental do Pórto, logo após a publicação do presente diploma, ficando a cessionária obrigada a fazer à sua custa a vedação do adro e a colocar nela o portão de ferro actualmente existente na parte a ceder.
+
+Art. 2.º Esto decreto fica sem efeito, não sendo devida qualquer indemnização ou restituição à entidade cessionária, se ao terreno cedido fôr dada aplicação diversa da consignada, se a obra projectada não se concluir no prazo de um ano, contado desta data, ou se a indemnização fixada não fôr satisfeita como acima se determina.
+
+Publique-se e cumpra-se como nêle se contém.
+
+” Paços, do Govêrno da República, 14 de Maio de 1934. — AnTÓNIO Óscar DE Fragoso CARMONA — Manuel Rodrigues Júnior.
+
+CCT D..., 1 EPIC AS

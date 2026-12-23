@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3261-1917-497206
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3261-1917-497206
+  content_url: https://files.diariodarepublica.pt/1s/1917/07/12300/05610561.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:39:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 24434becdd9646950d359ff3934a976c3be4ff4e4dd96865534e5ef1835cd614
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -85,18 +89,30 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:39:29Z'
+  checked_at: '2026-12-23T19:04:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3261
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12300/05610561.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/07/12300/05610561.pdf)
+
+T... A... C... F... requerido nos termos do artigo 243.º do decreto de 24 de Dezembro de 1903, que aprovou o regulamento para a execução do regime florestal lhe seja permitida a substituição da cultura florestal pela agrícola, em 2:771 metros quadrados da sus propriedade incluída no polígono florestal da Covilhã e por êsse motivo sujeita ao regime florestal parcial;
+
+Tendo em atenção o parecer favorável do Conselho Superior Técnico da Agricultura e das estações oficiais competentes; e
+
+Sob proposta do Ministro do Fomento:
+
+Hei por bem decretar, nos termos do artigo 243.º e seus $$ 1.º e 2.º do decreto de 24 de Dezembro de 1903, já referido, que A... C... F... seja antorizado a substituir, em 2:771 metros quadrados na sua propriedade incluída no polígono florestal da Covilhã, a cultura florestal pela agrícola, consolidando devidamente o solo no prazo de um ano por muros de suporte, consoante o plano préviamente acordado com a Direcção dos Serviços Florestais, a quem pertence fiscalizar a sua conveniente execução.
+
+O Ministro do Fomento assim o tenha entendido e faça execntar. Paços do Govêrno da República, 27 de Julho de 1917. -BerNnARDINO MacHADO— MMerculano Jorge Galhardo.

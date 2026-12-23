@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2300-1916-611130
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2300-1916-611130
+  content_url: https://files.diariodarepublica.pt/1s/1916/03/05700/02790280.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:09:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5c94cb608997250aed7b58d9ea971c6c41226bf1543dfe98ec6901f0e81003c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:09:02Z'
+  checked_at: '2026-12-23T19:04:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2300
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/05700/02790280.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/05700/02790280.pdf)
+
+Tendo D. A... F... C... S... (...) requerido, em conformidade com os artigos 5.º e 6.º do regulamento da polícia campestre, aprovado pelo decreto n.º 112, de 11 de Novembro de 1913, a submissão ao regime de polícia campestre da sua propriedade denominada «Quinta do Seminário», situada nas freguesias de Faião, V... R... L..., dos concelhos de Soure, F... F... P..., pertencentes aos distritos de Coimbra e Leiria;
+
+Considerando que a referida propriedade se encontra nas condições exigidas pela lei e portanto de ser submetida ao regime de polícia campestre, e que a sua proprietária se obriga a assumir o encargo de manter dois guardas campestres auxiliares para o policiamento da mesma propriedade e conservar livre ao trânsito as servidões dos caminhos públicos ou particulares, que atravessam ou cercam a aludida propriedade; e
+
+Havendo sido observadas as disposições preceituadas no artigo 9.º, do citado regulamento de polícia campestre:
+
+Hei por bem decretar a submissão ao regime de polícia campestre a propriedade denominada «Quinta do Seminário», situada nas freguesias de Faião, V... R... L..., dos concelhos de Soure, F... F... P..., pertencentes aos distritos de Coimbra e Leiria, com a superfíeie total de 138",2:915 constituídos por 71",6:186 de terreno de produção de arroz, 84h,2:585 de vinha, 5",5:426 de produção de milho, 6",5:000 de olival, 02,9:684 de pinhal, 0",4:812 de horta e 18",9:267 de edificações, estradas e caminhos, eiras, valas e linhas de água e matas das valas, tudo como consta do respectivo processo, e plantas autênticas, e isto nas condições que baixam assinadas pelo Ministro do Fomento.
+
+O mesmo Ministro assim o tenha entendido e faça executar. Paços do Ctoverno da República, 25 de Março de 1916. — Bernardino Machado — Francisco José Fernandes Costu.
+
+Condições para à submissão ao regime de polícia campestre da propriedade denominada. Quinta do Seminário, situada nas freguesias de Faião, V... R... L..., dos coneelhos de Soure, F... F... P..., distritos de Coimbra e L..., pertencente a D. A... F... C... S... (...), a que se refere o decreto desta data :
+
+1.º
+
+A proprietária fica obrigada, nos termos do artigo 4.º do regulamento da polícia campestre, à assumir O encargo de ter dois guardas do polícia campestre, nomeados pela Direcção Geral da Agricultura.
+
+2
+
+Para us efeitos da execução da polícia nesta Quinta do Seminário, êste decreto só surtirá efeito decorrido o prazo de trinta dias, depois de elaborado o respectivo auto, a que so-refere o artigo 1.º do citado regulamento da policia campestre e depois de publicados os respectivos editais, que serão afixados nos lugares públicos das fréguesias circunvizinhas.
+
+3.
+
+A proprietíxia fica obrigada a colocar, em taboletas,
+
+IMPRENSA NA letreiros indicativos da submissão ao regime campestre, devendo as referidas taboletas ser colocadas nos limites da propriedade, por forma que se avistem duma à outra.
+
+4.º
+
+A execução das presentes condições e mais preceitos aplicáveis à referida propriedade sujeita ao regime de polícia campestre, em virtude do decreto n.º 212, de 11 de Novembro de 1913, será fiscalizada pelos funcionários dos serviços agricolas.
+
+Paços do CGovêrno da República, 25 de Março de 1916. — O Ministro do Fomento, Francisco José Fernandes Costa.
+
+EO ano N... ed
+
+GIONAL DE L...

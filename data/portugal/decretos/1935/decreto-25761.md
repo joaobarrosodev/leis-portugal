@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25761-1935-581229
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25761-1935-581229
+  content_url: https://files.diariodarepublica.pt/1s/1935/08/19000/12271227.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:19:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1e74d796f375cb23095f11118b5b255134f64cf95b6e1cc7e15a72e477d0fe0f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:19:52Z'
+  checked_at: '2026-12-23T19:04:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25761
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/08/19000/12271227.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/08/19000/12271227.pdf)
+
+A comissão administrativa da Câmara Municipal da F... da Foz requereu, no abrigo do decreto n.º 17:508, de 22 de Outubro de 1929, a expropriação de um toerreno para instalação de uma montureira. lloram ouvidos o Consclho Superior do Obras Públicas, nos termos do artico 4.º da Jei do 26 de Junho de 1912, e o Ministro da Justiça, sendo favoráveis os respectivos pareceros.
+
+Atendendo a que o Conselho do Ministros reconheceu de utililado pública urgente a pretendida expropriação;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º Fica autorizrda as Câmara Municipal da Figueira da Foz a expropriar, por utilidade pública urgente, para nôlo estabelocer a monturcira municipal, um terrono com a supertício de 2:250 metros quadrados, pertencente a A... J... A..., situado junto à estrada de M..., e onde já. provisdriamente, se encontra instalada a mesma monturoira.
+
+Art. 2.º Às obras necessárias para cumprimento do disposto no artigo 1.º terão início dentro de três meses, contados da data em que a referida Câmara Municipal entrar na posse efectiva do terreno a expropriar, e devom estur concluídas dentro do prazo de seis meses, contados da mesma data.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 17 de Agosto de 1935.— AxTÓNIO OSCAR DE FRAGOSO CARMONA -— Ántónio de Oliveira Salazar.

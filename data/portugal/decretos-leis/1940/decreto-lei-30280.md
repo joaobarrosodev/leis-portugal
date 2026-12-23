@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30280-1940-189546
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30280-1940-189546
+  content_url: https://files.diariodarepublica.pt/1s/1940/01/02000/00950095.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:44:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6a06ad8ebcdc9edd7e68afd01580d0119d513c4e8e27448c0daafb57bb770bd4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +79,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:44:27Z'
+  checked_at: '2026-12-23T19:04:15Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30280
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/01/02000/00950095.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/01/02000/00950095.pdf)
+
+A solicitação da Junta Central das Casas dos Pescadores, deliberou a Câmara Municipal de Almada ceder-lhe gratuitamente o terreno necessário à construção da Casa dos Pescadores da Caparica.
+
+Considerando que foi dado cumprimento à formalidade consignada no n.º 2.º do artigo 55.º do Código Administrativo;
+
+Tendo em vista a informação prestada pelo Instituto Nacional do Trabalho e Previdência;
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo único. É autorizada a Câmara Municipal de Almada a ceder gratuitamente à Junta Central das Casas dos Pescadores, com destino à construção da Casa * dos Pescadores da Caparica, uma faixa de terreno, com a área de 1:832"º,60, situada na Costa de Caparica, freguesia da Trafaria, daquele: concelho, e que confronta pelo norte com a Avenida n.º 5, pelo sul com bens de M... P... S..., pelo nascente com a Rua n.º 21 . pelo poente com a Rua Capitão Joaquim Ribeiro da TuzZ.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêmo da República, 24 de Janeiro ds 1940. — AntTóNIO ÓscAR DE FraGoso CarRMONA — António de Oliveira Salazar — Mário Pais de Sousa — Manuel Rodrigues Júnior — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — António Faria Carneiro Pacheco — João Pinto da Costa Leite — Rafael da Silva Neves Duque.
+
+Para ser presente à Assemblea Nacional.

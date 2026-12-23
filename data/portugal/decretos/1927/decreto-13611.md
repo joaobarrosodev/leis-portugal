@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13611-1927-687237
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13611-1927-687237
+  content_url: https://files.diariodarepublica.pt/1s/1927/05/10000/07640764.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:30:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e7e1489a8c747f44a6f2c7be57237d791e90ac549753d7021501fe7dfbd5b9cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:30:41Z'
+  checked_at: '2026-12-23T19:04:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13611
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/10000/07640764.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/05/10000/07640764.pdf)
+
+Sob proposta dos Ministros da Justiça e dos Cultos e da Agricultura, com fundamento no § 4.º do artigo 59.º do decreto n.º 7:027, de 15 de Outubro de 1920:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte :
+
+São transferidas das verbas inscritas no capítulo 2.º, artigo 4.º, e no capítulo 16.º, artigo 58.º, do orçamento do Ministério da Agricultura em vigor no actual ano económico de 1926-1927 as quantias de 1002 e 1.167$, respectivamente, para o orçamento do Ministério da Justiça e dos Cultos vigente no aludido ano econômico, devendo a importância de 1008 ser inscrita no capítulo 5.º «Serviços Prisionais», Administração e Inspeeção Geral das Prisões, artigo 14.º «Pessoal transferido do Ministério da Agricultura», é a de 1.167 reforçar a verba inscrita no capítulo 1.º da «Despesa Extraordinária» destinada à satisfação de melhoria de veneimentos.
+
+A referida importância transferida do orçamento do Ministério da Agricultura para o da Justiça e dos Cultos respeita ao vencimento e correspondente melhoria a que tem direito nos meses de Maio e Junho de 1927 o terceiro oficial do quadro especial J... A... P..., transferido para êste Ministério por decreto de 12 de Fevereiro último, publicado no Diário do Covêrno n.º 77, 2.º série, de 8 de Abril do corrente ano.
+
+Os Ministros de todas as Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 17 de Maio de 1927. — AntóxiO Oscar DE Fragoso Carona — Adriano da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Jaime Afreixo — Antônio Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo --- José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa.

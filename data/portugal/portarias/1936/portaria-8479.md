@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8479-1936-361316
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8479-1936-361316
+  content_url: https://files.diariodarepublica.pt/1s/1936/07/15400/07400741.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:34:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ed0d72a9314b4ae34b940d4bf2ec0c7d3e04ab0196b45989b913616e4ae79c44
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,118 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:34:20Z'
+  checked_at: '2026-12-23T19:05:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8479
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/15400/07400741.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/07/15400/07400741.pdf)
+
+Sendo necessário alterar a lotação do pessoal do transporte Gil Eanes nas situações de armamento normal e disponibilidade: manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, aprovar e pôr em execução a lotação da guarnição do transporte G... E... D... situações de armamento normal e disponibilidade, a que Jelere o decreto n.º 23:276, de 30 de Novembro e :
+
+eee ra
+
+Situações Armamento | Disponibtnormal | lidade Oficiais
+
+Capitão de fragata ou capitão-tenente, comandante. +... ....cl cc...
+
+Capitão-tenente ou primeiro tenente, encarregado do comando. . .........
+
+Primeiro tenente, imediato . . ......
+
+Primeiro ou segundo tenente. ......
+
+Segundos tenentes . ce cn LA 8 |
+
+Primeiro ou segundo tenente médico. . .
+
+Primeiro tenente engenheiro maquinista ou maquinista condutor. . . .....0..
+
+Primeiro ou segundo tenente engenheiro maquinista ou maquinista condutor. . ...
+
+Segundo tenente da administração naval. . lim
+
+1 e) [6 [3 Praças do corpo de marinheiros da armada
+
+1.º brigada
+
+Primeiros ou segundos sargentos artilheiros fode
+
+Primeiro marinheiro artilheiro . . ....
+
+Segundos marinheiros artilheiros ou grume- L... my tes artilheiros . RR
+
+Grumetes artilheiros. . . .. ... 0...
+
+2.º brigada
+
+Primeiros sargentos coudutores de máqui-
+
+Dás... cc. tec. Da a. e.
+
+Primeiro ou segundo sargento artífice serralheiro
+
+Segundo sargento artífice carpinteiro . ..
+
+Primeiro ou segundo sargento torpedeiro. .
+
+Primeiro ou segundo sargento telegrafista
+
+Cabosfogueiros .... oo | pd pi pd hi O... GO RS L... P... marinheiros fogneiros. . . ...
+
+Primeiros marinheiros telegrafistas .
+
+Primeiros marinheiros torpedeiros. . ...
+
+Segundos marinheiros fogueiros ou grume-
+
+“tes fogueiros. ....... o [e.0] O... ES ond
+
+Situações
+
+Armamento | Dicponibi-. normal lidade
+
+3.º brigada (mixta)
+
+Primeiro sargento de manobra. , ..... 1 -
+
+Primeiros ou segundos sargentos de manobra... corra 2 1
+
+Primeiro sargento enfermeiro. . ..... 1 —
+
+Cabos de manobra . +... cc 2 1
+
+Primeiros marinheiros de manobra. . . .. 6 2
+
+Grumetes de manobra +... cc... 25 6
+
+Despenseiros. . . .. cc cc cer 2 1
+
+Primeiro cozinheiro .. cc cc css. 1 -
+
+Segundos cozinheiros. . .. . «cc. 2 1
+
+Criados de câmara. . .. cc. . 3 1
+
+Marinheiro ou grumete clarim. 1 46 8
+
+Total. ... 89 27 Para o desempenho de longas comissões de serviço embarca mais o seguinte pessoal: .
+
+Primeiro sargento condutor de máquinas. - . +... 1 Primeiros ou segundos marinheiros fogueiros. . .... 3 Grumetes fogueiros . .. cc cor 2 P.... . cc. lccc cc Ce 1 Marinheiro torpedeiro . . . 2. . cc 1
+
+Para serviço de cruzeiro nos bancos da Terra Nova deverão embarcar ainda ::
+
+Primeiro ou segundo tenente... . cc. cc. 1 Primeiro sargento enfermeiro. . .. a. 1 Primeiro sargento condutor de máquinas. . . ..... 1 Ministério da Marinha, 3 de Julho de 1936. — O Ministro da Marinha, Manuel Ortins de Bettencourt.
+
+CLOCK DEDICO

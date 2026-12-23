@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13532-1927-466403
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13532-1927-466403
+  content_url: https://files.diariodarepublica.pt/1s/1927/04/08400/06420642.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:14:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ac9d1fdd0055676e7f22c437ea25ff3d388858a446b6cf0f307a80860205054f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:14:48Z'
+  checked_at: '2026-12-23T19:04:48Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13532
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/08400/06420642.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/04/08400/06420642.pdf)
+
+Tendo, por decreto de 20 de Dezembro de 1926, sido colocado no Arquivo Nacional da Tórre do Tombo o primeiro oficial chefe da secção do Ministério das Coló-
+
+Imprensa N... DE L... nias, na situação de disponibilidade fora do serviço, J... M... S... M...:
+
+Sob proposta dos Ministros das Finanças, das Colônias e da Instrução Pública:
+
+Hei por bem decretar, tendo ouvido o Conselho de Ministros, que sejam transferidas do capítulo 5.º, artigo 57.º, do orçamento da despesa ordinária, do Ministério das Colônias e do capítulo único, artigo 3.º, do orçamento da despesa extraordinária do mesmo Ministério concernentes ao corrente ano económico, respectivamente, as quantias de 1.099$98 e 6.671$04, correspondentes à importância dos vencimentos e melhorias, respeitantes aos meses de Janeiro a Junho de 1927, do primeiro oficial chefe de secção J... M... S... M..., que, por virtude do decreto de 20 de Dezembro de 1926, foi transferido para o Ministério da Instrução Pública, devendo aquelas quantias ser deseritas na tabola orçamental diste Ministério do ano económico de 1926-1927, nos termos seguintes:
+
+Despesa ordinária
+
+CAPÍTULO 11.º
+
+Artigo 79.º
+
+Estabelecimentos e serviços especiais dê instrução, um primeiro oficial chefe de secção . 1.0997298
+
+Despesa extraordinária
+
+CAPÍTULO 12.º
+
+Artigo 80.º
+
+Melhorias de vencimentos ao pessoal das direcções gerais, repartições o estabelecimentos dependentes do Ministério . 6.67L804
+
+.. o... can...
+
+Os Ministros das Finanças, das Colônias e da Inastrução Pública assim o tenham entendido é façam executar. Paços do Govêrno da República, 25 de Abril de 1927. --- António OsCAR DE FRAGosO CARMONA — A... -da Costa Macedo — Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos é S... — Jaime Afreixo — António Maria de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa. |

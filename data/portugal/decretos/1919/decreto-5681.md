@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5681-1919-271634
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5681-1919-271634
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09809/10781078.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:36:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b6fa05e727ec5cc5c28484a4b63eebaaa752b0c141128e9a51face1ea7021c27
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:36:12Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5681
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10781078.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09809/10781078.pdf)
+
+" Considerando que a professora J... A... foi transferida da escola do sexo feminino do Alpiarça pela Camara Municipal de Sintra, por um despacho que mais tarde foi julgado ilegal;
+
+Considerando que a referida professora não pôde voldar à situação anterior por encontrar já ocupado 0 seu ugar;
+
+Considerando que não é justo que, por um êrro de outrem, seja prejudicada a professora; .
+
+Considerando mais que o inspector do círculo escolar . respectivo so encontra suspenso e sindicado por se avolumarem suspeitas a que já no processo da professora reforida se fazia alusão: 0
+
+O Govêrno da República Portuguesa decreta, e ou promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º É a professora J... A... colocada na cscola do sexo feminino de D... J... M..., da vila de Sintra, na vaga resultante do falecimento da professora E... N... S....
+
+Art. 2.º Ê... decroto entra imediatamente em vigor. Determina-so portanto quo todas às autoridades, a quem o conhecimento e execução de presente decreto com fôrça de lei portencor, o cumpram e façam cumprir e guardar tam inteiramento como nele se contêm.
+
+Os Ministros do todas as Repartições o façam pablicar. Puços do Govêrno da República, 10 de Maio do 1919.— João po Canto E C... S... A... — Domingos Leite Pereira — António Jouguim Granjo — . «I... S... I... Curto — Antônio Maria Baptista— Fitor José de Deus de Mucero Pinto— X... da ARO indie ha
+
+S... J... — Júlio do Patrocínio Blartins — João Lopes Soares- L... J... Coimbra — Jorge de Vusconcelos Nunes — Luls de Brito Guimarães.

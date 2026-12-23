@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8140-1935-576895
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8140-1935-576895
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/13500/08710872.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:49:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 78fc6a866456fde36072f7a08508720a362afeac2429e8a7e412a0094cf78800
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:49:15Z'
+  checked_at: '2026-12-23T19:05:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8140
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/13500/08710872.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/13500/08710872.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, que o aviso de 2.º classe C... A... passe ao estado de disponibilidade, nos termos do artigo 4.º do decreto n.º 23:276, de 30 de Novembro de 1933, com a lotação seguinte:
+
+Oficiais
+
+Oficial superior, encarregado do comando 1 Primeiro ou segundo tenente . . 1 Primeiro tenente engenheiro maquinista ou maquinista condutor . Cerro 1 Segundo tenente engenheiro maquinista ou maquinista condutor . 1 Segundo tenente ou guarda-marinha da administração naval. RA e. E
+
+Primeira brigada
+
+Sargento artilheiro . . ....cccccc.. 1
+
+Segunda brigada
+
+Sargentos condutores de máquinas ..... 2 Sargento telegrafista . ....cccoo.. 1 Sargento artífice carpinteiro . ....
+
+Sargento artífice torpedeiro electricista .
+
+Cabos fogueiros . o.
+
+Cabo torpedeiro PRNUNRO Marinheiros fogueiros .
+
+Grumetes fogueiros . 18
+
+Terceira brigada
+
+Sargento de manobra .
+
+Cabos de manobra .
+
+Marinheiro de manobra .
+
+Marinheiro sinaleiro .
+
+Grumetes de manobra. ngm Terceiro despenseiro
+
+Segundo cozinheiro .
+
+Criado de câmara 16
+
+Total . . 40 Ministério da Marinha, 14 de Junho de 1935. — O Ministro da Marinha, Aníbal de Mesquita Guimardis.
+
+CTC K... D... DT E

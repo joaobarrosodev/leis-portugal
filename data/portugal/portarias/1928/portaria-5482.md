@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5482-1928-587837
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5482-1928-587837
+  content_url: https://files.diariodarepublica.pt/1s/1928/08/17600/16311631.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:00:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 92e38b31361c4ad37547bb0c7876f67bffa98f2af31b0c47884b459c2d27e77a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:00:26Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5482
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/17600/16311631.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/08/17600/16311631.pdf)
+
+Tendo sido fixado em quatro, pelo mapa anexo ao Estatuto Judiciário (decreto n.º 15:344, de 10 de Abril último), o número de escrivães e oficiais de diligências do juízo de direito da comarca de Arcos de Valdevez e achando-se vago o lugar de oficial de diligências do quarto ofício pela aposentação de J... A... O... e providos cinco lugares de escrivães: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos do & único do artigo 284.º e artigo 4.º das disposições transitórias do mesmo Estatuto, que passe para o quarto o actual oficial de diligências do quinto olício do juízo de direito da comarca de "Arcos de Valdevez, J... A... B...; que fique desde já extinto o lugar de oficial de diligências do quinto ofício do mesmo juízo, e que, emquanto na comarca existirem cinco escrivães, seja o serviço pertencente aos oficiais de diligências distribuído igualmente pelos quatro oficiais que ficam subsistindo, conforme determinação do respectivo juiz de direito.
+
+Paços do Govêrno da República, 3 de Agosto de 1928. —0 Ministro da Justiça e dos Cultos, José da Silva Monteiro.

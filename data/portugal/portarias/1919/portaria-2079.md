@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2079-1919-350545
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2079-1919-350545
+  content_url: https://files.diariodarepublica.pt/1s/1919/11/24200/24412442.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6ebfe9881b3eeae219a02e046d96fe8af941534be9fd28b1e59c64d6ec5642de
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,90 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:53Z'
+  checked_at: '2026-12-23T19:05:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2079
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24200/24412442.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/11/24200/24412442.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, aprovar a lotação do vapor de salvação P... L..., em estado de completo armamento, que faz parte desta portaria e baixa assinada pelo contra-almirante Major General da Armada.
+
+Paços do Govêrno da República, 27. de Novembro de 1919. O Ministro da Marinha, Silvério Ribeiro da Rosha e Cunha. .
+
+o ERR E MAE RD
+
+E EAD E MM DE a
+
+Lotação para o vapor de salvação « P... L...» em completo armamen a que se refere a portaria desta data. ro . Comandante, capitão-ténente ou primeiro tenente. , 1
+
+Imediato, primeiro ou segundo tenente. ..... 1
+
+Encarregado da máquina, primeiro ou segundo te-
+
+- nente maquinista . ....,........ 1
+
+— I2e 3.º Brigadas º
+
+Sargento ajudante de manobra . ........ 1
+
+Primeiros sargentos de manobra . ....... 3
+
+“Segundo sargento de manobra . ........ 1
+
+Cabomarinheiro . .......ccc..... 1
+
+Primeiro artilheiro .......cccrvc.... 14
+
+Primeiros marinheiros. . ........,4.. 3
+
+Primeiros marinheiros ou artilheiros. . ..... 8
+
+Segundos marinheiros. . ........0.. 4
+
+Grumetes .....ccccllll 8º
+
+Cabo marinheiro timoneiro sinaleiro . . ..... 1
+
+Primeiro marinheiro timoneiro sinaleiro. . .... 1
+
+. 2.º Brigada
+
+Sargento ajudante condutor de máquinas. . ... 1
+
+Primeiros sargentos condutores de máquinas. . .. 3 . Segundo sargento condutor de máquinas. .... 1
+
+Cabo fogueiro .. ......cclcclcc..c.c. a
+
+Primeiros fogueiros . . ............ 5
+
+Segundos fogueiros . ............. 6
+
+Chegadores ......icccccccccc. 5
+
+9442" -
+
+. 4.º Brigada
+
+Primeiro torpedeiro. . ....ccccccvo
+
+5a Brigada . Primeiro sargento do serviço geral ou artilheiro. . 1 Primeiro sargento artífice carpinteiro. . . . ... 1 Primeiro sargento enfermeiro. . . ....c.. 1 . Primeiro ou segundo sargento artífico serralheiro. . 1
+
+Cozinheiro do 1.º classe... ...cccc.. 1 Cozinheiro de 2.º classe. . . cc... .. 1 Despenseiro . ....c.cccccccccc. 1 | Criados de câmara +... cc. ccccccce. 2
+
+Mergulhadores '
+
+Mergulhador artífice. . . . cc cce. 1 Alêm dêste mergulhador deve haver a bordo mais « 4 praças da lotação, com especialidade de mergalhadores. .
+
+Majoria General da Armada, 27 de Novembro de 1919.— O Major General da Armada, J... G..., con-. tra-almirante. .

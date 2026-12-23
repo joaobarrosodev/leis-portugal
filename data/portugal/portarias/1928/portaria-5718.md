@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5718-1928-603755
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5718-1928-603755
+  content_url: https://files.diariodarepublica.pt/1s/1928/11/25900/23122312.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:21:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 8f5360e638d41e95bc387342a8c30355acb1965b8bb992effa6db6ebf946ca4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:21:02Z'
+  checked_at: '2026-12-23T19:04:54Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5718
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/25900/23122312.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/11/25900/23122312.pdf)
+
+Tendo sido fixado em quatro, pelo mapa anexo so Estatuto Judiciário (decreto n.º 15:344, de 10 de Abril de 1928), o número de ofícios de escrivães do juízo de direito da comarca de Leiria; achando-se vago o Ingar de - escrivão do terceiro ofício, pela transferência de A.... T... P... S..., e não convindo, para se cumprir a referida determinação, preencher êsse lugar, que deve antes suprimir-se, assegurando-se porém os direitos do actual escrivão substituído do mesmo ofício: manda o Governo da República Portuguesa, pelo Ministro da Justiça e dos Cultos, nos termos do § único do artigo 284.º e artigo 4.º das disposições transitórias do mesmo Estatuto, que seja desde já extinto o terceiro ofício do juizo de direito da comarca de Leiria, devendo o respectivo cartório ser distribuído pelos quatro ofícios restantes;, que o antigo quinto ofício passe a denominar-se terceiro; que ao escrivão substituído do antigo terceiro oficio, agora extinto, T... B... L... S... L..., seja atribuído, emquanto permanecer nessa situação, um décimo dos emolumentos que forem contados a cada um dos escrivães dos ofícios que ficam subsistindo, devendo fazer-se a respectiva discriminação em todas as contas dos processos e papéis avulsos; e que, emquanto existitirem cinco oficiais de diligências, seja o respectivo serviço por êles distribuído igualmente, conforme determinação do juiz de direito. º .
+
+Paços do Governo da República, 9 de Novembro de 1928. O Ministro da Jastiça o dos Cultos, José da Silva Monteiro. e

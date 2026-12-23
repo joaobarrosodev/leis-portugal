@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/24490-1934-444918
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/24490-1934-444918
+  content_url: https://files.diariodarepublica.pt/1s/1934/09/21600/17201720.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:49:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 858568e52d959397c040a58ccef8e37771cefe3f3fc4252c92557a8840c9ee35
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,78 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:49:06Z'
+  checked_at: '2026-12-23T19:05:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 24490
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21600/17201720.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/09/21600/17201720.pdf)
+
+Atendendo ao que foi proposto pelo govêrno geral do Estado da india acêrca da elevação dos direitos da gasolina e pneus e supressão das taxas municipais sôbre a circulação de automóveis;
+
+Ouvido o Conselho Superior das Colónias ;
+
+Usando da faculdade conferida pelo artigo 10.º da Carta Orgânica do Império Colonial Português, o Ministro das Colônias decreta e eu promulgo o seguinte:
+
+Artigo 1.º E suprimido na colónia da Índia o imposto de viação relativo a veículos automóveis e a motocicletas com ou sem side-car.
+
+Art. 2.º São abolidos os impostos e taxas actualmente em vigor lançados pelas câmaras municipais, pelo uso, estacionamento, passagem, ou a qualquer tiítalo, sôbre os veículos mencionados no artigo anterior e sôbre a venda ou consumo de gasolina, pneumáticos e câmaras de ar.
+
+Art. 3.º Fica proibido às câmaras municipais, seja a que título fôr, o lançamento de quaisquer impostos ou. taxas sôbre os veículos mencionados no artigo 1.º e sôbre a venda ou consumo de gasolina, pneumáticos e câmaras de ar. '
+
+Art. 4.º 0 Fundo de fomento e os organismos munici- pais receberão anualmente, pela Direcção dos Serviços de Fazenda, a titulo de compensação dos impostos ou taxas suprimidos por êste decreto :
+
+Rupias Fundo de fomento. . cc cc cc ca. 65:000 Câmara Municipal das Ilhas . ...c. cc. 8:U00 Câmara Municipal de Bardez . . +... ..cccc.s. 8:000 Câmara Municipal de Salsete... +... cc... 8:000 Câmara Municipal de Pondá . . .. cc cc... 3:000 Câmara Municipal de Sauguém . +... cc. cc... 1:500 Câmara Municipal de Quepém . ....cc. cl... 1:500 Câmara Municipal de Canácona. . . . cu... 0. 1500 Câmara Municipal de Sanquelim ......cccc... 1:500 Câmara Municipal de Satari . . .... C.... 1:500 Câmara Municipal de Damão. . . ... rara 1:500 Câmara Manicipal de Dio . ....cccrrc. 1:500
+
+Total... cc cr. 104:000 Art. 5.º Até à entrada em vigor das novas pautas das alfândegas são assim elevados os direitos de importação de automóveis, óleos minerais, éteres, essências, protectores ou câmaras de ar para Os mesmos velculos : ,
+
+Ê Distritos
+
+Designação | Unidade
+
+! G... D... D... “A... e camiões carro- | Número | 20 9/ | 10 9% | 10 9% gados para o transporte de | pessoas ou pessoas e carga, ' completos ou em peças se- ] paradas (a).
+
+Automóveis é camiões carro- | » 129% | 69% | 69% çados para o transporte de | carga, completos ou peças | separadas (a).
+
+Automóveis vão carroçados » 11294 | 6% | 6% para tracção, completos ou | em peças separadas (a).
+
+Automóveis não carroçados » 20 9 | 10 9 | 10% não especificados, completos .
+
+, ou em peças separadas (b).
+
+Óleos minerais, éteres e essen- | Galão | 0:09:00 | 0:04:06 | 0:04:06 cias (0). efectivo do líquido
+
+Protectores e câmaras de ar | Ceira | 3:00:00 | 1:08:00 | 1:08:00 para automóveis (a).
+
+(a) A Direcção dos Serviços Aduaneiros estabelecerá o pêso mínimo para a incidência de cada protector segundo as marcas é qualidades, de harmonia com os pésos normalmente conhecidos, de forma a evitar possíveis fraudes. .
+
+(6) O direito dêstes veículos não pode ser inferior ao que resultaria da importação isolada dos protectores e câmaras de ar, acrescido de 80 por cento, salvo o caso de os protectores revelarem um excessivo uso e denotarem pouca duração de futuro.
+
+(c) Sendo fracção a parte correspondente.
+
+Art. 6.º As taxas fixadas pelo artigo 5.º dêste decreto compreendem todos os emolumentos e impostos permitidos pela legislação vigente.
+
+Art. 7.º A fiscalização do disposto nos artigos 5.º e 6.º deste decreto fica a cargo da Direcção dos Serviços Aduaneiros.
+
+Art. 8.º A Direcção dos Serviços de Fazenda pagará às câmaras municipais sômente a quantia correspondente aos meses que faltam para terminar o ano económico.
+
+Art. 9.º O govêrno da colónia da Índia insereverá no orçamento a verba necessária à despesa de que trata o artigo anterior.
+
+Art. 10.º As disposições do decreto-lei n.º 23:801, de 27 de Abril de 1934, serão postas em vigor no Estado da Índia, na parte aplicável.
+
+Publique-se e campra-se como nêle se contém.
+
+Para ser publicado no «Boletim Oficial» do Estado da India.
+
+Paços do Govêrno da República, 13 de Setembro de 1934. — AnxtÓNIO ÓSGAR DE FRAGOSO CARMONA — Antó- mão de Oliveira Salazar — Armindo Rodrigues Monteiro.

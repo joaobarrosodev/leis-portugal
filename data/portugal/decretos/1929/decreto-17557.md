@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17557-1929-290415
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17557-1929-290415
+  content_url: https://files.diariodarepublica.pt/1s/1929/11/25400/22842284.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:54:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 294c743612644aaa224509cf426691db0efa1df3c83c695b39080148aa1f25a0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:54:30Z'
+  checked_at: '2026-12-23T19:04:56Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17557
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/25400/22842284.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/11/25400/22842284.pdf)
+
+Considerando quo não é justo exigir-se o pagamento da totalidade da - propina de inscrição num dado ano' àqueles alunos das Universidades que eventualmente, por terem necessidade de renovar a ibscrição, a façam puma única ou em mais do que uma mas não em todas as disciplinas do ano;
+
+Tendo em vista o que se encontra estabelecido no decreto n.º 10:050, de 29) de Agosto de 1924, para as Faculdades do Direito, cujo regime convém tornar extensivo às restantes Faculdades;
+
+Atendendo ao parecer do Conselho Superior de Instrução Pública;
+
+Usando da faculdade que me, confero on 2.º do at. tigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 do Abril do 1928, “sob proposta dos Ministros do todas as Repartições:
+
+- Hei por bem: decretar, para valer como lei, o seguinte: :
+
+Artigo 1.º À quantia a pagar polos alunos das Faculdades “Universitárias que num ano se' matriculem em uma ou mais disciplinas será fixada para cada uma destas pelo cociente da divisão da totalidade das propinas dêsse ano pelo número das disciplinas do mesmo ano, contando-se para o cfeito as cadeiras por 1, e os cursos semestrais ou trimestrais ou bi- trimestrais por !/a, por à/3 O Pos 2/3, respectivamente.
+
+Art. º Tica rovog gada a legislação em contrário.
+
+Determina-se portanto a todas as autoridados a quem o conhecimento o execução do presente decreto com fôrça do lei pertencor o cumpram e façam cumprir e guardar tam inteiramento como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Pagos do Govêrno da Repú-. blica, em 4 de Novembro de 1929. — ANTÓNIO ÓsCAR DE FRAGOSO. CARMONA — Artur Tvens Ferraz — Luis Maria Lopes da Fonseca — A... O... Salazar — Bamilcar Barcinio Pinto — Luis Antônio de Magalhães “C... — Jaime da Fonseca Monteiro — João Antunes Guimarães — Eduardo Augusto Marques — E... C... FR "erreira — Henrique Linhares “de Lima. '

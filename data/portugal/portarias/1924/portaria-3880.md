@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3880-1924-653356
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3880-1924-653356
+  content_url: https://files.diariodarepublica.pt/1s/1924/01/01800/01720172.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:08:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bc7d31947b03cc3b4d6d538d7f8dbafe859ea6eda26ed563ae4446c976bb7ab1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:08:30Z'
+  checked_at: '2026-12-23T19:04:12Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3880
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/01800/01720172.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/01800/01720172.pdf)
+
+Considerando que o pároco pensionista da freguesia de Alfundão, concelho de Ferreira do Alentejo, distrito de Beja, J... C... B..., deixou de presidir aos actos do culto naquela freguesia, por ter sido exonerado da obrigação de residir na sede do seu benefício, ao abrigo do disposto no & 1.º do artigo 3.º da lei de 10 de Julho de 1912; '
+
+Atendendo a que, pelo motivo exposto, deixou de se verificar, relativamente àquele pároco pensionista, uma das condições a que alude o artigo 100.º, com referência ao artigo 99.º da lei de 20 de Abril de 1911:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, em conformidade do n.º 4.º do artigo 8.º do decreto n.º 5:021, de 29 de Novembro de 1918, que a residência paroquial da freguesia de Alfundão, concolho de Ferreira do Alentejo, distrito de Beja. ocupada pelo pároco pensionista J... C... B..., soja declarada desafectada do direito à habitação pelo dito ocupante e entregue pela Câmara Municipal respectiva, sob cuja guarda está, à Comissão Central do Execução da Lei da Separação, por intermódio da comissão sua delegada no concelho de Ferreira do Alentejo.
+
+Paços do Govêrno da República, 24 de Janeiro de 19294. — O Ministro da Justiça e dos Cultos, José Domingues dos Santos.

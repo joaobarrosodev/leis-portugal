@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6933-1930-657582
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6933-1930-657582
+  content_url: https://files.diariodarepublica.pt/1s/1930/10/23500/20972097.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:12:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5f0edb6a02166498c8bfa7f63341eb9d16dbddcf1c3a4ada6e32ae8e40e55d39
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:12:57Z'
+  checked_at: '2026-12-23T19:05:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6933
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/10/23500/20972097.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/10/23500/20972097.pdf)
+
+Tendo sido fixado em três, pelo mapa anexo ao Esta- | tuto Judiciário (decreto n.º 15:844, de'1 de Abril de -1928), o número de escrivães do juizo de direito da comarca da Lonsã e tendo ficado suprimido um dos qua-“tro ofícios do mesmo juízo, em virtude de domissão do escrivão dó primeiro ofício, R... A... M..., por decreto de 31 de Agosto último, publicado em 8 do corrente mês: manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos “Cultos, nos termos do S§ único do artigo 284.º do Estatuto Judiciário e artigo 4.º das respectivas disposições transitórias, que 0 ofício do escrivão de juízo de direito da comarca da Lousã que fica extinto seja o primeiro, devendo o respectivo cartório ser distribuído pelos três ofícios restantes, e que o antigo quarto ofício passe a denominar-se primeiro, conservando os segundo e terceiro ofícios as mesmas denominações.
+
+Paços do Govêrno da República, 3 de Outubro de 1930. O Ministro da Justiça e dos Cultos, Luis Maria Lopes da Fonseca,

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3851-1923-374834
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3851-1923-374834
+  content_url: https://files.diariodarepublica.pt/1s/1923/12/27000/14711471.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:49:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3642cd65979afb94b81b859556d0e744612e3c9d734289f70f6461fd4bfabd6b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:49:04Z'
+  checked_at: '2026-12-23T19:05:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3851
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/27000/14711471.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/27000/14711471.pdf)
+
+Requerendo o Montepio Aliança, de Oliveira do Hospital (associação de socorros mútuos), com estatutos apro vadosipor alvará de 14 de Dezembro de 1894 e sede em Oliveira do Hospital, autorização para aceitar um terreno que lhe vai ser doado pela viúva é herdeiros do falecido Dr. J... R... A..., para neles edi-
+
+GU VTV V... AAA A... À... I... a E O ficar uia prédio destinado exclusivamente à sua sede social, escritórios e dependências ;
+
+Tendo em vista o disposto no n.º 2.º do artigo 13.º do decreto de 2 de Outubro de 1896:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que o Montepio Aliança, de Oliveira do Hospital, seja autorizado a possuir um terreno que dhe vai ser doado pelos herdeiros do falecido Dr. J... R... A..., para nele ser edificado um prédio destinado exclusivamente à sua sedo social.
+
+Paços do Grovêrno da República, 18 de Dezembro de 1923. —O Ministro, interino, do Trabalho, Pedro Góis -P....
+
+E... GDS G... LD a ,

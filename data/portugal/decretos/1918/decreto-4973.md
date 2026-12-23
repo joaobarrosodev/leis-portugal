@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4973-1918-181790
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4973-1918-181790
+  content_url: https://files.diariodarepublica.pt/1s/1918/11/24900/19411941.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:26:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: cb2ac22c99baf6e703f225834bf996baf222173868de33556f07dec279822636
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:26:43Z'
+  checked_at: '2026-12-23T19:04:32Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4973
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/24900/19411941.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/11/24900/19411941.pdf)
+
+Tendo o comandanto do A... C..., primeiro tenento de marinha, J... B... C... A..., dado provas do maior valor militar, atacando um submersível inimigo que procurava afundar o vapor 5. Jlguel, da Direcção Geral dos Transportes Marítimos, em condições excepcionais do superioridado do mesmo submersível no que demonstrou uma alta compreensão do dever militar sacriticando-se para salvar as vidas e o grande valor material que iam sob a sua guarda, prova da maior abnogação, valor e mórito; c tendo ainda, pela forma como conduziu o navio do seu comando ao combate, êsto oficial glorificado ainda mais na história a marinha do guorra nacional, o decidindo o Govêrno contribuir para a subscrição iniciada polas Companhias de Soguros a favor de sua família o da do aspirante C... E... M... F..., o das demais praças sacrificadas que bem mereceram da P...: hoi por bem, sob proposta do Secretário de Estado dos Abastocimentos, docretar o seguinte:
+
+Artigo 1.º A Direcção Geral dos Transportes Marítimos do Estado deve contribuir com a quantia do 5.000$ para a subscrição aberta pelas Companhias do Seguros nacionais, para ser entreguo às famílias: do glorioso comandanto do A... C.... primeiro tenente de marinha, J... B... C... A...; do aspirante C... E... M... W...; o das praças da armada que pereceram no combate.
+
+Art. 2.º Fica revogada toda a legislação cm contrário. O Secretário de Estado dos Abastecimentos assim O tenha entendido e faça exccutar. Paços do Govêrno da República, 15 do Novembro de 1918. — Sróxio Pais — José João Pinto da Cruz Azevedo.

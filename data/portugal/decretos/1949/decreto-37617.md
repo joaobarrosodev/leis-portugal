@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37617-1949-267181
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37617-1949-267181
+  content_url: https://files.diariodarepublica.pt/1s/1949/11/24500/07950796.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:23:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b80556f62e3e1231b3940ec30a018dd613d1f25ad951fb6815dad4398d660c6a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:23:49Z'
+  checked_at: '2026-12-23T19:05:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37617
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/11/24500/07950796.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/11/24500/07950796.pdf)
+
+A Câmara Municipal de Lisboa requereu ao Governo o reconhecimento da utilidade pública e urgência da expropriação de um prédio cuja demolição se torna indispensável para a construção de um dos novos mercados da capital.
+
+O respectivo processo obteve os pareceres favoráveis do Conselho Superior de Obras Públicas e do Ministro da Justiça, em face dos quais o Conselho de Ministros deu deferimento à pretensão por seu despacho de 12 do corrente.
+
+Nestes termos:
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Câmara Municipal de Lisboa a expropriar, por utilidade pública urgente, nos termos do Decreto com força de lei n.º 17:508, de 22 de Outnbro de 1929, o prédio de habitação situado no B... A... 2..., tornejando para o ..., ..., e C... M... T... 1..., que está inscrito na matriz predial) urbana da freguesia de S. Cristóvão sob os artigos 39 e 68 e descrito na 6.º Conservatória do Registo Predial de Lisboa sob o n.º 7:981, e confronta do norte com a C... M... T..., J... A... B... L... T... C..., do sul com o Largo das Atafonas, do nascente com a Travessa Nova da Parreirinha e do poente com o B... A..., cuja demolição se torna indispensável para a conclusão do novo mercado do C... L....
+
+Art. 2.º As obras deverão ser iniciadas dentro do prazo de um ano, a contar da data em que a Câmara Municipal expropriante entrar na posse efectiva do referido prédio, e estar concluídas dentro de dois anos e meio, a contar da data em que tiverem começado.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 17 de Novembro de 1949. — Axtóxio Óscar DE FRAGoso CARMONA — Antómo de Oliveira Salazar.

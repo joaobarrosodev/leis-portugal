@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2247-1916-612230
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2247-1916-612230
+  content_url: https://files.diariodarepublica.pt/1s/1916/03/04000/02110211.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:10:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 467afb992cfd7f407fa098075f22f0ee7e48e4b1a09b4b86c07300b0f4315820
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:10:10Z'
+  checked_at: '2026-12-23T19:04:28Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2247
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/04000/02110211.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/03/04000/02110211.pdf)
+
+Sob proposta do Ministro da Justiça e dos Cultos, e nos termos do artigo 104.º do decreto com fôrea de lei de 20 de Abril de 1911: hei por bem decretar que ao Parque da Administração Militar, com sede em Lisboa, sejam cedidas, à titulo de arrendamento, duas salas devolutas do antigo Paço de 8. Vicente de Fora, para nelas ser instalada a secretaria c a biblioteca do mesmo Parque, mediante a renda anual de 728, que serão pagos à Comissão Central de execução da citada lei, por intermédio da sua delegada no 1.º bairro desta cidade, correndo por conta da entidade cessionária todas as despesas de instalação, bem como as de conservação e de seguro da parte ocupada do mencionado edifício.
+
+Paços do Govêrno da República, 2 de Março de -1916. — Bernardino Machado — João Catanho de Meneses.

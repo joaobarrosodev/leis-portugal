@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21640-1932-600749
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21640-1932-600749
+  content_url: https://files.diariodarepublica.pt/1s/1932/09/20700/18231823.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:56:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6db10643d189f938dca37778f8198d3bdb2b81abb0f4bb53e20713c558e82786
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,62 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:56:35Z'
+  checked_at: '2026-12-23T19:05:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21640
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/20700/18231823.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/09/20700/18231823.pdf)
+
+Roinindo-se em Madrid, no próximo dia 3 de Setembro, duas importantes conferências internacionais, a Conforência Telegráfica Internacional e a Conferência Radiotelegráfica Internacional, nas quais serão debatidos altos interêsses do Império Português e serão discutidas as bases de uma única convenção internacional, com regulamentos anexos, que reúna todas as disposições relativas a telegrafia, telefonia e radioelectricidade e estabeleça doutrina geral sôbre os comités consultivos internacionais (C. C. 1.) técnicos especializados, a primeira reinião dos quais, relativa a radioelectricidade (C. O. T. R.), se realizará em Lisboa no próximo ano de 1933, segundo foi decidido na reiinião de Copenhague de 1931;
+
+Tendo o Império Português nessas conferências uma posição de relêvo, mercê dos numerosos votos que cabem à metrópole e às colónias (cinco na Conferência Telegráfica e três na Conferência Radiotelegráfica);
+
+Estabelecendo o decreto n.º 17:899, de 27 de Janeiro de 1930, publicado em 29 do mesmo mês, que os serviços radioeléctricos constituem monopólio do Estado, sendo entidades competentes, cada uma em seu âmbito, o Ministério das Obras Públicas e Comunicações, o Mihistério da Guerra, o Ministério da Marinha e o Ministério das Colónias, pelo que se impõe nomear um delegado de cada um dêstes Ministérios, além dos ;epresentantes da Administração Geral dos Correios e Telégrafos; - Sendo conveniente, para efeitos de representação oficial e para orientação geral dos trabalhos, nomear um presidente da delegação portuguosa às referidas conforências ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto com fôrça de lei n.º 12:740, de 26 de Novembro de 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta dos Ministros da Guerra, Marinha, Obras Públicas e Comunicações e das Colónias:
+
+Hei por bom decretar, tondo ouvido o Conselho de Ministros, o seguinte:
+
+Artigo único. São nomeados delegados do Govêrno da República Portuguesa às Conferências Telegráfica e Radiotelegráfica Internacionais de Madrid, em Setembro de 1932, os cidadãos:
+
+E... M... V... B..., administrador geral dos correios e telégratos, presidente da delegação.
+
+E... P... E... B... A..., delegado do Ministério das Obras Públicas o Comunicações. Major de engenharia V... A... Q..., delegado do Ministério da Guerra.
+
+C... A... A... N... R..., delegado do Ministério da Marinha.
+
+Chefe de divisão J... L... F....
+
+Inspector D... S... P....
+
+Inspector J... R... G....
+
+(Delegados da. administração geral dos correios e telégrafos).
+
+E... E... J... N....
+
+M... B... C....
+
+E... A... P... C....
+
+A... F... C....
+
+(Delegados do Ministério das Colónias).
+
+Ao presidente da delegação serão abonadas 3 libras diárias dê ajuda de custo durante a conferência e os respectivos transportes, tendo todos os outros vogais direito ao abono de 2 libras diárias duranto igual período o aos transportes.
+
+Estes abonos poderão ser feitos adiantadamente, por despacho ministerial.
+
+Os Ministros da CGmerra, Marinha, Obras Públicas o Comunicações e das Colónias, assim o tenham entendido e façam execntar. Paços do Govêrno da República, 19 de Agosto de 1932. — AxTÓNIO ÓsCAR DE FRAGOSO Car-MoNA — Daniel Rodrigues de Sousa — Anibal de Mesquita Guimaráis — Duarte Pacheco — Munuel Rodrigues Junor.

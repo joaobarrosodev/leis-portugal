@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/32301-1942-340071
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/32301-1942-340071
+  content_url: https://files.diariodarepublica.pt/1s/1942/10/23000/12271228.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:41:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e641a052168669db79f4b2ff60e19c5a35528a2d720d6101f47654f834dd2b72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:41:51Z'
+  checked_at: '2026-12-23T19:05:16Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 32301
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/23000/12271228.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1942/10/23000/12271228.pdf)
+
+Considerando que foi adjudicada a R... E... T... D... à empreitada de execução de fundações para três armazéns a construir no terrapleno norto da doca de Alcântara;
+
+Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixadd o prazo de cento e trinta dias, que abrange parte do ano eccnômico de 1942 e do de 1943;
+
+Tendo em vista o disposto no § único do artigo 4.º do decreto n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte: .
+
+Artigo 1.º É antorizada a Direcção Geral dos Edificios o Monumentos Nacionais a celebrar contrato com R... E... T... D... para a empreitada de execução de fandações para três armazéns a construir no terrapleno norte da doca de Alcântara.
+
+Art. 2.º Seja qual fôr o valor das obras realizadas, não poderá a Direcção Geral dos Edifícios o Monumentos Nacionais despender com pagamentos relativos às obras cxecutadas por virtude do contrato mais de 950.000$ no corrente ano económico e de 435.780$, ou O que se apurar como saldo, no ano de 1943.
+
+Publiquo-se o cumpra-se como nêle se contém.
+
+Paços do Govêrmo da República, 2 de Outubro de 1942. — AnTÓxIO ÓSCAR DE FRAGOSO CARMONA — Antómio de Oliveira Salazar — João Pinto da Costa Leite — Duarte Pacheco. '
+
+1O000000000000000000000009000000000000000O00000!

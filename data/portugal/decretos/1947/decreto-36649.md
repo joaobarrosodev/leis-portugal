@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36649-1947-637242
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36649-1947-637242
+  content_url: https://files.diariodarepublica.pt/1s/1947/12/28100/12361236.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:32:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e55d5dfc8da2803f318575c49dd069854aa27b90ee40e5207a5b63b702962eb9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:32:30Z'
+  checked_at: '2026-12-23T19:05:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36649
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/28100/12361236.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/28100/12361236.pdf)
+
+Sendo necessário celebrar contrato para a aquisição de um sinal sonoro de nevoeiro a instalar na Base Naval do Alfeite, cujos encargôs serão em parte satisfeitos-no ano económico de 1948 ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. E autorizado o Ministério da Marinha, por intermédio do conselho administrativo da Direcção de Faróis, a celebrar contrato com a firma A... N... para o fornecimento de um sinal sonoro de nevoeiro, sistema de sino, cujos encargos, na importância total de 85.750$, serão satisfeitos nos anos económicos de 1947 e 1948 pela verba que o orçamento do Ministério da Marinha consignar a aquisição de navios de guerra e de outras embarcações, armamento e equipamento para navios e aviões, torpedos, aquisição e fabrico de minas, munições e material de defesa anti-submarina e radiotelegráfico, aquisição, instalação e transformação de radiofaróis, de faróis marítimos e aeromaritimos e de sinais sonoros, material de balizagem, incluindo as despesas com missões de estudo e fiscalização, transporte e direitos alfandegários, aquisição de terrenos, construções e indispensáveis instalações dos serviços, compreendendo a aquisição do respectivo material, sendo o encargo relativo a 1948 na importância de 60.025$.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 4 de Dezembro de 1947. — AnTÓNIO ÔsCAR DE FRAGOSO CARMONA — Antó-, nio de Oliveira Salazar — João Pinto da Costa Leite — Américo Deus Rodrigues Thomaz.

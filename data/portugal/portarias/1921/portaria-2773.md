@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/2773-1921-511406
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/2773-1921-511406
+  content_url: https://files.diariodarepublica.pt/1s/1921/06/11300/07980798.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:03:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9975fdbec312915bbb2a2bfceb6244efbbb5dba6764e528af4f6efbf1725a748
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:03:19Z'
+  checked_at: '2026-12-23T19:05:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 2773
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/11300/07980798.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1921/06/11300/07980798.pdf)
+
+Tende o Asilo de Vilar, do Pôrto, solicitado autorização para aceitar o legado de 5005 que lhe foi deixado por M... J... F... G..., com o encargo de uma missa annal;
+
+Vistas as informações oficiais:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Trabalho, que a referida corporação seja autorizada a aceitar o mencionado legado, com o encargo 2 que está sujeito pela respectiva disposição testamentãria, sob a condição, porém, de converter aquela impor» - tâneia em inscrições do assentamento averbadas a favor do aludido asilo.
+
+Paços do Govêrno da República, 3 de Junho de 1921.— O Ministro do Trabalho, Júlio Ernesto de Limu Duque.
+
+L... R... mA ARA nn nan A... na na ace”

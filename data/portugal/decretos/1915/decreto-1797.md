@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1797-1915-410697
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1797-1915-410697
+  content_url: https://files.diariodarepublica.pt/1s/1915/08/15300/07150715.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:10:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2020409423acba305d9b967387e08cdc6b0f2ad6addc2939361b60d5b54f4eb5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:10:37Z'
+  checked_at: '2026-12-23T19:04:26Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1797
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/15300/07150715.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/08/15300/07150715.pdf)
+
+Sendo-me presente a consulta do Supremo Tribunal Administrativo, acêrca do recurso n.º 15:121, relatado pelo vogal. efectivo, Dr. Alberto Cardoso de Meneses, e oportunamente interposto por J... C... P... M... S..., oficial do registo civil no concelho de Albufeira, do acórdão do Conselho da Direcção Geral das Contribuições e Impostos, que não conheceu da reclamação do recorrente contra à lotação do cargo:
+
+Mostra-se que no Diário do Govêrno de 15 de Maio de 1914, publicou o Govêrno aquela lotação, fixada em 3608; e em 20 de Junho seguinte foi o recorrente nomeado para o lugar de oficial, tomando posse em 1 de Julho, e pedindo logo & revisão do cálculo dos proventos, por exagerado e desconforme às bases legais;
+
+Foi ouvido o Conselho, defendeu o recorrente a sua pretensão, é interpôs parecer o Ministério Público ;
+
+Tudo ponderado : | Considerando que ad tempo da criação e lotação do lugar de oficial do registo civil do concelho de Albufeira nenhum direito ou interêsse do recorrente, nomeado muito depois dêsses factos, lhe facultava ou legitimava o recurso; e sendo já findo, quando ocorreu a nomeação, O prazo marcado no artigo 22.º, § 4.º, do regulamento de 31 de Dezembro de 1913, para impugnação contenciosa da lotação, assim convertida em definitiva para o serventuário do cargo, tambêm ao mesmo recorrente não ficou competindo, mais que aos precedentes serventuários, a êsse tempo privados do direito de recurso : ,
+
+Hei por bem, sob proposta do Ministro das Finanças, conformando-me com a referida consulta, nos termos dos artigos .354.º, n.º 2.º, e 355.º do Código Administrativo de 1896, decretar a denegação do provimento no recurso.
+
+O Ministro das Finanças assim o faça imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 81 de Julho e publicado em 6 de Agosto de 1915. — Joaquim Teófilo Braga— Vitorino Máximo de Carvalho Guimarães. ot

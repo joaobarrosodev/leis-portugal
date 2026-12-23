@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10356-1924-560851
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10356-1924-560851
+  content_url: https://files.diariodarepublica.pt/1s/1924/11/26700/18101810.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:59:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 18f04fb179768426bbc8d96e74546426483e4e3d99f437a9f4a2b515217d105a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:59:09Z'
+  checked_at: '2026-12-23T19:04:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10356
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/26700/18101810.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/11/26700/18101810.pdf)
+
+Considerando que o disposto no n.º 4.º da condição 50.º do contrato de 5 de Fevereiro de 1907 não fixa a data
+
+4 desde quando os dividendos das acções o os juros das obrigações da Companhia concessionária ficam isontos de qualquer imposto pelo prazo de trinta anos;
+
+Considerando o disposto-em diplomas similares e ao objectivo de tal isenção, que consiste em atrair capitais para a realização das linhas férreas, como importantes instrumentos de acção económica;
+
+Considerando que na consulta da douta Procuradoria Geral da República, de 12 do Abril findo, não se atonde à circunstância de que a vantagem consignada incidia sôbre elementos ainda não existentes, visto que os capitais eram estrangeiros o as acções o obrigações não tinham cotação na nossa Bôlsa bem estavam sujeitas aos nossos impostos ;
+
+Considurando que no parecer do Sr. C... J... se refere o espírito da lei do 14 de Julho do 1899, que é atrair capitais, e bavendo vantagens financeiras em que êsses capitais sejam nacionais;
+
+Considerando que a isenção, a partir da data cm que se pode efectivar, isto é, desde a emissão em Portugal, facilitava esta operação conveniente de nacionalização das nossas linhas férreas, e resultando desta operação lucro para o Estado no fim de trinta anos, que jamais resultaria se os capitais continuassem estrangeiros ;
+
+Considerando os pareceres da Divisão do Movimento do Tráfego e da Junta Consultiva de Caminhos de Ferro:
+
+Hei por bem, sob proposta dos Ministros do Cemércio e Comunicações o das Finanças, ouvido o Conselho de Ministros, decretar que o prazo de trinta anos a que se rofbre a condição 50.º do contrato de 5 de Fevereiro de 1907 se conte desde a data da emissão em Portugal das acções e obrigações da Companhia concessionária da linha do Vale do Vouga.
+
+Os Ministros do Comércio e Comunicações o das Finanças assim o tenham entendido e façam executar. Paços do Govêrno da República, 21 de Novembro de 1924, — “ManvrL Terxemra Gones — Henrique Sátiro Lopes Pires
+
+M... — Daniel José Rodrigues.
+
+Unemat tiraram

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37612-1949-267051
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37612-1949-267051
+  content_url: https://files.diariodarepublica.pt/1s/1949/11/24300/07910792.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:23:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3e6156cd8e30a821297722cc4320437e2bb37ec16a692722e905ed2781114279
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,80 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:23:41Z'
+  checked_at: '2026-12-23T19:05:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37612
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/11/24300/07910792.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/11/24300/07910792.pdf)
+
+Com fundamento nas disposições do artigo 3.º do Decreto-Lei n.º 24:914, de 10 de Janeiro de 1935, e mediante propostas aprovadas pelo Ministro das Finanças, nos termos do mesmo artigo ;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º São autorizadas as repartições da Direcção-Geral da Contabilidade Pública junto dos Ministérios abaixo designados a mandar satisfazer, em conta da verba de despesas de anos econômicos findos inscrita nos rêspectivos orçamentos do actual ano económico, as quantias seguintes : .
+
+Ministério do Interior
+
+Subsídio de funeral em divida a M... E... S... C..., viúva do soldado do batalhão n.º 2 da Guarda Nacional Republicana M... S... C..., falecido em 6 de Novembro de 1948 , +... ..... 585300
+
+Ministério da Justiça
+
+Remunerações em divida a A... S... P... pelo serviço prestado, como carcereiro, na cadeia da comarca de Penafiel durante o período de 20 de Novembro a 31 de
+
+Dezembro de 1948 . +... 861310
+
+Ajudas de custo referentes ao ano de 1948 pelo serviço de remoção de presos . . +... 10.595$80
+
+Despesas realizadas nos anos de 1946, 1947 e 1948 com o internamento de reclusos no
+
+Hospital Miguel Bombarda 47.125$00
+
+Fornecimento efectuado no ano de 1945 pela firma J. J. M..., de ..., à Colônia
+
+Penal Agricola de Santa Cruz
+
+283800 do Bispo +... 58.864$90
+
+Ministério dos Negócios Estrangeiros
+
+Despesas de representação realizadas no ano de 1948 pelo
+
+Consulado de Portugal no :
+
+Pará... cc. .. 1.128$30
+
+Encargos que ficaram em divida nos anos de 1941, 1944 e 1948 pela Embaixada de
+
+Portugal em Paris ao Ministério das Finanças francês 1.661$10
+
+Despesas efectuadas nos anos económicos de 1945, 1947 e
+
+1948, quer pelo Ministério, quer pelas embaixadas e consulados, provenientes de socorros e repatriações, transportes, chamadas telefónicas, expedição de telegramas oficiais e aquisição de artigos de expediente . . +... .. 55.892$70 58.682$10
+
+Ministério da Educação Nacional
+
+Abonos relativos ao ano de 1948 que ficaram em dívida a diversos professores do ensino primário e regentes de postos escolares. . . 13.466$70
+
+Ministério das Comunicações
+
+Encargos resultantes de serviços prestados por técnicos britânicos ao Serviço Meteorológico .
+
+Nacional nos anos de 1946, 1947 e 1948 .. 506.352$70
+
+637.951$40 Art. 2.º Fica a Provedoria da Casa P... L... autorizada a mandar satisfazer, em conta da verba de despesas de anos económicos findos do seu actual orcamento privativo, a quantia de 1854, respeitante às despesas com o tratamento nos Hospitais Civis de Lisboa do ex-condutor de viaturas de tracção animal A... A... S....
+
+P... e cumpra-se como nele se contém.
+
+Paços do Governo da República, 15 de Novembro de 1949. — AntóniIO ÓSCAR DE FRrAGoso CARMONA — Ántónio de Oliveira Salazar — Augusto Cancella de Abreu — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz —José Caeiro da Matta — José Frederico do Casal Ribeiro Ulrich — Teófilo Duarte — Fernando Andrade Pires de Lima — António Júlio de Castro Fernandes — Manuel Gomes de Araújo.

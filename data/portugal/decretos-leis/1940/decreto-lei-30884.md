@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30884-1940-201575
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/30884-1940-201575
+  content_url: https://files.diariodarepublica.pt/1s/1940/11/26900/13231323.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:53:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 540c63a390f30065858ae5800bb8ddd5f9c7baeb0dcdb097558773997229c3a1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -82,18 +86,36 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:53:41Z'
+  checked_at: '2026-12-23T19:04:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto-Lei n.º 30884
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/26900/13231323.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/11/26900/13231323.pdf)
+
+As excepcionais circunstâncias resultantes do estado de guerra na Europa aconselham a permitir a utiliza-ção dos navios registados na navegação costeira internacional e na cabotagem além dos limites marcados a cada um daqueles tráfegos pelo decreto-lei n.º 24:235, de 27 de Julho de 1934.
+
+Nestas condições:
+
+Usando da faculdade conferida pela 2.º parte do n.º 2.º do artigo 109.º da Constitbuíção, o Govêrno decreta e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Emquanto durar a actual situação internacional poderá o Ministro da Marinha autorizar os navios registados na navegação costeira internacional e na lcabotagem a fazerem viagens extraordinárias, propostas ou aprovadas pela Junta Nacional da M... M..., fora dos limites estabelecidos para cada um daqueles tráfegos mo decreto-lei n.º 24:235, de 27 de Julho de 1934, desde que possuam condições de esegurança suficientes, verificadas pela Capitania do pôrto.
+
+§ único. À autorização constará de certidão passada pela Direcção da Marinha Mercante, terá efeito de apostila provisória no registo de propriedade e na matrícula comercial. do navio e sôbre todos os papéis de bordo e será apresentada, juntamente com estes, onde se tornar necessário por lei interna ou internacional.
+
+Art. 2.º Às taxas e impostos devidos pela carga, pelos passageiros e pelo navio serão cobrados em conformidade com o tarifário correspondente à zona da viagem autorizada.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrmo da República, 19 de Novembro de 1940. — AntTÓóNIO ÓscAR DE FraGoso CARMONA — António de Oliveira Salazar — Mário Pais de Sousa — Adriano Pais da Silva Vaz Serra— João Pinto da Costa Leite — Manuel Ortins de Bettencourt — Duarte Pacheco — Francisco José Vieira Machado — Mário de Figueiredo — Rafael da Silva Neves Duque.

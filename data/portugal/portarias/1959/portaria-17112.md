@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17112-1959-585998
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17112-1959-585998
+  content_url: https://files.diariodarepublica.pt/1s/1959/04/08100/03720372.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:56:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6df5884c24b378925c144f81a49292a5f1a6dbe02a0f8af6c98b3c0a081f18cc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:56:43Z'
+  checked_at: '2026-12-23T19:05:52Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17112
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/04/08100/03720372.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/04/08100/03720372.pdf)
+
+Manda o Governo da República Portuguesa, pelo Ministro da Educação Nacional, aprovar o regulamento para a distribuição do P... A... J... O... aos alunos das escolas primárias da freguesia de S. Martinho da Gândara, concelho de Oliveira de Azeméis.
+
+Ministério da Educação Nacional, 10 de Abril de 1959. — Pelo Ministro da Educação Nacional, Baltasar Leite Rebelo de Sousa, Subsecretário de Estado da Educação Nacional. .
+
+Regulamento do Prémio Escolar A... J... O... Artigo 1.º É criado o prémio escolar A... J... O..., destinado aos alunos das escolas do ensino primário oficial de ambos os sexos da sede da freguesia de S. Martinho da Gândara, concelho de Oliveira de Azeméis, cujo fundo de manutentão é constituído pela importância de 3008 a 350%, proveniente do rendimento anual dos bens imóveis legados para aquele fim pelo referido benemérito.
+
+Art. 2.º A aplicação do prémio far-se-á do seguinte modo:
+
+a) Dois prémios de 508 cada um, a favor de um aluno de cada sexo aprovado no exame da 4.º classe do ensino primário, que se haja distinguido não só no seu aproveitamento escolar, mas também no seu comportamento ; 1 b) O remanescente da importância será distribuído em partes iguais por quatro alunos de cada sexo das três primeiras classes, que hajam demonstrado maior aplicação e assiduidade e se tenham distinguido pelo seu aproveitamento escolar e comportamento.
+
+Art. 3.º A escolha dos alunos a contemplar em cadá ano lectivo será feita em reunião de todos os professores de S. Martinho da Gândara, a realizar dentro dos primeiros quinze dias de Outubro seguinte, sob a presidência do director do Distrito Escolar ou de um seu delegado.
+
+Art. 4.º As importâncias respeitantes aos prémios serão entregues aos beneficiados em cadernetas da Caixa Geral de Depósitos, com a condição de só poderem ser levantadas depois de atingirem a maioridade; para se despertar neles o gosto pela economia e consero 2... a E S 2. varem nã memória a gratidão devida ao benemérito.
+
+Direcção-Geral do Ensino Primário, 10 de Abril de 1959. — O Director-Geral, interino, Joaquim José Gomes Belo.

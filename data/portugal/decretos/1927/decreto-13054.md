@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/13054-1927-461187
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/13054-1927-461187
+  content_url: https://files.diariodarepublica.pt/1s/1927/01/01800/01010101.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:05:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6d230bc4a55ca617b49e0d5161b22740587d85d48e7aa15fa411b046b325c633
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:05:42Z'
+  checked_at: '2026-12-23T19:04:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 13054
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/01800/01010101.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/01/01800/01010101.pdf)
+
+Atendendo à absoluta necessidade de proceder a trabalhos extraordinários no Arquivo de Identificação, porque de outra forma não será possível pôr em dia a remessa de bilhetes de identidade para a província, serviço que mostra tendências para aumentar;
+
+Atendendo a que estes trabalhos, por serem absolutamente imprescindíveis, já se estão realizando desde 1 de Novembro do ano findo;
+
+Atendendo a que esta despesa pode ser satisfeita pela verba a que se refere o § 3.º do artigo 13.º do decreto n.º 12:202, de 21 de Agosto último;
+
+Atendendo a que o artigo 52.º e seus parágrafos da lei de 9 de Setembro de 1908 prevêem c autorizam a prestação de serviços extraordinários fora das horas do expediento por motivo de considerável, imprevisto ou urgente aumento de trabalho;
+
+Atendendo à proposta do director do Arquivo de Iden-. tificação ;
+
+Usando da faculdade que me confere o n.º 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta do Ministro da Justiça e dos Cultos:
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º É autorizada a prestação do trabalhos ex: traordinários no Arquivo de Identificação desde 1 de Novembro de 1926 até 31 de Março de 1927, produzindo portanto o presente decreto os seus efeitos desde a primeira daquelas datas.
+
+§ único. Os trabalhos a que so refere o presente artigo cessarão logo que: se verifique não serem êles necessários para o bom andamento dos serviços a cargo do Arquivo de Identificasão.
+
+Art. 2.º Êisses trabalhos serão desempenhados pelos seguintes empregados:
+
+Primeiro oficial E... F... V...;
+
+Segundo oficial A... B... M...;
+
+Terceiro oficial A... J... F...;
+
+C... M... A....
+
+Art. 3.º Os serviços extraordinários serão remunerados pela forma seguinte:
+
+a) Por cada duas horas de serviço extraordinário, efectuado em dias úteis, é fixada a remuneração de dois terços do seu vencimento diário;
+
+b) Por cada espaço de tompo igual ou superior a três horas de serviço extraordinário efectuado em domingo ou dias feriados, a remuneração será equivalente a um dia de vencimento total.
+
+Art. 4.º Fica revogada a legislação em contrário.
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República em 18 de Janeiro de 1927. -—- AnTÓxiO ÓsCAR DE FRAgoso CARMONA-—-Jusé Ribeiro Castanho - Manuel Rodrigues Júnior — Ábilio Augusto Valdêes de Passos e Sousa — Jaime Afreixo — António Marta de Bettencourt Rodrigues — Júlio César de Carvalho Teixeira — João Belo — José Alfredo Mendes de Magalhães — Felisberto Alves Pedrosa. .

@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9758-1924-544649
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9758-1924-544649
+  content_url: https://files.diariodarepublica.pt/1s/1924/06/12300/07890790.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:36:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1f53feca2d274d771568e8ec6db67ca9723c83198085b4dbaeec67f0519a2dae
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:36:40Z'
+  checked_at: '2026-12-23T19:04:41Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9758
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12300/07890790.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/06/12300/07890790.pdf)
+
+Tendo sido extinto o Clubo dos Aspirantes de Marinha, em conformidade com o artigo 70.º da carta de lei de 5 de Junho de 1903, em consequência do estabelecimento do internato da Escola Naval; mas
+
+Considerando a incontestável vantagem de promover o desenvolvimento dos desportos náuticos na marinha, e tendo ainda em atenção os actuais recursos do Estado, quo não permitem constituir na Escola Naval uma seecão de desporto náutico com os necessários requisitos ;
+
+Considerando que o Estado tem poderosamente concorrido até hoje com importantes auxílios para a manutenção do referido Clube hoje extinto;
+
+Considerando os inestimáveis serviços que o Clube dos Aspirantes de Marinha, durante um período de trinta e, seis anos, prestou à instrução profissional dos oficiais:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar o seguinte:
+
+Artigo 1.º É autorizada a fundação do Clube Nántico dos Oficiais e Aspirantes da Armada, destinado à prática de desportos náuticos pelos referidos oficiais e aspirantes, condicionada essa fundação à prescrição de o Clube prestar à Escola Naval todo o seu concurso material é orgânico para a instrução náutica dos aspirantes da armada sob a direcção dos respectivos instrutores nos exercícios que forem ordenados.
+
+Art. 2.º E condição para a fundação deste C... a transferência para a sua posse de todo o material e fundos que pertenceram ao extinto Clube dos Aspirantes de Marinha, bem como é condição necessária que da sua direcção faça parte um dos oficiais instrutores da Escola Naval.
+
+Art. 3.º Passam para o. Clube Náutico dos Oficiais e Aspirantes da Armada os benefícios e auxílios Que o Estado concedia ao oxtinto Clube dos Aspirantes de Marinha.
+
+Art. 4.º Fora do regime da vida escolar dos aspirantes e sem prejuízo da mesma, a direcção do Clube dirige livremente o exercício dos desportos nánticos, utilizando independentemente o material do Clube.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+O Ministro da Marinha assim o tenha entendido e faca executar. Pagos do Govêrno da República, 3 de Junho do 1924. —ManueL Teixerra Gomes — Fernando Augusto Pereira da Silva.

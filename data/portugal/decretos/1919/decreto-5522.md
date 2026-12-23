@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5522-1919-203844
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5522-1919-203844
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09600/07570757.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:53:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 315b9ea21594937988a7b70a434bfcc6d9d26db81fb54ea4a3b0b2aa9ab99c5f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:53:46Z'
+  checked_at: '2026-12-23T19:04:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5522
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09600/07570757.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09600/07570757.pdf)
+
+Atendendo ao que representou o governador de Macau acêrca do professor de línguas vivas do Liceu da mesma província, H... E... que, em vista de ter 90 anos de idade, não pode continuar & leccionar a referida disciplina ;
+
+Considerando que àsse professor, tendo exercido o seu cargo ininterruptamente durante dezasseis anos, o fez sempro com a maior competência e dedicação ao ensino;
+
+Considerando que, não lhe cabendo legalmente o beneficio da aposentação por inteiro, é de equidade que, tendo em vista a forma distinta como desempenhou as suas funções e a sua avançada idade, lhe sejam concedidos os beneficios da mesma aposentação;
+
+Considerando finalmente que o Conselho do Govêrno da província de Macau votou por unanimidade se propusesse a ôsto Ministério que ao aludido professor fôsse concedida a pensão anual de 4003, correspondentes ao vencimento de categoria do cargo, proposta com a qual -Se conformou o respectivo governador;
+
+Tendo ouvido o Conselho de Ministros e usando da faculdade concedida ao Govêrno pelo artigo 87.º da Constitulção Política da República Portuguesa:
+
+Hei por bem, sob proposta do Ministro das Colônias, decretar o seguinte:
+
+Artigo 1.º é concedido ao professor de inglês do Liceu de Macau, H... H... a pensão extraordinária de 4005 anuais, a serem abonados desde que dei- Xou O exercício do cargo.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro das Colônias o faça publicar. Paços do Govêrno da República, 8 de Maio de 1919. — JoXo Do CanxTO E Castro SILVA ANTUNES — João Lopes Soares.
+
+DOGS OCDE TOCO

@@ -27,7 +27,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/27576-1937-418387
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/27576-1937-418387
+  content_url: https://files.diariodarepublica.pt/1s/1937/03/06300/02510251.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:17:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 40220afbc66d53b342f6fa9b83591b2c44640a097f529bbe79795afd0315b029
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:17:57Z'
+  checked_at: '2026-12-23T19:05:10Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 27576
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/06300/02510251.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1937/03/06300/02510251.pdf)
+
+Considerando que a comissão administrativa da Camara, Municipal de Santa Comba Dão desiste do antigo presbitério da: freguesia . do Couto. do Mosteiro, daquele concelho, que lhe fôra cedido, conjuntamente com os presbitérios das freguesias de S. João de Areias e Treixedo, peló decreto'n.º 7, de 1 de Julho de 1913, para nêle se estabelecerem as respectivas escolas oficiais e a residência dos respectivos professores, mediante a renda anual dó 155 por'cada"am dos: priméiros e de 205 pelo último ;
+
+Atendendo ao parecer favorável da Comissão Jurisdicional dos Bens Oultuais;
+
+Usando da: faculdade: conferida pelo n.º 8.º do artigo 109.º da Constituição, o Govêrno decreta e eu promulgo o seguinte:
+
+Artigo-único. É declarado sem efeito o decreto n.º 7, de 1 de Julho de 1913, na parte referente à cedência à Câmara Municipal de Santa Comba Dão do antigo presbitério da freguesia do Couto do Mosteiro, subsistindo as disposições do mesmo decreto no que respeita aos presbitérios das freguesias dé S. João de Areias o Treixedo, do concelho acima referido.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da, República, 17 'de Março de 1937. — Axtóxio Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar — Manuel Rodrigues Júnior.

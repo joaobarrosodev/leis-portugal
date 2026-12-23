@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3714-1917-511255
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3714-1917-511255
+  content_url: https://files.diariodarepublica.pt/1s/1917/12/22900/14231423.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:52:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 276e56ebde078c800dd86edfef15ba9fbea4829d60e8ba30ed4420497a1d4a1f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:52:47Z'
+  checked_at: '2026-12-23T19:04:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3714
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22900/14231423.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/12/22900/14231423.pdf)
+
+Tendo a Comissão de Viticultura da Região Duriense, eleita em Novembro de 1913, pelo tempo de dois anos, como determina o § 4.º do artigo 25.º do decreto do 27 de: Novembro de 1908, terminado o seu mandato em 81 de Dezembro de 1915; e -
+
+Não se tendo realizado a eleição a que tinha de proceder-se, em Novembro de 1915, da nova Comissão, que desta vez seria eleita por um quadriénio, conforme o disposto no decreto de 16 de Junho de 1914;
+
+Constando ao CGovêrno que na organização do recen-. seamento por onde no corrente ano foram feitas as eleições dos vogais concelhios para a nova Comissão de Viticultura, se deram flagrantes injustiças e irregularidades, deixando de se incluir no recenseamento alguns dos mais importantes viticultores de cada concelho e dificultando-se ao exame dos interessados, durante o prazo dos recursos, as decisões da Comissão acêrca das reclamações que sôbre o aludido recenseamento foram apresentadas;
+
+O Govêrno da República Portuguesa decreta, para valer como lei, o seguinte:
+
+Artigo 1.º E dissolvida a actual Comissão de Viticultura da Região Duriense e declaradas sem efeito as eleições dos vogais concelhios que deviam constituir a nova Comissão, realizadas em Novembro último.
+
+Art. 2.º Para desempenhar as funções da referida Comissão é nomeada uma comissão composta dos cidadãos : A... R... S..., pelo concelho de Mesão Frio; Dr. M... B... P..., pelo da Régua; J... C... M... V..., pelo de Santa Marta de Penaguião; A... C... M..., pelo de Sabrosa; R... N... P... P..., pelo de Vila Rial; A... A... R..., pelo de Alijó; Dr. F... D... F... P..., pelo de Murça; N... M..., pelo de Carrazeda de Anciães; Dr. A... J... F... M..., pelo de Moncorvo; Dr. J... A..., pelo de Vila Flor; Dr. F... F... M..., pelo de F... de Espada-à-Cinta; Dr. A... M... S... A..., pelo de Fozcoa; Dr. D... G... R... S... M..., pelo de Meda; J... F..., pelo: da P...; Dr. J... M..., pelo de Tabuaço; A... B... S..., pelo de Armamar; J... A... M... M..., pelo de Lamego; e M... R... M..., pelo de R..., que de entro os seus vogais escolherá a Comissão Executiva, observando-se o disposto no § 2.º do artigo 27.º do decreto do 27 de Novembro de 1908.
+
+Art. 3.º Esta Comissão tomará posse dentro do prazo de quinze dias, a contar da publicação deste decreto, e procederá, no próximo mês de Fevereiro, à organização medo cesar dos recenseamentos concelhios dos quarenta maiores viticultores, que em Junho próximo hão-de eleger os respectivos vogais da nova Comissão, que entrará no exercício das suas funções em Julho de 1918.
+
+Art. 4.º Para as reclamações e recursos, acêrca do recenseamento dos quarenta maiores viticultores de cada concelho, observar-se hão as disposições da lei eleitoral vigente.
+
+Art. 5.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro do Trabalho o faça publicar. Paços do Govêrno da República, 29 de Dezembro de 1917. — Sidónio Bernardino Cardoso da Silva Pais — António Maria de Azevedo Machado Santos — Alberto de Moira Pinto— António dos Santos Viegas — A... Aresta Branco — Francisco Xavier Esteves — João Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.

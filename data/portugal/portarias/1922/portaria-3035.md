@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3035-1922-222857
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3035-1922-222857
+  content_url: https://files.diariodarepublica.pt/1s/1922/01/00700/00230024.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:40:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 12b1b0ae26645d2292c02b69d1463d9537aad05a15bf95d2a21a72d897cd40da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:40:30Z'
+  checked_at: '2026-12-23T19:05:37Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 3035
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/00700/00230024.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/00700/00230024.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Guerra, que o regulamento do Asilo de Inválidos Militares da Princesa D. M... B..., aprovado: por portaria de 4 de Janeiro de 1921, tenha as seguintes alterações :
+
+Artigo 16.º Para os cargos de secretário e ajudante serão nomeados oficiais até tenentes-coronéis na situação de.reserva ou reformados de qualquer arma ou serviço. Para o cargo de tesoureiro do conselho administrativo será nomeado um oficial subalterno do serviço de administração militar ou na falta dêste um capitão ou subalterno do mesmo serviço de reserva ou reformado.
+
+Artigo 39.º O conselho administrativo é composto: a) Quando o comandante fôr oficial general:
+
+Presidente — o segundo comandante;
+
+Vogal relator —o oficial imediato ao segundo comandantes.
+
+Tesoureiro e secretário —o oficial de administração “ militar; .
+
+b) Quando o comandante não for oficial general:
+
+Presidente — o comandante;
+
+Vogal relator — o segundo comandante;
+
+Tesoureiro e secretário—o oficial de administração militar. e
+
+Artigo 60.º (Sendo eliminados os seus parágrafos). Os produtos da horta e do pomar serão aproveitados gratuitamente para a alimentação dos inválidos, vendendo-so toda a parte excedente dos mesmos produtos bem como toda a produção dos restantes terrenos administrados pelo. conselho administrativo do Asilo, revertendo para o Estado a importância da venda. -
+
+Ficam revogadas as disposições ém contrário da portaria n.º 1:873, de 28 de Junho de 1919.
+
+. Paços do Govêrno da República, 12 de Janeiro de
+
+1922. —: O Ministro da Guerra, Fernando Augusto Freiria.

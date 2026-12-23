@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35535-1946-339061
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35535-1946-339061
+  content_url: https://files.diariodarepublica.pt/1s/1946/03/05700/01630163.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:40:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 68b2492736616cd11fc112290126d831339569750e3c1bf1be67f18a94a3ce3d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:40:25Z'
+  checked_at: '2026-12-23T19:05:20Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35535
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/05700/01630163.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/03/05700/01630163.pdf)
+
+A Câmara Municipal de Baião pedia o reconhecimonto da utilidade pública e urgência da expropriação, que pretende efectuar, dos terrenos necessários para a construção de um edifício escolar do Plano dos Centenários.
+
+Organizou-se o respectivo processo, de que se verificou terem sido cumpridas todas as formalidades exigidas pela legislação que regula o assunto e do qual fazem parte os pareceres favoráveis do Conselho Superior de Obras Públicas e do Ministro da Justiça.
+
+Atendendo a que o Conselho de Ministros, por seu despacho de 13 do corrente, reconheceu a utilidade pública e a urgência da expropriação de que se trata;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e cu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Camara Municipal de Baião a expropriar, por utilidade pública urgente, nos termos do decreto com força de Jei n.º 17:508, do 22 de Outubro de 1929, as parcelas de terreno a seguir discriminadas, que se destinam à implantação de um edifício escolar do Plano dos Centenários e foram antorizadas o aceites pela Direcção Geral dos Edifícios o M... ntos Nacionais :
+
+a) com 1:325 metros quadrados, pertencente aos herdeiros de J... R... C..., que fuz parto do uma propriedade denominada das Meras, situada no lugar e freguesia de l.oivos da Ribeira, quo confronta, no seu todo, do norte, com T... F... A...; do sul e poente, com herdeiros do J... M... F..., e, do nascente, com o eaminho público.
+
+b) com 675 metros quadrados, p rtencente, em raiz, a F... F... d... A... e, em usufruto, a R... P... G..., quo faz parto da referida propricdade das Meras e confronta, do norte, com herdeiros do A... G... ; Po sul, com herdeiros de J... R... C..., o, do nascente e poente, com caminhos públicos.
+
+Art. 2.º Ag obras deverão ser iniciadas dentro de sessenta dias, contadus da data em que a Câmara Mun'eipal de Baião entrar na posse efectiva daqueles terronos, e estar concluídas no prazo do um ano, à contar do seu início.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do (Governo da República, 18 de Março de 1946. — António OSCAR DE FRAGoso CARMONA — António de Oliveira Salazar.

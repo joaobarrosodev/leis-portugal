@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/8511-1936-358314
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/8511-1936-358314
+  content_url: https://files.diariodarepublica.pt/1s/1936/08/19600/10001000.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:29:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 91f0c224240546a38fa5e12be6e561f386baa8e67e81c92b4dd5475f570e31db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:29:33Z'
+  checked_at: '2026-12-23T19:05:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 8511
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/08/19600/10001000.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1936/08/19600/10001000.pdf)
+
+Sendo indispensável habilitar o Dr. J... R... S..., J..., assistente da Faculdade de Ciências da Universidado do Pórto, mandado agregar à Missio Geográfica de Moçambique por portaria de 28 do Julho findo, e ao abrigo do decreto lei n.º 20:842, da mesma data, com os fundos necessários para os seus transportes dentro da colónia de Moçambique, de modo a poder desempenhar-se cabulmento dos estudos ajque vai proceder:
+
+Manda o Govêrno da República Portuguesa, polo Ministro das Colônias, determinar o seguinte:
+
+1.º O Dr. J... R... S... J..., agregado à Missão Geográfica do Moçambique que vai proceder a estudos antropológicos e arqueológicos, receberá à sua chegada a Tete, e por uma só vez, a importância de 10.000$, quo sairá da verba inscrita no n.º 3) «Passagens dentro da colónia» do artigo 1445.º «Deslocações de pessoal» do capítulo 10.º do orçamento da colónia para o ano económico de 1935-1936;
+
+2.º O govêrno geral da colónia de Moçambique adoptará as providências que forem necessárias para o exacto cumprimento do quo ó determinado ao número anteco. dente,
+
+Para ser publicada no «Boletim Oficiul» da colónia de Moçambique.
+
+“Ministério das Colônias, 21 do Agosto do 1936. -— O Ministro das Colônias, Francisco José Vieira Mua-

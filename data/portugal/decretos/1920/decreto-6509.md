@@ -27,6 +27,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6509-1920-630009
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6509-1920-630009
+  content_url: https://files.diariodarepublica.pt/1s/1920/04/06800/05490549.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:26:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ad277abf262b49d4dffe0be4c9644cae05bece9ed291197ff11ee551fb65fb23
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:26:38Z'
+  checked_at: '2026-12-23T19:04:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6509
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/06800/05490549.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/06800/05490549.pdf)
+
+Tendo sido propostos pelo Teatro Nacional de Almeida Garrett os aumentos de cotas constantes do presente decreto;
+
+Havendo o Comissário do Govêrno junto do referido teatro formulado parecer favorável:
+
+Hei por bem decretar, sob proposta do Ministro da Instrução Pública, o seguinte:
+
+Artigo 1.º São aumentadas em conformidade com a presente tabela as cotas de lucros dos seguintes societários do Teatro Nacional de Almeida Garrett:
+
+I... P... . ......... 310
+
+L... C... +... ..... 10
+
+A... C.... +... ...... 10
+
+A... doeMelo . ........ 9
+
+L... P.... +... . 9
+
+N... Á... P... P... M.... 9
+
+M... P... A.... +... ... 9
+
+P... T.... . ........ 9
+
+L... C... ........... 9
+
+J... M... , .........0 7
+
+A... O... +... .... 7
+
+H... C.... . . ...... 7
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 2 de Abril de 1920. — AnTÓNIO JOSE DE ÁLMEIDA — " Fasco Borges.
+
+DAPEPEPLIILIAPILOPELPLEL LL DIDL PADRAO

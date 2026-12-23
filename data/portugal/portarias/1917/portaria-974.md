@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/974-1917-268821
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/974-1917-268821
+  content_url: https://files.diariodarepublica.pt/1s/1917/06/08700/04170417.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:16:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6252a8df5f095b3854caf1beffdd720a6970198322844489af0dfbb6eb1bee22
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:16:49Z'
+  checked_at: '2026-12-23T19:04:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 974
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/08700/04170417.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/08700/04170417.pdf)
+
+Atendendo ao que representou a Miscricórdia de Vouzela;
+
+Vistas as informações oficiais c o voto favorivel da assemblea geral dos irmãos:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Interior, que -aquela instituição soja autorizada: . ,
+
+1.º A reúnir, nos termos da lei, os ónus cnfitênticos de 505 e 805, impostos numa propriedade urbana que lhe pertence, sita à ..., no Pôrto, e-de que respectivamente são senhorios directos a Camara Municipal desta cidade e D. M... H... I... O... P... « M... A...;
+
+2.º A resgatar 0 usufruto que onera o prédio urbano, que por igual lhe pertenco, sito na mesma ..., do que são usufrutuários A... A... S... e sucessivamente sua filha D. L..., devendo êssc resgate operar-se por meio do averbamento em favor dos referidos usufrutuários, em usufruto tambem, dos titulos da divida pública precisos para prodazirem um rendimento não superior a 1085, valor da renda actual do sobredito prédio ;
+
+3.º A retirar dos seus fundos c aplicar aos fins indicados as importâncias e inscrições “de divida pública que forem indispensáveis; e
+
+4.º A alienar, nos termos das leis especiais de disamortização, os prédios supra referidos, depois de êxpurgados os ónus que sôbrç êles impendem, e ainda o prédio urbano que possui na mesma cidade do Pórto, Rua de Mousinho da Silveira, n.º* 170 e 172.
+
+Paços do CGovêrno da República, 1 de Junho de 1917.— O Ministro do Interior, A... ft. de .Uimeida Ribeiro.

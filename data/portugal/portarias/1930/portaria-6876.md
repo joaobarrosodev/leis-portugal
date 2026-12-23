@@ -30,7 +30,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,13 +53,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6876-1930-224587
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6876-1930-224587
+  content_url: https://files.diariodarepublica.pt/1s/1930/07/17300/15111512.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c78edb9fdfb9bd644144032f931cd47eed1accdb3702b60cc8035b67b4d2b6f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +78,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:20Z'
+  checked_at: '2026-12-23T19:05:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6876
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/17300/15111512.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/17300/15111512.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro das Colônias, nomear uma comissão composta de J... C... F... F... (...), que será o presidente, A... A... L... de L..., A... A... C... A..., F... J... C... L... V... S... M..., encarregada de elaborar e apresentar ao mesmo Ministro projectos que tenham em vista adaptar ao sistema do Acto Colonial, aprovado por decreto n.º 18:570, de 8 de Julho de 1980:
+
+a) Às bases orgânicas da administração colonial; b) À legislação relativa a concessões de terrenos e de minas; o c) Regime das sociedades coloniais;
+
+d) Os estatutos da acção religiosa estrangeira nas colónias ;
+
+e) Os estatutos de indígenas ;:
+
+f) O Código do Trabalho Indigena; e, como complemento destas duas últimas alíneas, as medidas para se assegurar a fixação, protecção "e defesa das raças indígenas;
+
+9) Outros estudos respeitantes ào desenvolvimento da obra de reconstituição das colónias de que pelo Ministro fôr incumbida.
+
+A comissão apresentará os projectos à medida que os tiver concluído, correndo o expediente pela secretaria do Conselho Superior das Colônias e sendo considerada. oficial, para todos os efeitos, a sua correspondência.
+
+As direcções gerais e dependências do Ministério das Colónias e os governadores coloniais prestarão, com urgência, as informações e .elementos que pela comissão lhes forem solicitados para cumprimento da sua missão. . “Pagos do Govêrno da República, 28' de Julho de, 1930. — O Ministro das Colónias, António dé Oliveira

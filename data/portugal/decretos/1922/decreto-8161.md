@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8161-1922-173313
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8161-1922-173313
+  content_url: https://files.diariodarepublica.pt/1s/1922/05/10300/04930494.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:20:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 5e762a0a4afb9a1fb32b373c44c8983f634a4b460ef611ad9f3b71e47e5a9c0a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:20:27Z'
+  checked_at: '2026-12-23T19:04:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8161
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/10300/04930494.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/05/10300/04930494.pdf)
+
+Nos termos do artigo 18.º da carta de lei de 9 de Setembro de 1908, a Provedoria de Marinha, pelos Depósitos do Marinha, entregou no Banco'de Portugal a quantia de 211.558$46, proveniente de artigos de material cedidos a diversas estações oficiais ;
+
+Sendo, porém, indispensável, para regularidade dos serviços de marinha, que a sua snbstituíção se faça com a possível urgência, carecendo-se, portanto, da referida importância, em conformidade com a alinea q) do n.º 10.º do artigo 34.º da citada carta de lei, cumpridas as formalidades da alígea q) do n.º 2.º do artigo 10.º do decreto com fôrça de lei n.º 5:525, de 8 de Maio de 1919:
+
+Hei por bem, tendo ouvido o Conselho de Ministros, e sob proposta do Ministro da Marinha, decretar que seja aberto no Ministério das Finanças, devidamente registado na Direcção Geral: da Contabilidade Pública, a favor do Ministério da Marinha, um crédito especial de 211.558$46, a fim de reforçar o capítulo 2.º, artigo 9.º, da proposta orçamental da «Despesa ordinária» dôste ul-' timo Ministério, apresentada ao Congresso Nacional para o ano econômico de 1921-1922.
+
+O Conselho Superior de Finanças julgou êste crédito nos termos de ser decretado.
+
+O Presidente do Ministério e os Ministros de todas as . Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 25 de Maio de 1922. ANTÓNIO JOSÉ DE ALMEIDA — António Maria da Silva — João Catanho de Meneses — Albano Augusto de Portugal Durão — António Xavier Correia Barreto — Vitor Hugo
+
+Tam
+
+! SERIE — NUMERO 103 de Á... C... — José Maria Vilhena Barbosa de Magalhães — Eduardo Alberto de Lima Basto — Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — Ernesto Júlio Navarro.

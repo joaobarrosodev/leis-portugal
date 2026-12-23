@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/5272-1928-646132
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/5272-1928-646132
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/06800/05770577.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:55:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2b8d007b58ce8049f4f88c1e7362cf2b9f94093f9ac9bb7de8cfbf3a67ca33e5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:55:01Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 5272
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06800/05770577.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/06800/05770577.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Guerra, nos termos do artigo 40.º do decreto n.º 12:017, de 2 de Agosto de 1926, pôr em execução, a título provisório, o novo regulamento táctico de infantaria. :
+
+Paços do Govêrno da República, 1 de Março de 1928. — O Ministro da Guerra, Abilio Augusto Valdês de Passos e Sousa,
+
+Rectificação
+
+No Diário do Govêrno de 9 de Março, 1.º série; no decreto n.º 15:150, a p. 485, col. 2.º e na alínea e) do artigo 1.º, onde se lê: «Aqueles que polo seu comportamento», leia-se: «As praças de pré que pelo seu comportamento». -
+
+Lisboa, 22 de Março de 1928. O Chefe do Gabinete, José Joaguim Ferreira da Silva, coronel,

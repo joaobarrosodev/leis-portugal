@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25468-1935-575965
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25468-1935-575965
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/12900/08340835.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:13:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2416762a751e4f8cab1914668430a57dcdac311ad59c627d0247097a211c27c5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:13:46Z'
+  checked_at: '2026-12-23T19:05:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25468
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/12900/08340835.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/12900/08340835.pdf)
+
+“Usando da faculdade conferida pelo n.º"8.º do àrtigo 108.º da Constituição, o Govêrno decreta é eu promaulgo o seguinte: . o .
+
+É definitivamente cedida à Companhia: dos Caminhos de Ferro Portugueses, nos termos do decreto n.º 19:611, de 21 de Março de 1931, por motivo de utilidade pública, uma faixa de terreno, que pertence ao Reformatório de Lisboa (sexo feminino), com a área de 51 metros quadrados, conforme a planta janta ao respectivo: processo, para alargamento da plataforma do apeadeiro da Cruz da Pedra, mediante à indemnização única de 35 por metro quadrado, que será paga directamente à Comissão Jurisdicional dos Bens Cultnais (secção dos bens congreganistas) no Ministério da Justiça, logo após a publicação deste diploma; ficando a cargo da referida Companhia a construção do muro da vedação entre a plata. forma e o terreno do Reformatório.
+
+" Publique-se e câmpra-se-como nêle se contém.
+
+Paços do Govêrno da República, 6 de Junho de 1935. —AntôNIO Óscar DE Fragoso CARMONA — António de Oliveira Salazir —- Manuel Rodrigues Júnior.

@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11883-1926-163832
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11883-1926-163832
+  content_url: https://files.diariodarepublica.pt/1s/1926/07/15000/07720773.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:05:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c9a26545e5a241376a996164b857f89e11f297a6f0816553ee9541399c6b0b6c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,64 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:05:42Z'
+  checked_at: '2026-12-23T19:04:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11883
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15000/07720773.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/07/15000/07720773.pdf)
+
+Considerando que a Comissão de Viticultura da Região do Douro por melindres inteiramente respeitáveis pediu a sua exoneração;
+
+Considerando que nestas circunstâncias, para não haver solução de continuidade, se torna necessário substituí-la:. para que a defesa dos altos interêsses do Douro continue assegurada;
+
+Considerando que, não se podendo mem convindo proceder à eleição nos termos da legislação em vigor, que urge remodelar, necessário se torna fazer a nomeação de uma comissão provisória que assuma as funções da comissão: demissionária ;
+
+Considerando que além. destas funções esta Comissão deve ir munida de poderes e atribuições para proceder a um largo inquérito para dêle colhêr os elementos necessários à propositura de medidas que interessam à defesa do Douro;
+
+Considerando que assim o Govêrns pode ficar habilitado a conhecer inteiramente das necessidades actuais da. região e dos remédios a adoptar, que vêm sendo instantemente reclamados :
+
+Em nome da Nação, o Gevêrna da República Portuguesa decreta, para valer como lei, O seguinte: -
+
+Artigo 1.º É concedida a exoneração à actual Comissão de Viticultura da Região do Douro.
+
+Art, 2.º É nomeada uma nova Comissão de Viticultura constituída pelos seguintes viticultores durienses :
+
+Dr. A... M... P... R..., capitão de mar o guerra (presidente);
+
+Hr. A... P... A..., médico;
+
+Dr. J... A... B..., médico;
+
+A... I... V... B..., proprietário;
+
+M... S..., tenente miliciano do infantaria ; J... C... G..., proprietário. . Art. 3.º Compete a este Comissão todas as atribuições. e funções que pola legislação em. vigor cabem à Comissão de Viticultura da Região do Douro.
+
+Art. 4.º Além destas compete-lhe mais a obrigação de proceder a um largo inquérito e exame a todos os serviços, e à forma como têm decorrido, mormente àqueles que se referom à fiscalização e à sua contabilidade e escrita,
+
+Art. 5.º Comnete-lhe ainda propor ao Govêrno todas “as medidas que entender necessárias não só aos interêsses gerais da região duriense como também à organização interna da Comissão do Viticultura e seus serviços.
+
+Art. 6.º Esta Comissão, para o desempenho da missão-. que por êste diploma lhe é conferida, fica eom todos os poderes constantes do artigo 37.º do regulamento apro-vado por decreto de 22 de Fevereiro de 1913, sendo-lhe por êste efeito conferida sôbre todos os funcionários dos seus serviços a respectiva competência disciplinar.
+
+Art. 7.º A mesma Comissão deverá elaborar, dentro do prazo de dois meses, a contar da sua instalação, um relatório circunstanciado onde mostre a forma como têm - decorrido os serviços internos da Comissão de Viticultura, o estado em que os encontrou, as providências que tiver adoptado e as medidas que entender devam serdecretadas pelo Govêrno.
+
+Art. 8.º A Comissão de Viticultura da Região do Douro será assistida do um secretário geral, funcionário civil ou militar, nomeado pelo Ministro da Agricultura, ao qual competirá especialmente lavrar as respectivas actas e proceder aos exames, inquéritos e inspecções de que 4 Comissão o incumbir, ficando por isso com hierarquia é competência superior a todos os empregados é agentes dependentes da Comissão de Vitieultura.
+
+§ único. Êste funcionário poderá ser requisitado a 18. DE JULHO DE 1926 qualquer Ministério, não tendo por esta Comissão remuneração especial além das ajudas de custo que lhe serão atribuídas pela Comissão de Viticultura das suas receitas próprias, tendo também direito às regalias constantes do artigo 83.º do regulamento aprovado pelo decreto n.º -7:984, de 16 de Dezembro de 1921.
+
+Art. 9.º A Comissão de Viticultura deverá ter adjunto, para dirigir os seus serviços técnicos, um engenheiro -agrónomo que será requisitado ao Ministério da Agricultura.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento o execução do presente decreto com fôrça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Governo da República, em 12 de Julho de 1926. — António Uscar de Fragoso Carmona— Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo— António Maria de Bettencourt Rodrigues — Abílio Augusto Valdes de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.

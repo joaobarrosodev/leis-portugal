@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/12243-1926-164639
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/12243-1926-164639
+  content_url: https://files.diariodarepublica.pt/1s/1926/09/19400/11971197.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:06:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 4fae6ecc4d84fa73f72d324c4fe850762d91f9c157ca7905228ac3c28101829a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:06:42Z'
+  checked_at: '2026-12-23T19:04:45Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 12243
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/19400/11971197.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1926/09/19400/11971197.pdf)
+
+Tendo sido por decreto de 17 de Julho último, publicado em 21 do mesmo mês; reintegrado e colocado na situação de adido o adjunto do director da Polícia de Investigação Criminal de L..., bacharel R... F... M..., com todos os seus vencimentos e melhorias correspondentes ;
+
+Considerando que nas despesas do Ministério do Interior para o corrente ano económico, fixadas por decreto n.º 11:807, de 30 de Junho de 1926, não existe verba para ocorrer ao pagamento do encargo resultante da promulgação do mencionado decreto de 17 de Julho, . pelo que se torna necessário reforçar as respectivas verbas orçamentais ; .
+
+Com fundamento no n.º 1.º do artigo 34.º da corta de lei de 9 de Setembro de 1908 e sob proposta do Ministro do Interior :
+
+O Govêrno da República Portuguesa decreta que no Ministério das Finanças seja aberto a favor do Ministério do Interior um crédito especial da quantia de 18.694$01, devendo a de 938513 reforçar a verba inscrita no capítulo 7.º, artigo 34.º, do orçamento da despesa ordinária do segundo dos referidos Ministérios para o ano económico de 1926-1927, sob a rubrica «Segurança Pública — Polícia de Investigação Criminal de Lisboal— Pessoal em serviço», e a de 17.755$88 reforçar a verba inscrita no capítulo 1.º da despesa extraordinária do mencionado orçamento sob a rubrica «Melhoria de vencimentos do pessoal do Ministério e estabelecimentos civis dêle dependentes».
+
+Este crédito foi registado na Direcção Geral da Contabilidade Pública, nos termos do artigo 1.º do decreto n.º 2 de 15 de Dezembro de 1894, e examinado e visado pelo Conselho Superior de Finanças, de conformidade com a alínea a) do n.º 2.º do decreto n.º 5:525, de 8 de Maio de 1919. ]
+
+O Presidente do Ministério o Ministro da Guerra e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 31 de Agosto de 1926. — António Óscar de Fragoso Carmona — Manuel Rodrigues Júnior — João José Sinel de Cordes — Jaime Afreixo — Antônio Maria de Bettencourt Rodrigues — Abilio Augusto Valdês de Passos e Sousa — João Belo — Artur Ricardo Jorge — Felisberto Alves Pedrosa.
+
+C... S... OSSOS

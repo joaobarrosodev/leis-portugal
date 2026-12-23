@@ -28,7 +28,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/17739-1929-289019
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/17739-1929-289019
+  content_url: https://files.diariodarepublica.pt/1s/1929/12/28500/25062506.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:49:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 98ad2351e3f1406a8ba043878e7d3c2fd255e82d1bee5ff2d8badcc071e19007
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:49:57Z'
+  checked_at: '2026-12-23T19:04:57Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 17739
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/12/28500/25062506.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1929/12/28500/25062506.pdf)
+
+Considerando que o Instituto de Investigação da História das Matemáticas foi criado em Junho de 1926 (de- creto n.º 11:915) exclusivamente para o professor
+
+Dr. F... G... T..., egrégio ornamento da sciência portuguesa;
+
+Considerando a conveniência de assegurar a continuidade da obra iniciada e ao mesmo tempo significar ao “eminente professor o reconhecimento dos seus elevados méritos e dos serviços de que o País lhe é devedor;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º dó decreto n.º 12:740, do 26 de Novembro de 1926, por força do disposto no artigo 1.º do decreto n.º 15:381, de 9 de Abril de 1928, sob proposta dos Mi-"nistros de todas as Repartições:
+
+' Hei por bem decretar, para valer como lei, o -seguinte:
+
+Artigo 1.º O título de director do Instituto de Investigação da História das Matemáticas Portuguesas, da Faculdade de Sciências da Universidade do Pôrto, é um título académico vitalício concedido pela Universidade do “Pôrto, sob proposta da respectiva Faculdade e aprovacão do Govêrno, ao seu reitor honorário e antigo professor Dr. F... G... T....
+
+§ único. A gratificação de director do Instituto de Investigação da História das Matemáticas Portuguesas é acumulável com qualquer vencimento, inclusive a pensão de aposentação.
+
+Art. 2.º Fica revogada a legislação em contrário e em especial o disposto no decreto n.º 16:563 na parte restritamente aplicável.
+
+Determina-se portanto a todas as autoridades ..a quem o conhecimento e execução do presente decreto com fórça de lei pertencer o cumpram e façam cumprir é guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir, publicar e correr. Dado nos Paços do Govêrno da República, em 26 de Outubro de 1929. AntóxiO Oscar DE Fragoso CARMONA — Artur Ivens Ferraz — Luis Maria Lopes da Fonseca — António de Oliveira Salazar — . o Hamilcar Barcínio Pinto — Luis António de Magalhães Correia— Jaime da Fonseca Monteiro — João Antunes - Guimarães — Eduardo Augusto Marques — Eduardo da Costa Ferreira — Henrique Linhares de Lima.
+
+—— 4X — a t

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/221-1913-624003
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/221-1913-624003
+  content_url: https://files.diariodarepublica.pt/1s/1913/11/26900/43994399.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:20:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 729e9681cbdf50214c4102a1f0c67299aa408f36ebbc34a28f2774968c9f2053
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:20:59Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 221
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/11/26900/43994399.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/11/26900/43994399.pdf)
+
+Tendo, pelo artigo 5.º do decreto n.º 135 de 16 de Setembro último, sido elevado a cinco o número de juízes da Relação de Moçambique ;
+
+Considerando que, assim, deixa de subsistir a causa determinativa do decreto de 18 de Agosto de 1898, pelo qual foi estabelecido que, para o julgamento de todos os feitos cíveis, comerciais ou criminais submetidos à Relacio de Moçambique, o vencimento das decisões fôsse de dois votos conformes, e o vencimento dos embargos de três, e
+
+Atendendo à urgente necessidade de providenciar para que nos referidos feitos o julgamento se efectue como nas demais Relações judiciais ; '
+
+Usando da faculdade concedida ao Grovôrno pelo artigo 87.º-da Constituição Polítiça da República Portuguesa : hei por bem, sob proposta do Ministro das Colónias, decretar o seguinte:
+
+Artigo 1.º No tribunal da Relação do Moçambique, quanto ao julgamento por tenções dos feitos cíveis, comerciais e criminais, observar-se há o disposto no artigo 1163.º e seus paragráfos do Código do Processo Civil.
+
+Art. 2.º Fica revogado o decreto com fôrça de lei de 18 de Agosto de 1898. .
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Dado nos Paços do Governo da República, e publicado em 17 de Novembro de 1913.== Manuel de Arriaga== Artur R. de Almeida Ribeiro.
+
+Despachos efectuados na data abaixo indicada
+
+Por decretos de 15 de Novembro:
+
+A... F... S..., juiz da Relação de Mogambique — exonerado a seu pedido do cargo de governador geral da província de Moçambique.
+
+J... O... F.... D..., bacharel em filosofia, diplomado pela Escola Colonial — nomeado secretário dos negócios indígenas da província de Angola.
+
+F... X... O... P..., diplomado pela
+
+Escola Colonial — nomeado para o lugar de segundo oficial da Secretaria dos Negócios Indígenas da província de Angola.
+
+Direcção Geral das Colónias, em 15 de Novembro de 1913.=0 Director Geral, Joaquim Basilio Cerveira é S... A... C.... .

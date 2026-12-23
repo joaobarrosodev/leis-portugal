@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8008-1922-569943
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8008-1922-569943
+  content_url: https://files.diariodarepublica.pt/1s/1922/02/02300/01020102.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:11:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 76516bb21e8ce6eb8dd6073cb94c3a539a10ea6e50382773c222cb157336ea35
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:11:35Z'
+  checked_at: '2026-12-23T19:04:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8008
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/02300/01020102.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/02/02300/01020102.pdf)
+
+Atendendo ao que representaram a Misericórdia de Aldeia Galega da Merceana e Hospital de Charnais. e a Associagiio de Beneficência da Ordem Terceira de C..., pedindo autorização para se fusionarem;
+
+Atendendo ainda a que a nova corporação resultante da fusão se propõe os mesmos fins que cada uma. realizava separadamente, com maior proveito, porém, para os assistidos, uma vez que da fusão resulta uma melhoria econômica e financeira fácil de prever;
+
+Atendendo mais a que a Comissão Executiva da Lei
+
+= mam que ma mosca de Separação, em seu parecer de 24 de Abril do 1912, reconheceu às corporações de assistência privada esse direito :
+
+Hei por bem autorizar a Misericórdia de Aldeia Galega da Merceana é Hospital de Charnais a formar juntamente com a Associação de Beneficência da Ordem Terceira de C... uma mesma e única corporação.
+
+O Ministro do Trabalho assim o tenha entendido e faça óxecutar. Páços do Govêrno da República, 1 de Fevereirô de 1922. — AntTÓNIO JOSÉ DE ALMEIDA — Augusto Joaquim Alves dos Santos.
+
+cegas. Saia teres

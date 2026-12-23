@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/25480-1935-576930
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/25480-1935-576930
+  content_url: https://files.diariodarepublica.pt/1s/1935/06/13100/08450846.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:15:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 30d79fd0d78bf38571edcf64ced7f8d195048bb1d951c047bd13570156ea6e47
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:15:11Z'
+  checked_at: '2026-12-23T19:05:08Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 25480
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/13100/08450846.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1935/06/13100/08450846.pdf)
+
+Usando da faculdade conferida pelos n.º 3.º e 4.º do artigo 108.º da Constituição, o CGovêrno decreta e eu promulgo o seguinte:
+
+De harmonia com o artigo 438.º do Código Administrativo de 1896 6 aprovado o quadro do pessoal da Misericórdia de Portalegre, e bem assim os respectivos vencimentos anuais, o qual fica constituído da maneira seguinte:
+
+1 médico dos serviços de cirurgia, aná- ' lises clínicas e agentes físicos . . . 600500 1 médico dos serviços de medicina. . . 600500 1 médico radiologista . ....... 600800 2 médicos assistentes sem vencimento (a).
+
+1 cartorário +... cc cc... 42005800 1 farmacêutico +... cc... 1.620$00 1 fiscal dos serviços hospitalares . . . 6.600$00 1 enfermeiro diplomado e especializado em radiologia. . . . . ... +. 6.6003500 1 enfermeira (d). . . .... 0... 2.160$00 2 ajudantes de enfermeiro, a 1.560$ (b) 3.120$00 2 ajudantes de entermeira, a 1.560$ (6) 3.120$00 4 serventes das enfermarias, dois de cada sexo, a 7205(c). . . +... .. 2.880$00 1 cozinheira (ce) +... ... 0... . 900500 1 ajudante de-cozinheira (c). . . ... 720500 1 lavandeira (e). +... cc... 0... 840800 1 barbeiro +... cc... cc... 600500 1 guarda-portão do Hospital (d) . . . . 480500 1 fiscal do Asilo de João Augusto Alves, anexo (0). . . cc... 360800 1 servente do Asilo de João Augusto
+
+A...(c). . cc... 0... 7, 20500 1 guarda-portão do Asilo de João Augusto
+
+A...(C). cc cc cc. 90300 (a) Os médicos assistentes auxiliam os efectivos, quando se torne necessário, ficando com preferência no provimento das vagas ve se derem.
+
+(6) Têm alimentação na Santa Casa ou subsídio para alimentação de 1805 mensais.
+
+(c) Tem alimentação na Santa Casa.
+
+(d) Tem alimentação na Santa Casa ou subsidio de 954 mensais. *
+
+O médico que tem a sen cargo o laboratório das análises clínicas o o gabineto dos agentes físicos tem 80 por cento das importâncias das análises pagas o 20 por cento das importâncias pagas pelos tratamentos dos agentes fisicos.
+
+O médico radiologista tem 50 por cento das importâncias das radiografias e radioscopias pagas.
+
+. O fiscal dos serviços hospitalares tem 40 por cento das importâncias das esterilizações pagas e 10 por cento das importâncias pagas pela sala das operações.
+
+O cobrador das cotas dos irmãos e bemfeitores da Misericórdia tem 15 por cento da importância das cotas cobradas.
+
+Publique-se e cumpra-se como nôlo se contém.
+
+Paços do CGovêrno da República, 8 de Junho de 1935. — Axrôxio Óscar DE Fragoso CARMONA — IIenrique Linhares de Lima.
+
+eee me A pm meme

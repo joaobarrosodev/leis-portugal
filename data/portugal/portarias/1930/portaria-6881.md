@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6881-1930-224599
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6881-1930-224599
+  content_url: https://files.diariodarepublica.pt/1s/1930/07/17400/15311532.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:41:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 63188a11f62e7856da5b4354213bfae0b371a0ec16c4c707c242705e6e2385ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:41:25Z'
+  checked_at: '2026-12-23T19:05:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 6881
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/17400/15311532.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1930/07/17400/15311532.pdf)
+
+Convindo dar seguimento às resoluções do 13.º Cone gresso Internacional de Agricultura, quanto à instalação em cada país de organismos especiais para o estudo da racionalização do trabalho agricola, de cujos resultados, pelas experiências já realizadas, se verifica muito tem a beneficiar tanto a grande como a pequena cultura;
+
+Atendendo à necessidado de fazer com persistência a propaganda da idea da economia e da produtividade do trabalho pela organização metódica e scientífica das explorações agrícolas, o que permitirá criar uma situação econômica melhor, com maiores salários e maior rendimento: j , .
+
+Tendo em atenção a vantagem manifesta do aproveitar todas as oportunidades para elevar e consagrar o trabalho, fazendo-o surgir em toda a sua beleza como fonte do bem-estar e base da felicidade humana:
+
+O Govêrno da República Portuguesa resolvo criar, desde já, pelo Ministério da Agricultura, um serviço do estudos da organização seientífica do trabalho agrícola, cujos fins essenciais são:
+
+a) Fazer os estudos relativos à organização do trabalho, estimulando a sua aplicação às explorações agrícolas;
+
+b) Divulgar os conhecimentos gerais, experiências realizadas o resultados colhidos, em Portugal.e no estran-: geiro, com o fim de melhorar o rendimento e as condi-“ções do trabalho;
+
+1532 .
+
+ce) Estabelecer relações regulares com o serviço agricola do Instituto Internacional da Organização Seienti-' fica do Trabalho (1.0.8. To).
+
+Os serviços atrás referidos serão desempenhados provisdriamente por uma comissão intitulada Comissão Por-, tuguesa da Organização Seientífica do Trabalho Agricola c composta dos cidadãos:
+
+“Professor Dr. M... A... G..., antigo Ministro da Agricultura o director da Est tação “Agrária Nacional;
+
+Professor Dr. F... A... L... V..., engenheiro. consultor do Ministério da Agricultura;
+
+Engenheiro agrónomo Dr. A... S... C..., assistente do Instituto Superior de Agronomia;
+
+Engenheiro agrônomo Dr. H... C... M...; Dr. J... P... G....
+
+P... do Govêrno da República, 25 de Julho de. 1930. O Ministro da Agricultura, Henrique Linhares

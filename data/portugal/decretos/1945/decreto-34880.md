@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/34880-1945-522065
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/34880-1945-522065
+  content_url: https://files.diariodarepublica.pt/1s/1945/09/19600/07110712.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:58:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: e43b428a318c79bfa68ee22eaf7c4c6f7cc98b3279f2171f548c86ad7dbbf4c8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,76 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:58:17Z'
+  checked_at: '2026-12-23T19:05:19Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 34880
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/19600/07110712.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1945/09/19600/07110712.pdf)
+
+Com fundamento nas disposições do artigo 35.º e sua alínea b) do decreto n.º 18:381, de 24 de Maio de 1930,
+
+1 P...” Declaração de residência (a)
+
+Declaro que fixei a minha residência ()... no concelho de ()..., freguesia de ..., lugar ou rua de ..., n.º .../... (d)
+
+«de... de 19...
+
+(9... (a) A preenchor pelo contribuinte quando a taxa não seja paga no distrito recenseador. , o) Temporária ou definitivamento.
+
+c) Quaudo so trato dos de Lisboa e Pôrto, a seguir ao concelho indicar o bairro.
+
+(d) Indicar o andar, se o tiver. º (*) Assinatura. Quando feita a rôgo, 0 rogado a seguir à sua assinatura indicará a morada.
+
+e nas do artigo 2.º do decreto-lei n.º 24:914, de 10 de Janeiro de 1935, mediante proposta aprovada pelo Ministro das Finanças, nos termos do n.º 1.º do artigo 9.º do decreto-lei n.º 22:470, de 11 de Abril de 1983, e referido artigo 2.º do decreto-lei n.º 24:914;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o CGovêrno decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aberto no Ministério das Finanças, a favor do Ministério da Educação Nacional, -um crédito especial da quantia de 14.700$, destinádo a inscrever e reforçar as seguintes dotações do orçamento do segundo dos mencionados Ministérios para o corrente ano económico :
+
+A inscrever : .
+
+CAPITULO 3.º
+
+Direcção Geral do Ensino Superior e das Belas Artes
+
+Instituto de Hidrologia
+
+Artigo 487.º — Remunerações certas ao pessoal em exercicio:
+
+3) Pessoal contratado não pertencente aos quadros. . ....... 7.700$00 A reforçar : ,
+
+CAPITULO 4.º
+
+Direcção Geral do Ensino Liceal
+
+Liceu Fernão de Magalhais
+
+Artigo 715.º — Despesas de higiene, saúde e confôrto : '
+
+Lota tutimento, dom, lavagem lia
+
+14.700$00 II mm mem
+
+Art. 2.º São anuladas as seguintes importâncias nos capítulos 2.º, 3.º e 5.º do orçamento do Ministério da Educação Nacional para o corrente ano económico:
+
+No artigo 17.º, n.º 5), alinea a) . +...» 7.000$00 Noartigo 437.9,n.º 2) «cce. 1.9205800 No artigo 739.º,n.º 1) . cc. 5.780$00
+
+14.700$00 J... crédito foi registado na Direcção Geral da Contabilidado Pública e a minuta do presente decreto foi examinada e visada pelo Tribunal de Contas, como preceitua o § único do artigo 36.º do decreto n.º 18:38], de 24 de Maio de 1930.
+
+Publique-se e cumpra-se como nêle se contém.
+
+Paços do Govêrno da República, 3 de Setembro de 1945. — ANTÓNIO ÓscAaR DE Fragoso CARMONA — Ártónio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — Manuel Gonçalves Cavaleiro de Ferreira — João Pinto da Costa Leite — Fernando dos Santos Costa — Américo Deus Rodrigues Tomaz — Augusto Cancela de Abreu — José Caeiro da Mata — Clotário Luiz Supico Ribeiro Pinto.
+
+lwrrensa NacroNaL DS L...

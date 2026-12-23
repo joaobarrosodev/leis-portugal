@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4204-1918-402920
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4204-1918-402920
+  content_url: https://files.diariodarepublica.pt/1s/1918/05/09600/05990600.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:59:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 635256177ec3c5d5f12d5f5232f0a3f78a171b5bf76d81f387ddcb5f42889f35
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,46 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:59:00Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4204
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09600/05990600.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/05/09600/05990600.pdf)
+
+Considerando que a grande falta de engenheiros o co» dutores para o desempenho dos serviços das circunscrições industriais obrigou o engenheiro do corpo de engenharia industrial, J... S... S... V..., e o condutor auxiliar do mesmo corpo, J... A... C..., chamados ao serviço militar, nos termos do decreto n.º 2:498 de 11 de Julho de 1916, a prestarem temporáriamente serviço da sua especialidade, sem prejuízo do desempenho do seu serviço militar ;
+
+Sendo necessário fixar os abonos que devem ser feitos pelo Ministério do Trabalho, em virtude do serviço desempenhado para o mesmo Ministério pelos ditos funcionários, durante aquele tempo :
+
+Em nome da Nação, o Govêrno da República Portu-: guesa decreta, e eu promulgo, para valer como lci, o seguinte :
+
+Artigo 1.º Ao engenheiro J... S... S... V... e ao condutor J... A... C..., chamados ao serviço militar, nos termos do decreto n.º 2:498, de 11 de Junho de 1916, durante o tempo que prosta-. ram serviço da sua especialidade nas circunscrições industriais, cumulativamente com o serviço desempenhado no Ministério da Gmerra, serão abonados pelo Ministório do Trabalho os seguintes vencimentos, independente: mente dos quo receberem pelo Ministério da Guerra ;
+
+a) Ao ongonheiro J... S... S... V..., o vencimento do exercício ; .
+
+b) Ao condutor J... A... C..., a totalidade do seu vencimento.
+
+Serão igualmente abonadas as ajudas do custo e as gratificações de marcha que lhes competem, assim como as despesas do transporte em caminho de ferro, relativas aos serviços desompenhados naquelas condições.
+
+Art. 2.º Os abonos a que se refero o artigo anterior
+
++ ——e— serão feitos respectivamente pelas verbas do capitulo 4.º, artigos 2.º e 1.º do orçamento e desenvolvimento da despesa do Ministério do Trabalho, para o ano econó- mico de 1917-1918. .
+
+Determina-se portanto que todas as autoridades, & quem o conhecimento e execução do presente decreto com fórça de lei pertencer, o cumpram e fáçam cumprir e guardar tam inteiramente como nele se contêm. .
+
+Os Ministros de todas as Repartições o façam publi- car. Paços do Govêrno da República, 13 de Abril de
+
+1918. — S... Pais-— Henrique Forbes de Bessa— Martinho Nobre de Melo — Francisco Xavier Esleves — José Carlos da Maia — João Tamagnini de Sousa Barbosa— José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior — Manuel José Pinto Osório — Eduardo Fernandes de Oliveira António" Maria de Azevedo Machado Santos.
+
+502 S>eDacoo SESe<x So c>o> MINISTÉRIO DAS SUBSISTÊNCIAS E TRANSPORTES

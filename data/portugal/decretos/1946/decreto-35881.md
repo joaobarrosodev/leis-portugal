@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35881-1946-150479
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35881-1946-150479
+  content_url: https://files.diariodarepublica.pt/1s/1946/09/22100/08970897.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:44:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7676e3a169cfda6d1bbbadaca3b71b1a1f5699ceb205a6da34358f00eb548ccc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:44:36Z'
+  checked_at: '2026-12-23T19:05:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35881
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/22100/08970897.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/22100/08970897.pdf)
+
+Considerando que foi adjudicada a obra de construção de um acesso à bateria do Outão ao empreiteiro A... F... V...;
+
+Considerando que para a execução de tal obra, como se verifica do respectivo caderno de encargos, está fixado o prazo de cento e cinquenta dias, que abrange parte do ano económico de 1946 e do de 1947;
+
+Tendo em vista o disposto no § único do artigo 4.º do decreto n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta é eu promulgo o seguinte :
+
+Artigo 1.º É autorizado o conselho administrativo da Direcção da Arma de Engenharia a celebrar contrato com A... F... V... para a execução da obra de constração de um acesso à bateria do Outão pela importância de 523.800$.
+
+- Art. 2.º Seja qual for o valor dos trabalhos & realizar, não poderá o conselho administrativo da Direcção da Arma de Engenharia despender, por conta das verbas orçamentais do Ministério da Guerra, com os pagamentos relativos aos trabalhos executados por virtude daquele contrato, mais do que as importâncias assim discriminadas :
+
+No ano económico de 1946 (verba do capitulo
+
+280 artigo 5180)... cc ll 314.280$00
+
+No ano económico de 1947 (dotação correspondente à referida verba de 1946). . . ..... 209.520$00
+
+523.800$00 § único. À verba a despender em 1947 poderá ser acrescida do saldo que porventura se verifique existir em 1946.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Setembro de 1946.— AnTÓNIO ÓSCAR DE FRAGOSO CARMONA — António de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42555-1959-429977
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42555-1959-429977
+  content_url: https://files.diariodarepublica.pt/1s/1959/10/22700/12091209.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:29:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1131ead9b80f8a3d2b7827bc75c126adde9c45f89262d80f7a34a53fc0f7d0fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:29:22Z'
+  checked_at: '2026-12-23T19:05:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42555
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/22700/12091209.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/22700/12091209.pdf)
+
+“Considerando que foi adjudicada a I... B... a empreitada de «Reparação geral do edifício do Sanatório de Abraveses»;
+
+- Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo até 31 de Outubro de 1960;.
+
+Tendo em vista o disposto no artigo 22.º e seu § 1.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo.o seguinte:
+
+Artigo 1.º É autorizada a Direcção-Geral dos Edifícios e Monumentos Nacionais a celebrar contrato com I... B... para a execução da empreitada de «Reparação geral do edifício do Sanatório de Abraveses», pela importância de 305.431$60.
+
+Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Direção-(teral dos Edifícios e Monumentos Nacionais despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de 90.000$ - no corrente ano e 215.431$60, ou o que se apurar como:
+
+saldo, no ano de 1960. - :
+
+Publique-se e cumpra-se como nele se contém,
+
+Paços do Governo da República, 2 de Outubro de 1959. — Américo Deus RopricueEs THoMaz — António de Oliveira Salazar — António Manuel Pinto Barbosa — Eduardo de Arantes e Oliveira:

@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/29707-1939-422581
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/29707-1939-422581
+  content_url: https://files.diariodarepublica.pt/1s/1939/06/14001/06130613.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:21:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: a6782e1dec4079855a2440e507149f6f1af1e82a0dfb4fc4b32e9bbe61f35736
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:21:38Z'
+  checked_at: '2026-12-23T19:05:13Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 29707
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/06/14001/06130613.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/06/14001/06130613.pdf)
+
+Tendo o Ministro das Colónias, Dr. Francisco José Vieira Machado, de se ausentar: da metrópole em visita oficial às colónias de Cabo Verde e Moçambique, nos termos do artigo 1.º do decreto-lei n.º 29:646, de 1 de Junho de 1939;
+
+Usando da faculdade que me confere o n.º 1.º do artigo 81.º da Constituição, hei por bem, sob proposta do Presidente do Conselho, encarregar de gerir os negócios do Ministério das Colônias, durante a ausência do titular da referida pasta, o Dr. M... R... J..., Ministro da Justiça.
+
+Publique-se.
+
+Paços do Govêrno da República, 17 de Junho de 1939. — AxtóNIO Óscar DE FRAGOSO CARMONA — António de Oliveira Salazar.

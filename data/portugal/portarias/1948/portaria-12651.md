@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12651-1948-369228
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12651-1948-369228
+  content_url: https://files.diariodarepublica.pt/1s/1948/11/27700/13131313.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:44:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2de16e79d301fb497c0187214bebd94464ce641f59f8b40884f84d136f5bdc79
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -77,18 +81,38 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:44:49Z'
+  checked_at: '2026-12-23T19:05:47Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12651
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/27700/13131313.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1948/11/27700/13131313.pdf)
+
+Nos termos do artigo 181.º do Decreto-Lei n.º 35:108, de 7 de Novembro de 1945: manda o-Governo da República Portuguesa, pelos Ministros do Interior e das Finanças, que o quadro do pessoal de direcção e chefia do Instituto Maternal, suas delegações e maternidades do . mesmo dependentes fique constituído pela forma seguinte:
+
+Nómero Voneimentos de Categorias o artigo 12.º funcio- do Decreto nários n.º 26:115 1 Director do Instituto Maternal (a). . ... [H .1 Subdirector do Instituto Maternal (a) . D
+
+1 Director da delegação do Instituto Maternal no Porto(a). . ..... cl... E 4 Chefes de serviços do Instituto Maternal(a) (5) G 4 Chefes de serviços da delegação do Instituto
+
+Maternal no Porto (a) (6). . .. .... Go. 1 Chefe dos serviços de secretaria do Instituto
+
+Maternal (0) ..... Cr. I 1 Chefe de contabilidade do Instituto Maternal(a). cc... cc. ea J 1 Chefe de secretaria da M... J... D.... ....cccll a J 1 Chefe de secretaria da delegação do Instituto
+
+Maternal no Porto. . ......... L 1 Tesoureiro do Instituto Materval (a) (e). . L 1 Tesoureiro da delegação do Instituto Mater- ' nal no Porto (a) (c) cera N (a) Quer em Lisboa quer no Porto exercom simultâneamente as suas funções nas respectivas maternidades e outros estabelecimentos ou serviços pertencentes ao Instituto Maternal.
+
+(0) Dois dos I... de chefes do serviços do Instituto Maternal e igual número da sua delegação no Porto são extintos à medida om que se verificarem as vagas no respectivo quadro.
+
+(c) Serão abonados mensalmente de 150% para falhas.
+
+Ministério do Interior, 27 de Novembro de 1948. — O Ministro do Interior, Augusto Cancella de Abreu. — O Ministro das Finanças, J... P... C... Leite.

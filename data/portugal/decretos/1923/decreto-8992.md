@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8992-1923-317099
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8992-1923-317099
+  content_url: https://files.diariodarepublica.pt/1s/1923/07/15300/07760776.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:16:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ae344b24de17cfc5ae609065a4c999a848656b3f541110e71550c1f39155aeb5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:16:54Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8992
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/15300/07760776.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/07/15300/07760776.pdf)
+
+Sob proposta dos Ministros das Finanças e da Agricultura, com fundamento no $& 4.º do artigo 59.º do decreto n.º 7:027, de 15 de Outubro de 1920: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte:
+
+São transferidas das verbas de 287.667$33 e de 11:569.985$87, inscritas respectivamento no capítulo 2.º, artigo 6.º, e no capítulo 16.º, artigo 40.º, do orçamento * do Ministério da Agricaltara, aprovado para o ano econômico de 1922-1923, as quantias de 2408 e de 1.573$56 para refôrço das verbas inscritas, respectivamente, no capítulo 8.º, artigo 81.º-C, e no capítulo 22.º, artigo 91.º, do orçamento do Ministério das Finanças, aprovado para o aludido ano económico, a fim de ocorrer ao pagamento dos vencimentos e respectivas melhorias do agente de fiscalização do quadro especial A... A..., até o fim do corrente ano econômico.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assirh o tenham entendido e façam executar. Paços do Govêrno da República, 22 de Junho de 19º3.— AnTÓNIO José DE ÁLMEIDA— António Maria da Silva — António Abranches Ferrão— | Vitorino Máximo de Carvalho Guimarães — Fernando Augusto Freiria— Vitor Hugo de Azevedo Coutinho — Domingos Leite Pereira— João Teixeira de Queiroz Vaz Guedes — Alfredo Rodrigues Gaspar — João José da Conceição Camoesas —: Alberto da Cunha Rocha Saraiva — Abel Fontoura da Costa. :

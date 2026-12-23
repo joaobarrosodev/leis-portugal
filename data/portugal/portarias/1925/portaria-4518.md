@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4518-1925-202800
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4518-1925-202800
+  content_url: https://files.diariodarepublica.pt/1s/1925/11/23700/13711371.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:21:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 1ef1cac3faaed7ee91cb4ccbe065f85913d6aca92c02cb2b215936f88057e8f6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:21:53Z'
+  checked_at: '2026-12-23T19:05:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4518
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/23700/13711371.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/11/23700/13711371.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Mi. nistro da Justiça é dos Cultos, que, nos termos do artigo 5.º do decreto n:º 3:856, de 22 de Fevereiro do 1918, em roferência ao artigo 89.º da lei de 20 de Abril de 1911, e de conformidado com as portarias n.º 1:2d44, de 4 de Março de 1918, e n.º 3:092, de 18 de Fevereiro de. 1922, sejam cedidos, a título precário e gratuito, para o exercicio do culto público católico, à comissão do culto católico do lugar de A... L..., freguesia é concelho do Cadaval, distrito de Lisboa, a capela, em reconstrução, de Nossa Senhora do Destêrro, sita no mencionado lugar, com OS seus anexos c móveis, paramentos o alfaias.
+
+A entrega dos bens assim cedidos será foita pela Junta de Freguesia de Cadaval, com intervenção do delegado do Govêrno respectivo, medianto inventário em triplicado, acompanhado de têrmo de responsabilidade em que se mencionará a quantia quo à comissão do culto católico do lugar de A... L..., cessionária, se obriga a inscrever no seu orçamento anual para ocorrer às despesas com a guarda, conservação e seguro, cm nome do Estado, do templo e objectos cultuais agora cedidos, observando-se o disposto nos artigos 107.º é 108.º da citada lei de 20 de Abril do 1911.
+
+Paços do Govêrno da República, 3 de Novembro de 1925. —Ó Ministro da Justiça é dos Cultos, Augusto Casimiro Alves Monteiro. -

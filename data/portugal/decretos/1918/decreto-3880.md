@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3880-1918-405163
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3880-1918-405163
+  content_url: https://files.diariodarepublica.pt/1s/1918/03/04100/01510151.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:06:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 48b0eefce42d8a62c6d6e01158507e4e744c23ad7888625f21f48a65c7956ec4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:06:46Z'
+  checked_at: '2026-12-23T19:04:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3880
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04100/01510151.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/03/04100/01510151.pdf)
+
+Considerando que as faltas dadas ao serviço que serviram de justificação ao decreto de demissão do segundo oficial do quadro dos correios A... C... N..., datado de 13 de Janeiro de 1917, se originaram no movimento revolucionário de 13 de Dezembro de 1916;
+
+Considerando, neste caso, que ao referido funcionário aproveitam as disposições do decreto da Junta Revolucionária de 9 de Dezembro de 1917:
+
+Em nome da Nação, o Governo da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º Fica de nenhum efeito o referido decreto de 13 de Janeiro de 1917 deémitindo o segundo oficial do quadro dos correios A... C... N..., o qual 'será imediatamente reintegrado, contando-se-lhe o tempo decorrido até hoje para todos os efeitos, inclusive os do acesso e promoção.
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+Determina-se portanto que a todas as autoridades, a quem o conhecimento e execução do presente !decreto com fôrça de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Ministro do Comércio o faça publicar. Paços do Govêrno da República, 27 de Dezembro de 1917. — Sidónio Pais — António Maria de Azevedo Machado Santos — Alberto de Moura Pinto António dos Santos Viegas — A... Aresta Branco — Francisco Xavier Esteves — Jodo Tamagnini de Sousa Barbosa — José Alfredo Mendes de Magalhães — José Feliciano da Costa Júnior.

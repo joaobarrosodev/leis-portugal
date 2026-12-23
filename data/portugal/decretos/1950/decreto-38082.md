@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38082-1950-490045
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38082-1950-490045
+  content_url: https://files.diariodarepublica.pt/1s/1950/12/25100/11651166.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: bb6fc517ab64077d03ad39c544b34bc64999f249c3e04a712e755c5739f682e2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -90,18 +94,72 @@ relationships:
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:10Z'
+  checked_at: '2026-12-23T19:04:17Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38082
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/12/25100/11651166.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/12/25100/11651166.pdf)
+
+Considerando que se torna necessário providenciar no séntido de serem satisfeitas algumas propostas dos governos coloniais e de se regularizarem a contabilização de determinadas receitas e a rectificação das categorias de certos funcionários;
+
+Tendo em vista o artigo 10.º da Carta Orgânica do Império Colonial Português e nos termos do seu § 2.º, por motivo de urgência;
+
+Usando da faculdade conferida pelo artigo 28.º do Acto Colonial, o Governo decreta e eu promulgo o seguinte :
+
+Artigo 1.º Fica o governador da colónia de Cabo Verde autorizado a abrir, observadas as disposições legais aplicáveis, um crédito especial de 34.024$07, destinado ao pagamento de vencimentos a dois professores do Liceu Gil Eanes, além do quadro, durante o ano corrente, servindo de contrapartida disponibilidades ou recursos orçamentais.
+
+Art. 2.º É criada na tabela da receita ordinária do orçamento geral em vigor da colónia de Angola a rubrica seguinte:
+
+Consignação 'de receitas:
+
+Fundo de assistência aos indígenas:
+
+1) Rendimento da execução do Código do Trabalho dos Indígenas:
+
+a) Taxas de licenças à... 1... —-b) Taxas de contratos. . . ... — c) Depósitos perdidos . à... .. —d) Parte de multas à... 1... — e) Taxa especial à... 1.04...
+
+Ff) Outras receitas. à... 0. 010.
+
+Art. 3.º É elevada de 697.200,00 para 1:697.900,00 a dotação consignada na tabela de despesa ordinária do orçamento geral em vigor da colónia de Angola a «Encargos gerais — Quota-parte da colónia em encargos na metrópole — Junta das Missões Geográficas e de Investigações Coloniais — Despesas com o pessoal e material para realização de trabalhos científicos, conforme o plano de investigações científicas elaborado».
+
+Art. 4.º É fixada em 19:000.000,00 a dotação total destinada ao abono de família na colónia de Angola.
+
+Art. 5.º Fica o governador-geral da colónia de Angola autorizado a abrir, observadas as disposições legais aplicáveis, os créditos especiais necessários para suportar os encargos criados pelos artigos 3.º e 4.º do presente decreto, servindo de contrapartida disponibilidades ou recursos orçamentais,
+
+Art. 6.º O artigo 2.º da Portaria Ministerial n.º 22, de 9 de Setembro de 1945, promulgada na colónia de Moçambique, é rectificado pela forma que se segue:
+
+A. partir de 1 de Janeiro de 1951, o rendimento colectável dos terrenos devolutos ou não aproveitados na cidade de Lourenço Marques, com excepção das áreas residenciais, suburbana e indígena, consistirá em 10 por cento do valor venal determinado segundo o preço corrente do metro quadrado do mesmo local.
+
+8 1.º É suspensa a aplicação do disposto no corpo deste artigo até à data da aprovação pela Câmara Municipal de Lourenço Marques do anteplano da mesma cidade.
+
+8 2.º Para efeitos do que se dispõe no parágrafo antoecedente, será publicado aviso no Boletim Oficial da colónia de Moçambique, com indicação da data da aprovação do referido anteplano de urbanização.
+
+Art. 7.º Fica o governador-geral do Estado da Índia autorizado a abrir, observadas as disposições legais aplicáveis, um crédito especial de 10.931$50, destinado à legalização e pagamento dos vencimentos relativos ao período de 27 de Fevereiro a 17 de Junho de 1950, em dívida ao leitor de Concani da Escola Superior Colonial, padre A... R... G... M..., servindo de contrapartida disponibilidades ou recursos orçamentais.
+
+Art. 8.º As Repartições de Fazenda dos concelhos de Damão e do Diu, no Estado da India, são elevadas à categoria de Repartições de Fazenda de 2.º classe, chefiadas por segundos-oficiais.
+
+&§ 1.º Os lugares de recebedores daqueles concelhos passam a ser desempenhados por recebedores de 2.º classe.
+
+S§ 2.º Para prover os lugares referidos no parágrafo anterior é aumentado de dois lugares de recebedores de 2.º classe o quadro dos recebedores de Fazenda da India, abatendo-se ao mesmo quadro dois lugares de recebedor de 3.º classe. |
+
+S§ 3.º As disposições deste artigo entram em vigor no dia 1 de Janeiro de 1951.
+
+Art. 9.º O suplemento sobre as pensões dos funcionários coloniais, civis e militares, na situação de aposentação ou de reforma ou na de aguardando aposentação ou reforma, residentes em colónia diferente daquela a que pertençam, será o estabelecido para os que estiverem nas mesmas condições e cujos encargos sejam suportados sômente pela colónia da sua residência.
+
+Publique-se e cumpra-se como nele se contém.
+
+Para ser publicado no «Boletim Oficial» de todas as colónias.
+
+Paços do Governo da República, 7 de Dezembro de 1950. — AntóxIO Oscar DE FraGoso CARMONA — António de Oliveira Salazar — Manuel Marta Sarmento Rodrigues.

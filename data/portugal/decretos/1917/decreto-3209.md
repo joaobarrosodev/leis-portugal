@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/3209-1917-500243
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/3209-1917-500243
+  content_url: https://files.diariodarepublica.pt/1s/1917/06/10100/04880488.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:41:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 63ae77d0a0ef10e610b6ffc9cd2e5d2fbf3939ea441b9720e5b9601f816fb9f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,28 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:41:32Z'
+  checked_at: '2026-12-23T19:04:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 3209
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/10100/04880488.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/06/10100/04880488.pdf)
+
+Tendo a administração da Companhia da Pesca das Pérolas do Bazaruto, em liquidação, comunicado documentadamente ao Govêrno que a sua assemblea geral extraordinária, realizada em 15 de Fevereiro do corrente ano, resolvera abandonar as concessões que lhe haviam sido feitas pelo Estado, e dissolver e liquidar a mesma Companhia;
+
+Considerando que a resolução tomada na dita assemblea geral foi executada, dissolvendo-se a Companhia por escritura de 23 do referido mês de Fevereiro, lavrada nas notas do notário A... “T... C..., devidamente publicada e registada :
+
+Hei por bem, sob proposta do Ministro das Colónias, declarar caducas, para. todos os efeitos, as referidas concessões, devolvendo-se para o Estado todos os direitos a elas inerentes, bem como quaisquer contratos e acordos celebrados entre o Estado e a referida Companhia, e determinar que a administração das Ilhas do Bazaruto - passe, desde já, para o Govêrno do distrito de Inhambane.
+
+O Ministro das Colónias assim o tenha entendido e faça executar. Paços do Govêrno da República, 23 de Jurho de 1917. — BERNARDINO MACHADO — Ernesto Jardim de Vilhena. =>

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42601-1959-440372
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42601-1959-440372
+  content_url: https://files.diariodarepublica.pt/1s/1959/10/24100/13451345.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:44:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fa03a56ded3001640c817f567f35c7b0adba7a2b7fb52e7ac7880077f95cb51d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:44:23Z'
+  checked_at: '2026-12-23T19:05:33Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42601
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/24100/13451345.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/10/24100/13451345.pdf)
+
+Considerando que foi confiada ao arquitecto F... A... B... a elaboração do projecto do edifício da Caixa Geral de Depósitos, Crédito e Previdência de Beja, a que se refere o contrato n.º 65 017/389;
+
+Considerando que se torna necessário proceder à correcção dos correspondentes honorários, em função do valor da adjudicação da obra de construção do edifício, em conformidade com o despacho ministerial de 17 de Janeiro de 1940, conjugado com o despacho de 7 de. Janeiro de 1956;
+
+Considerando que o arquitecto F... A... B... terá, nos termos contratuais, de prestar a devida assistência técnica aos trabalhos, cujo prazo de execução abrange parte do ano de 1959, o ano de 1960 e parte do ano de 1961; .
+
+Tendo em vista o disposto no artigo 22.º e seu § 1.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu pro-mulgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção-Geral dos Edifícios e Monumentos Nacionais a celebrar um termo adicional ao contrato n.º 65 017/389 com o arquitecto F... A... B... para a correcção dos honorários referentes à elaboração do projecto do edifício da Caixa Geral de Depósitos, Crédito e Previdência de Beja, pela importância de 56.615$70.
+
+Art. 2.º Em consequênciã do prazo fixado para a execução da obra de construção do edifício, não poderá a Direcção-Geral dos Edifícios e Monumentos Nacionais ' despender com pagamentos ao autor do projecto, por virtude do contrato adicional, mais de 25.829$70 no corrente ano, 17.590$80 no ano de 1960 e 13.195$20, ou o que se apurar como saldo, no ano de 1961.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 20 de Outubro de 1959. — Américo Deus RoprIGUESs THoMaz — António de Oliveira Salazar — António Manuel Pinto Barbosa — Eduardo de Arantes e Ohiveira.

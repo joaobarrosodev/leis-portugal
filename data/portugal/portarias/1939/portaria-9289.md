@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9289-1939-200224
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9289-1939-200224
+  content_url: https://files.diariodarepublica.pt/1s/1939/08/18700/08710871.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:19:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2fbf6f99e869e758e6bcf44b21157942a03b57d1d61b5d616cc9961e25066193
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:19:52Z'
+  checked_at: '2026-12-23T19:05:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9289
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/18700/08710871.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1939/08/18700/08710871.pdf)
+
+Tendo em vista o parecer da secção de heráldica da "Associação dos Arqueólogos Portugueses e atendendo ao que representou a comissão administrativa da Câmara Municipal da Praia da Vitória, do distrito de Angra do Heroismo: manda o Govérno da República Portuguesa, pelo Ministro do Interior, que a constituição heráldica guinte:
+
+Bandeira: de vermelho. Cordões e borlas de ouro o de vermelho. Haste o lança douradas.
+
+Armas: de ouro, com um leão rampante de vermelho acompanhado por duas palmas de verde. Em chefe, um açor de sua côr voando, tendo nas garras uma quina de Portugal. Coroa mural de prata de quatro tôrres. Listel branco com os dizeres: «M... N... V... P... V...» de negro.
+
+Sêlo: circular, tendo ao centro as peças das armas, sem indicação dos esmaltes. Em volta, dentro de círculos concêntricos, os dizeres: «Câmara Municipal da Praia da Vitória».
+
+Ministério do Interior, 11 de Agosto de 1939. —0 Ministro do Interior, Mário Pais de Sousa.
+
+D... DDD G... 2 DO

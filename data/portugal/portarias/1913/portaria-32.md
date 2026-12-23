@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/32-1913-591946
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/32-1913-591946
+  content_url: https://files.diariodarepublica.pt/1s/1913/08/18200/29062906.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:07:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: ac8f85d41de1b7b4d9b8fccc361957985117fc210ae0501b4fbc945d0030c430
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:07:39Z'
+  checked_at: '2026-12-23T19:04:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 32
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/08/18200/29062906.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1913/08/18200/29062906.pdf)
+
+Tendo-se suscitado dúvidas, por parte dalgumas estações oficiais das províncias ultramarinas, acêrca da interpretação a dar ao disposto no artigo 15.º da lei de 10 “de Julho de 1912, segundo o qual os oficiais da marinha colonial, prestando serviçg em terra, vencem sôldo, gratificação, subsídio de embarque, como oficiais de guarnição, c 50 por cento sôbre todos estes vencimentos: manda o Governo da República Portuguesa, pelo Ministro das Colónias, declarar, para os devidos efoitos, que a doutrina do citado artigo é aplicável sómente aos oficiais da armada, desempenhando comissões de serviço, nos de-. partamentos marítimos, capitanias dos portos, oficinas navais o delogações marítimas das colónias, por isso que a mesma lei não podia abranger os oficiais que, embora Pportencontes à armada, desompenhem em terra outras comissões do serviço não incluídas no artigo 1.º da citada lei, nem pertencontos à marinha colonial, o reguladas por disposições especiais.
+
+Dada nos Paços do Governo da República, e publicada em 6 de Agosto de 1913.=-0 Ministro das Colônias, Artur R. de Almeida Ribeiro.
+
+AVISOS E ANÚNCIOS OFICIAIS
+
+DIRECÇÃO. GERAL DA SECRETARIA DO CONGRESSO DA REPÚBLICA A...; em harmonia com a carta de lei do 24 do Agosto do 1848, haverem requerido M... G... S... C..., B... C... A..., V... C... H... A..., tomo herdeiros e na qualidade de viúva, filhos e genro de C... A... C..., que foi Senador e chefe da 1.º Repartição da Dirccção Geral da Secretaria do Oongrosso da República, os vencimentos em divida ao mesmo, para que toda a pessoa que se julguo gom direito à importância dêste vencimento, ou parte êle, requeira por esta Direcção Goral no prazo de sessenta dias,
+
+Direcção Geral da Secretaria do Congresso da República, em 4 de Agosto de 1913. = O Director Geral, F... Terenas, — e

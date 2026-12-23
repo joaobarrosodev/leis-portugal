@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/40536-1956-305851
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/40536-1956-305851
+  content_url: https://files.diariodarepublica.pt/1s/1956/02/03700/02330233.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:12:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 496cd4826ea220221fbcab6b0768497e0acd3e1e208df9dea0c6c480468e0b51
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:12:19Z'
+  checked_at: '2026-12-23T19:05:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 40536
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/02/03700/02330233.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1956/02/03700/02330233.pdf)
+
+Tendo em atenção o apreciável nível a que foi posstvel elevar os A... M... e a conveniência de obstar, tanto quanto possível, a que esse nível desça;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo único. O § único do artigo 2.º do Decreto n.º 37 463, de 2 de Julho de 1949, passa a ter a seguinte redacção :
+
+S§ único. A presidência da comissão pertencerá sempre ao mais antigo dos três oficiais do estado-maior, competindo ao chefe do estado-maior a designação do oficial que servirá de secretário, bem como de qualquer outro mais que, sem prejuízo do seu serviço normal, haja necessidade de agregar à comissão, para efeitos dos trabalhos de redacção. Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 20 de Fevereiro de 1956. — Fraxcrsco Higixo Craveiro Lopes — António de Oliveira Salazar — Fernando dos Santos Costa — Américo Deus Rodrigues Thomaz,

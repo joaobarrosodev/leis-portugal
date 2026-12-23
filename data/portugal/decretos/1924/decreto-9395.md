@@ -29,6 +29,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Há desconformidade entre o emissor que consta no sumário e o emissor que consta no emissor que consta no texto respectivo.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9395-1924-653351
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9395-1924-653351
+  content_url: https://files.diariodarepublica.pt/1s/1924/01/01900/01780178.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:54:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 11b368930da7ab808a171616719b3928587b206c93f0e8019553575604f9b799
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,80 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:54:26Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9395
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/01900/01780178.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1924/01/01900/01780178.pdf)
+
+Com fundamento no § 4.º" do artigo 59.º:do decreto n.º 7:027, de 15 de Outubro de 1920, preceituando sôbre a colocação dos. frnsionários: do quadro especial que transitou do extinto Ministério dos Abastecimentos a - Transportes para o Ministério da Agricultura; .. - Sob proposta dos Ministros das Finanças, da Instração Pública e da Agricultura:
+
+Hei por bem decretar, tendo onvido o Conselho de Ministros, que sejam transferidas dos capítulos 2.º e 15.º, artigos 6.º e 39.º, do orçamento: do. Ministério da Agricultura, para o ano económico de 1923-1924, respectivamente as. quantias de -2.858$96 e 21.543$75, correspondentes à importância dos vencimentos e melhorias respeitantes aqs meses de Outubra de 1922 a Junho de 1984- de: dois: tereciros oficiais, um agente de fiscalização; um servente, um ajudante -do chefe-do pessoal: menor é um porteiro do quadro especial acima designado, que, por virtude dos decretos -de 23 de Junho, de 30 de Julho e 21 de Setembro de 1923, foram transferidos para o Ministério da Instrução Pública, devendo ser descritas aquelas quantias na tabela orçamental: dêste Ministério, do ânb eonómiiod de 1928-1924, nos termos seguintos: .
+
+Despesa ordinária
+
+“CAPÍTULO 2.º
+
+Secretaria Geral o Direcções Gerais do Ministério
+
+Arrigo 4.º
+
+Pessoa! em disponibilidade
+
+Em serviço (do quadro especial do extinto Ministério dos
+
+Abastecimentos e Transportes) :
+
+2 terceiros oficiais, a 6008 . . «- «. 900800
+
+1 agente de fiscalização, a 6008. . . 450400
+
+— Teervente,a 8508. ... rec. 270400
+
+Complementos de vencimentos :
+
+1 terceiro oficial, a 3608 . . +... e 270800
+
+1 terceiro oficial. a 1208 . +. . . ..« 90800 .
+
+1 agente de fiscalização, a 19208. . .- 90800 2.070$00
+
+CAPÍTULO 7.º
+
+Estabelecimentos e serviços especiais do Instrução
+
+Bibliotota Nacional
+
+A... 64.0-A
+
+Pessoal em disponibilidade
+
+Em serviço (do quadro especial do extinto Ministério dos Abastecimentos e Transportes):
+
+1 ajudante do chefe do pessoal, menor, a « Ce leccc.. ASBEBL
+
+1 porteiro,a 4808 . +... ...v.. 850465 788896
+
+Despesa extraordinária
+
+CAPÍTULO 10.º
+
+A... TT.º
+
+Melhorias de vencimentos ao pessoal das direcções ga.
+
+rais, repartições e entabelecimentos dependentes do
+
+Ministério. . cs cs cc Co + MBABETD O Presidente-do Ministério e Ministro das Finanças e os Ministros das demais Repartições assim o tenham en-“tendido-o façam execntar. Pagos do Governo da Repáblica, 25 de Janeiro de 1924. — MaxuEL TEIXEIRA Go-MES — Á... X... de' C... — Alfredo Ernesto de Sá Cardoso — José Domingues dos Santos — .Intónio G... G... R... C...: — Fernando Augusto Pereira da Silva — Domingos Leite Pereira — Antônio Joaquim Ferreira da Fonseca — Marianó Martins — António Sérgio de Sousa -—Júlio Ernesto de Lima Duque — Múrio de Azevedo Gomes.

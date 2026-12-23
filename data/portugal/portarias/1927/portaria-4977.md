@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4977-1927-691003
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4977-1927-691003
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/16900/15831583.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:34:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: eba8de97cec260b99f7f2ffca987c12bf3a560f802dfe48c7e40ed5f953b0948
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:34:02Z'
+  checked_at: '2026-12-23T19:05:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4977
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16900/15831583.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/16900/15831583.pdf)
+
+Tendo os cidadãos A... A..., A... A... o M... A..., em homenagem à memória e altas virtudes de sua mãe, D. A... A..., cedido gratuitamente o terreno onde foi ccnstruído, com subsídio do Estado, o edifício destinado à instalação da escola de ensino primário elementar criada no lugar de S..., freguesia de S. Martinho da Cortiça, concelho de Arganil, oferecendo também todas as madeiras e pedra para a construção, no valor estimativo de 20.000$, assim como o mobiliário e o material didáctico necessários para o funcionamento da escola;
+
+Atendendo a que a Junta da Freguesia de S. Martinho da Cortiça representou ao Govêrno no sentido de à referida escola ser dado o nome de D. A... A..., como preito merecidd & seus filhos, a cujos esforços principalmente se deve a constrnção do edifício escolar :
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que a escola da Sobreira, froguesia de S. Martinho da Cortiça, concelho de Arganil, se denomine Escola Primária D. Adelaide de Aguiar e que sejam louvados os cidadãos A... A..., A... A... M... A... pelo seu patriótico acto de benemerôncia em favor da instrução popular.
+
+Paços do Govarno da República, 3 de Agosto de 1927.--O Ministro da Instrução Pública, José Alfredo Mendes de Magalhães.
+
+CDOTESSICOSDSDCDDCCS POSSO

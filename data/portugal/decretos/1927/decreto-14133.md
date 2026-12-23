@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/14133-1927-689833
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/14133-1927-689833
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/18200/16751675.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:37:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3d5a8d0280d87db380d4e096eceb1fd9ed5f4d23a560d68394a70d740d8b9ce3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:37:21Z'
+  checked_at: '2026-12-23T19:04:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 14133
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/18200/16751675.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/18200/16751675.pdf)
+
+Convindo esclarecer o artigo 8.º do decreto n.º 13:614, de 12 de Maio último, publicado no Diário do Govêrno n.º 100, 1.º sério, de 17 do mesmo mês;
+
+Usando da faculdade que me confere o n.º 2.º do ar-"tigo 2.º do decreto n.º 12:740, de 26'de Novembro de 1926, e de harmonia com os decretos n.º 12:598, de 4 de Novembro de 1926, e 13:700, de 31 de Maio de 1927, "sob proposta do Ministro do Interior : hei por bem alte-«rar O roferido artigo, da forma seguinte:
+
+Os funcionários J... M... S.... chefe de repartição; A... C... A... F..., segundo escriturário; F... P... S..., chefo de repartição; A... B... L... G..., cobrador-pagador; J... S... V..., chefe de repartição; A... H... M..., visitador ; D... A... S... G..., primeiro fiel; P... A... S..., primeiro'fiel; H... O... F..., visitador ; A... F..., visitador, e M... C..., contínuo, ficam adidos à Direeção Geral de Assistôncia com as categorias e vencimentos correspondentes, prestando.o serviço que lhes fôr determinado pola mesma Direcção Geral. -
+
+O Ministro do Interior assim o tenha entendido e faça executar. Paços do Governo da República, 13 de Agosto de 1927. — AntóxiO Óscar DE FRrAGOSO CARMONA — Adriano da Costa Macedo.
+
+(Este decreto foi visado pelo Conselho Superior de Finanças, em 18 do corrente mês).
+
+E... DDS TX DOS 2a

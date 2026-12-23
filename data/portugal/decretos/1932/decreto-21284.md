@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21284-1932-556176
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21284-1932-556176
+  content_url: https://files.diariodarepublica.pt/1s/1932/05/12000/09190919.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T08:47:03Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7c1d5cb210576930705d4fe004b2e551c5d2a365ef7857c0f7c80de4bd67220f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,58 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T08:47:03Z'
+  checked_at: '2026-12-23T19:05:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21284
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/12000/09190919.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/05/12000/09190919.pdf)
+
+Atendendo a que a introdução de novas disciplinas nos cursos de serralheiro civil e carpinteiro civil trouxe a necessidade de alterar a distribuição das disciplinas ao quadro docente da Escola Industrial e Comercial de G... P..., de Evora, onde a anterior distribuição não previra aquela alteração ;
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, do 26 de Novembro do 1926, por fôrça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro da Instrução Pública;
+
+Hei por bem decretar o seguinte:
+
+Artigo 1.º O quadro do pessoal docente da Escola Industrial e Comercial de G... P..., de Evora, fixado por decreto de 12 de Junho de 1930, passa a ser constituído da forma seguinte:
+
+P... J... M... S... G... —... P....
+
+R... A... V... P... M... —... M....
+
+J... D... R... P... — Geografia geral.
+
+M... J... S... C... —... D....
+
+A... C... — Noções gerais de comércio, contabilidade e escrituração comercial.
+
+D... V... C... R... — F..., elementos de direito comercial e de economia politica.
+
+A... P... M... —... F... o quimica. Tecnologias.
+
+Mestros
+
+C... e marcenaria — J... B... (contratado).
+
+Serralharia — D... A... X... B.... T... — A... M... S....
+
+C... eo bordados — A... P... E...
+
+(contratada).
+
+Caligrafia, dactilografia e estenografia — M... F... M... (contratado).
+
+Art. 2.º Fica revogada a legislação em contrário.
+
+O Ministro da Instrução Pública assim o tonha entendido e faça executar. Paços do Govêrno da República, 6 de Maio de 1932. — ANTÔNIO ÓSCAR DE FRAGOSO CAR-MONA — Gustavo Cordeiro Ramos.

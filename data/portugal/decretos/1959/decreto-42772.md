@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/42772-1959-441938
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/42772-1959-441938
+  content_url: https://files.diariodarepublica.pt/1s/1959/12/29700/20832083.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:46:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f354e84326bcfb6992d8511bbdc2d3272b318b4ec08f12d8dd8e4976af108afc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,56 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:46:07Z'
+  checked_at: '2026-12-23T19:05:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 42772
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29700/20832083.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1959/12/29700/20832083.pdf)
+
+Considerando que foram adjudicadas:
+
+A firma J... M..., a execução da obra de instalação de pára-raios em onze paióis nos paióis centrais da Força Aérea;
+
+A firma AEG — Lusitana de Electricidade, a execução da obra de instalação de equipamento detector de fogo em onze palóis dos pulóis centrais da Força Aérea;
+
+Ao empreiteiro A... F... V..., a execução da obra de arruamentos da oficina de reparação e estação de serviço nas Oficinas Gerais de Material Aeronáutico, em Alverca;
+
+Ao empreiteiro A... '... B..., a execução da obra de construção do anexo poente ao hangar da manutenção e das centrais de conversão dos hangares da manutenção e das esquadras da base aérea n.º 6, Montijo;
+
+A Sociedade Vítor, L.º”, o fornecimento de dois grupos electrogéneos de 12,5 kVA para as instalações do sistema de-alerta de 8. Pedro-o-Velho;'
+
+Considerando que para a execução de tais obras e fornecimento estão fixados prazos que abrangem parte dos anos econômicos de 1959 e 1960; '
+
+Tendo em conta o disposto no artigo 22.º e seu § 1.º do Decreto-Lei n.º 41 375, de 19 de Novembro de 1957;
+
+Usando da faculdade conferida pelo n.º 8.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizado o conselho administrativo da Direcção do Serviço de Infra-Estruturas da Força Aérea. a celebrar os seguintes contratos:
+
+Com a firma J... M..., para a execução da obra de instalação de pára-raios em onze palóis nos paióis centrais da Força Aérea, pela importância de 165.141$30;
+
+Com a firma AEG — Lusitana de Electricidade, para a execução da obra de instalação de equipamento detector de fogo em onze palóis nos palóis centrais da Força Áérea, pela importância de 8316.0008 ;
+
+Com o empreiteiro A... F... V..., para a execução da obra de arruamentos da oficina de reparação e estação de serviço nas Oficinas Gerais de Material Aeronáutico, Alverca, pela importância de 230.000$ ;
+
+Com o empreiteiro A... T... B..., para a execução da obra de construção do anexo poente ao hangar da manutenção e das centrais de conversão dos hangares da manutenção e. das esquadras da base aérea n.º 6, Montijo, pela importância de 670.684$50;
+
+Com a Sociedade V..., L.“º, para o fornecimento dedois grupos electrogéneos de 12,5 kVA para as instalações do sistema de alerta de S. Pedro-o-Velho; pela importância de 178.000$.
+
+Art. 2.º O encargo com estas obras e fornecimento no montante de 1:559.825$80, será na sua totalidade liquidado pelo referido conselho administrativo no ano económico de 1960.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 28 de Dezembro 1959. — Américo Dxus Ropricgues THomaz — Antómio de Oliveira Salazar — Júlio Carlos Alves Dias Botelho Moniz — António Manuel Pinto Barbosa.

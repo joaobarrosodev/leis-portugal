@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1522-1918-177241
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1522-1918-177241
+  content_url: https://files.diariodarepublica.pt/1s/1918/09/20500/17071707.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:03:07Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 10832676af5ff7eaf88c44a2c27d13bf3762c5938785ca9ffb5376b84395619f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:03:07Z'
+  checked_at: '2026-12-23T19:05:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1522
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/20500/17071707.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/09/20500/17071707.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Secretário de Estado da Marinha, aprovar, para o Centro de Aviação do Algarve, a lotação provisória que faz parte desta portaria e baixa assinada pelo vice-almirante major general da armada,
+
+Paços do Govêrno da República, 16 de Setembro de 1918. — O Secretário de Estado da Marinha, João Canto e Castro Silva Antunes..
+
+Lotação provisória para o G... A... A... que faz parte da portaria desta data
+
+Estado maior
+
+Primeiro ou segundo tenente médico. . . .. cc cc... 1
+
+Praças de marinhagem
+
+1.º Brigada
+
+Primeiro ou segundo sargento artilheiro ou do 8. G. .... 1 Primeiro on segundo artilheiro. . . +... cc... cc... . 1 Cabo marinheiro. +... .... ecra aa voc. 1 Primeiros ou segundos marinheiros . ...,. Ma ara ra 2 Primeiro ou segundo marinheiro T. 8. . +... ..c cc. a Primeiros telegrafistas. . . ci cccccraca ...2 Grumetes ou contratados... «cc crcrcc res 10
+
+4.* Brigada
+
+Primeiros ou segundos torpedeiros electricistas. . +... 2
+
+5.º Brigada
+
+Primeiro ou segundo sargento enfermeiro. ........: 1 Dispenseiros. +... clic Mr. 2 Criado . .Lcccrcclcrac cas cre 1 Primeiro cozinheiro +... Lc. ccccccocs rc. 1 Segundo cozinheiro +... .cccccc. Vrcre. 1 Praças da 1.º ou 3.º brigada ou reformados. . +... ... 2 Pilotos... ..cccclccclcrccara cer 4 Mecânicos observadores . .. ..cccc ces .4 Mecânicos ajudantes. . .. cicero 4 Chefe de mecânicos, contratado. . .. cc cvs .. 1 Sargento carpinteiro de hidro-aviões. +... .. cs... 1 Praças com o ofício de carpinteiro. . + cc cc. cc... 4 Praçá com o ofício de serralheiro ... . +... Cara 1
+
+Total... .... . 48 1.º Direcção Geral da Secretaria de Estado da Marinha, 16 de Setembro de 1918. — O Major G... A..., Á... C... F..., vice-almirante.
+
+LDA SECRETARIA DE ESTADO DA INSTRUÇÃO PUBLICA

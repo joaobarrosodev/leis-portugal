@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4990-1927-690597
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4990-1927-690597
+  content_url: https://files.diariodarepublica.pt/1s/1927/08/17200/16141614.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:33:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0fcd9cbc805c38a267b498f367099b773b65eacd76c964e0eabc2b704e0d109f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:33:46Z'
+  checked_at: '2026-12-23T19:04:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4990
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17200/16141614.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1927/08/17200/16141614.pdf)
+
+À corporação encarregada do culto católico na freguesia do 8. M... F..., concelho de Sinfães, pediu, nos termos e para os efeitos dos artigos 10.º é 11.º do decreto n.º 11:887, a entrega, em uso o administração, de vários bens destinados àquele enlto.
+
+Ouvida a Comissão Jurisdicional dos Bens Cultuais, foi de parecer favorável quanto a parte do pedido.
+
+Assim:
+
+Manda o Govêrno da República Portuguesa, pelo Ministro da Justiça e dos Cultos, que à referida cerporação sejam cedidos em uso e administração, para os fins e cfeitos dos artigos 10.º e 11.º do decreto n.º 11:887, de 6 de Julho de 1926, os seguintes bens:
+
+A igreja paroquial de S. Martinho de Fornelos, suas dependências, paramentos, alfuias o mobiliários destinados ao culto e que constam devidamente arrolados; a residência paruquial, seu quintal e dependências, inelusive uma pequena casa que serve de palheiro.
+
+A entrega dêstes bens será feita pela junta de freguesia, com a intervenção do administrador do concelho e de um delegado da Comissão Administrativa dos Bens Cultuais do referido concelho, observando se rigorosamente o disposto na portaria n.º 1:244, de 4 de Março de 1918, devendo a cessionária tomar o encargo da reparação, conservação e seguro dos bens cedidos.
+
+Esta cedência caducará desde que se dêem quaisquor das hipóteses referidas no § 2.º do artigo 11.º e artigo 13.º do decreto n.º 11:887.
+
+Paços do Govêrno da República, & de Agosto de 1927. — O Ministro da Justiça é dos Cultos, Manuel Rodrigues Júnior.

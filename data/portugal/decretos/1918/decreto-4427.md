@@ -25,7 +25,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +47,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/4427-1918-172372
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/4427-1918-172372
+  content_url: https://files.diariodarepublica.pt/1s/1918/06/13400/09210921.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:20:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c691f351d74fe7078e51ab49abff713b4ffedaaa20936984edf325cc2b521fd4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +72,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:20:17Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 4427
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13400/09210921.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/06/13400/09210921.pdf)
+
+Atendendo à representação feita pela Camara Municipal das Caldas da Rainha. ;
+
+Atendendo a que as comunicações da comarca de Vila Nova de Fozcoa são muito mais rápidas e fáceis com a cidade do Pôrto do que com a de Coimbra;
+
+Atendendo a que, tendo as três Relacões o mesmo número de desembargadores, deviam tambêm ter um movimento judicial aproximadamente igual:
+
+O Govêrno da República Portuguesa decreta, e eu promulgo, para valer como lei, o seguinte:
+
+Artigo 1.º A área dos distritos das Relações é assim modificada :
+
+1.º A comarca das Caldas da Rainha forma parte do “distrito da Relação de Lisboa.
+
+2.º A comarca de Vila Nova de Fozeoa forma parte do distrito da Relação do Porto.
+
+3.º As comarcas de Vila Nova de Ourêm, Tomar é Sátão formam parte do distrito da Relação de Coimbra.
+
+Art. 2.º Fica revogada a legislação em contrário. Determina-se portanto que todas as autoridades, a quem o conhecimento e a execução do presente decreto com força de lei pertencer, o cumpram e façam cumprir e guardar tam inteiramente como nele se contêm.
+
+O Secretário de Estado da Justiça e dos Cultos o fsça publicar. Paços do Govêrno da República, 12 de Junho de 1918. -—Smóxio Pars—João Tamagnini de Sousa Barbosa — Alberto Osório de Castro— Amilcar Castro de Abreu e Mota—José Carlos da Maia — Joaquim do Espirito Santo Lima-—Joaguim Mendes do Amaral — Alecandre José Botelho de Vasconcelos e Sá-— José Alfredo Mendes de Magalhães — Henrique Horbes de Bessa— Eduardo Fernandes de Oliveira.

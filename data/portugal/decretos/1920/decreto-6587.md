@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6587-1920-630981
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6587-1920-630981
+  content_url: https://files.diariodarepublica.pt/1s/1920/04/08900/06410641.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:28:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 800d186d6b5005e1fd1af8948bd4b3d770d63e93a8032fe9c80cc581e9f56803
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:28:39Z'
+  checked_at: '2026-12-23T19:04:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6587
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/08900/06410641.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/04/08900/06410641.pdf)
+
+Tornando-se necessário, para cumprimento do disposto . no decreto n.º 6:448, de 13 do corrente, reforçar a dotação do artigo 272.º do capítulo 19.º do orçamento do Ministério do Comércio e Comunicações em vigor para O corrente ano económico: hei por bem, sob proposta do respectivo Ministro, com fundamento no artigo 7.º do decreto n.º 6:448, acima referido, e no n.º 1.º do artigo 34.º da carta de lei de 9 de Setembro de 1908, tendo ouvido o Conselho de Ministros, decretar que no Ministério das Finanças seja aberto, a favor do do Comércio e Comunicações, um crédito especial de 2:300.000$, a inscrever no capítulo 19.º e artigo 272.º
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido o façam executar. Pagos do Govêrno da Repáblica, 28 de Abril de 1920. — A... J... DE Á...-MEIDA — António Maria Baptista — J... R... Preto — Francisco de Pina Esteves Lopes — João Estêvão Águas — J... P... V... J...B... — X... S... — Anibal Lúcio de Azevedo — Fernando Pais Teles de Utra Machado — Vasco Borges -- Bartolomeu de Sousa Severino— João Luis Ricardo.

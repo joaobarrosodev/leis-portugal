@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/15124-1954-681201
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/15124-1954-681201
+  content_url: https://files.diariodarepublica.pt/1s/1954/11/26100/13781378.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:29:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 3ed2f533c3a66b968deee99946f1ba7e05432d899677f0585b0b9f00ebe577ab
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,54 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:29:09Z'
+  checked_at: '2026-12-23T19:05:50Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 15124
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/11/26100/13781378.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/11/26100/13781378.pdf)
+
+Convindo fixar as designações das actuais forças expedicionárias ao Estado da Índia e bem assim as suas unidades mobilizadoras: manda o Governo da República Portuguesa, pelo Ministro do Exército, observar o seguinte:
+
+1.º As unidades expedicionárias de infantaria e artilharia do exército metropolitano destacadas para o Estado da Índia, nos termos da Lei n.º 1960, de 1 de Setembro de 1937, são designadas como segue:
+
+Batalhão de caçadores da Índia.
+
+Batalhão de caçadores Vasco da Gama.
+
+Bateria de artilharia D. J... C....
+
+B... de artilharia de Evora.
+
+Bateria de artilharia de Santarém.
+
+Bateria antiaérea de Penafiel.
+
+2.º São unidades mobilizadoras das forças expedicionárias referidas no número anterior:
+
+a) Do batalhão de caçadores da Índia, o batalhão de caçadores n.º 5 e os batalhões de caçadores n.º 2 e 7;
+
+b) Do batalhão de caçadores Vasco da Gama, a Escola Prática de Infantaria e o batalhão independente de infantaria n.º 19;
+
+c) Da bateria de artilharia D. J... C..., o regimento de artilharia ligeira n.º 3;
+
+d) Da bateria de artilharia de Évora, o regimento de artilharia ligeira n.º 1;
+
+e) Da bateria de artilharia de Santarém, o regimento de artilharia n.º 6;
+
+f) Da bateria antiaérea de Penafiel, o grupo de artilharia contra aeronaves n.º 8.
+
+3.º As unidades expedicionárias indicadas na presente portaria são transitóriamente colocadas na dependência do comando militar da Índia, mas continuam a reger-se pelas disposições aplicáveis às forças metropolitanas.
+
+Ministério do Exército, 22 de Novembro de 1954, — O Subsecretário de Estado do Exército, Horácio José de Sá Viana Rebelo.

@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/23442-1934-472696
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/23442-1934-472696
+  content_url: https://files.diariodarepublica.pt/1s/1934/01/00400/00130014.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:20:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 21cb6866bceeda3d6b2c85400d82a91b0b56c467edadb41844edf0b5513330fd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,34 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:20:10Z'
+  checked_at: '2026-12-23T19:05:06Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 23442
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/01/00400/00130014.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1934/01/00400/00130014.pdf)
+
+Atendendo ao que representou a direcção do Asilo das Velhinhas de Palhavã, pedindo autorização para contrair um empréstimo a fim de satisfazer encargos inadiáveis da sua administração, empréstimo que seria caucionado com o legado a seu favor pelo benemérito P... G... S...;
+
+Vistas as informações oficiais e o voto favorável da assemblea geral da corporação ;
+
+Usando da faculdade conferida pelo n.º 4.º do artigo 108.º da Constituição, o Govêrno decreta o seguinte:
+
+É autorizado o Asilo das Velhinhas de Palhavã a contrair, ao juro legal, um empréstimo até ao montante de 80.000$, dando como caução o direito que tem ao legado que a sea favor foi instituído pelo benemérito P... G... S..., ficando outrossim antorizado a aplicar o respectivo produto à satisfação de encargos inadiáveis de sua administração, e bem assim a assinar letras, a outorgar em escrituras e a praticar quaisquer actos indispensáveis à realização do referido empréstimo.
+
+Publique-so.
+
+Paços do Govêrno da República, 5 de Janeiro de 1934. — AnTóNIO ÓsG4E PE FRAGOSO CARMONA — Antonino Raúl da Mata Gomes Pereira.
+
+ooncoceco cede cs ce cece seco cocececocoseso

@@ -29,7 +29,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,13 +52,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/41252-1957-281230
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/41252-1957-281230
+  content_url: https://files.diariodarepublica.pt/1s/1957/09/19800/08540854.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:42:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 0b37ab57f91b715a621fb0a8022e33d99eb0d4d976e382873895611d73372cc4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +77,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:42:53Z'
+  checked_at: '2026-12-23T19:05:30Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 41252
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/09/19800/08540854.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1957/09/19800/08540854.pdf)
+
+Atendendo às necessidades da população escolar dos liceus de Lourenço Marques e a que se tornou oportuno abrir o Liceu António Fnes, da mesma cidade, criado pelo Decreto n.º 39 824, de 21 de Setembro de 1954; ,
+
+Visto o que representou o Governo-Geral de Moçambique;
+
+Verificando-se a urgência prevista na base x, n.º Iv, alínea a), da Lei Orgânica do Ultramar Português, por se ter em vista a execução das presentes providências no próximo ano lectivo;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 150.º da Constituição, o Ministro do Ultramar decreta e eu promulgo o seguinte:
+
+Artigo 1.º É aumentado o quadro comum dos liceus, a que se refere o artigo 85.º do Estatuto do T... T..., com a redacção que lhe foi dada pela Portaria n.º 12 238, de 9 de Janeiro de 1948, com os seguintes lugares:
+
+Para o Liceu Salazar, de Lourenço Marques: um professor do 7.º grupo;
+
+Para o Liceu António Enes, da mesma cidade:
+
+um professor do 3.º grupo, um do 4.º, um do 6.º, um do 7.º e-um do 8.º
+
+Art. 2.º São criados no Liceu António Enes um lugar de professor de Educação Física e um de Canto Coral do quadro complementar, a que se refere o artigo 5.º do Decreto n.º 38 678, de 17 de Março de 1952.
+
+Art. 3.º São criados os seguintes lugares de pessoal de secretaria e menor nos liceus a que se referem os artigos antecedentes:.
+
+Liceu Salazar: uma dactilógrafa, três contínuos e cinco serventes;
+
+J... A... E...: um primeiro-oficial, um terceiro-oficial, um contínuo e dois serventes. Art. 4.º Fica autorizado o Governo-Geral da província de Moçambique, observadas as disposições legais e servindo de contrapartida disponibilidades ou recursos orçamentais, a abrir os créditos especiais necessários para solver os encargos criados pelo presente decreto e os demais que a abertura do Liceu António Enes importe, segundo a legislação em vigor.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 3 de Setembro de 1957. — Francisco Hicrno Craveiro Lores — Antómio de Oliveira Salazar — Raul Jorge Rodrigues Ventura.
+
+Para ser publicado no Boletim Oficial de Mocambique. — &. Ventura.

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/11328-1925-203394
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/11328-1925-203394
+  content_url: https://files.diariodarepublica.pt/1s/1925/12/26200/18091810.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:52:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 23715477a73fbc118e2ea375395095e1b56528335abe6143cdd0688fc2327709
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:52:05Z'
+  checked_at: '2026-12-23T19:04:43Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 11328
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26200/18091810.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/12/26200/18091810.pdf)
+
+Considerando que, por despacho ministerial de 5 do corrente, foi concedida a revisão do processo pelo qual L... T... M..., escrivão notário do terceiro oficio do juízo de direito da comarca de Marco de Canaveses, foi demitido dêsse lugar (decreto de 10 de Abril do 1919, publicado em 15 do mesmo mês);
+
+Considerando que, nos termos do urtigo-43.º do regulamento diseiplinar dos funcionários civis, de 22 de Fevereiro de 1913, a pena que lhe foi aplicada fica de nenhum efeito e portanto aquelo funcionário tem de regressar à sua anterior situação;
+
+Considerando que, em virtude da demissão do referido L... T... M..., toi nomeado outro escrivão do direito para o mencionado terceiro ofício;
+
+Considerando que posteriormente o decreto n.º 10:482, de 20 do Janeiro de 1925, determinou que ficasse extinto o primeiro ofício quo vagasse na referida comarca de Marco de Canaveses, o que veio a efectivar-se pela vaga resultante do falecimento de A... V... M..., escrivão do quarto ofício, lugar que, portanto, ficou extinto; |
+
+Considerando, porém, quo, para se cumprir o despacho minisierial que concedeu a rovisão do processo a L... T... M... e ao mesmo tempo se salvaguardarem os direitos adquiridos pelos outros três escrivães, deslocando-se apenas o actual escrivão do terceiro oficio para o quarto, se torna indispensável suspender a execução do citado decreto n.º 10:482;
+
+Considerando que, voltando L... T... M... a usafruir todos os direitos que tinha à data da sua demissão, visto ficar do nenhum cfeito a pena aplicada, devo voltar para o seu cartório todo o arquivo notarial que naquela data ali oxistia;
+
+Considerando que, restanrado por êste decreto o quarto oficio, para êste deve voltar também o arquivo e demais papéis nêle existentes à data do falecimento do A... V... M...:
+
+Hei por bem, sob proposta do Ministro da Justiça e dos Cultos, decretar que seja suspensa a execução do decreto n.º 10:482, de 20 de Janeiro de 1925, restaurando-se o quarto ofício de escrivão do juízo de direito da comarca de Marco de Canaveses e voltando para o respectivo cartório o arquivo e demais papéis nôle existentes à data em que ficou extinto, até que, preenchido o ofício restaurado, nova vaga venha a dar-se em qualquer dêles ou algum dos seus sorventuários seja declarado.nos termos de ser substituído. Para o cartório do terceiro ofício da referida comarca deve voltar o arquivo notarial ali existente à data em que foi exonerado: do lugar de escrivão notário dêsse ofício L... T... M....
+
+O Ministro da Justiça e dos Cultos assim o tenha entendido e faça executar. Paços do Govêrno da República, 8 de Dezembro de 1925. — MANuEL TEIXEIRA GOMES — Augusto Casimiro Alves Monteiro.

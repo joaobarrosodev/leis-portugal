@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/37644-1949-268208
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/37644-1949-268208
+  content_url: https://files.diariodarepublica.pt/1s/1949/12/26200/08790880.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:26:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: c5f46d48b4272b8cf385d94d21f606ae5efb43eefe313e911711260be5989d5e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:26:17Z'
+  checked_at: '2026-12-23T19:05:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 37644
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/12/26200/08790880.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1949/12/26200/08790880.pdf)
+
+A Câmara Municipal de Vila do Conde requereu ao Governo o reconhecimento da utilidade pública e urgência da expropriação de um prédio que é necessário demolir para alargamento de uma rua naquela vila.
+
+O Conselho Superior de Obras Públicas, ouvido sobre o assunto, foi de parecer, que o Ministro das Obras Públicas homologou, que para a execução das obras projectadás apenas se torna necessário expropriar uma pequena parte daquele prédio, e com o mesmo parecer concordou, igualmente, o Ministro da Justiça, ressalvando-se . o direito consignado aos proprietários no & 1.º do artigo 6.º da Lei de 26 de Julho de 1912..
+
+Considerando que o Conselho de Ministros, por seu despacho de 7 do corrente, reconheceu a utilidade pública é urgência da expropriação da parte do prédio de que se trata estritamente necessária para a execução da obra projectada; .
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Câmara Municipal de Vila do Conde a expropriar, por utilidade pública urgente, nos termos do Decreto com força de lei n.º 17:508, de 22 de Outubro de 1929, a parte estritamente necessária ao projectado arranjo de um troço da Rua das Donas, daquela vila (cerca de 11 metros quadrados), do prédio de dois pavimentos, com a superfície coberta de 68 metros quadrados, inscrito na matriz predial do referido concelho sob o n.º 1:059, que pertence a A... F... C..., casado com M... C... S... C..., e que confronta do norte e nascente com a Rua " das Donas, do sul com A... L... F... e do poente com a ... de Outubro, de Vila do Conde.
+
+Art. 2.º As obras deverão ser iniciadas no prazo de trinta dias, a contar da data em que a Câmara Municipal de Vila do Conde entrar na posse efectiva da parte do prédio a expropriar, e estar concluídas noventa dias depois de começadas.
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 12 de Dezembro de 1949. -—- Axrónio Oscar DE Fragoso CARMONA — António de Oliveira Salazar.
+
+Declaração
+
+Declara-se, para os devidos efeitos, que no original, arquivado nesta Secretaria, do Decreto n.º 37:639, publicado pela Presidência do Conselho, Secretariado Nacional da Informação, Cultura Popular e Turismo, no Diário do Guverno n.º 260, 1.º série, de $ do corrente, está escrito, no final do artigo 2.º: «... e considerar-se-ão, logo que celebrados os contratos, como indisponíveis para qualquer outro fim.», e não: «... e considerar-se-io, logo que celebrados os contratos, como indispensáveis para qualquer outro fim.», como, por lapso, que assim se rectifica, foi publicado no referido Diário do Governo.
+
+Secretaria da Presidência do Conselho, 10 de Dezembro de 1949. —O Chefe da Secretaria, Manuel Jusé Francisco de Almeida Castrlo Branco.

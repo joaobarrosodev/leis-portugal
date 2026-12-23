@@ -26,7 +26,10 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
+  ao título seguinte; pode ter erros. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/10568-1925-436630
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/10568-1925-436630
+  content_url: https://files.diariodarepublica.pt/1s/1925/02/04100/02140214.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T06:38:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b191358db25a34e1e3d8e7e0acead420f0978bc82dc339b0e0ea749ead4522b6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +73,24 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
+    pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T06:38:08Z'
+  checked_at: '2026-12-23T19:04:42Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 10568
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/04100/02140214.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1925/02/04100/02140214.pdf)
+
+Tendo em vista o parecer da Direcção Geral de Saúde, de 29 de Janeiro último, com o qual se conformou o Conselho de Ministros realizado em 5 do corrente: hei por bem, usando da faculdade que me confere o n.º 3.º do, artigo 47.º da Constituição Política da República Portuguesa, sob proposta do Ministro do Trabalho e ao abrigo das autorizações concedidas pelas leis n.º 1:044, de 7 de Setembro de 1922, e n.º 1:648, de 11 de Agosto último, decretar a supressão das estações de saúde de 8.º classe de Cascais, Sezimbra, Ericeira, Fuseta, Pederneira, Peniche, Sagres, 8. Martinho do Porto e Vila Nora de Milfontes, visto serem desnecessárias, e bem assim passar à 3.º classe a estação de saúde de 2.º class da Figueira da Foz, atendendo ao seu pouco ou quási nenhum movimento.
+
+O Ministro do Trabalho assim o tenha entendido e faça executar. Paços do Govêrno da República, 23 de Fevereiro de 1925. — MAnvEL TEixEIRA GOMES — João de - Deus Ramos. .

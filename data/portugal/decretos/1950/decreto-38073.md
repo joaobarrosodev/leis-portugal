@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/38073-1950-490876
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/38073-1950-490876
+  content_url: https://files.diariodarepublica.pt/1s/1950/11/24300/11241124.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:35:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 9c616dc71a3c632a6362e6576599f75c2b58ad152a235ac5fd575d2148a44b34
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:35:06Z'
+  checked_at: '2026-12-23T19:05:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 38073
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/11/24300/11241124.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1950/11/24300/11241124.pdf)
+
+Considerando que foi adjudicada a A... A... a empreitada da Estação Zootécnica Nacional, Fonte Boa (adaptação de cavalaviças a estábulos e do velho picadeiro a hangar de máquinas agrícolas);
+
+Para chefes de secção
+
+O portador deste bilhete é chefe de secretaria (ou de secção) do tribunal judicial de
+
+Dentro dos limites territoriais da jurisdição deste tribunal pode efectuar as diligências da sua competência, mediante o despacho que as ordenar, e que deve exibir, sendo-lhe lícito para tal fim recorrer, nos limites legais, ao auxilio das autoridades militares, policiais ou da força pública, sempre que dele carecer.
+
+Pode usar armas de defesa, nos termos da legislação em vigor, e no desempenho das suas funções terá livre trânsito.
+
+Considerando que para a execução de tais obras, como se verifica do respectivo caderno de encargos, está fixado o prazo de cento e vinte dias, que abrange parte do ano económico de 1950 e do de 1951;
+
+Tendo em vista o disposto no § único do artigo 4.º do Decreto n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É autorizada a Direcção-Geral dos Edificios e Monumentos Nacionais a celebrar contrato com A... A... para a execução da empreitada da Estação Zootécnica Nacional, Fonte Boa (adaptação de cavalariças a estábulos e do velho picadeiro a hangar de máquinas agrícolas), pela importância de 8304.8005.
+
+Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Direcção-Geral dos Edifícios e Monumentos Nacionais despender com pagamentos relativos às obras executadas, por virtude de contrato, mais de 95.000$ no corrente ano e 209.800, ou o que se apurar como saldo, no ano de 1951.
+
+Publique-se e cumpra-se como nele se contém.
+
+Pagos do Governo da República, 27 de Novembro de 1950.— Axróxio Óscar DE Fragoso CARMONA — A... O... Salazar — Artur Águedo de Oliveira — José Frederico do Casal Ribeiro Ulrich.

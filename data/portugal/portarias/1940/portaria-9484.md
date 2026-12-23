@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9484-1940-194985
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9484-1940-194985
+  content_url: https://files.diariodarepublica.pt/1s/1940/03/06900/04240424.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T01:17:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7ce8144c084ce9bd8b0c289291dc58798f10d9d72b2ad3f1df29dae9ff0fd09e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,40 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T01:17:23Z'
+  checked_at: '2026-12-23T19:05:44Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9484
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/03/06900/04240424.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1940/03/06900/04240424.pdf)
+
+Manda o Govêrno da República Portuguesa, pelo Ministro do Comércio e Indústria, nos termos do artigo 12.º do regulamento de 23 de Março de 1869, e para efeitos do decreto n.º 30:295, de 22 de Fevereiro do corrente ano, designar a letra Y para servir durante o período que decorre de 1 de Maio de 1940 a 30 de Abril de 1941 no afilamento de todos os pesos, medidas e mais instrumentos de pesar e medir executado em todos os concelhos do País, à excepção do de Lisboa, onde a mesma letra principiará a ser empregada em 1 de Março, data em que no dito concelho terá início a época de aferição, segundo o disposto no § único do artigo 1.º do referido decreto n.º 30:295, de 22 do corrente mês.
+
+O que se comunica a todos os governadores civis dos distritos do continente e ilhas adjacentes e a todas as circunscrições industriais, para seu conhecimento e para que o façam constar às câmaras municipais dos respectivos concelhos.
+
+Ministério do Comércio e Indústria, 25 de Março de 1940. — O Ministro do Comércio e Indústria, Jodo Pinto da Costa Leite.
+
+, —— 450+—-— —
+
+Instituto Português de Combustíveis
+
+Para os devidos efeitos e nos termos do disposto no § único do artigo 1.º do decreto-lei n.º 29:904, de 7 de Setembro de 1939, se publica que, por despacho de S. Ex.º o Ministro do Comércio e Indústria de 8 do corrente, foi concedido um aumento suplementar de 805 para a gasolina e petróleo nas ilhas adjacentes.
+
+Ficam portanto autorizados nos Açõres e na Madeira os aumentos abaixo indicados sôbre os preços que vigoravam em 26 de Agosto de 1939 para os produtos seguintes:
+
+Gasolina — 830.
+
+Petróleo — 590.
+
+Instituto Português de Combustíveis, 19 de Março de 1940.— O Presidente da Direcção, 4. H... C....

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/117-1914-663743
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/117-1914-663743
+  content_url: https://files.diariodarepublica.pt/1s/1914/03/03500/01390140.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T07:17:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 89e835e4c8ddcea29856976db2ecb96f9f813c15846d33016b8b1adce667dcb6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T07:17:09Z'
+  checked_at: '2026-12-23T19:04:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 117
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/03/03500/01390140.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/03/03500/01390140.pdf)
+
+Atendendo ao que representou a Comissão Administrativa do Recolhimento de Nossa Senhora das Dores e “140
+
+S. Josó das Meninas Desamparadas da cidade do Pórto; .
+
+Vistas às infórinações oficiais:
+
+Manda o Govôrno da República Portuguesa, que cla seja autorizada a adquirir uma faixa de terreno, com a superficio de 86"2,859, pertencente a J... V... G..., situada no lado sul do recolhimento, dando em trocá uma viela que possui do lado sul da sua capela, com a superfície de 92,130, e mais a quantia de 4008, a fim de proceder às obras de alargamento do seu edifício, para poder albergar maior número de infelizes, e ainda para montar uns ateliers de preparação e educação. profissional das suas educandas, de forma que,. quando saiam do mesmo recolhimento, possam com o produto do seu trabalho viver dignamente. : Ve
+
+Dada nos Paços do Govêrno da República, e publicada em 7 do Março de 1914.==O Ministro do Interior, Bernardino Machado. o

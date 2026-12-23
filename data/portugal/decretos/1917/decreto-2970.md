@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2970-1917-263519
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2970-1917-263519
+  content_url: https://files.diariodarepublica.pt/1s/1917/02/01800/00830084.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:18:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: dc00feec52193aab0b8e1df2aeb363c397c34c58b551e94ce8ecabdfb32d90e9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:18:48Z'
+  checked_at: '2026-12-23T19:04:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2970
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/01800/00830084.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1917/02/01800/00830084.pdf)
+
+Tendo-o proprietário abaixo designado, em .conformidade com os artigos 29.º da parte vt do decreto de 24 do Dezembro de 1901 c 253.º do regulamento do regime florestal, aprovado por decreto de 24 de Dezembro de 1903, requerido a submissão ao regime florestal parcial da sua propricdado abaixo mencionada ;
+
+Considerando que por parte das estações competentes foi reconhecida a conveniência da arborização dos terrenos incultos nela coinprecndidos, da boa conservação do arvoredo osistente e do aumento da densidade dêsse arvoredo, tudo na conformidade dos preceitos legais;
+
+Sob proposta do Ministro do Fomento: |
+
+Hei por bem decretar a submissão ao regime florestal parcial da propriedade denominada Serra da Esporanca. situada no limite de Belmonte, concelho da Covilha, distrito de Castelo Branco. pertencente a B... H... M... C... C...).
+
+Esta proprivdade, da supcrficic total de 227,15, é constitufla por 110",29 de pinhal e carvalheiros, Ot,S0 de cultura arvense, 02,50 de arvense com oliveiras, 0,92 de horta o 114,64 de pousio.
+
+O seu proprictário fica obrigado a arborizar, no prazo máximo de três anos, à parte inculta, isto é, os 114",64. 'ara esse efeito empregar-se há principalmente o pinheiro bravo, o carvalho c o castanheiro, fora outras árvores indigenas ou exóticas que, no decurso dos trabalhos e em determinadas condições do solo e situação, se reconheça de vantagem empregar. As sementeiras c plantações deverão, em regra, caminhar dos pontos mais altos em direcção aos talicegs, c findo êste prazo procurar-se hã nos dois anos imediatos numentar, por meio de sementeiras o plantações, a densidade dos 110º,29 do arvoredo existente.
+
+Fica tambêm obrigado a colocar nos limites da propricdade, nos termos legais, taboletas com letreiros indicativos do decreto do submissão ao regime florestal; a cumprir o preceituado na portaria de 15 de Janciro de 1914, quando queira reservar o dircito da caça; a assumir 0 encargo de manter um guarda florestal auxiliar e a sujeitar-se à fiscalização do pessoal dos serviços florestais. .
+
+Para os efeitos da execução de polícia, o presente docreto só surtirá efeito decorrido o prazo de trinta dias, a contar da data da afixação dos cditais regulamentares nos lugares públicos do estilo, do concelho o da freguesin da situação da propriedade.
+
+O Ministro do Fomento assim o tenha entendido c faça executar. Paços do Govôrno da República, 1 de F... de 1917.-.- BeuxakDINO MaCtADO — Francisco José fernandes Costa. vos

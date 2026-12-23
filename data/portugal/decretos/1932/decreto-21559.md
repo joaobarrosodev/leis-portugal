@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/21559-1932-563665
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/21559-1932-563665
+  content_url: https://files.diariodarepublica.pt/1s/1932/08/18000/16531653.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:03:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: f9969f57b47e336b00cc909e5e49bd469fc09cd41600fa92a9618083d0197b4f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,50 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:03:59Z'
+  checked_at: '2026-12-23T19:05:03Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 21559
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/08/18000/16531653.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/08/18000/16531653.pdf)
+
+Sendo necessário fixar o modêlo a que devem obedecer as cartas do curso de climatologia e hidrologia passadas pelas Universidades da República ;
+
+“Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de, 1926, por fórça do disposto no artigo 1.º do decreto n.º 15:331, de 9 de Abril de 1928, sob proposta do Ministro da Instrução Pública:
+
+Hei por bem decretar que seja aprovado o modêlo da carta do curso de climatologia e hidrologia, que vai junto a êste decreto e dêle faz parte integrante:
+
+O Ministro da Instrução Pública assim o tenha entendido e faça executar. Paços do Govêrno da República, 13 de Julho de 1932. — Antóxio ÓSCAR DE FRAgoso Carmona — Gustavo Cordeiro Ramos.
+
+Modélo da carta do curso de climatologia e hidrologia'
+
+(Emblema O
+
+Re univiaaão PD
+
+*, Universidade) º
+
+F...., professor catedrático da Faculdade de ... da Universidade de ..., reitor em exercício da mesma Universidade:
+
+Faço saber que (....,filho de B...., natural da freguesiade..., concelho de .., distrito de ..., licenciado pela Faculdade de Medicina da Universidade de ..., depois de ter frequentado o curso de climatologia e hidrologia desta Universidade e prestado as necessárias provas na forma do respectivo regulamento, fez exame no dia ... de... de... e foi aprovado com a classificação de ... valores. .
+
+Pelo que, em conformidade com o disposto no citado regulamento, lhe mandei passar a presente carta, em que o declaro habilitado com o curso de climatologia e hidrologia e investido nas prerrogativas que lhe estão legalmente inerentes.
+
+Reitoria da Universidade de de ... de 19...
+
+“vem...
+
+O Reitor,
+
+Direcção. Geral do Ensino Superior e das Belas Artes, 13 de Julho de 1932.— O Director Geral, P. A.. M... B.... '

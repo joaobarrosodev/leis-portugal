@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-nacional/1955-237835
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-nacional/1955-237835
+  content_url: https://files.diariodarepublica.pt/1s/1955/06/12300/04470447.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:28:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 7c5a0dd07cc3167eaa74a95160bd818aa11744f5e38def0b7fa7d5309c57ac11
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:28:19Z'
+  checked_at: '2026-12-23T19:04:24Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução da Assembleia Nacional
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/06/12300/04470447.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1955/06/12300/04470447.pdf)
+
+Resolução sobre a viagem oficial de Sua Excelência o Presidente da República
+
+: a Londres
+
+Em nome da Nação, a Assembleia Nacional decreta e eu promulgo, nos termos do & 2.º do artigo 80.º da Constituição, a resolução seguinte:
+
+À Assembleia Nacional, tendo tomado conhecimento do convite dirigido a Sua Excelência o Presidente da República por Sua Majestade a R... do R... U... G... e da Irlanda do N... para uma visita oficial a Londres no próximo mês de Outubro, resolve, nos termos do artigo 76.º da Constituição, dar o seu assentimento à ausência do Chefe do Estado para aquele país no decurso do ano corrente.
+
+Publique-se.
+
+Paços do Governo da República, 3 de Junho de 1955.— ANTÓNIO DE OLIVEIRA SALAZAR.

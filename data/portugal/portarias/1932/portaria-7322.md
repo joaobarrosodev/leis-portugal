@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/7322-1932-524420
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/7322-1932-524420
+  content_url: https://files.diariodarepublica.pt/1s/1932/04/08000/05690569.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:08:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 6e592ad3b92ec90e77b16797b3ce25341abdce5da0b2d84915ace2019c93d99c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,26 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:08:11Z'
+  checked_at: '2026-12-23T19:05:02Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 7322
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/08000/05690569.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1932/04/08000/05690569.pdf)
+
+Tendo em consideração os altos merecimentos do falecido Conselheiro Dr. L... A... A..., filho de Serpa, que foi professor da cadeira de economia política da antiga Escola Politécnica de Lisboa: manda o Govêrno da República Portuguesa, pelo Ministro da Instrução Pública, que a nova escola de ensino primário olementar da vila de Serpa, distrito de Beja, se denomino Escola Oficial Dr. Luiz de Almeida e Albuquerque.
+
+Esta deliberação foi tomada em Conselho de Ministros de 18 do corrente, de harmonia com o disposto no artigo 1.º do decreto n.º 20:573.
+
+Paços do Govêrno da República, 30 de Março de 1932.— O Ministro da Instrução Pública, Gustavo Cordeiro Ramos.

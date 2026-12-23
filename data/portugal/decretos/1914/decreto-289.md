@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/289-1914-663108
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/289-1914-663108
+  content_url: https://files.diariodarepublica.pt/1s/1914/01/01300/00680068.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T11:05:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 01615e42b236bf8f73a79a5c26892990dc785220c3f02e62146fa78ff7aebcac
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,38 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T11:05:17Z'
+  checked_at: '2026-12-23T19:04:31Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 289
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/01/01300/00680068.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1914/01/01300/00680068.pdf)
+
+Sendo-me presente a consulta! do Supremo Tribunal Administrativo acêrca do recurso n.º 14:381, em que é recorrente E... V... A... V..., e recorrido o Conselho da Direcção Geral das Contribuições e Impostos; :
+
+Mostra-se que E... V... A... V..., casado, morador na. ..., na qualidade de inventariante e cabeça de casal por falecimento: de A... F... S... V..., recorre para êste Supremo Tribunal do acórdão do Conselho da Direcção Geral das Contribuições e Impostos, que lhe indeferin a reclamação que interpôs, a fim de serem anuladas as -colectas de décima de juros, lançadas nos anos de 1908 a 1912, pelo 2.º bairro de Lisboa, ao falecido A... F...” dos S... V..., como | credor da quantia de 24:8333600 réis, equivalentes a 24.833$60, de que ao mesmo era devedor o tambêm falecido A... M... R... S...;
+
+Mostra-se que o recorrente tinha reclamado 'contra'as referidas colectas com fundamento na certidão a À. ., com as quais provava que o referido crédito tinha sido vendido e arrematado em 18 de Novembro de 1910, sendo o seu produto rateado pelos credores do inventariado, o que bastava para se concluir que tais colectas foram indevidamente lançadas, sendo o inventariante colectado sem fundamento' para o ser;. .
+
+Mostra-se que o Conselho da Direcção Geral das Contribuições e Impostos, visto a informação contrária do inspector de finanças, como: o parecer do juiz auditor, que julga que o assunto: de que trata a petição não é objecto de recurso extraordinário, não tomou conhecimento da reclamação, com fundamento em que o invéntariado A... F... S... V... tinha sido devidamente colectado em relação ao capital de réis 24:8233600, equivalente a 24.823$60, de que lhe era devedor o Dr. A... M... R... S..., por se não ter averbado de litigioso, nem transferido pararo nome doutro credor, ou cancelado o respectivo manifesto, que ainda conserva a natureza de directo, pelo quê se não verifica nenhuma das hipóteses previstas no artigo 49.º do regulamento de 3 de Julho de 1896; .
+
+O que tudo visto, o mais que dos autos consta, e ouvido o Ministério Público, sendo as partes legítimas e o recurso interposto em tempo; .
+
+Considerando que em face dos documentos junto se mostra: ' ' .
+
+a) que os herdeiros do falecido A... F... S... V..., aceitaram á herança a benefício de inventário em 3 de Junho de 1909;
+
+0) que os mesmos herdeiros nada receberam, não tendo chegado o valor da herança para pagamento integral dos credores dela, segundo o respectivo rateio;
+
+c) que em 18 de Novembro de 1910 foi vendido em hasta pública por 43500 réis, equivalente a 4350, a F... A... V... R..., proprietário e morador na ..., desta cidade, a mencionada dívida do Dr. R... S..., e assim

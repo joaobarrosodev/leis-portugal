@@ -25,7 +25,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -44,13 +48,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/15143-1928-646572
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/15143-1928-646572
+  content_url: https://files.diariodarepublica.pt/1s/1928/03/05500/04790479.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:40:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fd4311ab444b74c24bf46b4e535b72402402500d21be0236a9fb05293e61911d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,18 +73,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:40:57Z'
+  checked_at: '2026-12-23T19:04:51Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 15143
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05500/04790479.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1928/03/05500/04790479.pdf)
+
+Usando da faculdade que me confere o n.º 2.º do artigo 2.º do decreto n.º 12:740, de 26 de Novembro de 1926, sob proposta dos Ministros de todas as Repártições:
+
+Hei por bem decretar, para valer como lei, o seguinte: Artigo 1.º É extinta a secção liceal criada no Instituto Feminino de Educação e Trabaiho pelo decreto n.º 12:388, de 28 de Setembro de 1926.
+
+Art. 2.º As professoras efectivas da secção extinta por. fórça do artigo antecedente passam a prestar serviço no Liceu de Maria Amália Vaz de Carvalho, em Lisboa, além do respectivo quadro, no qual só poderão ingressar por concurso nos termos das respectivas disposições legais.
+
+“Art. 3.º As alunas presentemente matriculadas na secção extinta é permitida transferência, independente de quaisquer formalidades e isenta da respectiva propiria, para o Liceu de Maria Amália Vaz de Carvalho.
+
+Art. 4.º É transferida do capítulo 2.º, artigo 49.º, do orçamento do Ministério da Guerra em vigor para 0 corrente ano económico, da verba do pessoal do Instituto Feminino de Educação e Trabalho, para o capítulo 10.º, artigo 69.º, do orçamento do Ministério da Instrução Pública, também para o corrente ano económico, a importância de 25.813$33 para a satisfação dos vencimentos das professoras colocadas no Liceu de Maria Amália Vaz de Carvalho pelo disposto no artigo 2.º dêste decreto.
+
+Art. 5.º Fica revogada a legislação em contrário.
+
+Determina-se portanto a todas as autoridades a quem o conhecimento e execução do presente decreto com fôrça de lei pertencer 0 campram e façam cumprir e guardar tam inteiramente como nêle se contém.
+
+Os Ministros de todas as Repartições o façam imprimir publicar e' correr. Dado nos Paços do CGovêrno da República, em 15 de Fevereiro de 1928. A... Ôs-
+
+CAR-DE F... (CARMONA — José Vicente de Freitas —
+
+Manuel Rodrigues Júnior — João José Sinel de Cordes — Abilio Augusto Valdês de Passos e Sousa — Agnelo
+
+P... — António Maria de Bettencourt Rodrigues — A... A... O... M... e C...— A...
+
+J... F... —José Alfredo Mendes de Magalhães —
+
+Felisberto Alves Pedrosa.
+
+Imrnuxia NacronaL Em Lrsnoa

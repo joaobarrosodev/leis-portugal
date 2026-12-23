@@ -29,6 +29,10 @@ legal_status: unknown
 notes:
 - Há desconformidade entre o nome do diploma que consta no sumário e o que consta no texto respectivo.
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,13 +51,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/5821-1919-363501
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/5821-1919-363501
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/10500/14061407.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:26:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b4732b0e8efc5c2552bc52a621ec783677d7a444c794283937a3357a02212b1c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +76,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:26:49Z'
+  checked_at: '2026-12-23T19:04:34Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 5821
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10500/14061407.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/10500/14061407.pdf)
+
+Considerando que o sargento ajudante de manobra n.º 4, J... V..., quando no exercicio das suas funções de sota patrio-mor do Arsenal de Marinha, sofreu um desastre em serviço a bordo do vapor Sagres, que 0 inutilizou de continaar no serviço activo, pelo que foi julgado incapaz pela Junta de Saúde Naval e reformado por despacho ministerial de 18 de Março de 1916, estando então já habilitado com todos os tirocínios exigidos por lei para o ingresso no quadro dos oficiais auxiliares do serviço naval, ao qual, por Gsse motivo, não pôde ter acesso, com grande prejuízo da sua carreira militar ;
+
+- Considerando que, embora reformado no pôsto do guarda-marinha, ficou percebendo apenas a pensão de reforma que lhe competia como sargento ajudante;
+
+Considerando que êste guarda-marinha é o único reformado em tais condições « com êle se verificam circunstâncias idênticas às estabelecidas no decreto com fórça de lei n.º 5:787-Z, de 10 de Maio do corrente ano;
+
+Considerando a obrigação que, ao Estado incumbe de reparar os prejuízos motivados por causas de fôrça maior aos funcionários que o servem com toda a dedicação e boa vontade:
+
+Hei por bem, sob proposta do Ministro da Marinha, decretar que ao sargento ajudante de manobra n.º 4, reformado no pôsto de guarda-marinha auxiliar do serviço naval, J... V..., sejam extonsivas as disposições do decreto dom fôrça de lei n.º 5:787-Z, de 10 de Maio do corrente ano, desde a data que o referido de-. creto entrou em vigor, para cujos efeitos deve ser Tevisto o processo de reforma do referido guarda-marinha.
+
+O Ministro da Marinha o faça publicar. Paços dô Govêmo da República, 31 de'Maio de 1919. — J... D... C... E C...C... S... A... — Vitor José de Deus de Macedo Pinto.

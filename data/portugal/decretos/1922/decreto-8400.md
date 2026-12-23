@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/8400-1922-209181
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/8400-1922-209181
+  content_url: https://files.diariodarepublica.pt/1s/1922/09/20400/10671067.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:12:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 990292f297fa03dd3923c30ad263a2ed458b038af69d910c6c333c334b9d6386
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,32 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:12:37Z'
+  checked_at: '2026-12-23T19:04:39Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 8400
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/20400/10671067.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/09/20400/10671067.pdf)
+
+Tendo em atenção o que pelo Conselho de Administracão do Pôrto de Lisboa foi exposto ao Govêrno sôbre a concessão. de melhoria de salários ao pessoal operário e assalariado da mesma Administração, e usando das fas culdades concedidas ao (Covêrno pelos artigos 43.º da lei n.º 1:355 e 9.º da lei n.º 1:356 e pelo artigo 2.º do decreto n.º 8:381, de 22 do corrente: havemos por bem, nos termos do 4 3.º do artigo 38.º da Constituição Polttica: da Republica Portuguesa, deeretar o seguinte :
+
+Artigo 1.º São extintas as subvenções que:foram concedidas ao: pessoal assalariadoc operário. da. Administração Geral do Pórto de Lisboa, por deeretos n.º 6:955, de 20 de Novembro de 1920, n.º 7:113, de 13-do Abril. de 1921, n.º 7:989, de 4 de Novembro de 1921, 6 n.º 8:049, de 23 de Fevereiro de 1922.
+
+Art. 2.º Transitóriamento, emquanto não forem fixadas definitivamente as percentagens a que se refere a lei n.º 1:355, de 15 de Setembro do corrente ano, serão completados os salários dos operários, ajudantes e trabalhadores por uma melhoria do 6440 e os dos aprendizes e moços de serviço marítimo e de dragagens pela melhoria: de 1328,
+
+Art. 3.º O abono da parte complementar do salário da: uo-trata o artigo anterior será feito a partir de 1 de-Julho. o corrente ano, levando-se. para ôsto efeito em .conta as. importâncias que tenham sido pagas como subvenções.
+
+Art. 4,º Fica revogada a legislação em contrário.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros de todas: as Repartiçõos o façam: publicar. Pagos do Govêrno da República, 29 de Setombro de 1922.-— António Maria da Silva — J... C... de: M... — Pitorino Máximo de Carvalho Guimarões — António Xavter Correia Barreto — Vitor Hugo de Azevedo Couti-. nhe —- Alfredo Rodrigues Gaspar — Augusto Pereira Nobre — Vasco Borges — E... J... Navarro,

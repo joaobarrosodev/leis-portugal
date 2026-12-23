@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/36662-1947-637441
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/36662-1947-637441
+  content_url: https://files.diariodarepublica.pt/1s/1947/12/28500/12941294.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T10:32:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 153e70538182d13e184fc357c5c148bb3c390fd9f719ff699ffc0ab5ec0af931
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,42 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T10:32:43Z'
+  checked_at: '2026-12-23T19:05:22Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 36662
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/28500/12941294.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1947/12/28500/12941294.pdf)
+
+Considerando que foi adjudicada a obra de ampliação dos paióis da bateria do Carrascal ao empreiteiro R... C... H... ;
+
+Considerando que para a execnção de tal obra, como se verifica do respectivo caderno de encargos, está fixado um prazo que abrange parte do ano económico de 1947 e do ano de 1948;
+
+Tendo em vista o disposto no $& único do artigo 4.º do decreto n.º 27:563, de 13 de Março de 1937;
+
+Usando da faculdade conferida pelo n.º 3.º do artigo 109.º da Constituição, o Governo decreta e eu promulgo o seguinte:
+
+Artigo 1.º É) autorizado o conselho administrativo da Direcção da Arma de Engenharia-a celebrar contrato com o empreiteiro R... C... H... para a execução da obra de ampliação dos paióis da bateria do Carrascal, pela importância de 386.400$.
+
+Art. 2.º Seja qual for o valor dos trabalhos a realizar, não poderá o conselho administrativo da Direcção da Arma de Engenharia despender, por conta das verbas orçamentais do Ministério da Guerra, com os pagamentos relativos aos trabalhos executados por virtude daquele contrato mais do que as importâncias assim diseriminadas:
+
+No ano económico de 1947 (verba do capitulo 27.º, artigo 70.) .. cc 100.000$00
+
+No ano econômico de 1948 (dotação correspondente à referida verba de 1947). . +... ... 286.400$00
+
+386.400$00 S único. A verba a despender em 1948 poderá ser acrescida do saldo que porventura se verifique existir em 1947,
+
+Publique-se e cumpra-se como nele se contém.
+
+Paços do Governo da República, 9 do Dezembro de 1947. -—- AnTÔNIO ÓscAR DE Fragoso CARMONA — Ántónio de Oliveira Salazar — João Pinto da Costa Leite — Fernando dos Santos Costa. ,

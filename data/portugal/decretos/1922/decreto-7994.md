@@ -27,7 +27,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/7994-1922-569915
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/7994-1922-569915
+  content_url: https://files.diariodarepublica.pt/1s/1922/01/02100/00810081.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T09:11:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b312207e4d382e68ebdb46ff6150779fa5d1af38661304b2567bd62345034263
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,52 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T09:11:21Z'
+  checked_at: '2026-12-23T19:04:38Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 7994
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/02100/00810081.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1922/01/02100/00810081.pdf)
+
+Tendo por decreto n.º 7:452 sido fixado o dia 29 de Maio do ano findo para a realização das eleições das Juntas de Freguesia de Iazenda e Lajes, na llha das Flores, distrito” da Horta, em execução da lei n.º 915, de 9 de Dezembro de 1919, que criou a-primeira das referidas juntas com elementos tirados da: segunda, as quais não se realizaram devido a ter chegado ali o conhecimento do mencionado decreto depois daquele dia, “por falta de comunicações, que actualmente são mensais c incertas; e não tendo ainda sido nomeadas comissões administrativas para gerir os negócios das mesmas juntas, de conformidade com a mencionada lei: hoi por bem decretar:
+
+1.º E fixado o dia 12 de Março próximo para as eleições das mencionadas Juntas do Ireguesia da F... L....
+
+rir-os negócios: dos mencionados corpos Gdministrativos até a posse das Juntas eleitas, assim constituídas :
+
+Fróguesia das Lajes:
+
+J... P... S....
+
+J... M... F....
+
+J... M... R....
+
+M... A... F....
+
+J... F... M... J....
+
+Freguesia da Fazenda:
+
+J... N... V.... .
+
+J... N... V....
+
+A... F...: P....
+
+F... T...: F....
+
+A... J...: de A... J....
+
+O Presidente do Ministério e Ministro do Interior assim. o tenha: entendido. e faça executar. Paços do Govêrno da República, 28 de Janeiro de 1922. AnróNIO Jósé DE ALMEIDA — Francisco Pinto da Cunha Leal.

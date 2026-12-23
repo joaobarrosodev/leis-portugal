@@ -28,6 +28,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,13 +50,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/1472-1915-286694
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/1472-1915-286694
+  content_url: https://files.diariodarepublica.pt/1s/1915/03/06400/02940294.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:47:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: b22f18a8e23faf7f7687007963c1ad3ffd21dec1b20d8073c40f1eccde153236
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +75,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:47:37Z'
+  checked_at: '2026-12-23T19:04:25Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 1472
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/06400/02940294.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1915/03/06400/02940294.pdf)
+
+Sendo-me presente a consulta do Supremo Tribunal Administrativo acêrca do recurso n.º 13:868, em que é recorrente F... V... C..., mestre de obras, recorrida a Câmara Municipal do concelho da Horta, e de que foi relator o vogal efectivo, Dr. A... A...:
+
+Mostra-se que F... V... C... reclamou, como adjudicatário da primeira empreitada de canalização de águas para abastecimento da cidade da Horta, perante a respectiva Auditoria administrativa, contra à deliberação da Câmara Municipal do concelho da Horta, de 21 de Outubro de 1909, que, baseada na informação do encarregado da direcção e fiscalização das obras da empreitada, de 16: de Setembro de 1909, desatendeu o requerimento de 25 de Agosto de 1909, em que, nos termos do § 1.º do artigo 63.º do decreto de 9 de Maio de 1906 (Cláusulas e condições gerais de empreitadas, etc.), 0 empreiteiro reclamava indemnização pelas despesas dessa empreitada provenientes das alterações, superiormente ordenadas, ao projecto da canalização, a que se referia 0 contrato de fl. 11;
+
+Mostra-se que, cumpridas as formalidades legais, o auditor administrativo, por sentença de 11 de Nevembro de 1910, julgou-se incompetente para conhecer da matéria da reclamação, a fl. 58 e seguintes; e desta sentença vem o presente recurso : . e
+
+O que tudo visto e ponderado, ouvido o Ministério Público ; |
+
+Considerando que a reclamação, a que se refere êste processo, alêm de instaurada fora do prazo legal, não versa sôbre o sentido de quaisquer cláusulas do contrato de fl. 11, mas sôbre um direito civil emergente do contrato celebrado entre F... V... C... e a Cãmara Municipal da H..., pois que o empreiteiro pede o pagamento das despesas a mais, determinadas pelas alterações do projecto de canalização (restituição, a fl. 4), a indemnização dêsse despêndio, que não estava no contrato, a fl. 40;
+
+Considerando que não compete aos tribunais do contencioso administrativo julgar questões sôbre direitos civis emergentes de contratos (Código Administrativo de 1896, artigo 326.º):
+
+Hei por bem, sob proposta do Ministro do Interior e conformando-me com a presente consulta, não conhecer do recurso por ter sido ilegalmente interposto.
+
+O Ministro do Interior, assim o faça imprimir, publicar e correr. Dado nos Paços do Govêrno da República e publicado em 31 de Março de 1915. — Manuel de Arriaga — Pedro Gomes Teixeira, mo

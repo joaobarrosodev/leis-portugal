@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/9301-1923-371397
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/9301-1923-371397
+  content_url: https://files.diariodarepublica.pt/1s/1923/12/26500/14371437.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T05:38:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: fc9d9617692787d3fb9feaffb6b381d3120838f3ee73f994cd842b8c0c5b80df
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,30 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T05:38:52Z'
+  checked_at: '2026-12-23T19:04:40Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 9301
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/26500/14371437.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1923/12/26500/14371437.pdf)
+
+Sob proposta dos Ministros da Justiça e dos Cultos e da Agricultura, com fundamento nó $ 4º do artigo 59.º do decreto n.º 7:027, de 15 de Outubro de 1920: hei por bem, tendo ouvido o Conselho de Ministros, decretar o seguinte: =
+
+São transferidas das verbas inscritas no capítulo 2.º, artigo 6.º, e no capitalo 15.º, artigo 39.º, do orçamento “do Ministério da Agricultura, aprovado para o ano económico de 1923-1924, as quantias de 4808 e 3.511$12, 4, respectivamente para 6: orçamento do Ministério da Justiça e dos Cultos, aprovado para o aludido ano económico, devendo a importância de 480% ser inscrita no capítulo 6.º, Serviços Prisionais — Administração e Inspecção Geral das Prisões, artigo 15.º-A, Pessoal transferido do Ministério da Agricaltara, e a de 3.511$12 reforçar a verba inscrita no capítulo 1.º da «Despesa extraordinária» destinada à satisfação de melhorias' de vencimentos. od
+
+As referidas importâncias transferidas do orçamento do Ministério da Agricultura para o da Justiça e dos Cultos respeitam ao vencimento e correspondente melhoria a que tem direito nos meses de Novembro de 1923 a Junho de 1924 o agente da fiscalização do qua-: dro especial A... R... T..., transferido para o Ministério da Justiça e dos Cultos por decreto de 25 de Setembro de 1923, publicado no Diário do Govêrno ' n.º 242, de 18 de Outubro do mesmo ano.
+
+O Presidente do Ministério e Ministro do Interior e os Ministros das demais Repartições assim o tenham entendido e façam executar. Paços do Govêrno da República, 13 de Dezembro de 1923. ManvrL Teixeira Gomes — António CGinestal Machado — Artur Alberto Camacho Lopes Cardoso — Francisco Pinto da Cunha Leal — António Oscar Fragoso Carmona — Joaquim Pedro Vieira Júdice Bicker — Júlio Dantas — Pedro Góis Pita — António Vicente Ferreira — Manuel Soares de Melo e Simas — Alexandre José Botelho de Vasconcelos e Sá.
+
+COSDCOCOCECOLSDSOSSSSESSDS DDS

@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (3 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1778-1919-271436
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1778-1919-271436
+  content_url: https://files.diariodarepublica.pt/1s/1919/05/09805/09520954.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T02:20:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 2eba9d6b0928c05a45b55fa949fb123fe309f42cfdbea881ce73bcb97944467a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,48 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T02:20:41Z'
+  checked_at: '2026-12-23T19:05:35Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1778
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09805/09520954.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1919/05/09805/09520954.pdf)
+
+Havendo necessidade de fixar as lotações da Direcção dos Serviços de Aeronautica Naval e Centros de Aviação Marítima, manda o Govêrno da República Portuguesa, pelo Ministro da Marinha, aprovar as lotações para à irecção dos Serviços de Aeronautica Naval e Centros de Aviação Marítima de Lisboa, Aveiro e Açõres, que fazem parto desta portaria e baixam assinadas pelo vicealmirante major general da armada.
+
+Paços do Govêrno da República, 10 de Maio de 1919. — O Ministro da Marinha, Vitor José de JJeus de Macedo Pinto.
+
+Lotação da Direcção dos Serviços de Aeronáutica naval, a que se refcore a portaria desta data
+
+Director, oficial superior aviador . ........... 1 Primeiro ou segundo tenente da administração naval ... 1 Sargentos do 8. G. ou artilheiros . ........... 2 Ordenanças. ....cicccccrca. cs. 2
+
+Total. cerca
+
+M... General da Armada, 10 de Maio de 1919. .
+
+[Página com quadros ou várias colunas, que a leitura automática não põe por ordem: ver o PDF.]
+
+Oficinas
+
+C... B... carpinteiros . . . cc cc cresc sa . 2 Praças da oficina de carpinteiro . . «cc... 0... 14 Praça com o ofício do alfaiato .. cc cc cc... 1
+
+Serralharia
+
+Sargentos serralheiros . . . . acer sara 1 Praças da oficina de serralheiro. . . .....«... o E) Funileiro . . «cc cc ceras en cases 1
+
+Motores
+
+Artífices mecânicos ....ccrnaccsacasia 4 Operários contratados . ..... Veces 4 Praças ajudantes ....crcrclcrcccrsoss 5
+
+Total... . cce. 35 Majoria General da Armada, em 10 do Maio de 1919. O Major General da Armada, F... J... B... L...,-vice-almirante.

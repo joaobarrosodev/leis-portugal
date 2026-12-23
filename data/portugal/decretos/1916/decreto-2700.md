@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/2700-1916-259445
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/2700-1916-259445
+  content_url: https://files.diariodarepublica.pt/1s/1916/10/21600/09670968.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T03:14:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 672daa058edc4cd14ac89a2d740da846e2f54ac7f85717d6c864d354ed4e3100
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,36 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T03:14:40Z'
+  checked_at: '2026-12-23T19:04:29Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 2700
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21600/09670968.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1916/10/21600/09670968.pdf)
+
+T... S... L... V..., proprietário das propriedades denominadas Pedrógão e Caneiro, sitas na freguesia de Lavre, concelho de Montemor-o-Novo, distrito de Evora, requerido a saída daquelas suas propriedades do regime de simples polícia florestal, a que foi sujeita por decreto de 2 de Julho de 1908;
+
+Considerando que as referidas propriedades não se encontram incluidas em nenhum perímetro, cuja arborizagão tenha sido decretada por utilidade pública;
+
+Tendo precedido consulta favorável do Conselho Superior Técnico, em sessão conjunta, com a Comissão Executiva da Junta Consultiva de Agricultura; e
+
+“ Sob proposta do Ministro do Fomento:
+
+* Hei por bem ordenar que as propriedades denominadas Pedrógão e Caneiro, sitas na freguesia de Lavre, concelho de Montemor-o-Novo, distrito de Evora, perama ra eme me tencentes a S... L... V..., e sujeitas ao regime de simples polícia florestal, por decreto de 2 de Julho de 1908, sejam excluídas dêsse regime, nos termos do 8 1.º do artigo 33.º "da parte vi do decreto com fôrça de lei de 24 de Dezembro de 1901, cessando, portanto, o sen actual possuldor de gozar as regalias que a lei garantia às propriedades acima referidas, pelo facto de se achar
+
+A AAA VA VA N... sujeita ao regime de simples polícia florestal, o que deverá tornar-se público por meio de editais devidamente afixados. .
+
+O Ministro do Fomento assim o tenha entendido e faça executar. Paços do Govêrno da República, 26 de Outubro de 1915. — BermagDINO MACHADO — Francisco José Fernandes 'Costa.
+
+DLL SIS SLI S... LA

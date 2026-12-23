@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/6612-1920-347937
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/6612-1920-347937
+  content_url: https://files.diariodarepublica.pt/1s/1920/05/10000/06830683.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T04:55:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 79ca10a9f830a339e85dde380cf631c98774c7f295376e2e8aeb04ce81a3faa7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,44 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T04:55:36Z'
+  checked_at: '2026-12-23T19:04:36Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 6612
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10000/06830683.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1920/05/10000/06830683.pdf)
+
+Nos termos do artigo 18.º da carta de lei de 9 de Setembro de 1908, a 3.º Direcção Gteral da Marinha, pelas suas fábricas do Arsenal de Marinha e Cordoaria Nacional, entregou no Banco de Partugal, respectivamente, as quantias de 50.000$ e 45.264$92, provenientes de arti-' gos de material cedidos a diversas estações oficiais.
+
+Sendo estas importâncias indispensáveis para aquisis ção de material que substitua o que foi cedido, em cenformidads com a alínea 9) de n.º 10.º do artigo 34.º da citada carta de lei, cumpridas as formalidades da alínea a) do n.º 2.º do artigo 10.º do decreto com fôrça do lei n.º 5:525, de 8 de Maio de 1919: '
+
+Hei por bem, tendo ouvido o Conselho de Ministros e sob proposta do Ministro da Marinha, decretar que seja aberto no Ministério das Finanças, devidamente registado na Direcção Geral da Contabilidade Pública, a favor do Ministério da Marinha, um crédito especial de 95.264$92, a fim de reforçar o capítulo 2.º, artigo 22.º, da tabela da despesa ordinária de marinha no actual ano económico.
+
+O Conselho Superior de Finanças julgou Oste crédito nos termos de ser decretado.
+
+O Presidente do Ministério o os Ministros do todas aE Repartições assim o tenham entendido é façam executar. Pagos do Govêrno da República, 14 de Maio de 1920. — ANTÓNIO JOSÉ DE ALMEDA —Antônio Maria Baptista — J... R... Preto —Francisco de Pina Esteves Lopes — João Estêvão Águas — Joaquim Pedro Vieira Júdice Bicher — Anibal Lúcio de Azevedo — Fernando Pais Teles de Utra Machado — Vasco Borges — Bartolomeu de Sousa Severino — João Luís Ricardo.
+
+Guia n.º 69. 1.993$76
+
+Guia n.º 83... 28.744$99
+
+Guia n.º 85... . 25.000$00
+
+Guia p.º 96... 2.444$07
+
+Guia n.º 97... . 25.000$00
+
+Guia n.º 117. - 12.082$10
+
+95.25480992

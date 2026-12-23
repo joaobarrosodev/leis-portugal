@@ -26,7 +26,11 @@ publication:
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes: []
+notes:
+- 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,13 +49,13 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/decreto/35855-1946-150752
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/decreto/35855-1946-150752
+  content_url: https://files.diariodarepublica.pt/1s/1946/09/20400/08230824.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T00:44:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada
   source_modified_at: null
 integrity:
-  source_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+  source_sha256: 94bfe673a68da4c1b021a52a49cd833cf8d7ddebb3bddc05a0d16bcb512c98da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,18 +74,166 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR automático do PDF oficial, sem revisão
 derived_material:
   machine_generated: true
-  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
+  notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T00:44:57Z'
+  checked_at: '2026-12-23T19:05:21Z'
   warnings:
-  - Sem texto eletrónico no DRE; o registo liga apenas ao PDF oficial.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Decreto n.º 35855
 
-> O texto deste diploma não está disponível em formato eletrónico. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/20400/08230824.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1946/09/20400/08230824.pdf)
+
+Usando da faculdade que me confere o artigo 1.º do decreto n.º 32:811, de 24 de M... de 1943: hei por bem, sob proposta do Ministro das Colónias, conceder a medalha de prata de serviços distintos ou relevantes no ultramar, com a indicação «Homenagem nacional aos Heróis da Ocupação do Império — 1943», aos indivíduos da classe militar constantes da relação anexa a este decreto, que baixa assinada pelo Ministro das Colónias.
+
+Publique-se.
+
+Paços do Governo da República, 9 de Setembro de 1946. — AxtTÓNIO Oscar DE FRacoso CarMoNA — António de Oliveira Salazar — M... J.sé das Neves Alves Caetano. -
+
+Relação a que se refere o decreto n.º 35:855
+
+Armada
+
+Sargentos-ajudantes :-
+
+A... M... S....
+
+F... S....
+
+Sargentos :
+
+E... J... F....
+
+J... B... R... (I....
+
+J... D....
+
+J... J... C....
+
+D... :
+
+A... A....
+
+A... F....
+
+F... J... D....
+
+Cabos:
+
+A... V... A....'
+
+J... S....
+
+Marinheiros:
+
+A... P... C....
+
+J... D....
+
+J... J....
+
+(rrumete:
+
+J... M... S....
+
+Exército
+
+Sargentos-ajudantes:
+
+A... L....
+
+D... A....
+
+P... :
+
+A... A... A.... C... A... O.... E... M....
+
+J... R....
+
+J... C... L... M.... J... F... B....
+
+J... S....
+
+L... M... A....
+
+S...:
+
+A... A... S.... A... A... S.... D... O....
+
+F... H....
+
+- J... M... S....
+
+J... S... D....
+
+J... J... B....
+
+M... M....
+
+Cabos:
+
+A... L....
+
+A... L... H.... C... M....
+
+F... M... P....
+
+F... A... M....
+
+J... N... S... C....
+
+I... C....
+
+J... F....
+
+J... R.... .
+
+L... J... F....
+
+M... (I....
+
+M... M....
+
+R... S....
+
+Soldados:
+
+A... J....
+
+F... P....
+
+F... C....
+
+I... E....
+
+J... P....
+
+J... C....
+
+J... M... C.... .
+
+J... J... C....
+
+J... A... L....
+
+J... A....
+
+J... C....
+
+J... F....
+
+M... A....
+
+M... B....
+
+M... das Colónias, 9 de Setembro de 1946.— O Ministro das Colónias, Marcello José dus Neves Alves Caetano.
+
+ImpeENSA NACIONAL DE LISBOA
