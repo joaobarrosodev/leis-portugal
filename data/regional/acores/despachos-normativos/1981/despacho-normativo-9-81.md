@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '43'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/9-1981-30991391
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/9-1981-30991391
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a129ab224476e4a4310d0ec5a8468e10166bfef17872f666271144518f66b205
+  source_sha256: af14b7cea8e2de90a7d20e60ffbad044852ba59292ad568b025b0e7f30c38f07
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:17Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 9/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-007-S0.pdf)
+
+Considerando que o Decreto Regulamentar Regional nº 18/80/A, de 17 de Abril condiciona o recrutamento do pessoal auxiliar do ensino primário à condição de os candidatos não poderem ter idade superior a 35 anos;
+
+Considerando que o Despacho nº 333/76, de 20 de Novembro dava prioridade, independentemente de idade, aos candidatos que prestavam serviço noutro estabelecimento de ensino;
+
+Considerando que a aplicação do reterido Despacho não enquadrou todas as situações existentes, na Região, por não ter sido possível, nos termos da lei, prover determinada escola com um lugar de servente;
+
+Considerando, no entanto, que estas escolas reunem agora as condições legais para provimento de um lugar de servente.
+
+Ao abrigo da alinea e) do nº 1 do artigo 7º do Decreto-Lei nº 338/79, de 25 de Agosto e de acordo com o artigo 5º do Decreto Regulamentar Regional nº 44/80/A, de 23 de Setembro, determino o seguinte:
+
+1. O pessoal eventual ou assalariado que preste serviço nas escolas do ensino primário desde data anterior ao Despacho nº 22/77, de 26 de Fevereiro, passa à situação de servente contratado, por urgente conveniência de serviço, desde que a escola onde presta funções, reuna os requisitos legais exigidos pelo Decreto Regulamentar Regional nº 18/80/A.
+
+2. O pessoal a que se retere o número anterior, podera ainda ser opositor a concurso para outra escola, onde seja declarada vaga, sendo para o efeito graduado na alínea b) da Portaria nº 38/80, desde que não resida a distância superior a 3 Kms.
+
+3. Para o efeito do disposto nos números anteriores, são dispensados vs requisitos exigidos pelas alíneas a) e b) do nº 1 do artigo 6º do Decreto Regulamentar Regional nº 18/80/A, ficando, no entanto, condicionado o provimento como contínuo, logo que adquira o diploma de escolaridade obrigatória.
+
+Secretaria Regional da Educação e Cultura, 12 de Fevereiro de 1981, — O Secretário Regional da Educação e Cultura, José Guilherme Reis Leite.

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '963'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-048-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/54-2001-31073524
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/54-2001-31073524
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8999f4b754eab0a3428acde41149e0f5951fdc8a620bebadc5c5aae58cd52fb1
+  source_sha256: f56ad80e90ff450c689041e32c4c98645fe593498684c1bacb5ebcc14d301464
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,71 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:42Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 54/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-048-S0.pdf)
+
+Considerando que, pela sua localização geográfica, o arquipélago dos Açores são uma das regiões mais ultraperiféricas da União Europeia, o que concorre para que a mesma apresente uma das economias mais sensíveis, de pequena dimensão e, por natureza fortemente dependente da produção agrícola e pecuária.
+
+Considerando que a pequenez da economia dos Açores, aliada à distância dos principais centros económicos poderá ter a seu favor as suas fronteiras naturais, que decerto contribuem para a proteger da entrada de agentes patogénicos que podem afectar os animais e consequentemente os humanos;
+
+Considerando que a defesa da saúde pública é uma atribuições da Secretaria Regional da Agricultura e Pescas;
+
+Considerando que é imperioso preservar o estatuto sanitário que a Região Autónoma dos Açores detém relativamente a determinadas doenças que afectam os animais;
+
+Assim, ao abrigo da alínea z) do artigo 60.º do Estatuto Político-Administrativo dos Açores, o Governo Regional, pelo Secretário Regional da Agricultura e Pescas, determina o seguinte:
+
+1. Só é permitida a importação de animais bovinos oriundos de países comprovadamente indemnes às seguintes doenças:
+
+. Encefalopatia espongiforme bovina;
+
+. Febre aftosa;
+
+. Brucelose bovina;
+
+. Tuberculose bovina;
+
+. Leucose bovina enzoótica;
+
+. IBR/IPV;
+
+. BVD/MD.
+
+2. Todos os animais bovinos importados, após a sua entrada na Região Autónoma dos Açores, terão de permanecer em sequestro em local determinado pela Autoridade Veterinária Regional.
+
+3. Aos animais referidos no ponto anterior são efectuadas colheitas de amostras para diagnóstico das doenças referidas no ponto 1.
+
+4. Os bovinos mantidos em sequestro, só terão livre prática se todos os resultados forem negativos e após informação da Autoridade Veterinária Regional.
+
+5. Nocasodeocorreremresultadospositivos,osanimais em questão serão, devolvidos à procedência ou, entregues à Autoridade Veterinária Regional que procederá à sua destruição.
+
+6. Os custos de manutenção dos animais em sequestro, bem como, os decorrentes do destino a dar aos animais que reagiram positivamente, serão suportados pelos importadores ou seus representantes.
+
+7. Os animais bovinos importados não são elegíveis para efeitos de:
+
+a) Ajuda ou apoio existente no território da Região Autónoma dos Açores no âmbito das indemnizações relativas à sanidade animal ou medidas veterinárias.
+
+b) Candidatura ao prémio POSEIMA Vacas Leiteiras.
+
+20 de Novembro de 2001. - O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.
+
+Toda a correspondência, quer oficial, quer relativa a anúncios e a assinatura do Jornal Oficial, deve ser dirigida a Presidência do Governo, Gabinete de Edição do Jornal Oficial, Palácio da Conceição, 9500-509 Ponta Delgada, São Miguel (Açores).
+
+As informações estão disponíveis através do telefone n.º 296282261.
+
+Para envio extraordinário e urgente de diplomas, utilizar o fax n.º 296629809.
+
+O prazo de reclamação de faltas do Jornal Oficial da Região Autónoma dos Açores é de 90 dias a contar da data da sua distribuição.

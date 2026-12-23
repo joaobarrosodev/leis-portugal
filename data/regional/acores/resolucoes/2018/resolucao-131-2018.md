@@ -25,12 +25,13 @@ publication:
   series: I
   supplement: null
   pages: 2994-2994
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-141-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-141-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -49,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/131-2018-117096297
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/131-2018-117096297
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-141-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 96fb03a26cd11f6346349819c52197c3ac6330a489dd7725fd624fc68a1b8bb5
+  source_sha256: 4262029778e03319236f915aa80a2fa0bbb7665a55c66abc936db1feb93e8d6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -75,18 +76,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:20Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 131/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-141-S0.pdf)
+
+Considerando que o Instituto da Segurança Social dos Açores, IPRA, é proprietário da fração autónoma designada por GQ do prédio urbano, sito na Praça Prof. Dr. José de Almeida Pavão Júnior, n. º 10, freguesia de São Pedro, concelho de Ponta Delgada, inscrita na matriz sob o artigo 3393 GQ, descrita na Conservatória do Registo Predial de Ponta Delgada sob o n.º 1860;
+
+Considerando o interesse demonstrado pela Kairós – Cooperativa de Incubação de Iniciativas de Economia Solidária na citada fração, e que o referido Instituto propõe a cedência de utilização da mesma, a título precário e gratuito, nos termos do artigo 5.º do Decreto Legislativo Regional n.º 11/2008 /A, de 19 de maio;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do n.º 2 do artigo 5.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, o Conselho do Governo resolve:
+
+1 - Autorizar o Instituto da Segurança Social dos Açores, IPRA, a ceder à Kairós – Cooperativa de Incubação de Iniciativas de Economia Solidária, a utilização a título gratuito da fração autónoma designada por GQ do prédio urbano sito na Praça Prof. Dr. José de Almeida Pavão Júnior, n.º 10, da freguesia de São Pedro, concelho de Ponta Delgada, inscrita na matriz sob o artigo 3393 GQ e descrita na Conservatória do Registo Predial de Ponta Delgada sob o n.º 1860, para desenvolvimento das atividades daquela cooperativa.
+
+2 - A cedência ora autorizada da fração transmite a mera utilização da mesma, continuando a integrar o património do Instituto da Segurança Social dos Açores, IPRA.
+
+3 - Ficam por conta da cessionária, sem direito a qualquer reembolso ou indemnização, as obras que se revelem necessárias à utilização, manutenção e conservação da fração, incluindo as despesas de condomínio.
+
+4 - A fração, cuja cedência de utilização ora é autorizada, reverterá para a gestão do Instituto da Segurança Social dos Açores, IPRA, se não for utilizada para o fim a que se destina ou se o Instituto dela necessitar.
+
+5 - A reversão a que se refere o número anterior efetua-se por despacho do Vice-Presidente do Governo Regional, nos termos do n.º 3 do artigo 5.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 8/2017/A, de 10 de outubro.
+
+6 - O auto de cessão será elaborado pela Direção de Serviços do Património da Direção Regional do Orçamento e Tesouro, cabendo ao Vice-Presidente do Governo Regional, com a faculdade de subdelegar, a representação da Região no mesmo.
+
+7 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 13 de novembro de 2018. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

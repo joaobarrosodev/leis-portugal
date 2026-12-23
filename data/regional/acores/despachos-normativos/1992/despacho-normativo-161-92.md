@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '604'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/161-1992-30932357
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/161-1992-30932357
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0779ec8dee834a89aafa69c9385eeb7de0fe8b319148e4cd08190f139c938823
+  source_sha256: 64a55f269668468a452dd5c0442c241aacfdf3499cb390db55bce6ca45191c11
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,71 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:28Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 161/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-032-S2.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º do Decreto Regulamentar Regional n.º 12/92/A, de 18 de Março e por proposta
+
+do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional do Turismo e Ambiente:
+
+“Dc Ds “ = = REFORÇOS ”
+
+"E A ID CE. NA = DESIGNAÇÕES ANULAÇÕES m \*P.P.U Uy = = INSCRIÇÕESCI) -
+
+"10 SECRETARIA REGIONAL DO TURISMO E AMBIENTE = ” . o! GABINETE DO SECRETARIO ”
+
+\* o1 = CENTRO COMUM DO GABINETE DO SECRETARIO - ” 01.00.00 = DESPESAS COM Q PESSOAL : - " 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: ” ” O1.01.01 = PESSOAL DOS QUADROS 3 750 - “ 01.01.02 = PESSOAL ALEM DOS QUADROS = 3 750 « “ 01.01.03 = PESSOAL CONTRATADO A PRAZO ' = 640 ” od 01.01.06 = PESSDAL EM QUALQUER OUTRA SITUAÇÃO = 3 ROO »
+
+- o1.01.07 = GRATIFICAÇÕES & 310 “
+
+“ 01.01.08 = REPRESENTAÇÃO = 2 730 -
+
+604(46) SÉRIE - Nº 32 - 6-8-1992
+
+DOBRO UR CO TOMO Rana nn ama nana nn Ma nn nn nan Annan Un MA nO nO Mann a Mia a cana nan amam anaann amina n nam amas "Dc Ds : ' r Rerorços “
+
+“EA ID C.EU NA ANULAÇÕES =
+
+\*PLPLUCU. INSCRIÇÕES(I) .
+
+td dd MM MS GTS a
+
+)
+
+DESIGNAÇÕES
+
+nua
+
+Man
+
+01.02.00 = ABONOS VARIAVEIS OU EVENTUAIS: = ”
+
+01.02.05 = OUTROS ABONOS EM NUMERARIO OU ESPECIE = so «
+
+01.03.00 = SEGURANÇA SOCIAL: = .
+
+01.03.02 = ABONO DE FAMILIA = 170 ”
+
+asssxicies
+
+TOTAL DA ALTERAÇÃO NR. 058 = 7 600 7 600 «
+
+e 0 0 04 0 8 0 0 O 8 0 4,0 4 01 0 41 0 4 00 4
+
+16 de Julho de 1992. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.
+
+A 0 A 0 0 00 0 6 6 00 8 4 8 0 0 8 09 0 6 0d 0 6 0 0 00

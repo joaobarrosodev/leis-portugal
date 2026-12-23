@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '632'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/203-1997-30910906
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/203-1997-30910906
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d4f1303462018ec317a2753fe50a27b92c3996649b054cf2532c07aea8dd9547
+  source_sha256: 3a8260439eb74c12b1aa3df25f85f6af0226b410a7b4b771febf85414f623d9e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:11Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 203/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-041-S0.pdf)
+
+A Santa Casa da Misericórdia de Vila do Porto tem desenvolvido actividades de grande relevância social no poio à infância e aos idosos, merecendo o reconhecimento do Govemo Regional e a disponibilidade para manter e reforçar o apoio técnico e financeiro que lhe tem vindo a ser prestado.
+
+Acresce que a desocupação do edifício pertencente à Misericórdia, por parte do Centro de Saúde de Vila do Porto, permite considerar a sua reocupação para as finalidades de solidariedade próprias daquela instituição, com evidente melhoria da sua capacidade de resposta aos problemas sociais da ilha de Santa Maria.
+
+Para o efeito, é necessário proceder-se a amplas obras de remodelação, que adequem os espaços às diversas actividades que a Misericórdia se propõe dinamizar.
+
+Assim, nos termos da alínea o) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Aprovar o acordo de investimento celebrado entre o Secretário Regional da Educação e Assuntos Sociais e a Santa Casa da Misericórdia de Vila do Porto, tendo em vista assegurar o financiamento necessário para a remodelação do edifício anteriormente ocupado pelo Centro de Saúde de Vila do Porto, de modo a que nele possam funcionar uma zona residencial para idosos acamados e semi-dependentes, um centro de dia e um centro de convívio para idosos, um espaço de convívio e reabilitação para deficientes profundos e um centro de apoio à criança.
+
+2- O montante global do financiamento será de 200 000 0008.
+
+Aprovada em Conselho do Govemo Regional, Vila do Porto, 16 de Setembro de 1997. - O Presidente do Govemo, Carlos Manuel Martins do Vale César.

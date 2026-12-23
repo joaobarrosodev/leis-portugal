@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '443'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/123-1978-31009634
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/123-1978-31009634
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e9ca6ecbae506f5aa20f2c656eda091343dbb1988b29b64225939d21d62761e7
+  source_sha256: 09e15989c2d37ac29e26c64a53e865e056d2d68770dc7c627c333890d5f3dc08
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:31Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 123/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-040-S0.pdf)
+
+Atendendo à necessidade de ar que, tanto uanto possível, as educadoras de infância e auxiliares de educação infantil que desenvolvem a sua actividade profissional na Região vejam a sua carreira profissional definida numa perspectiva de uniformização, determino que:
+
+Sejam aplicadas às educadoras e auxiliares de educação infantil que desenvolvem a respectiva actividade em instituições particulares de assistência na Região as categorias de vencimentos definidas pelo Decreto-Lei n.º 290/75 de 14 de Junho e legislação complementar.
+
+Secretaria Regional dos Assuntos Sociais, 19 de Dezembro de 1978. — O Secretário Regional dos Assuntos Sociais, Rui Manuel Miranda de Mesquita.
+
+SECRETARIA REGIONAL DO COMÉRCIO E
+
+INDÚSTRIA
+
+Portaria n.º 80/76
+
+Mando o Governo Regional dos Açores pela Secretaria Regional do Comércio e Indústria atribuir ao Matadouro Indusrial de Ponta Delgada um subsídio de 950 000$00 (novecentos e cinquenta mil escudos) pela dotação inscrita no Cap. VII art.º 117 do orçamento da
+
+Região Autónoma dos Açores para 1978, destinado à ampliação daquele Matadouro e de acordo com o Programa de Investimentos desta ia.
+
+Secretaria jonal do Comércio e Indústria, 27 de
+
+Dezembro de 1978. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.
+
+MS Dai ADE Ta ti

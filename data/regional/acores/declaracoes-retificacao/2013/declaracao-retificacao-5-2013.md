@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2418'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-131-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-131-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-2013-31974262
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-2013-31974262
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-131-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:20:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 19dea74de42ceda54941fd57397114d5dc323ebbeb8eab422ace6c230e1a768e
+  source_sha256: 2d487812daa3627839f420ff7776c91d2feee6f98e51f39e73dbc0c052cdb4da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:04Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 5/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-131-S0.pdf)
+
+É retificado o despacho normativo n.º 51/2013, de 31 de outubro, que aprova o Regulamento Geral de Bolsas de Investigação Científica e de Apoio à Gestão do Fundo Regional para a Ciência, publicado no Jornal Oficial, I série, n.º 122, de 31 Outubro de 2013, nos seguintes termos:
+
+1ª - Artigo 6º, Ponto 2, onde se lê:
+
+"... e no artigo 13º deste regulamento.", deverá ler-se:
+
+"... e no artigo 14º deste regulamento."
+
+2ª - Artigo 22º, onde se lê:
+
+"... FRCT, devendo ...", deverá ler-se:
+
+"... FRC, devendo ...".
+
+8 de novembro de 2013. - O Secretário Regional da Educação, Ciência e Cultura, Luiz Manuel Fagundes Duarte.

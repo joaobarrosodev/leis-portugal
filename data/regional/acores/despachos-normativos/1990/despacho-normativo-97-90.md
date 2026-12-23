@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '323'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/97-1990-30952987
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/97-1990-30952987
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6d41656489939745b4e7053d970d558cbc22e824bd7d14d27d5908710b151a82
+  source_sha256: 1ad7d30b8303dc4e73e6983a2affab52fb187e6c9ef1b90a8409095ad8115cd5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:44Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 97/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-022-S0.pdf)
+
+Considerando que os consumidores constituem um dos sectores mais relevantes no funcionamento do mercado da carne de bovino e de suino;
+
+Considerando de que jáexiste na Região uma associação que visa a defesa dos consumidores, designada ACRA - Associação dos Consumidores da Região Açores;
+
+Considerando por último que a Comissão Regional da Carne de Bovino e Suino (CORECAR) éaestrutura incumbida de promover a concertação dos interesses públicos e privados em presença no referido mercado.
+
+Assim, nos termos doartigo 20.º do Decreto Regional n.º 30/82/A, de 28 de Outubro, determina-se:
+
+A Comissão Regional da Carne de Bovino e de Suino (CORECAR), criada pelo Despacho Normativo n.º 77/87, de 26 de Maio, passaa integrar um representante da ACRA - Associação dos Consumidores da Região Açores, sediada em Ponta Delgada.
+
+27 de Abril de 1990. - O Presidente do Governo, João Bosco Mota Amaral. - O Secretário Regional da Economia, Mário José Amaral Fortuna. - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

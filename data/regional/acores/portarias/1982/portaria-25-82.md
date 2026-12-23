@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '149'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/25-1982-30993044
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/25-1982-30993044
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 279afc933f0e8c4d40b797b787fc35edea19fe2a1c9197fbbe087801b3827b98
+  source_sha256: 9f5dae8367f2aac10fd867f9d84c00de6eb8e4d7fd5a21bd95624f06bbb78e97
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,81 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:32Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 25/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-015-S0.pdf)
+
+Considerando que as taxas estabelecidas nos n.os 16 € 17 do regulamento das toiradas à corda, aprovado pela Portaria nº 28/78, publicada no Jornal Oficial de 12 de Junho, se encontram muito desactualizadas:
+
+Considerando por outro lado ser justo que as Câmaras Municipais obtenham a contrapartida dos encargos que pelo mesmo regulamento lhe foram cometidos no que respeita ao processamento das respectivas licenças:
+
+Considerando ainda que no mapa anexo ao mesmo regulamento (toiradas tradicionais) existe um erro na citação do número e data da Portaria e outro erro no que se refere à freguesia de São Brás, concelho da Praia da Vitória, dado que se indica o Largo da Igreja quando, na verdade, tradicionalmente as respectivas toiradas se realizam alternadamente — um ano no Largo da Igreja e outro ano à Cruz.
+
+Usando das faculdades conferidas pelo Estatuto Político--Administrativo da Região Autónoma dos Açores, Lei nº 39/80, de 5 de Agosto:
+
+Manda o Governo Regional dos Açores, pelos Secretários Regionais da Administração Pública, das Finanças e dos Assuntos Sociais:
+
+Aprovar as seguintes alterações aos n.os 16, 17 e 21 do regulamento das toiradas à corda, aprovado pela Portaria nº 28/78; de 12 de Junho, bem como proceder à correcção do mapa anexo ao mesmo regulamento, no que respeita ao seu título e também no que respeita à freguesia de São Brás, concelho da Praia da Vitória:
+
+REGULAMENTO DAS TOIRADAS À CORDA
+
+TAXAS E LIMITAÇÕES
+
+- Domingos, feriados ou sábados .
+
+— Outros dias da semana ............... 2 400$00
+
+— segunda toirada na freguesia ... 4 500800
+
+— terceira toirada na freguesi .......... 5 500800
+
+— quarta toirada e seguintes
+
+na freguesia 7 500800
+
+21 — Do produto da cobrança das taxas das licenças constantes desta Portaria 30% serão para a Câmara
+
+Municipal respectiva e os restantes 70% serão aplicados nos respectivos concelhos para fins assistenciais e humanitários sendo entregues às Misericórdias e às Associações Humanitárias de Bombeiros Voluntários em percentagens a determinar por despacho conjunto dos Secretários Regionais da Administração Pública e dos Assuntos Sociais.
+
+MAPA DAS TOIRADAS CONSIDERADAS
+
+TRADICIONAIS OU USUAIS PREVISTO NOS
+
+N.os 16 E 17 DA PORTARIA Nº 28/78,
+
+DE 12/6/78
+
+CONCELHO DA PRAIA DA VITORIA
+
+FREGUESIA DE SÃO BRÁS
+
+Nos anos ímpares —
+
+Largo da Igreja (da Canada do Cemitério às
+
+Pias, abrangendo a Sociedade Recreativa)
+
+São Bás Agosto 2
+
+Nos anos pares — À
+
+Cruz (das Pias à Cruz,
+
+abrangendo a Sociedade Recreativa)
+
+Secretarias Regionais da Administração Pública, das Finanças e dos Assuntos Sociais, 20 de Abril de 1982. — O Secretário Regional da Administração Pública, José Men-; des Melo Alves. — O Secretário Regional das Finanças, Raúl Gomes dos Santos. — O Secretário Regional dos Assuntos Sociais, Carlos Henrique Costa Neves.
+
+Dl

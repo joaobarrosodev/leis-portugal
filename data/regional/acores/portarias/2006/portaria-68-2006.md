@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1144'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S1.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-2006-31351346
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-2006-31351346
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 41b8a77c74d0b49d69a1e05940e1d7c3626ded29668b0daef0ceb45f4714b546
+  source_sha256: 0dd2de19c933d3ae958f7176587314f2cd99ffd79b464cf5b4029be78dc75c0f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,43 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:12Z'
+  checked_at: '2026-12-23T01:23:24Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 68/2006
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2006-031-S1.pdf)
+
+Considerando que, pela Portaria n.º 1-A/2002, de 10 de Janeiro, com as alterações introduzidas pelas Portarias n.ºs 19/2002, de 28 de Fevereiro, e 67/2004, de 29 de Julho, foi aprovado o Regulamento de Aplicação da Intervenção “Reforma Antecipada” do Plano de Desenvolvimento Rural da Região Autónoma dos Açores (PDRu-Açores);
+
+Considerando que a totalidade das candidaturas já admitidas deverá estar aprovada até 15 de Outubro de 2006;
+
+Considerando que a admissão de novas candidaturas pode originar falsas expectativas aos seus requerentes, é aconselhável proceder à suspensão das candidaturas à referida Intervenção;
+
+Assim, ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e na alínea c) do artigo 14.º do Decreto Regulamentar Regional n.º 38-A/2004/A, de 11 de Dezembro, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+###### Artigo 1.º
+
+Ficam suspensas as candidaturas às ajudas constantes da Portaria n.º 1-A/2002, de 10 de Janeiro, com as alterações introduzidas pelas Portarias n.º 19/2002, de 28 de Fevereiro, e 67/2004, de 29 de Julho.
+
+###### Artigo 2.º
+
+A presente portaria produz efeitos no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 1 de Agosto de 2006.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '10'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-004-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-004-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/9-1980-30993002
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/9-1980-30993002
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-004-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2550431fba4efbae21cc3d1cda54760a1d451c3496db87f0ae8c01bd5e7afd28
+  source_sha256: 7b5d4353ac617976c126f6310ebe605df158ac52b51c6be54d6f864d5e7f267a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:22Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 9/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-004-S1.pdf)
+
+Na sequência do sismo de 1 de Janeiro de 1980 que efectuou profundamente o património cultural das Ilhas Terceira, São Jorge e Graciosa, com especial incidência na primeirá daquelas ilhas, torna-se necessário tomar as adequadas medidas com vista à salvaguarda do património atingido e à garantia de documentação com vista às futuras acções.
+
+Assim, determino que, pela Direcção Regional dos Assuntos Culturais, sejam postas em funcionamento as seguintes acções:
+
+1. Elaboração imediata de um inventário fotogrático de todos os imóveis da cidade de Angra do Heroismo;
+
+2. Elaboração de um ficheiro de todos os monumentos atingidos, em que se incluam todos os elementos susceptíveis de interessar à análise da situação, incluindo fotografias, desenhos, esboços, plantas, alçados, etc.;
+
+3. Organização de uma equipa de recolha e inventariação de materiais em imoveis que se encontrem mais seriamente atectados e em que o património móvel se não apresente em condições de segurança, protegido não só dos elementos, como do furto;
+
+4. Elaboração de um relatório em que se apresentem as acções imediatas a tomar, hierarquizando casas acções, tendo em conta, não só o estado de degradação do imóvel, como a sua importância no complexo histórico-cultural em que se insere.
+
+Secretaria Regional da Educação e Cultura, 4 de
+
+- Janeiro de 1980. — O Secretário Regional da Educação
+
+e Cultura, José Guilherme Reis Leite.
+
+S—

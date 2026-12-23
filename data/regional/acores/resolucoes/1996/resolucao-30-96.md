@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '160'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-1996-30927410
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-1996-30927410
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 85d5af5a5f19dc94c3fa4b5bd25eeb13b68d5492a0260b8306e08dfea21e3308
+  source_sha256: a094e39557af6fe1a69a927e8a2fd31695f10320092cf333986828a71d2da3f5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:59Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 30/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-010-S0.pdf)
+
+Considerando o elevado interesse de que se reveste a construção de estruturas desportivas e de animação turística, com vista ao desenvolvimento qualitativo da oferta turística regional;
+
+Considerando a importante contribuição que a construção de campos de Golf proporcionará para a atenuação da sazonalidade da procura turística para o alargamento da estadia e consumo médios por turista, bem como o seu efeito multiplicador na indústria turística Regional;
+
+Considerando que, para além da construção efectiva dos campos de Golf, se torna necessário a construção de estruturas de apoio.
+
+Assim, no uso da faculdade conferida pela alínea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugado com alínea 9) do n.º 1 do artigo 118.º do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro, o Governo resolve:
+
+1- Atribuir à Sociedade Verdegolf - Campos de Golf dos Açores, SA, a importância de 100 000 0008, destinados à comparticipação nas obras de
+
+construção do Campo de Golf da Batalha e respectivo Clube House.
+
+2- A despesa será processada pela dotação inscrita no capítulo 40 complemento económico 08.01.01 transferências de capital - sociedade n/financeiras - -empresas públicas e participadas, do programa n.º 3 - Desenvolvimento Turístico do orçamento da Secretaria Regional do Turismo e Ambiente, para o corrente ano.
+
+Aprovada em Conselho, Ponta Delgada, 21 de Fevereiro de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2975'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/135-2010-31778076
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/135-2010-31778076
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:30Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e25441c9f12c084bc953bdeeea0a2e3114eabd1761e57c8db2f417747ab1dd52
+  source_sha256: 9f9094fa19eac00d5ffe04a9a5ad32d271b60fc0aed6db907a28da199dea60d6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:30Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 135/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-147-S0.pdf)
+
+Na sequência da deliberação da Assembleia-Geral da Naval-Canal, Lda., a 21 de Dezembro de 2009, a Administração dos Portos do Triângulo e Grupo Ocidental (APTO), SA, adquiriu
+
+através da cessão das quotas de Amaral, Feliciano & Faria, Lda. e Teófilo, S.A., duas quotas da sociedade “Naval Canal – Estaleiros de Construção e Reparação Naval, Lda.”, representativas de 49 % do seu capital social, em duas parcelas de 24,5%, pelo valor de mil duzentos e vinte e cinco euros cada.
+
+A decisão da APTO, SA deveu-se ao facto da Naval-Canal, Lda. não estar a desenvolver a actividade nos moldes para que estava vocacionada, com prejuízo para a viabilidade económica da empresa, tendo-se esgotado a parceria existente com a Amaral, Feliciano & Faria, Lda. e a Teófilo, S.A.
+
+Esta decisão da APTO, SA foi precedida de declaração da Vice-Presidência do Governo e da Secretaria Regional da Economia, de 12 de Novembro de 2009, autorizando a APTO, S.A. a adquirir duas quotas da sociedade “Naval Canal – Estaleiros de Construção e Reparação Naval, Lda.”, representativas de 49 % do seu capital social.
+
+Bem como de emissão de autorização da Assembleia-Geral da Portos dos Açores, SGPS, S.A., com data de 15 de Novembro de 2009, nos termos do artigo 24.º do Decreto Legislativo Regional n.º 30/2003/A de 27 de Junho.
+
+Contudo, a participação das empresas públicas regionais, na constituição de sociedades e na aquisição ou alienação de partes de capital, também, está sujeita a autorização, a obter mediante resolução do Governo Regional, nos termos do artigo 46.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de Março.
+
+Considerando, a necessidade de promover as diligências necessárias à prestação da autorização do Governo, que ratifique aquela aquisição da participação social da APTO, SA na Naval Canal, Lda.
+
+Considerando que a autorização, deve, por imperativo legal, ser precedida de um estudo demonstrativo do interesse e viabilidade da operação, estudo esse que se encontra realizado e que aponta para o interesse e viabilidade da operação.
+
+Considerando a necessidade de voltar a atrair investimento, uma vez que a vocação natural de gestão do estaleiro não é pública, pretendendo-se trazer recursos financeiros e know-how privados, que permitam não só garantir a manutenção da infra-estrutura existente, como promover os Estaleiros, mediante a realização de investimento, o alargamento dos serviços prestados e criação de emprego.
+
+Considerando que uma nova operação de alienação exige, igualmente, um estudo que aponte para o interesse e viabilidade da alienação daquela participação social e que esse requisito prévio está concluído.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas d) e h) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto no artigo 46.º do Decreto legislativo Regional n.º 7/2008/A, de 24 de Março, o Conselho do Governo resolve:
+
+1 - Ratificar expressamente o negócio jurídico de aquisição, pela “Administração dos Portos do Triângulo e do Grupo Ocidental, SA”, das quotas representativas de 49% do capital social da sociedade “Naval Canal – Estaleiros de Construção e Reparação Naval, Lda.”, através da cessão das quotas em duas parcelas de 24,5%, de Amaral, Feliciano & Faria, Lda. e Teófilo, S.A., realizado no dia 21 de Dezembro de 2009, pelo valor nominal de €1 225,00 (mil duzentos e vinte e cinco euros) cada.
+
+2 - Autorizar a “Administração dos Portos do Triângulo de do Grupo Ocidental, SA”, a alienar 49% do capital social da sociedade “Naval Canal – Estaleiros de Construção e Reparação Naval, Lda.”, em duas quotas de 24,5 %, no valor nominal de € 6.125,00 (seis mil cento e vinte e cinco euros) cada, aos Estaleiros Navais de Peniche. S.A.
+
+3 - A presente Resolução produz efeitos à data da sua aprovação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 1 de Setembro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2398'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2008-31544791
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2008-31544791
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: be097d6bfbfb9a1177daed089f3b7ac91228bff9dfbb85acb67762672763ae90
+  source_sha256: 27a019274b3fa93ac37d7c5d36ad398e83664e4f9ec8ecede7082b0e80a2f9f1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:56Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 3/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-128-S0.pdf)
+
+A Portaria n.º 51/2008, de 30 de Junho, que aprova o regulamento do regime de apoio aos investimentos nos domínios da transformação e da comercialização dos produtos da pesca e da aquicultura, previsto no eixo prioritário n.º 2 do PROPESCAS, publicada no Jornal Oficial, I série, n.º 120, de 30 de Junho de 2008, contém algumas incorrecções que urge rectificar.
+
+Assim, no Sumário do referido Jornal Oficial, onde se lê:
+
+“Subsecretaria Regional das Pescas”, deverá ler-se:
+
+“Secretaria Regional do Ambiente e do Mar”.
+
+Imediatamente antes da data de assinatura, onde se lê:
+
+“Subsecretaria Regional das Pescas”, deverá ler-se:
+
+“Secretaria Regional do Ambiente e do Mar”.
+
+No artigo 8.º- Critérios de selecção –os n.ºs 3 e 4 estão repetidos.
+
+Assim, o artigo 8.º - Critérios de selecção, devidamente rectificado:
+
+“Artigo 8.º
+
+Critérios de selecção
+
+1-Para efeitos de concessão de apoio financeiro, as candidaturas são ordenadas e seleccionadas em função do valor da pontuação final (PF), resultante da aplicação da seguinte fórmula:
+
+PF= 0.3VE+ 0.3AT + 0.4AE
+
+2-O cálculo da PF resulta da ponderação das seguintes valências, conforme disposto nos artigos seguintes:
+
+VE – Apreciação Económica e financeira
+
+AT – Apreciação Técnica;
+
+AE – Apreciação Estratégica
+
+3-O valor da PF, que serve de base para listar os projectos para efeitos de aprovação tem um limite máximo de 100 pontos.
+
+4-São excluídas as candidaturas que não obtenham no mínimo 50 pontos em cada uma das valências indicadas no número 2, sem prejuízo do estabelecido no n.º 2 do artigo 9.º e n.º 2 do artigo 11.º.”.
+
+7 de Julho de 2008. – O Chefe de Gabinete, Hermenegildo Galante.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '183'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-009-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-2005-31246293
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-2005-31246293
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: abb60f510a378ef1dd98bb4e60609438cfed008bec2c5b9d761207454448543d
+  source_sha256: 295cb16d36c56295841a5169be9e70d07181a26c4ccfac74d86df2bc1a800e51
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:00Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 14/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-009-S0.pdf)
+
+Considerando que alguns troços das estradas da Ilha das Flores apresentam pavimentos susceptíveis de provocar um maior desgaste nos veículos que neles circulam;
+
+Considerando que o reconhecimento deste facto, levou a que, através da Portaria n.º 89/2004, de 25 de Novembro, fosse estabelecido, para vigorar no ano de 2004, uma redução do tarifário previsto para as inspecções e reinspecções obrigatórias de veículos que se realizassem naquela Ilha;
+
+Considerando que ainda não foi possível superar todos os pressupostos que determinaram a redução daquele tarifário.
+
+Assim, ao abrigo da alínea g) do n.º 1 do artigo 227.º da Constituição, e das alíneas a) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugados com a alínea c) do artigo 11.º e a alínea f) do artigo 12.º, ambos do Decreto Regulamentar Regional n.º 38-A/2004/A, de 11 de Dezembro, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Habitação e Equipamentos e da Economia, o seguinte:
+
+1 Pelas inspecções e reinspecções obrigatórias de veículos que se realizem na Ilha das Flores no ano 2005, a entidade autorizada a exercer actividade de inspecção de veículos nessa ilha cobrará apenas 50% do valor das tarifas em vigor na Região Autónoma dos Açores.
+
+2 O diferencial de valor resultante da redução a que alude o número anterior será pago pelo Fundo Regional dos Transportes à entidade autorizada a exercer actividade de inspecção de veículos, mediante apresentação de nota de débito ou factura, acompanhada dos documentos comprovativos das inspecções realizadas.
+
+3 A presente portaria reporta os seus efeitos a 1 de Janeiro de 2005.
+
+Secretarias Regionais da Habitação e Equipamentos e da Economia.
+
+Assinada em 11 de Fevereiro de 2005.
+
+O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.

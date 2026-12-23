@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '581'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-019-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/15-2002-31086591
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/15-2002-31086591
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 8df30b35b048b194358f0781a166542fe97617708b1512cc68515805a943e23d
+  source_sha256: c4b298592eaaf5e97a3f52df5473b3fade2555699b99cec8cce9aa48c1d5757a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:17Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 15/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-019-S0.pdf)
+
+A Portaria n.º 30/2002, de 21 de Março, que estabelece o regime de ajudas a conceder à aquisição de produto de categoria fibrosa destinado à alimentação de gado bovino, na ilha do Pico, publicada no Jornal Oficial, I série, n.º 12, de 21 de Março, de 2002, p. 400, contém uma inexactidão que se rectifica.
+
+Assim, no artigo 2.º da referida portaria, onde se lê:
+
+“.....5 cêntimos.....”,
+
+10.228.368
+
+168.101.063
+
+6.412.963
+
+8.233.202
+
+178.329.431
+
+35.886.643
+
+35.986.151
+
+104.548.958
+
+78.680.288
+
+14.646.165
+
+345.450
+
+7.286.940
+
+3.590.115
+
+35.914.320
+
+633.681.510
+
+deverá ler-se:
+
+“.....5 cêntimos por quilograma.....”.
+
+17 de Abril de 2002. - O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '619'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/378-1987-30967525
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/378-1987-30967525
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:52Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9648a148a80ea18395ad3aa457969181cbf016da11385b67c8115c4cf603ac33
+  source_sha256: 7763358cc9831d4679a592833fdfe68829894c285fbfcf4bb1c76dff7b040e6e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:52Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 378/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-046-S0.pdf)
+
+O Governo resolve:
+
+1. - corrigir para $2 931 S14$10, o valor da adjudicação da empreitada de: "Construção de um edifício escolar primário tipo P3, adaptado, de 10 salas deaula, incluindo arranjos exteriores e instalação eléctrica, na Freguesia da Ribeira Seca - Concelho de Ribeira Grande - Ilha de São Miguel", referido na Resolução nº. 154/87 e no ponto | da Resolução nº. 302/87, aprovadas em Conselhos de 20 de Maio e de 22 de Setembro, respectivamente, em virtude da alteração registada na base tributável do IVA, e;
+
+2. - aprovar as alterações efectuadas na minuta do respectivo contrato, referida no nonto 3, da citada Resolução nº. 302/87.
+
+Aprovada em Conselho, Ponta Delgada, 15 de Outubro de 1987 - O Presidente do Governo - João Bosco Mota Amaral.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '658'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-021-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/43-2002-31086618
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/43-2002-31086618
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5ca8da772d988acabafd8a69daa409d4926e8bf62a39046b9447a913eabcede4
+  source_sha256: 75f8ae172da6711cc92d658d53112202f4963346471ded0f8e4842f335bf0a0e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:33Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 43/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-021-S0.pdf)
+
+O Decreto-Lei n.º 110/2000, de 30 de Junho, aplicado à Região Autónoma dos Açores com as adaptações constantes do Decreto Legislativo Regional n.º 12/2002/A, de 11 de Abril, que estabelece as condições de acesso e de exercício das profissões de técnico superior de segurança e higiene do
+
+trabalho e de técnico de segurança e higiene do trabalho, determinou a sujeição ao pagamento de taxas dos actos relativos aos procedimentos de certificação, bem como dos de realização de auditorias, remetendo para portaria dos membros do Governo Regional competentes em matérias de Finanças e de trabalho a fixação do seu montante.
+
+Assim, ao abrigo do n.º 1 do artigo 4.º do Decreto Legislativo Regional n.º 12/2002/A, de 11 de Abril, manda o Governo Regional, pelos Secretários Regionais da Presidência para as Finanças e Planeamento e da Educação e Cultura, o seguinte:
+
+1. As taxas devidas pelos actos a que se refere o artigo
+
+16.º do Decreto -Lei n.º 110/2000, adaptado à Região pelo Decreto Legislativo Regional n.º 12/2002/A, de 11 de Abril, são as seguintes:
+
+a) Emissão do certificado de aptidão profissional para técnico superior de segurança e higiene do trabalho e para técnico de segurança e higiene do trabalho - 60,00;
+
+b) Renovação do certificado de aptidão profissional para técnico superior de segurança e higiene do trabalho e para técnico de segurança e higiene do trabalho e segundas vias - 30,00;
+
+c) Homologação dos cursos de formação inicial de técnico superior de segurança e higiene do trabalho e de técnico de segurança e higiene do trabalho -
+
+- 300,00;
+
+d) Homologaçãodecursosdeformaçãocomplementar específica e dos cursos de formação contínua - 175,00;
+
+e) Autorização de alterações a acções de formação de cursos já homologados 125,00;
+
+f) Realização de auditorias, nos termos do n.º 2 do artigo 16.º - 300,00.
+
+2. O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretário Regional da Presidência para as Finanças e Planeamento e Secretaria Regional da Educação e Cultura.
+
+Assinada em 2 de Maio de 2002.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Menezes.

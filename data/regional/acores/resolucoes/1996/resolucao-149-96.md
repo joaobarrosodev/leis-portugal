@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '552'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-1996-30924045
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-1996-30924045
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 813db10ec6353bedc2b6e1cc12bd97f3192071c1064b7c396ea072bf1d6ad587
+  source_sha256: f78d3ba1eddbf6598b8a5e27c1547fc766a0ce4fa5c1a37e4160166cb6c42df1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:33Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 149/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-030-S0.pdf)
+
+Considerando que, através da Resolução n.º 60/96, de 4 de Abril, o Govemo autorizou o lançamento de um concurso público para arrematação da empreitada de “Reparação da Pista do Aeródromo do Corvo”;
+
+Considerando, por outro lado, a apreciação feita às propostas recebidas e atendendo ao critério de apreciação das mesmas.
+
+Assim, no uso da competência que lhe é conferida pela alinea
+
+h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, conjugada com a alinea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Governo resolve:
+
+1- Adjudicar à empresa Jaime Ribeiro & Filhos, SA., a empreitada de “Reparação da Pista do Aeródromo do Corvo”, por série de preços, e pela quantia de 87 544 9528, acrescidos de IVA, à taxa de 13%, ecomo prazo de execução de quatro meses.
+
+2- Aprovar a minuta do respectivo contrato e autorizar a sua celebração.
+
+3- Delegar no Director Regional de Obras Públicas os poderes necessários para a outorga, em representação da Região Autónoma dos Açores, do referido contrato.
+
+Aprovada em Conselho, Lajes, Pico, 13 de Julho de 1996. - -O Presidente do Govemo, Alberto Romão Madruga da Costa.

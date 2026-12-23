@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '442'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-024-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-024-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/27-a-2001-31062281
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/27-a-2001-31062281
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-024-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ebd0c0e3aab84f10cf8e8d13bf84ac84f7cd5737934881a93495674523f0f7f3
+  source_sha256: 89db5fbae54c551a70899ce38d3a8a31a4e818d33f2b399acb3561b696d5c6b0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:38Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 27-A/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-024-S1.pdf)
+
+Os preços dos combustíveis têm incidência no custo de vida das populações, razão pela qual o Governo procura que sejam os mais baixos possíveis.
+
+Acontece, no entanto, que em 2000 foram feitos sucessivos aumentos da produção de petróleo decididos pela Organização de Países Exportadores de Petróleo (OPEP), os quais embora tenham tido reflexos no preço do petróleo bruto, estes não foram tão significativos com se fazia prever. Apesar disso já em 2001, durante o primeiro trimestre, a OPEP por duas vezes decidiu reduzir a produção, o que tem provocado uma subida do preço do petróleo na origem, preço que no passado mês de Maio voltou a aproximar-se dos 30USD/fbarril.
+
+Face a esta tendência de valorização do petróleo nos mercados internacionais e da elevada cotação do dólar americano face ao euro e à moeda nacional, justifica-se introduzir ajustamentos nos Preços Máximos de Venda ao Público de alguns combustíveis.
+
+Os ajustamentos agora determinados procuram, em especial, salvaguardar a situação do sector produtivo, razão pela qual o preço do fuel para a indústria não sofreu qualquer alteração. E
+
+Assim, nos termos conjugados do artigo 3.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de Março, n.ºs 1.º e 2.º da Portaria n.º 74/91, de 19 de Dezembro, e n.º 10 da Resolução n.º 225/96, de 26 de Setembro, determino:
+
+1. Fixar os seguintes preços máximos de venda ao público de combustíveis líquidos:
+
+a) Gasolina com teor de chumbo igual! ou inferior a 0,013g por litro, classificada pelos códigos da Nomenclatura Combinada (NC) 2710 00 27 a
+
+2710 00 32 — 177$00 por litro, fornecida nos postos de abastecimento;
+
+b) Gasolina com aditivo substituto do chumbo, classificada pelos códigos NC 27100032 001662--185$00 por litro, fornecida nos postos de abastecimento;
+
+c) Gasóleo, classificado pelo código NC 2710 00 69-
+
+- 102$00 por litro, fornecido a granel ou em taras, nos postos de abastecimento;
+
+a) Fuelóleo para a produção de electricidade - 22850 por quilograma, fornecido a granel nas instalações das companhias distribuidoras em cada ilha;
+
+e) Fuelóleo para outros consumos - 39$50 por quilograma, fornecido a granel nas instalações das companhias distribuidoras em cada ilha;
+
+f) Petróleo iluminante - 108800 por litro, fornecido a granel ou em taras, nos postos de revenda;
+
+9) Petróleo carburante - 108800 por litro, fornecido a granel ou em taras, nos postos de revenda.
+
+2. Fixar os seguintes preços máximos de venda ao público de gases de petróleo liquefeitos:
+
+a) Butano em garrafas - 136800 por quilograma, ao público, no estabelecimento do revendedor;
+
+b) Butano em garrafas - 144800 por quilograma, ao público, no local de consumo;
+
+c) Butano canalizado - 136800 por quilograma, no local de consumo;
+
+d) Butano a granel - 125$00 por quilograma, ao público, nas instalações dos industriais.
+
+3. Os preços referidos nos números anteriores já incluem o Imposto sobre o Valor Acrescentado (IVA).
+
+4, Os referidos preços vigoram na Região Autónoma dos Açores, a partir das 24 horas da sexta-feira a seguir ao dia da publicação do presente despacho normativo.
+
+5. São revogados os Despachos Normativos n.ºs 124//2000, de 9 de Novembro e 12/2001, de 1 de Março.
+
+11 de Junho de 2001. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.

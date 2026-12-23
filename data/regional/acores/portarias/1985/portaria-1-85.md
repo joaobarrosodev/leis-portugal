@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '6'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-002-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/1-1985-30969070
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/1-1985-30969070
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4955b92918f145a559f2f3e239fce8b8439ac4a757bb53a82c01821cf47f59b5
+  source_sha256: 695bf9b01ec9d39370ff9a2b79b125fc11eeaf2b273ef7be0ff6f50670458cb7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,71 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:59Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 1/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-002-S0.pdf)
+
+Considerando a constante tendência para o agravamento do custo de produção da energia térmica clássica;
+
+, Considerando que a energia solar e a biomassa, através de tecnologias já demonstradas mas ainda pouco utilizadas nesta Região Autónoma, apresentam boas perspectivas de exploração;
+
+Considerando, por outro lado, que interessa aperfeiçoar o esquema de apoio instituido pela Portaria nº 89/83, de 22 de Novembro, para a realização de empreendimentos naqueles domínios.
+
+Nestes termos, usando dos poderes que lhe confere a alínea d) do artigo 229º. da Constituição, manda o Governo Regional dos Açores, pelos Secretários Regionais das Finanças e do Comércio e Indústria, o seguinte:
+
+###### Artigo 1.º
+
+1º. — A Secretaria Regional do Comércio e Indústria poderá subsidiar a realização de empreendimentos visando o aproveitamento da energia solar directa e da biomassa que possam promover, na Região, o recurso àquelas fontes de energia.
+
+2º. — De entre os empreendimentos abrangidos pelo número anterior salientam-se:
+
+— as instalações solares para aquecimento de água;
+
+— os empreendimentos que visem a produção de biometano para utilização directa ou produção de electricidade.
+
+###### Artigo 2.º — O subsídio a conceder, após a execução das instala-
+
+SDEFEVEREIRODEIDSD N ——————————
+
+ções, não poderá exceder 40% do custo do empreendimento em custos directos, incluindo-se naquele os encargos com a organização do projecto.
+
+1º. — Os requerimentos para atribuição de subsídios, dirigidos ao Secretário Regional do Comércio e Indústria, até 15 de Outubro de cada ano, deverão ser acompanhados
+
+dos seguintes elementos:
+
+— descrição geral do empreendimento
+
+— justificação do interesse do empreendimento para o proponente;
+
+— perspectivas de viabilidade económica e modalidade de financiamento obtida;
+
+— custo do empreendimento, comprovado por recibos das quantias efectivamente pagas às firmas instaladoras;
+
+— outros elementos susceptíveis de esclarecimento na apreciação do pedido de subsídio.
+
+2º. — Todos os pedidos serão examinados pela Direcção Regional de Energia, que, no prazo de 30 dias a contar da data da entrada do pedido, e após vistoria à instalação, a efectuar dentro desse prazo, apresentará o processo a despacho do Secretário Regional do Comércio e Indústria.
+
+###### Artigo 4.º
+
+O valor total dos subsídios a conceder em cada ano fica dependente da verba para o efeito inscrita no Orçamento do Governo Regional.
+
+ARTIGO Sº.
+
+A presente Portaria revoga as anteriores sobre a mesma matéria, aplica-se aos pedidos pendentes e entra em vigor no dia seguinte ao da sua pulicação no
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, 7 de Janeiro de 1985. — O Secretário Regional das Finanças, Alvaro Cordeiro Dâmaso. — O Secretário Regional do Comércio e Indústria, António da Costa Santos

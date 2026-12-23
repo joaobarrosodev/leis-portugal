@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '430'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-018-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-018-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-1998-31012207
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-1998-31012207
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-018-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b4643501ad670d8378b2b357c82079c975f2d05521f36968e897a43c9cf17563
+  source_sha256: bf136d1b5584d3e3078af2bd6ae5fe259d8b46063e9ed06f9628439b177fde20
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:08Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 77/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-018-S0.pdf)
+
+Considerando a elevada importância ambiental que caracteriza os terrenos rústicos, sitos nos concelhos de Angra do Heroísmo e de Praia da Vitória, que são propriedade da empresa Stora Celbi, SA, os quais, pelas suas características hidrológicas, alimentam o maior e mais expressivo conjunto de aquíferos da ilha Terceira e cujo valor patrimonial genético e paisagístico presente, associado com a sua localização, vem promover a existência de um corredor genético entre as duas Reservas Florestais Naturais Integrais desta ilha;
+
+Considerando que os aspectos apontados constituem razões, mais do que suficientes, para que seja assegurada a preservação das características destes terrenos e impedido o seu para outras finalidades;
+
+Considerando que. face ao exposto, reveste-se de manifesto interesse a aquisição destes terrenos, com vista à sua integração no dominio privado da Região;
+
+Considerando, ainda, que a proposta de venda, apresentada pela empresa proprietária, é adequada, em termos de compatibilidade, com a avaliação do valor destes terrenos, efectuada pelos serviços da Administração Regional;
+
+Assim, no uso dos poderes que lhe são conferidos pela alínea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto no artigo 17.º e na alínea 9) do n.º 1 do artigo 19.º do Decreto Regulamentar Regional n.º 13-A/97/A, de 22 de Julho, conjugados com o artigo 18.º do Decreto Legislativo Regional n.º 3/88/A, de 13 de Fevereiro, o Governo Regional resolve o seguinte: ”
+
+1- Adquirir, para o domínio privado da Região, à empresa Stora Celbi, SA, os terrenos, cuja localização se encontra devidamente discriminada no anexo à
+
+presente resolução, que dela faz parte integrante, sitos aos concelhos de Angra do Heroismo e de Praia da Vitória, na ilha Terceira, com uma área total de 987.2 hectares, pelo valor global de 200 000 0008.
+
+2 - A despesa a realizar, ao abrigo da presente resolução, será processada nos termos seguintes:
+
+30 000 000800;
+
+100 000 000$00;
+
+70 000 000800;
+
+a) Ano económico de 1998
+
+b) Ano económico de 1999
+
+c) Ano económico de 2000 ..
+
+3- Aprovar a minuta do respectivo contrato.
+
+4- Nos termos do disposto no n.º 3 do artigo 18.º do Decreto Legislativo Regional n.º 3/88/A, de 13 de Fevereiro, a Região será representada, na outorga da escritura de compra e venda, pelo Director Regional do Orçamento e Tesouro ou funcionário por ele designado.
+
+Aprovada em Conselho do Governo Regional, Horta, 16 de Fevereiro de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+Anexo a que alude o ponto 1. da resolução
+
+8 1. Prédio rústico, genericamente denominado “Carvão”, sito às freguesias de Posto Santo e de Porto Judeu, concelho de Angra do Heroismo, com uma área total de 422 hectares, inscrito na matriz predial sob os artigos 265.º, 266.º, 267.º e
+
+268.º da freguesia de Posto Santo e sob parte do artigo 2.º da freguesia de Porto Judeu, descritos na Conservatória do Registo Predial de Angra do Heroismo sob os n.ºs 00175, 00176, 00177, 00178 e 00675, respectivamente;
+
+8 2. Prédio rústico, genericamente denominado “Criação das Lagoas”, sito à freguesia de Porto Judeu, concelho de Angra do Heroísmo, com uma área total de 486,5 hectares, inscrito na respectiva matriz predial sob parte do artigo 1.º e descrito na Conservatória do Registo Predial de Angra do Heroísmo sob os n.ºs 00699 e 00700;
+
+8 3. Prédio rústico, genericamente denominado “Pico do Tamujo”, sito à freguesia de Posto Santo, concelho de Angra do Heroismo, com uma área total de 55.5 hectares, inscrito na respectiva matriz predial sob os artigos 340.º e 341.º e descrito na Conservatória do Registo Predial de Angra do Heroísmo sob os n.ºs 00181 e 00180, respectivamente;
+
+$ 4. Prédio rústico, denominado “Terra Brava”, sito à freguesia de Porto Judeu, concelho de Angra do Heroismo, com uma área de 146,2 hectares, inscrito na respectiva matriz predial sob parte do artigo 2.º e descrito na Conservatória do Registo Predial de Angra do Heroismo sob o n.º 00680;
+
+8 5. Prédio rústico, denominado “Criação do Pé da Rocha”, sito à freguesia dos Biscoitos, concelho da Praia da Vitória, com uma área de 177 hectares, inscrito na respectiva matriz predial sob parte do artigo 4267.º e descrito na Conservatória do Registo Predial da Praia da Vitória sot o n.º 00408.

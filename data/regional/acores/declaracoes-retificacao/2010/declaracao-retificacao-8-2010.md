@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1722'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-087-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-087-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2010-31736049
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-2010-31736049
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-087-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 453cda54a665047071c06f70961de729ef92386fa62e637294dfddaff376e6a6
+  source_sha256: b97985bd8d4742ed213d749bbcdca68c81559c9b5c7b74f33597ab920a20908b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:59Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 8/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-087-S0.pdf)
+
+Por ter saído com inexactidões novamente se procede à publicação da Resolução do Conselho do Governo n.º 73/2010, de 19 de Maio, que aprova o investimento elegível em candidaturas de construção/ampliação/modernização de estabelecimentos de ensino profissional ao PO PROCONVERGENCIA, publicada no Jornal Oficial, I Série, n.º 80, de 19 de Maio de 2010.
+
+27 de Maio de 2010. - O Chefe do Gabinete, Luís Jorge de Araújo Soares “Resolução n.º 73/2010, de 19 de Maio
+
+Para o período de programação dos fundos comunitários 2007 a 2013 está previsto que, sem prejuízo da observância da regulamentação das disposições previstas na legislação comunitária relevante, designadamente as relativas à admissão e avaliação de candidaturas para comparticipação comunitária, sejam exercidas determinadas funções e orientações de direcção política e de acompanhamento estratégico da execução dos programas operacionais, em ordem a se cumprirem os objectivos delineados e compromissos assumidos, num contexto de utilização eficiente, racional e equitativa dos recursos financeiros disponíveis.
+
+No caso concreto do ensino profissional na Região, ao longo dos últimos anos foi desenvolvido um esforço muito significativo de criação de condições para a construção de um sistema de ensino profissional com qualidade, quer ao nível das infra-estruturas, quer também no que se relaciona com o funcionamento dos cursos ministrados.
+
+Atendendo aos progressos já alcançados, ao equilíbrio e equidade desejáveis na distribuição da oferta dos equipamentos de ensino no território, perante as solicitações de construção/ampliação de escolas de ensino profissional, haverá que orientar e optimizar a afectação dos recursos financeiros disponíveis, no quadro das comparticipações comunitárias inscritas no programa operacional PROCONVERGENCIA.
+
+Assim, nos termos das alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. O investimento elegível em candidaturas de construção/ampliação/modernização de estabelecimentos de ensino profissional ao PO PROCONVERGENCIA é distribuído, até aos limites máximos, a seguir estabelecidos:
+
+a) Novas Instalações da Escola Profissional do Sindicato de Escritório e Comércio de São Miguel e Santa Maria (EPROSEC) – 8.250.000 de euros;
+
+b) Escola Profissional da Praia da Vitória – 6.500.000 de euros;
+
+c) Escola Profissional de Vila Franca do Campo – 3.300.000 de euros;
+
+d) Escola de Formação Turística e Hoteleira – 1.820.000 de euros;
+
+e) Escola Profissional das Velas – 4.140.000 de euros.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Vila do Porto – Santa Maria, em 29 de Abril de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.”.

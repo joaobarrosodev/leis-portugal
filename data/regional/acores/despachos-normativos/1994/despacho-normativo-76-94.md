@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '201'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1994-30924654
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/76-1994-30924654
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6bc6bd3e21b1b2e0f58eebe160588536fc6f1d0e3465e437d814dd9b27cef93d
+  source_sha256: e833327ce169bbf4c6a94fd77abb5f835f8131b7489b1a437e9eaacd65b4a4c7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,85 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:05Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 76/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-009-S0.pdf)
+
+Nos termos do artigo 2.2 do Decreto Legislativo Regional n.º 1/94/A, de 25 de Janeiro, e ao abrigo do disposto no nº 3 do artigo 4.2 do Decreto Legislativo Regional n.º 36/88/A, de 28 de Novembro, mantido em vigor pelo Decreto Legislativo Regional nº 1/93/A, de 5 de Janeiro, por proposta dos Secretários Regionais das Finanças, Planeamento e Administração Pública e da tutela, determino a aprovação dos orçamentos, para 1994, de diversos serviços autónomos:
+
+E
+
+Receita Despesa
+
+Organismo Orçamento
+
+Contas” Contas
+
+Correntes Capital de Ordem Correntes Capital de Ordem [LD
+
+Fundo Açoreano do
+
+Seguro de Colheitas Ordinário 210 - - 210 - - Fundo Açoreano do -
+
+Seguro Pecuário Ordinário 450 - - 450 - -
+
+Junta Autónoma do
+
+do Porto de Ponta
+
+Delgada Ordinário 1014280 1035310 - 1020965 1028625 - Junta Autónoma do
+
+Porto de Angra do
+
+Heroismo Ordinário 410 900 15 649 - 397 204 29 345 - Junta Autónoma do
+
+Porto da Horta Ordinário 301 658 14 301 - 298 383 22 576 -
+
+\>A ND dó IVDA
+
+a
+
+Receita Despesa
+
+Organismo Orçamento
+
+Contas Contas
+
+Correntes Capitai de Ordem Correntes Capital de Ordem Serviço Regional de
+
+Protecção Civil dos
+
+Açores Ordinário 136 751 1205 - 136 751 1205 - Gabinete de Gestão
+
+Financeira do Emprego Ordinário 869 000 93 000 - 744 500 217 500 - Fundo Regional de
+
+Acção Social Escolar Ordinário 1168 184 16 500 - 1168 184 16 500 - Fundo Regional de
+
+Fomento do Desporto Ordinário 638 915 3705 - 838 915 3 705 - Instituto de Acção
+
+Social Ordinário 399 428 - - 399 428 - -
+
+Fundo Regional de
+
+Abastecimento Ordinário 4 637 438 150 - 4123383 514 205 - Instituto Regional de
+
+Ordenamento Agrário Ordinário 54 090 20 000 - 73 490 600 - Instituto de Alimentação
+
+e Mercados Agrícolas Ordinário 677 400 1000 310100 678 400 - 310 100 Instituto de Apoio Comercial à Agricultura,
+
+Pecuária e Silvicultura Ordinário 572 077 120 200 - 569 627 122 650 -
+
+24 de Fevereiro de 1994. - O Presidente do Govemo, João Bosco Mota Amaral.

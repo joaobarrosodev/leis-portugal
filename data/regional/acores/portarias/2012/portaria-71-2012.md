@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '2231'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-100-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-100-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/71-2012-31912130
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/71-2012-31912130
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-100-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bb5d32a80209b18686dddd54a90db377060d924c8f91ea90caecc65e20edb6b7
+  source_sha256: 8cd8321cb5914cc5a21335c01ae52912725b82f37f820d92163e4455f6f1ad8e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,91 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:01Z'
+  checked_at: '2026-12-23T01:23:33Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 71/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-100-S0.pdf)
+
+Consultadas as associações dos caçadores, dos agricultores e de defesa do ambiente, ao abrigo do disposto do n.º 4 do artigo 32.º de Decreto Regulamentar Regional n.º 4/2009/A, de 5 de maio, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Florestas o seguinte:
+
+###### Artigo 1.º
+
+1 – É aprovado o calendário venatório da Ilha de São Jorge, que consta do anexo à presente portaria e dela faz parte integrante.
+
+2 – O calendário venatório aprovado nos termos do número anterior é válido para a época venatória de 2012/2013, a qual se inicia a 1 de julho de 2012 e termina a 30 de junho de 2013.
+
+###### Artigo 2.º
+
+1 – O calendário venatório, constante do anexo à presente portaria, vigora em toda a Ilha de São Jorge, incluindo as áreas do Perímetro Florestal.
+
+2 – A atividade venatória tem as limitações decorrentes do diploma que criou o Parque Natural da ilha de São Jorge.
+
+3 - É proibida a atividade venatória no interior do parque natural da ilha de São Jorge, na área SJ005, criada pelo DLR n.º 10/2011/A, de 28 de Março, cujos limites territoriais estão descritos no anexo I e representados na carta simplificada constante do anexo II do referido diploma.
+
+###### Artigo 3.º
+
+1 – Na época venatória 2012/2013, é restringida a caça às seguintes espécies:
+
+Coelho-bravo - Permitida a caça pelos processos de caça “de salto”, “de espera”, “de espreita”, “de batida”, “corricão” e “de cetraria”, todos os dias, sem limite de peças por dia e por caçador.
+
+Codorniz - Permitida a caça pelo processo de caça “de salto”, com cão de parar, apenas aos domingos, das 9:00 até às 13:00 com limite máximo de 5 (cinco) peças por dia e por caçador.
+
+Galinhola - Permitida a caça, apenas aos domingos, das 9:00 até às 17:00 horas, pelo processo de “caça de salto”, com o limite máximo de 3 (três) peças por dia e por caçador.
+
+Narceja - Permitida a caça pelo processo de caça “de salto”, apenas aos domingos e feriados das 9:00 até às 13:00 horas, pelo processo de “caça de salto”, com limite máximo de 3 (três) peças por dia e por caçador.
+
+Pato - Permitida a caça aos domingos, feriados nacionais e regionais, com limite máximo de 5 (cinco) peças por dia e por caçador.
+
+Pombo-da-rocha - Permitida a caça, todos os dias, com o limite de 30 (trinta) peças por dia e por caçador.
+
+###### Artigo 4.º
+
+1 – De acordo com o Diploma jurídico da conservação da natureza e da proteção da biodiversidade, estabelecido através do Decreto Legislativo Regional n.º 15/2012/A, de 2 de abril, as espécies Anas strepera (frisada), Anas clypeata (pato-trompeteiro), Anas querquedula (pato-marreco) e Anas acuta (arrabio), deixam de integrar a lista de espécies cinegéticas da Região Autónoma dos Açores, passando a ser proibida a sua caça.
+
+2 – É proibido caçar ao pombo-da-rocha, nos locais de nidificação da espécie, nomeadamente junto às barrocas do mar e com utilização de barco.
+
+3 – Nos domingos em que é permitido caçar codorniz, a caça ao pombo-da-rocha só é permitida até às 13:00 horas.
+
+###### Artigo 5.º
+
+É revogada a Portaria n.º 54/2011, de 1 de julho.
+
+###### Artigo 6.º
+
+A presente portaria entra em vigor a 1 de julho de 2012.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 19 de junho de 2012.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+Anexo
+
+Calendário Venatório da Ilha São Jorge
+
+Coelho-bravo - Durante toda a época venatória.
+
+Codorniz - De 2 a 23 de Dezembro de 2012.
+
+Galinhola - De 14 de Outubro de 201 a 4 de Novembro de 2012.
+
+Narceja - De 14 de Outubro a 25 de Novembro de 2012.
+
+Pato - De 7 de Outubro de 2012 a 6 de Janeiro de 2013.
+
+Pombo-da-rocha - De 1 de Agosto de 2012 a 28 de Fevereiro de 2013.

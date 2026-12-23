@@ -26,12 +26,13 @@ publication:
   series: I
   supplement: null
   pages: 1313-1318
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-054-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2016-054-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -50,14 +51,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2016-74352078
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/2-2016-74352078
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2016-054-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:20:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 82592b6466cbd57d7846fc8ba17351a0bfd220108ba312fb19c60dd8316547b9
+  source_sha256: 05f82420f408fe58ad3a34f5586ae8c78a38df04d3e4df99ec415bc6647e2cde
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +77,203 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:20:06Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 2/2016
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2016-054-S0.pdf)
+
+Nos termos dos n.ºs 1 e 2 do artigo 5.º do Decreto Legislativo Regional n.º 25/2003/A, de 27 de maio, alterado e republicado pelo Decreto Legislativo Regional n.º 14/2007/A, de 25 de junho, e no uso dos poderes que me foram delegados pelo Despacho n.º 1609/2014, de 26 de agosto, publicado na II Série do Jornal Oficial n.º 163, declara-se que a Resolução do Conselho do Governo n.º 89/2016, de 27 de abril, que se encontra publicada no n.º 51 da I Série do Jornal Oficial, saiu com as seguintes inexatidões que assim se retificam:
+
+Onde se lê:
+
+“2- Republicar, no anexo II à presente resolução e da qual faz parte integrante, o regulamento anexo à Resolução do Conselho do Governo n.º 40/2015, de 6 de março, na sua redação atual.”
+
+Deverá ler-se:
+
+“2- Republicar, no anexo II à presente resolução e da qual faz parte integrante, o regulamento anexo à Resolução do Conselho do Governo n.º 15/2016, de 11 de janeiro, na sua redação atual.”
+
+Onde se lê:
+
+“3- A presente resolução entra em vigor no dia seguinte ao da sua publicação e produz efeitos à data de entrada em vigor da Resolução do Conselho do Governo n.º 40/2015, de 6 de março.”
+
+Deverá ler-se:
+
+“3- A presente resolução entra em vigor no dia seguinte ao da sua publicação e produz efeitos à data de entrada em vigor da Resolução do Conselho do Governo n.º 15/2016, de 11 de janeiro.”
+
+Onde se lê:
+
+“ANEXO I
+
+(a que se refere o n.º 1)
+
+“ANEXO A
+
+A que se refere o artigo 4.º do Regulamento Cultura / Potencial afetado Grau de perda da cultura Montante máximo elegível Horto-Fruticultura\*
+
+[…] […]
+
+[…] […]
+
+[…] […]
+
+Floricultura\*
+
+Grau 1 - ≥ 25% Prejuízo 0,21 € /m2 Grau 2 - ≥ 50% Prejuízo 0,40 € /m2 Grau 3 - ≥ 75% Prejuízo 0,60 € /m2 […] […] […]
+
+[…] […]
+
+[…] […]
+
+[…] […] […]
+
+[…] […]
+
+[…] […] […]
+
+[…] […] […]
+
+[…] […] […]
+
+[…] […] […]
+
+\*[…].””
+
+Deverá ler-se:
+
+ANEXO I
+
+(a que se refere o n.º 1)
+
+“ANEXO A
+
+A que se refere o artigo 4.º do Regulamento Cultura / Potencial afetado Grau de perda da cultura Montante máximo elegível Horto-Fruticultura\*
+
+[…] […]
+
+[…] […]
+
+[…] […]
+
+Floricultura\*
+
+Grau 1 - ≥ 25% Prejuízo 0,23 € /m2 Grau 2 - ≥ 50% Prejuízo 0,45 € /m2 Grau 3 - ≥ 75% Prejuízo 0,67 € /m2 […] […] […]
+
+[…] […]
+
+[…] […]
+
+[…] […] […]
+
+[…] […]
+
+[…] […] […]
+
+[…] […] […]
+
+[…] […] […]
+
+[…] […] […]
+
+\*[…].””
+
+Onde se lê:
+
+“ANEXO A
+
+A que se refere o artigo 4.º do Regulamento Cultura / Potencial afetado Grau de perda da cultura Montante máximo elegível Horto-Fruticultura\*
+
+Grau 1 - ≥ 25% Prejuízo 0,18 € /m2 Grau 2 - ≥ 50% Prejuízo 0,22 € /m2 Grau 3 - ≥ 75% Prejuízo 0,25 € /m2 Floricultura\*
+
+Grau 1 - ≥ 25% Prejuízo 0,21 € /m2 Grau 2 - ≥ 50% Prejuízo 0,40 € /m2 Grau 3 - ≥ 75% Prejuízo 0,60 € /m2 Bananal\*
+
+Grau 1 - ≥ 25% Prejuízo 0,27 € /m2 Grau 2 - ≥ 50% Prejuízo 0,53 € /m2 Grau 3 - ≥ 75% Prejuízo 0,79 € /m2 Colmeias
+
+Perda Parcial 38 € / Colmeia
+
+Perda Total 68 € / Colmeia
+
+Estufas de cobertura plástica De acordo com o comprovado Plástico 2 €/m2
+
+Plástico + Estrutura 15 € /m2
+
+Estufas de cobertura em
+
+vidro
+
+De acordo com o comprovado Vidro 11 €/m2 Coberturas de infraestruturas De acordo com o comprovado Estrutura e cobertura 60 €/m2
+
+Telha em chapa 12 €/m2
+
+Telha em Painel Sanduiche 27 €/m2
+
+Outras infraestruturas
+
+De acordo com o comprovado no
+
+terreno
+
+Constantes nos comprovativos de
+
+despesa de acordo com o valor de
+
+mercado
+
+\*Cultura e grau de perda de produção de acordo com o levantamento comprovado no terreno, confirmado com evidências técnicas e documentação específica recebida e/ou recolhida pelos Serviços de Desenvolvimento Agrário de Ilha.”
+
+Deverá ler-se:
+
+“ANEXO A
+
+A que se refere o artigo 4.º do Regulamento Cultura / Potencial afetado Grau de perda da cultura Montante máximo elegível Horto-Fruticultura\*
+
+Grau 1 - ≥ 25% Prejuízo 0,18 € /m2 Grau 2 - ≥ 50% Prejuízo 0,22 € /m2 Grau 3 - ≥ 75% Prejuízo 0,25 € /m2 Floricultura\*
+
+Grau 1 - ≥ 25% Prejuízo 0,23 € /m2 Grau 2 - ≥ 50% Prejuízo 0,45 € /m2 Grau 3 - ≥ 75% Prejuízo 0,67 € /m2 Bananal\*
+
+Grau 1 - ≥ 25% Prejuízo 0,27 € /m2 Grau 2 - ≥ 50% Prejuízo 0,53 € /m2 Grau 3 - ≥ 75% Prejuízo 0,79 € /m2 Colmeias
+
+Perda Parcial 38 € / Colmeia
+
+Perda Total 68 € / Colmeia
+
+Estufas de cobertura plástica De acordo com o comprovado Plástico 2 €/m2
+
+Plástico + Estrutura 15 € /m2
+
+Estufas de cobertura em
+
+vidro
+
+De acordo com o comprovado Vidro 11 €/m2 Coberturas de infraestruturas De acordo com o comprovado Estrutura e cobertura 60 €/m2
+
+Telha em chapa 12 €/m2
+
+Telha em Painel Sanduiche 27 €/m2
+
+Outras infraestruturas
+
+De acordo com o comprovado no
+
+terreno
+
+Constantes nos comprovativos de
+
+despesa de acordo com o valor de
+
+mercado
+
+\*Cultura e grau de perda de produção de acordo com o levantamento comprovado no terreno, confirmado com evidências técnicas e documentação específica recebida e/ou recolhida pelos Serviços de Desenvolvimento Agrário de Ilha.”.
+
+28 de abril de 2016. – A Chefe do Gabinete da Secretária Regional Adjunta da Presidência para os Assuntos Parlamentares, Rafaela Seabra Teixeira

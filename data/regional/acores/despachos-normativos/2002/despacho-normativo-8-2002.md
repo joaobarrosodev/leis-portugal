@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '270'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-006-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-006-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2002-31075766
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-2002-31075766
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-006-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dbf25b7d7ce8cc38faa6068eb0d7d8d98246025364d8d8e44c19a9e774dcd5cd
+  source_sha256: dadd9f4a4249d1ada422f60ecb946043520e165451a825fef2d623dc8df46979
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:44Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 8/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-006-S0.pdf)
+
+A Portaria n.º 13/2002, de 7 de Fevereiro, sujeitou a venda do pão de farinha de trigo tipo 65, fabricado em unidades de peso superior ou igual a 100 gramas e inferior ou igual a 500 gramas, nas padarias e outros postos de venda a retalho, ao regime de preços máximos.
+
+Importa, por isso, fixar aqueles valores na nova unidade monetária.
+
+Nestes termos, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Economia, ao abrigo do n.º 1.º da Portaria n.º 13/2002, de 7 de Fevereiro, o seguinte:
+
+1 – São fixados os seguintes preços máximos para o pão de farinha de trigo tipo 65, fabricado em unidades com peso compreendido entre 100 e 500 gramas, inclusive, nas padarias e outros postos de venda a retalho:
+
+- Pão de 217 gramas - 0,19/unidade;
+
+- Pão de 450 gramas - 0,38/unidade
+
+- Pão fabricados em unidades com outros pesos -
+
+- 0,86/Kg.
+
+2 – a) Na venda ao domicílio de pão de farinha de trigo tipo 65, poderão ser acrescidas as seguintes margens:
+
+- Com peso até 200 gramas - 0,01 por duas unidades;
+
+- Com peso igual ou superior a 200 gramas - 0,01 por unidade.
+
+b) Na venda de unidades de pão até 200 gramas em número impar, far-se-á o arredondamento por
+
+excesso.
+
+3 – É revogado o Despacho Normativo n.º 16/2001, de 22 de Março.
+
+4 – O presente despacho normativo produz efeitos a partir da data da sua publicação.
+
+17 de Janeiro de 2002. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.

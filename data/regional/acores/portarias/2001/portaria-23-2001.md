@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '269'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-2001-31057363
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/23-2001-31057363
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 11700892fa8a6d3ae096b4a73cadc07dba6b1872ef9d29680f15a2528a884b46
+  source_sha256: 6dc7d92315d2360d75cf526617cc43a978fce2f786d3b82d7bf57aa37fd598b3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:21Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 23/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-015-S0.pdf)
+
+Considerando que o processo de candidatura das empresas autorizadas a realizar inspecções periódicas obrigatórias a veículos, prevê actualizações anuais do tarifário, de acordo com a variação do índice de preços ao consumidor:
+
+Atendendo ao regime de preços declarados que rege aquela actividade e ao facto de ter decorrido mais de um ano desde a última revisão.
+
+Ag abrigo da alínea 9) do n.º 1 do artigo 227.º da Constituição, conjugado com a alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Gevernc da Região Autónoma des Açores, pelo Secretário Regional da Habitação e Equipamentos, o seguinte:
+
+1.º - Os preços máximos a praticar nos Centro de Insnecção de veículos, quer fixos quer móveis, são actualizados para os seguintes va'ores
+
+Veiculos ligeiros, semi-reboques e reboques (não agricolas) ii -.. 4 950$00 (€24,69)
+
+Veículos pesados e tractores
+
+de mercadorias . . 7 250800 (€36,16)
+
+Motociclos .. 3 650800 (€18,20)
+
+Tractores e Reboques agricolas . 1850800 (€9,23)
+
+Ciclomotores 1300500 (6.48)
+
+2.º - Os preços referidos no número anterior são com o Imposto sobre o Valor Acrescentado (IVA) incluído.
+
+3.º - Nos centros móveis que, à data de entrada em vigor do presente diploma, tenham já iniciado um período de actividade numa das ilhas, mantêm-se os preços a que se refere a Portaria n.º 69/99. de 19 de Agosto, até final do periodo de permanência.
+
+4.º - A presente portaria entra em vigor oito dias após a sua publicação.
+
+Secretaria Regional da Habitação e Equipamentos.
+
+Assinada em 16 de Março de 2001.
+
+O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '736'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/150-1998-31016778
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/150-1998-31016778
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4ada0aa325e6dc583afacc975694a43eae82301d58ce6f0a06373c84aad52cc8
+  source_sha256: 46f05c424435bc89488d6bfa7b3ad13ac7c7313a052286e919aa94b6eaa73cfe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:24Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 150/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf)
+
+A freguesia dos Biscoitos, na ilha Terceira, caracteriza-se por uma larga tradição nos domínios da cultura da vinha e da produção do vinho licoroso vulgarmente designado “verdelho”.
+
+A actividade vitivinicola nos Biscoitos traduz-se numa paisagem de reticulados currais, de pedra solta, meticulosa e pacientemente elaborados ao longo de dezenas e dezenas de anos de árduo e hábil trabalho manual.
+
+A construção dos currais, para além da arrumação da pedra, visava e visa essencialmente a defesa da cultura contra a acção dos ventos e cas ressalgas, criando simultaneamente em torno da videira um microclima de características muito especiais que se repercute positivamente no desenvolvimento vegetativo.
+
+O património natural e edificado característico da zona litoral da freguesia dos Biscoitos reveste-se de elevado interesse público e inestimável valor pelas suas características intrinsecas nomeadamente aos níveis paisagístico, arquitectónico, histórico-cultural, ambiental e agrícola, havendo que o preservar e proteger.
+
+Assim, nos termos da alínea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1- É criddo um grupo de trabalho multidisciplinar encarregado de promover e supervisionar a realização do estudo de salvaguarda do património natural e edificado característico da cultura da vinha dos Biscoitos, na ilha Terceira, propondo a delimitação geográfica da respectiva área, com vista à sua eventual
+
+classificação como “Paisagem Protegida de Interesse Regional” constituído por um representante de cada uma cas seguintes entidades:
+
+a) Direcção Regional do Ambiente, que presidirá;
+
+b) Secretaria Regional da Habitação e Equipamentos;
+
+c) Direcção Regional do Desenvolvimento Agrário;
+
+d) Direcção Regional dos Assuntos Culturais;
+
+e) Direcção Regional do Turismo;
+
+f) Câmara Municipal da Praia da Vitória;
+
+9) Comissão Vitivinicola Regional dos Açores;
+
+h) Confraria do Vinho Verdelho dos Biscoitos.
+
+2 - Os referidos trabalhos deverão estar concluido no prazo de seis meses, contados da publicação da presente resolução e serão elaborados por uma empresa da especialidade a contratar para o efeito.
+
+3- A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Madalena - Pico, 5 de Junho de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

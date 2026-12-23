@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '26'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-002-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-2000-31021671
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/4-2000-31021671
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3fc9da3d20411ef7c44c386b20768a438fc4ff49ec6f490a485042a18af859f5
+  source_sha256: 69dfa204172b440348fbc48deb9dccf710ea5b08d79905d72323187d24f92e50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,41 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:19Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 4/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-002-S0.pdf)
+
+A Portaria n.º 95/97, de 20 de Novembro estabeleceu a atribuição de uma ajuda de $50, por litro de leite as industrias de lacticínios das ilhas de São Miguel, Terceira e Faial, por forma a comparticipar os custos de energia eléctrica inerentes a laboração;
+
+Considerando que se mantêm os pressupostos de atribuição daquela ajuda;
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura, Pescas e Ambiente, no uso dos poderes conferidos pela alinea g) do artigo 227.º da Constituição da Republica Portuguesa e pela alínea z) do artigo 60.º do Estatuto Político Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo único
+
+São alterados os n.º s 2 e 3 da Portaria n.º 95/97, de 20 de Novembro, os quais passam a ter a seguinte redacção:
+
+“2. A ajuda será processada pelo programa 02 - apoio à transformação e comercialização de produtos agropecuários, projecto 01 - transformação e comercialização.
+
+3. Apresente portaria produz efeitos até 31 de Dezembro de 1999.”
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 27 de Dezembro de 1999.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

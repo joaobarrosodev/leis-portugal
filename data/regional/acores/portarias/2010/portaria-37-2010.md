@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1232'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-064-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-064-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-2010-31735993
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-2010-31735993
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-064-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b2ca8198626974dda0a2af06505e3bef16b849906ac8f095931801c16c0ffd40
+  source_sha256: dd4644e3d1fe7eae0d125862934fe74459c575742d94daf5521da987f78f28bb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:41Z'
+  checked_at: '2026-12-23T01:23:29Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 37/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-064-S0.pdf)
+
+A Portaria n.º 30/2004, de 22 de Abril, na redacção dada pela Portaria n.º 37/2010 de 16 de Abril de 2010, regulamenta o método de pesca denominado “pesca com armadilhas” na subárea dos Açores da ZEE Nacional para as embarcações registadas nos portos da Região.
+
+Importa agora, passados mais de seis anos de experiência de gestão destas pescarias, efectuar alguns ajustamentos na regulamentação da pesca com armadilhas de forma a melhor garantir um equilíbrio sustentável das actividades da pesca e, simultaneamente, ordenar a actividade de pesca com estas artes de forma a reforçar as zonas de protecção à pesca artesanal local.
+
+Assim, manda o Governo Regional, através do Subsecretário Regional das Pescas, ao abrigo do disposto nas alíneas b) e d) do artigo 89.º e na alínea d) do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, nas alíneas b), c) e d) do n.º 2 do artigo 4.º do Decreto-Lei n.º 278/87, de 7 de Julho, na redacção dada pelo Decreto-Lei n.º 383/98, de 27 de Novembro, nos artigos 2.º, 3.º e na alínea b) do n.º 1 do artigo 5.º do Decreto Legislativo Regional n.º 27/84/A, de 1 de Setembro, o seguinte:
+
+1. É aditado à Portaria n.º 30/2004, de 22 de Abril, o número 15-A, com a seguinte redacção:
+
+“15-A. O exercício da pesca com armadilhas, na zona compreendida entre a costa e as 6 milhas de distância à costa, é limitado às embarcações de pesca registadas ou com armamento num porto da ilha em causa, sem prejuízo do estabelecido nas alíneas seguintes:
+
+a)O membro do Governo Regional responsável pelas pescas poderá autorizar temporariamente qualquer embarcação de pesca a exercer a actividade de pesca com armadilhas, em zonas entre a costa e as 6 milhas da costa de ilha diferente da do seu porto de registo ou de armamento, em casos bem fundamentados e após audição da associação representativa da frota de pesca da ilha em causa, bem como do Departamento de Oceanografia e Pescas da Universidade dos Açores;
+
+b)A autorização referida na alínea anterior poderá ser concedida desde que a embarcação em causa, tenha a bordo equipamento de monitorização contínua, vulgarmente conhecido por MONICAP ou caixa azul, ou no caso de não dispor daquele equipamento, essa situação não resulte de causas imputáveis ao armador ou mestre ou a falta de condições da própria embarcação para receber o equipamento de monitorização contínua.”.
+
+2. O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional do Ambiente e do Mar.
+
+Assinada a 14 de Abril de 2010.
+
+O Subsecretário Regional das Pescas, Marcelo Leal Pamplona.

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '214'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-012-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/45-2005-31246311
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/45-2005-31246311
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ad585d0f6eb0261bb95a4cd63e158365dcafacc19a15fc17ff68c41cef6489d7
+  source_sha256: 64fbe63d8b4b63b9c5d3cd45fd6cc5fd180aafa1e3e5ff17afd322574e60ad7f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:05Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 45/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-012-S0.pdf)
+
+A reforma intercalar da Política Agrícola Comum (PAC), aprovada no decurso de 2003, introduziu profundas alterações nos vários regimes de ajudas directas aos agricultores.
+
+Considerando que a Comissão Europeia, na sequência destas alterações introduzidas nos vários regimes de ajudas, tenciona também avançar para a revisão dos programas POSEI para as Regiões Ultraperiféricas (RUP’s);
+
+Considerando que a Comissão Europeia, como consta do seu documento 10166/04, de 3 de Junho de 2004, apresentou uma proposta de revisão do Regulamento (CE) n.º 1453//2003 do Conselho, de 28 de Junho de 2001 (POSEIMA), conforme consta do anexo ao seu documento 14126/04, de 3 de Novembro, após algum período de negociações, que foram acompanhadas pela Região Autónoma dos Açores.
+
+Considerando que o Governo Regional entende que deve haver uma estreita articulação entre este e os diferentes parceiros interessados neste processo de revisão, para que seja apresentada uma posição regional forte que traduza a globalidade dos interesses regionais;
+
+Assim, torna-se conveniente a criação de um Grupo de Trabalho que proceda a uma profunda análise da proposta de regulamento e prepare os programas tendentes a aplicar o pacote financeiro do POSEIMA, a apresentar à Comissão Europeia.
+
+A criação do Grupo de Trabalho, e as actividades a desenvolver pelo mesmo, revestem-se de carácter de urgência, uma vez que, após a entrada em vigor do Regulamento, os programas de aplicação das medidas dele constantes deverão ser apresentadas à Comissão no prazo de seis meses.
+
+Assim, nos termos da alínea l) do artigo 60.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Criar um Grupo de Trabalho com o objectivo de elaborar um documento a apresentar ao Governo Regional que:
+
+a) Analise a proposta de revisão/alteração do Regulamento (CE) n.º 1453/2003 do Conselho, de 28 de Junho de 2001 (POSEIMA);
+
+b ) Apresente os programas tendentes a aplicar o novo pacote financeiro do POSEIMA, constante da proposta de Regulamento.
+
+2. O Grupo de Trabalho será composto pelos seguintes elementos:
+
+a) Directora Regional dos Assuntos Comunitários da Agricultura;
+
+b) Director Regional do Comércio, Indústria e Energia;
+
+c) Um representante do Instituto de Alimentação e Mercados Agrícolas;
+
+d) Quatro representantes da Federação Agrícola dos Açores a indicar consoante as seguintes áreas: i. Leite;
+
+ii. Carne de bovino;
+
+iii. Produtos vegetais;
+
+iv. Abastecimento.
+
+3. O Director Regional do Comércio, Indústria e Energia apenas integra o grupo de trabalho na prossecução do objectivo previsto na alínea a) do n.º 1,
+
+4. O Grupo de Trabalho é coordenado pelo Gabinete do Secretário Regional da Presidência, passando para a tutela do Secretário Regional da Agricultura e Florestas com a conclusão do objectivo proposto na alínea b) do n.º 1.
+
+5. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 1 de Março de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

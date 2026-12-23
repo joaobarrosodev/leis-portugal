@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '769'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1991-30944042
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1991-30944042
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 522836f52c358d8a08da4570f66a97c2fb23cde199c4f8a880b82d1c8391ad6c
+  source_sha256: 00a766b10e8713f7953fd45ab0c2a9b1759208bc32e9cf461a396f3256ac86fb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,65 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:39Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 55/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-041-S0.pdf)
+
+Considerando a necessidade de melhorar, face às exigências do mercado, sob o ponto de vista genético, o efectivo produtor de carne da Região; .
+
+Considerando que tal objectivo só pode ser alcançado através da inseminação artificial e da importação de reprodutores de raças puras de aptidão came;
+
+Considerando a necessidade de apoiar financeiramente as referidas aquisições;
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, ao abrigo do disposto na alínea 9) do n.º 1 do artigo 229.º da Constituição, o seguinte:
+
+###### Artigo 1.º — Objecto
+
+É instituido um incentivo financeiro à aquisição de reprodutores machos das raças produtoras de carne, a ser efectuado através das associações agricolas.
+
+###### Artigo 2.º — Beneficiários
+
+Podem beneficiar deste subsídio os produtores que possuam efectivos em vacas superiores a dez unidades.
+
+###### Artigo 3.º — Requisitos
+
+Este subsífio incidirá apenas sobre os reprodutores machos inscritos nos registos genealógicos de origem e pertencentes às raças de aptidão carne.
+
+###### Artigo 4.º — Procedimento
+
+1 - Os produtores devem apresentar os seus pedidos nas respectivas Associações Agrícolas, os quais devem conter os seguintes elementos:
+
+a) Identidade e residência do titular;
+
+b) Indicação da dimensão do efectivo que possui;
+
+c) Declaração em como se compromete a manter o animal na sua exploração por um período mínimo de três anos.
+
+2. As associações agrícolas devem dirigir os seus pedidos ao Secretário Regional da Agricultura e Pescas, neles identificando individualmente os produtores que solicitem o subsídio.
+
+###### Artigo 5.º — Montante e pagamento do subsídio
+
+1. O montante do subsídio corresponderá a 50% do valor de aquisição do animal, nele incluindo o transporte até ao destino.
+
+2. O subsídio será atribuído na sua totalidade contra a apresentação e recibo por parte das associações agrícolas.
+
+Secretaria Regional da Agricultura e Pescas,
+
+Assinada em 18 de Setembro de 1991.
+
+O Secretário Regional da Agricuttura e Pescas, Adolio Ribeiro Lima.

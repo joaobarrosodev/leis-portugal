@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '834'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/51-1999-31021646
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/51-1999-31021646
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ec9a49e1ba759e3e11054eda43e4ed8c56d77769895fe3a98efd07483166685c
+  source_sha256: f4a4aff97a5cf4708357977a299753d316ed26d9cf4effe9819a35eff931fd92
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:17Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 51/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-028-S0.pdf)
+
+A portaria conjunta dos Ministérios da Economia e da Saúde n.º 942/98, de 30 de Outubro, aprova os preços máximos de venda ao público dos meios auxiliares de diagnóstico, nomeadamente das tiras-teste que se destinam à detecção da glicose no sangue e glicose e acetona na urina dos doentes com diabetes.
+
+Considerando que, na Região não existem razões particulares para o estabelecimento de diferentes preços.
+
+Ao abrigo do disposto na atínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo Regional, pelos Secretários Regionais da Economia e da Educação e Assuntos Sociais, o seguinte:
+
+1. Os preços de venda ao publico das tiras-teste para detecção da glicose no sangue e glicose e acetona na urina, são os constantes da Portaria n.º 942/98, de 30 de Outubro.
+
+2. As revisões de preços que ocorrem anualmente, e previstas no ponto 5.º da referida portaria, serão automaticamente aplicadas na Região.
+
+3. Os preços de venda ao público, estiputados para estes produtos quando destinados aos utentes do Serviço Regional de Saúde e Subsistemas, devidamente identificados nos termos legais e que apresentem prescrição médica entrarão em vigor no momento em que a Região aderir ao Programa de Controlo da Diabetes Mellitus.
+
+4.A presente portaria entra em vigor no dia seguinte ao da respectiva publicação.
+
+Secretarias Regionais da Educação e Assuntos Sociais e da Economia.
+
+Assinada em 11 de Junho de 1999.
+
+O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo de Meneses. O Secretário Regional da Economia, Duarte José Botelho da Ponte.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '272'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/112-1981-31002176
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/112-1981-31002176
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d8db37d9412398d2ae697e787b1e524141e4e70c3ab306113f72eea74a37f565
+  source_sha256: 024e197ce93bf74d60905d6758149aeb4787f1e39bf75c2075a5bfb21d1e0456
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:32Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 112/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-038-S0.pdf)
+
+Considerando que o quadro do pessoal da Secretaria Regional do Equipamento Social, anexo ao Decreto Regulamentar Regional n.º 41 81 A, de 12 de Agosto, não se encontra ainda preenchido e não possuindo aquela Secretaria Regional, no seu quadro. assessores nem um número suficiente de técnicos superiores principais e, por consedt ee e eme
+
+guinte, para proceder à nomeação de Chefes de Divisão, não é possível dar cumprimento ao disposto na alinea b), do número 2, do artigo 2.º, do Decreto Regional n.º 9:80 A, de 5 de Abril;
+
+O Govemo resolve:
+
+É alargada a área de recrutamento para cs lugares de Chetes de Divisão de Hidráulica e de Estradas, da Direcção de Serviços de Obras Públicas e de Chefe de Divisão do.
+
+Equipamento Social de S.Jorge, todos da Direcção Regio nal de Obras Públicas e Equipamento, aos técnicos superiores de 1.º classe, do quadro do pessoal da Secretaria Regional do Equipamento Social, nos termos do número 4, do artigo 2.º, do Decreto Regional n.º 9.80.A, de 5 de Abril,
+
+Aprovado em Conselho, em 24 de Setembro de 1981.
+
+Presidência do Governo, 29 de Setembro de 1981. — O Presidente do Governo Regional, João Bosco Mota Amaral.

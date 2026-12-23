@@ -18,17 +18,16 @@ official_date: '2019-12-19'
 publication_date: '2019-12-30'
 publication:
   gazette: Jornal Oficial dos Açores
-  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 154/2019, de 2019-12-30, Pág. 3508 - 3509
-  number: 154/2019
+  reference: JORNAL OFICIAL DOS AÇORES - 1.ª SÉRIE, Nº 154, de 2019-12-30, Pág. 3508 - 3509
+  number: '154'
   series: I
   supplement: null
   pages: 3508-3509
-  pdf_url: null
+  pdf_url: https://files.diariodarepublica.pt/bases_especiais/legacor/2019/12/30/127728211.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
-notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+notes: []
 language: por
 version:
   kind: original
@@ -49,18 +48,18 @@ source:
   metadata_url: null
   content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/138-2019-127728211
   consolidated_url: null
-  retrieved_at: '2026-10-23T19:08:32Z'
+  retrieved_at: '2026-12-23T01:21:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b6c8c35c36d6bfe6782d263a20ce8adaece18d184fde3294e180368f2441c040
+  source_sha256: 2eb0eb74a97e5d8dc8a48f3f8cce165bb42e342a7c38f450f730fbce867968e5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
   collector_version: 0.1.0
   generated_by: leis-portugal collect dre
-  generated_at: '2026-10-23T19:08:32Z'
+  generated_at: '2026-12-23T01:21:48Z'
   notes: null
 reuse:
   status: permitted
@@ -76,15 +75,36 @@ article_structure:
   extraction_method: Classes de parágrafo do TextoFormatado do DRE
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Markdown convertido do HTML TextoFormatado do DRE; o conteúdo-fonte é identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:32Z'
+  checked_at: '2026-12-23T01:21:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Sem TextoFormatado; usado o texto simples do DRE.
   errors: []
 ---
 
 # Resolução n.º 138/2019
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+Resolução do Conselho do Governo n.º 138/2019 de 30 de dezembro de 2019
+
+Considerando que tem vindo a aumentar o número de serviços no domínio do transporte de doentes em ambulância nas suas diversas vertentes;
+
+Considerando que para dar resposta a tais solicitações, as Associações Humanitárias de Bombeiros Voluntários têm necessidade de afetar mais meios humanos a este tipo serviço;
+
+Considerando que esse reforço de meios implica um esforço financeiro adicional para as Associações Humanitárias de Bombeiros Voluntários, que importa atender na comparticipação financeira concedida pelo Governo Regional;
+
+Considerando ainda que são as Associações Humanitárias de Bombeiros Voluntários da Região, maioritariamente, asseguram o transporte terrestre de doentes em ambulância e que o Governo Regional comparticipa financeiramente, através do Serviço Regional de Proteção Civil e Bombeiros dos Açores (SRPCBA), os encargos com as remunerações dos tripulantes de ambulância;
+
+Assim, nos termos das alíneas a) e d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1 - Alterar os montantes da comparticipação mensal destinada a fazer face aos encargos da emergência médica pré-hospitalar e evacuação médica entre unidades de saúde constantes do anexo I à Resolução do Conselho do Governo n.º 94/2014, de 29 de maio, nos termos definidos no quadro anexo à presente resolução, da qual faz parte integrante.
+
+2 - A presente resolução produz efeitos a 1 de julho de 2019.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 19 de dezembro de 2019. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+Anexos
+Anexo 1
+
+[Aceder ao PDF]

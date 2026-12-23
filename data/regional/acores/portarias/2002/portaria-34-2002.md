@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '442'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-2002-31081251
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/34-2002-31081251
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7358b78b13f22c5eb2687dacbaa0af2d1d3ecb989ea5bf27709b85fb654ef024
+  source_sha256: 934e210111b31ebb1c93af1af0806f81145097f79f0516152d38b4d5d904109c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:32Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 34/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf)
+
+Pelo Despacho Normativo n.º 24/2001, de 26 de Abril foi aprovado o Regulamento de Gestão Administrativa e Pedagógica de Alunos, regulando todos os aspectos referentes à matrícula, inscrição, transferência e procedimento administrativo a seguir nos processos de avaliação. Embora tal regulamento se destine ao sistema público de educação e ensino, ele deve ser aplicado naquelas matérias que envolvam a transferência de alunos entre ele e as escolas do sector particular e cooperativo e nos aspectos referentes a avaliação que devam ter um carácter comum a todo o sistema educativo.
+
+Por outro lado, nas situações em que os estabelecimentos funcionem em regime de paralelismo pedagógico, devem ser aplicados, embora com as devidas adaptações, as mesmas normas gerais de funcionamento, pelo que se torna necessário estender a esses estabelecimentos a aplicação daquele Regulamento.
+
+Também no que respeita ao apoio social aos alunos, não se justifica a manutenção de uma quota de bolsas de estudo, já que através da aplicação das reduções resultantes dos contratos simples ou de associação, nos termos estabelecidos pelo Decreto-Lei n.º 553/80, de 21 de Novembro, se generalizou o regime de redução de mensalidades e propinas.
+
+Assim, em execução do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 15/2001/A, de 4 de Agosto, manda o Governo Regional, pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+1. OdispostonoRegulamentodeGestãoAdministrativa e Pedagógica de Alunos, aprovado pelo Despacho Normativo n.º 24/2001, de 26 de Abril, aplica-se, com as necessárias adaptações, aos estabelecimentos de ensino particular e cooperativo que funcionem em regime de paralelismo pedagógico.
+
+2. São revogados o Despacho Normativo n.º 23/80, de 8 de Abril, o Despacho Normativo n.º 35/80, de 27 de Maio, o Despacho Normativo n.º 23/81, de 19 de Maio, e o Despacho Normativo n.º 10/83, de 1 de Março.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 22 de Março de 2002 .
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses.

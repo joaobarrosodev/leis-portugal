@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '816'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/123-2001-31066212
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/123-2001-31066212
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ab25257c1c0cf1ed51adb64c7803c09c7c852effacb2fc51300cb64d8c6e9073
+  source_sha256: 96eb06a7a9b598c5bbdb1afa99658b4eed127bc69fa0a7c45193a71ecb27ac9b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:00Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 123/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-037-S0.pdf)
+
+Considerando que o Governo Regional, através da Resolução n.º 118/2001, de 8 de Agosto, autorizou a Secretaria Regional dos Assuntos Sociais a recorrer a um procedimento por ajuste directo com consulta a cinco entidades e com dispensa de contrato escrito para a empreitada de reparação e remodelação do Centro de Saúde da Calheta.
+
+Considerando que foram cumpridos todos os trâmites legais para que se possa proceder à adjudicação da referida empreitada.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, da alínea e) do n.º 1 do artigo 10.º do Decreto Legislativo Regional n.º 8/2001/A, de 21 de Maio, da alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 8/2001/A, de 4 de Julho, e da alínea a) do n.º 1 do artigo 2.º do Decreto-Lei n.º 200/2000, de 1 de Setembro, o Governo Regional resolve o seguinte:
+
+1. Autorizar a adjudicação da empreitada de reparação e remodelação do Centro de Saúde da Calheta – São Jorge, ao concorrente V. F. Construções, Lda., pelo valor de 42 285 355$, acrescido de IVA à taxa legal em vigor, no montante de 5 074 243$ perfazendo o encargo global de 47 359 597$, e pelo prazo de execução de seis meses.
+
+2. Autorizar a seguinte repartição de encargos (IVA incluído), por anos económicos:
+
+- 2001 – 19 880 000$00 (99 161 )
+
+- 2002 – 137 066 (27 479 200$00)
+
+3. A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 30 de Agosto de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '177'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-1981-30994547
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/30-1981-30994547
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0af40ab8ad84c73b49b9a3ba3b01171014beb6f8b6f8eab0a6788509a0fc30a6
+  source_sha256: 278778e4a6458bc7187309e7cfc1c55a1339d723bf2c23cf74d08c82b0efe258
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,167 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:37Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 30/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-025-S0.pdf)
+
+Em concorrência das resoluções tomadas pelo Governo Regional sobre a cedência de terrenos e materiais, torna-se necessário regulamentar as mesmas.
+
+Assim:
+
+Manda o Governo Regional, através da Secretaria Regional do Equipamento Social o seguinte:
+
+Artigo 1º — 1 — A classificação dos interessados para à , cedência de terrenos e materiais, resulta da pontuação e coeficientes constantes do mapa anexo ao presente
+
+diploma;
+
+2— Dentro de cada situão, o número de pontos é multiplicado pelo respectivo coeficiente, sendo a classificação do interessado obtida através da soma total de pontos obtidos.
+
+Artigo 2º — 1 — Os interessados serão classificados por ordem decrescente de pontos obtidos;
+
+2 — No vaso de empate entre os interessados que obtenham a mesma pontuação, atender-se-á, em primeiro lugar,
+
+ao menor rendimento por cabeça e, em
+
+seguida à menor idade do concorrente.
+
+O Secretário Regional do Equipamento Social, João Bernardo Pacheco Rodrigues.
+
+ANEXO
+
+Mapa de classificação
+
+1 — Falta de habitação e condições de habitabilidade da residência actual
+
+1.1 — Tipo de alojamento:
+
+Falta de habitação ou alojamento em construção abãrracada .......
+
+Em prédio ou moradia
+
+Moto o
+
+Locação ....
+
+Locação e com
+
+Ocupação precária .. .
+
+Habitação de função, alojamento de porteiro
+
+ou simila:
+
+Sublocação
+
+Coabitação com a famíl
+
+1.3 — Condições higiênicas da habit:
+
+Sem esgoto
+
+Sem água ...
+
+Sem'retrete .
+
+Sem banheira ou chuveiro
+
+Sem electricidade .........
+
+1,4 — Tempo de residência no concelho:
+
+Menos de um ano ..
+
+De um a cinco anos
+
+Mais de cinco anos
+
+2 — Situação do agregado tamiliar:
+
+2.1 — Tempo de constituição da famíli Menos de cinco anos
+
+De cinco a dez ano:
+
+Mais de dez anos
+
+2.2 — Grupos etários dos concorrentes:
+
+Menos de 36 anos .
+
+De 36 a 45. anos
+
+Mais de 45 anos
+
+2.3 — Filhos residentes:
+
+Por cada filho .......... remeter
+
+2.4 — Ascendentes residentes:
+
+Ascendentes residentes a cargo do concorrente wo loÕjãjloã Jo
+
+3 — Rendimento do agregado familiar
+
+3.1 — Rendimento mensal (x) por cabeça, do agregado familiar em percentagem do salário mínimo nacional:
+
+Menos de 12,5% ..
+
+De 12,5% a 20%
+
+De 20% a 30%
+
+De 30% a 40%
+
+De 40% a 55%
+
+De 55% a 75%
+
+De 75% a 100%
+
+Mais de 100% ..
+
+SN Aa o
+
+Do ts qu qo qa q (o
+
+3.2 — Relação renda — rendimento:
+
+Menos de 14% ..
+
+De 14% a 20%
+
+De 20% a 30%
+
+Mais de 30% ....
+
+nnnl
+
+4. — Situações especiais devidamente justificadas
+
+4.1 — Problemas de saúde com carácter permanente:
+
+Situações de deficiência física ou mental ...........
+
+(x) De valor igual a 1/12 do rendimento anual do agregado familiar.
+
+ropprovado em Conselho do Governo de 21 de Maio de
+
+Secretaria Regional do Equipamento Social, 21 de Maio de 1981. — O Secretário Regional do Equipamento Social, João Bernardo Pacheco Rodrigues.
+
+EEE DP O O O LLCLSEYESETETT—TT
+
+ao do ea e a sa a aaa die a A ie SA 1
+
+w

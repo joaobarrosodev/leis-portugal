@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '76'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-004-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-2003-31139211
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-2003-31139211
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0528c0191174703186eafe424188f52bbb23143ab918996921f12a4aa481b89d
+  source_sha256: ac9a42da65fdf274f4d50eb9a285fe89d0310dcab4febbaa8e1b5beda6d6fb2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:43Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 3/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-004-S0.pdf)
+
+Os quadros de escola e de zona pedagógica de pessoal docente devem ser revistos anualmente, de forma a permitir um correcto ajustamento do número de lugares à satisfação das necessidades de pessoal nas escolas.
+
+Torna-se, pois, necessário proceder a alguns reajustamentos nos níveis, ciclos e grupos de docência, de forma a dotar as escolas e as zonas pedagógicas dos lugares dos quadros, de acordo com o número de alunos e de horários completos previstos para o ano escolar 2003/2004.
+
+Por outro lado, para o caso específico dos Conservatórios Regionais, e tendo em conta o Acordão n.º 345/2002, de 10 de Outubro, foram igualmente reajustados os quadros do ensino vocacional da música, com base nos mesmos critérios.
+
+Assim, em execução do disposto no n.º 2 do artigo 5.º e no n.º 4 do artigo 6.º do Regulamento de Concurso de Pessoal Docente, aprovado pelo Decreto Regulamentar Regional n.º 1-A/2000/A, de 3 de Janeiro, alterado pelo Decreto Regulamentar Regional n.º 4-A/2002/A, de 21 de Janeiro, manda o Governo Regional pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+1. Os quadros de escola de pessoal docente da Educação Pré-Escolar, e dos Ensinos Básico, Secundário e Artístico, são os constantes dos mapas I, II, III, IV, V, VI, VII, VIII, XII e XIII anexos à presente portaria, da qual fazem parte integrante.
+
+2. O número de lugares de cada um dos quadros de zona pedagógica da Educação Pré-Escolar e dos Ensinos Básico, Secundário e Artístico consta dos mapas IX, X e XI, anexos à presente portaria, da qual fazem parte integrante.
+
+3. A nomeação do pessoal docente nos quadros a que se referem os números anteriores, far-se-á nos termos do disposto no Regulamento de Concurso do Pessoal Docente, aprovado pelo Decreto
+
+Regulamentar Regional n.º 1-A/2000/A, de 3 de Janeiro, alterado pelo Decreto Regulamentar Regional n.º 4-A/2002/A, de 21 de Janeiro.
+
+4. São revogadas as Portarias n.º 3/2002 e n.º 111//2002, respectivamente de 17 de Janeiro e 12 de Dezembro, e o Despacho Normativo n.º 92/2000, de 1 de Junho.
+
+5. A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 14 de Janeiro de 2003.
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses.
+
+MAPA
+
+IV
+
+-
+
+Quadros
+
+de
+
+Escola

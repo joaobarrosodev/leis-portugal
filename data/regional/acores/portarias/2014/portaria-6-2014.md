@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '185'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-015-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-2014-31984112
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/6-2014-31984112
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 309781d0fc313b9aed3f9cc9446c7d77a97bc641201caef950e9742cfa5d2efe
+  source_sha256: 56ca80c7292617304df96cbeabdd93d15034da519316981ba787eb954bba0305
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:16Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 6/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-015-S0.pdf)
+
+Nos termos das disposições conjugadas do artigo 4.º do Regulamento de Concurso de Pessoal Docente da Educação Pré-Escolar e Ensinos Básico e Secundário, aprovado pelo Decreto Legislativo Regional n.º 22/2012/A, de 30 de maio, retificado pela Declaração de Retificação n.º 39/2012, de 17 de junho, com as alterações que lhe foram introduzidas pelo artigo 36.º do Decreto Legislativo Regional n.º 2/2013/A, de 22 de abril, e artigos 42.º, 43.º e
+
+44.º todos do Estatuto da Carreira de Pessoal Docente da Região Autónoma dos Açores, aprovado pelo Decreto Legislativo Regional n.º 21/2007/A, de 30 de agosto, alterado e republicado pelos Decretos Legislativos Regionais n.º 4/2009/A e n.º 11/2009/A, respetivamente de 20 de abril e de 21 de julho, os quadros de pessoal docente das unidades orgânicas do sistema educativo regional público devem ser revistos de forma a permitir o ajustamento do número de lugares à satisfação das necessidades permanentes.
+
+Face à evolução do número de alunos e à entrada em funcionamento, a partir do ano escolar de 2011/2012, da EBI de Ponta Garça e EBI Francisco Ferreira Drummond, e a partir do ano escolar 2012/2013, dos 2.º e 3.º Ciclos do Ensino Básico na EBI de Água de Pau, bem como ao elevado número de candidaturas aos concursos de pessoal docente da Região nos últimos anos, muito superior às vagas disponíveis para os diversos grupos, verifica-se a necessidade de proceder a alguns reajustamentos dos lugares de quadro existentes.
+
+O presente ajustamento é efetuado, também, por redistribuição e extinção dos lugares do quadro existentes diminuindo assim o total de lugares no âmbito global dos diversos quadros existentes.
+
+Assim:
+
+Manda o Governo Regional, pelo Secretário Regional da Educação, Ciência e Cultura, nos termos do disposto no n.º 2 do artigo 4.º do Regulamento de Concurso do Pessoal Docente da Educação Pré-Escolar e Ensinos Básico e Secundário, aprovado pelo Decreto Legislativo Regional n.º 22/2012/A, de 30 de maio, retificado pela Declaração de Retificação n.º 39/2012, de 17 de junho, com as alterações que lhe foram introduzidas pelo artigo 36.º do Decreto Legislativo Regional n.º 2/2013/A, de 22 de abril, e no n.º 2 do artigo 43.º do Estatuto da Carreira Docente, aprovado pelo Decreto Legislativo Regional n.º 21/2007/A, de 30 de agosto, alterado e republicado pelos Decretos Legislativos Regionais n.ºs 4/2009/A e 11/2009/A, respetivamente de 20 de abril e 21 de julho, o seguinte:
+
+1. Os quadros de escola de pessoal docente da Educação Pré-Escolar e dos Ensinos Básico, Secundário e Artístico são os constantes dos mapas I, II e III, anexos à presente Portaria, da qual fazem parte integrante.
+
+2.O número de lugares do Quadro Regional da Educação Moral e Religiosa Católica, consta do mapa IV, anexo à presente Portaria, da qual faz parte integrante.
+
+3.A integração do pessoal docente nos quadros a que se refere o n.º 1 da presente Portaria faz-se nos termos do disposto no Regulamento de Concurso do Pessoal Docente, aprovado pelo Decreto Legislativo Regional n.º 22/2012/A, de 30 de maio, retificado pela Declaração de Retificação n.º 39/2012, de 17 de junho, com as alterações que lhe foram introduzidas pelo artigo 36.º do Decreto Legislativo Regional n.º 2/2013/A, de 22 de abril.
+
+4.São revogadas as Portarias n.º 14/2012, de 26 de janeiro e 4/2009, de 23 de janeiro.
+
+5.A presente Portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Educação, Ciência e Cultura.
+
+Assinada a 30 de janeiro de 2014.
+
+O Secretário Regional da Educação, Ciência e Cultura, Luíz Manuel Fagundes Duarte.

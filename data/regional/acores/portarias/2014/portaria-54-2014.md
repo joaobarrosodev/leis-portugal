@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: 1603-1605
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-093-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-093-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/54-2014-59004079
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/54-2014-59004079
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-093-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:21Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 54d0225ac979562678c336d9a04d9431ac5b49c60e35d31396a9cca30a18ff12
+  source_sha256: 92a5c7b716e1ada8d7fd6aa6e598f8583ffdca71fd43db64de0fefadc8dc1048
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +73,85 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:21Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 54/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-093-S0.pdf)
+
+Considerando que interessa atualizar o regime de certificação e controlo das situações de incapacidade temporária para o trabalho, por motivo de doença, no âmbito dos serviços de saúde e de segurança social;
+
+Considerando que a justificação de faltas pode ser atestada por médico em regime privado, mas que o abono da prestação social depende da apresentação de certificado de incapacidade temporária emitido por médico do Serviço Regional de Saúde (SRS);
+
+Manda o Governo Regional, pela Secretária Regional da Solidariedade Social e pelo Secretário Regional da Saúde, nos termos da alínea d) do artigo 9.º e da alínea a) do artigo
+
+10.º do Decreto Regulamentar Regional n.º 12/2014/A, de 24 de julho, o seguinte:
+
+###### Artigo 1.º — Alteração à Portaria n.º 45/2011, de 17 de junho
+
+Os artigos 2.º e 3.º da Portaria n.º 45/2011, de 17 de junho, passam a ter a seguinte redação:
+
+“Artigo 2.º
+
+Certificado de incapacidade temporária para o trabalho (CIT)
+
+Para efeitos da presente portaria, entende-se por CIT a declaração de médico do Serviço Regional de Saúde (SRS), para efeitos de abono da prestação social, atestando que um beneficiário se encontra incapacitado, por motivo de doença e por um período determinado, de exercer atividade profissional.
+
+Artigo 3.º
+
+Concessão do CIT
+
+1.A certificação de incapacidade temporária para o trabalho é efetuada pelo médico do SRS, em impresso de modelo oficial, designado por CIT, com base em ato médico de verificação da situação de doença, e é fundamentado nas informações constantes da ficha clínica relacionadas com a mesma.
+
+2. O CIT é concedido com fundamento nas seguintes situações:
+
+a) Doença natural;
+
+b) Doença resultante de acidente (doença direta);
+
+c) Decreto-Lei n.º 28/2004, de 4 de fevereiro (art.16.º, n.º 3);
+
+d) Assistência a familiares doentes;
+
+e) Doença profissional;
+
+f) Acidente de trabalho;
+
+g) Gravidez de risco clínico;
+
+h) Código do Trabalho (artigo 38.º).
+
+3. O CIT é emitido em triplicado, destinando-se um exemplar a ser entregue pelo utente aos serviços de segurança social, outro à entidade patronal, devendo o utente manter em sua posse, para referência própria e para apresentação aos serviços de saúde, o terceiro exemplar.
+
+4. O CIT é enviado pelos serviços de saúde, por via eletrónica, para os serviços de segurança social.
+
+5. O modelo do CIT é o constante do anexo à presente portaria, da qual faz parte integrante.”
+
+###### Artigo 2.º — Modelo do CIT
+
+O modelo do CIT constante do anexo à Portaria n.º 65/2012, de 20 de junho, é substituído pelo modelo constante do anexo á presente portaria, da qual faz parte integrante.
+
+###### Artigo 3.º — Entrada em vigor
+
+A presente portaria entre em vigor no dia 1 de setembro de 2014.
+
+Secretarias Regionais da Solidariedade Social e da Saúde.
+
+Assinada em 30 de julho de 2014.
+
+A Secretária Regional da Solidariedade Social, Andreia Martins Cardoso da Costa. - O Secretário Regional da Saúde, Luís Mendes Cabral.
+
+Anexo

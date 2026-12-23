@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1251'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-082-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-082-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/78-2011-31804141
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/78-2011-31804141
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-082-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0d4b24114718f54379a14ea34710285868d8625b4d745022d4e437ce67bbdecd
+  source_sha256: 55b153527a72d4865274adf2fcc7293bf3320064e4af3441ef139a2578fdd36d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:40Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 78/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-082-S0.pdf)
+
+Considerando que, pela Resolução do Conselho de Governo Regional n.º 33/2009, de 11 de Fevereiro de 2009, foram delegadas competências no Secretário Regional da Ciência, Tecnologia e Equipamentos para, entre outros actos, autorizar o lançamento do concurso público internacional para a prestação de serviços de transporte público colectivo regular de passageiros, na ilha das Flores, aprovar as peças do procedimento, proceder à adjudicação e autorizar a despesa inerente ao contrato, independentemente do seu valor;
+
+Considerando que, por despacho do Secretário Regional da Ciência, Tecnologia e Equipamentos, de 3 de Abril de 2009, foi autorizado o lançamento do Concurso Público Internacional n.º 3/DRETT/2009, com vista à adjudicação da prestação de serviços anteriormente referida, e aprovadas as peças desse procedimento;
+
+Considerando que, por despacho do Secretário Regional da Ciência, Tecnologia e Equipamentos, de 27 de Janeiro de 2010, a aludida prestação de serviços foi adjudicada à União de Transportes dos Carvalhos, Lda.;
+
+Considerando que o contrato de prestação de serviços de transporte público colectivo regular de passageiros, na ilha das Flores, com o n.º 13/2010/DRETT, foi outorgado entre a Região Autónoma dos Açores, através da Secretaria Regional da Ciência, Tecnologia e Equipamentos, e a União de Transportes dos Carvalhos, Lda., em 30 de Março de 2010;
+
+Considerando que o contrato n.º 13/2010/DRETT, de 30 de Março de 2010, foi visado pela Secção Regional dos Açores do Tribunal de Contas, em 12 de Abril de 2010;
+
+Considerando que a Região Autónoma dos Açores pretende prosseguir com o referido contrato, que se encontra em execução, através do Fundo Regional dos Transportes (FRT), o que implica operar uma modificação subjectiva do contrato por substituição do contraente público;
+
+Considerando que a cessão da posição contratual pelo contraente público está prevista nos artigos 316.º e 324.º do Código dos Contratos Públicos, aprovado Decreto-Lei n.º 18/2008, de 29 de Janeiro;
+
+Considerando que o FRT, nos termos do Decreto Legislativo Regional n.º 5/90/A, de 16 de Maio, regulamentado pelo Decreto Regulamentar Regional n.º 31/90/A, de 29 de Setembro, é um organismo dotado de personalidade jurídica e de autonomia administrativa e financeira, com capacidade para o exercício dos direitos e para o cumprimento das obrigações decorrentes do contrato n.º 13/2010/DRETT, de 30 de Março de 2010.
+
+Assim, nos termos do disposto nas alíneas a), d), e) e h) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, na alínea g) do n.º 1 do artigo 2.º do
+
+Decreto Legislativo Regional n.º 5/90/A, de 16 de Maio, e nos artigos 316 e 324.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, o Conselho do Governo resolve:
+
+1. Autorizar a cessão da posição contratual da Região Autónoma dos Açores para o Fundo Regional dos Transportes no contrato n.º 13/2010/DRETT, de 30 de Março de 2010, relativo à prestação de serviços de transporte público colectivo regular de passageiros, na ilha das Flores.
+
+2. Pela cessão da posição contratual referida no número anterior, o Fundo Regional dos Transportes sucederá à Região Autónoma dos Açores no contrato n.º 13/2010/DRETT, de 30 de Março de 2010, sendo transmitidos àquele todos os direitos e obrigações decorrentes desse contrato.
+
+3. Conferir ao Secretário Regional da Ciência, Tecnologia e Equipamentos os poderes necessários para, em nome e representação da Região Autónoma dos Açores, aprovar a minuta do contrato de cessão da posição contratual, proceder à sua outorga e promover o consentimento da União de Transportes dos Carvalhos, Lda., co-contratante no contrato n.º 13/2010/DRETT, de 30 de Março de 2010.
+
+4. A presente resolução produz efeitos no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas – São Jorge, em 23 de Maio de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

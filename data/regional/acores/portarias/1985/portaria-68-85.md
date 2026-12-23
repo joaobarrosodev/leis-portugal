@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '621'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-041-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-1985-30988931
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/68-1985-30988931
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3de2ff76945151fd56466d243fcb378080d72b9905582afcaee889764c811eb5
+  source_sha256: 5c81e0822a9f684d966d569374c21ad7deacd0ebeb229e466a0e063e4331d061
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:26Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 68/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-041-S0.pdf)
+
+A Direcção Regional de Saúde está a proceder à revisão das tabelas aplicáveis aos Acordos com entidades privadas para a prestação de cuidados de saúde.
+
+Considerando que se trata de um trabalho moroso, já que implica a alteração, em algumas tabelas, do valor numérico atribuível a cada exame,
+
+Considerando que a última actualização do valor do acto médico e custo técnico se reportam, respectivamente, a 1 de Junho de 1982 e 1 de Janeiro de 1981:
+
+Assim,
+
+Usando das faculdades conferidas pelo Estatuto da Região Autónoma dos Açores — Lei nº. 38/80, de 5 de Agosto;
+
+Manda o Governo Regional pelos Secretários Regionais das Finanças e dos Assuntos Sociais:
+
+1 — É actualizado com carácter transitório o valor atribuído ao Acto Médico — K1 e Custo Técnico
+
+— K2, para 90800 e 75800. respectivamente
+
+2 — A aplicação transitória do aumento referido no número anterior. não é extensiva à assistência prestada na área de Medicina Física e de Reabilitação.
+
+3 — A presente Portaria entra em vigor a partir do dia 1 do mês de Agosto de 1985.
+
+Secretarias Regionais das Finanças e dos Assuntos Sociais, 1 de Agosto de 1985. — O Secretário Regionia! das Finanças, Álvaro Cordeiro Dâmaso. — O Secretario Regional dos Assuntos Sociais, Carlos Henrique da Costa Neves.

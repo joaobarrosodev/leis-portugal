@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '147'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/50-1985-30976407
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/50-1985-30976407
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9bb26e89e2a687bb3ae77fe00cc4c84bacd2bfdf72b1e77be405c241ab88b2f6
+  source_sha256: 52abecbadc69f6045ecdf11c0af9533d471bbdbda9d5d734caa11f759084025b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,27 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:39Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 50/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-017-S0.pdf)
+
+Considerando que pela resolução nº. 80/82 de 17 de Agosto, publicada no Jornal Oficial nº. 30 — | Série, deliberou o Governo Regional comparticipar até 50% o custo das obras de construção das novas igrejas destinadas a substituir as destruídas pelo Sísmo de 1 de Janeiro de 1980:
+
+Considerando que pela Resolução nº. 75/80 de 12 de Agosto, publicada no Jornal Oficial nº. 27 — | Série. o Governo Regional deliberou comparticipar em 50% o custo das obras de reparação e reconstrução das igrejas danificadas pelo sismo.
+
+Autorizo a concessão, no âmbito da aplicação do correspondente programa da Secretaria Regional da Educação e Cultura, de um fundo de maneio, no valor de 15.000 contos. a conceder ao dono das obras. Diocese de Angra do Heroismo, para fazer face ao pagamento de 50% do seu custo e à liquidação dos honorários devidos pela elaboração de projectos de execução das novas igrejas. bem como dos estudos de recuperação das igrejas danificadas pelo Sismo.
+
+Aprovada em Conselho do Governo, 3 de Maio de 1985. — O Presidente do Govemo Regional, João Bosco Mota Amaral.

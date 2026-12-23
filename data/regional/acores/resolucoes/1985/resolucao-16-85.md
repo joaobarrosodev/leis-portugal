@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '33'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-1985-30970694
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-1985-30970694
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9711daec11ca6cf26912272f345ec7afe4211a17533afcdde783e980c317fb80
+  source_sha256: d3e6cbd2ddeee176fc178369e9153bb303d82650e25442f0461ca884fb169001
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:09Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 16/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-007-S0.pdf)
+
+Ao abrigo do disposto no artigo 229º alinea d) da Constituição e do Decreto-Lei nº 171/83, de 2 de Maio, e em execução dos artigos nºs 10, nº 1 e 14, nº |, do Decreto-Lei nº 845/76, de Il de Dezembro, o Governo Regional resolve declarar a utilidade pública urgente das parcelas necessárias um Conjunto Habitacional na freguesia de Ponta Garça, concelho de Vila Franca do Campo, incluidas na área referenciada na planta anexa, autorizando a Secretaria Regional do Equipamento Social a tomar posse administrativa das mesmas já que tal acto se considera indispensável à concretização imediata da citada obra.
+
+Aprovada em Conselho, em 7 de Fevereiro de 1985.
+
+— O Presidente do Governo Regional. João Bosco Mota Amaral.
+
+-
+
+--
+
+PRA
+
+ERRO
+
+,
+
+AM:
+
+Em ) . 2...
+
+ÁREA A DECLARAR
+
+- CONANTO HABITACIONAL
+
+PONTA GARÇA | pe
+
+que
+
+FEV 86/1200 DECLARAÇÃO DE UTILIDADE PÚBLICA UBSTIT VERIE TOS, TC Z/ Boo
+
+[o eta Iuana. TÃAO
+
+1 1 , » - .

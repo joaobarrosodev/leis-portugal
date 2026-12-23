@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '270'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/79-1986-30969049
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/79-1986-30969049
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 01c93b4dbba74860d75508f41817b2838610ebc2cb89fee4062b4cdd11b8baf3
+  source_sha256: dcc88f2d2e06e62d4966fbcab288f8706e739f93b15fbb28cfe4ed5e7c27c9c6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:02Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 79/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-019-S0.pdf)
+
+Nos termos do artigo 2.º do Decreto Regulamentar Regiogal n.º 20/85/A, de 21 de Dezembro, e por proposta dos Secretários Regionais das Finanças e da
+
+tutela respectiva, o Govemo resolve:
+
+1. Aprovar os orçamentos privativos para 1986 dos seguintes organismos dotados de autonomia administrativa e financeira:
+
+(contos)
+
+RECEITA DESPESA
+
+ORGANISMOS ORÇAMENTO
+
+CORRENTE CAPITAL CORRENTE CAPITAL
+
+Junta Autónoma do Porto de
+
+Ponta Delgada 1º suplenentar 26 000 - 21 000 5 000 Junta Autónoma do Porto da
+
+Horta 1? suplementar 10 2 500 1510 1000 Serviços Sociais da Universi
+
+dade dos Açores ordinário 115 000 5 000 15 000 5 000
+
+——— a
+
+2. Aprovar os orçamentos privativos para 1986 dos seguintes estabelecimentos e serviços de saúde:
+
+. (contos)
+
+RECEITA
+
+PESA
+
+ESTABELECIMENTO ORÇAMENTO DESPES
+
+FUNDOS PRÓPRIOS FUNDOS ALHEIOS TOTAL
+
+Hospital de Ponta Delgada ordinário 893 770 73 000 966 770
+
+Serviços Médico-Sociais
+
+de Angra do Herofsmo ordinário 623 770 32 400 656 170
+
+—|l]DDwN
+
+Aprovada em Conselho. Ponta Delgada, 2 de Maio Bosco Mota Amaral.
+
+de 1986. — — O Presidente do Govemo Regional, Joao
+
+DA a

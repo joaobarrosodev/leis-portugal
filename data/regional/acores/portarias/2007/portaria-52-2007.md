@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1264'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2007-033-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-2007-31421355
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/52-2007-31421355
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2007-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: db401fac118d0a0389006e9e109638eda76ee5b3b5bc3faefb1916f5f668303f
+  source_sha256: 250a08c130368e84213e8bfc207290eab2a1b3d9dbb887d1fca88ac9ee20eecd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,75 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:19Z'
+  checked_at: '2026-12-23T01:23:25Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 52/2007
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2007-033-S0.pdf)
+
+Considerando a Portaria n.º 781-A/2007, de 16 de Julho aprovada pelo Ministro da Saúde que altera os anexos II e III da Portaria n.º 567/2006, de 12 de Junho, alterada pela Portaria n.º
+
+110-A/2007 de 23 de Janeiro, que define os preços da interrupção da gravidez, quer medicamentosa, quer cirúrgica, em ambulatório ou em internamento, adequando-os às novas exigências e especificidades da interrupção da gravidez por opção da mulher;
+
+Considerando que se torna assim necessário, fixar na Região a tabela de preços a praticar aos subsistemas de saúde ou quaisquer outras entidades públicas ou privadas responsáveis;
+
+Considerando o disposto na Portaria n.º 37/2005, de 28 de Abril, actualizada pela Portaria n.º 18/2007, de 29 de Março;
+
+Assim, nos termos do n.º 1 do artigo 30.º do Decreto Legislativo Regional n.º 28/99/A, de 31 de Julho, alterado pelo Decreto Legislativo Regional n.º 2/2007/A, de 24 de Janeiro manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional dos Assuntos Sociais, o seguinte:
+
+###### Artigo 1.º — Âmbito
+
+A presente portaria estabelece os preços a cobrar aos subsistemas de saúde ou quaisquer outras entidades públicas ou privadas responsáveis, no que se refere à interrupção da gravidez.
+
+###### Artigo 2.º — Interrupção da gravidez em ambulatório até às 10 semanas
+
+A Interrupção da gravidez em ambulatório até às 10 semanas é cobrada nos seguintes termos:
+
+a) Interrupção medicamentosa, € 341,00;
+
+b) Interrupção cirúrgica, € 444,00.
+
+###### Artigo 3.º — Interrupção da gravidez em ambulatório a partir das 10 semanas
+
+A Interrupção da gravidez em ambulatório a partir das 10 semanas é cobrada nos seguintes termos:
+
+a) Interrupção medicamentosa, € 719,53;
+
+b) Interrupção cirúrgica, € 931,56.
+
+###### Artigo 4.º — Interrupção da gravidez em internamento
+
+1.A Interrupção da gravidez em internamento é cobrada nos seguintes termos:
+
+a) Interrupção medicamentosa, € 829,91, valor que pressupõe um limite mínimo de 24 horas e um limite máximo de 7 dias de internamento;
+
+b) Interrupção cirúrgica, €1074,45, valor que pressupõe um limite mínimo de 24 horas e um limite máximo de 10 dias de internamento.
+
+2. Sempre que se ultrapassem os limites máximos a que se referem as alíneas do número anterior é cobrada, a taxa de € 55,00 e de € 71,00 respectivamente, por cada dia de internamento.
+
+###### Artigo 5.º — Monitorização e avaliação
+
+As actividades inerentes à interrupção da gravidez em ambulatório até às 10 semanas de gestação e respectivos custos são objecto de monitorização e avaliação durante os próximos seis meses, período após o qual, os preços fixados na presente portaria podem ser alterados.
+
+###### Artigo 6.º — Produção de efeitos
+
+A presente Portaria produz efeitos a 16 de Julho de 2007.
+
+Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 27 de Julho de 2007.
+
+O Secretário Regional dos Assuntos Sociais, Domingos Manuel Cristiano Oliveira da Cunha.

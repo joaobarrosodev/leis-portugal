@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '495'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-2001-31062304
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/83-2001-31062304
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:54Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7916b06c12dad0ccb70d613305ffbf631e23e2aa7228c0e1e23deb56e75a210a
+  source_sha256: 81ed4855c71bb72dbd7dd217503e3d0a9d99a1c7a6bd59eec64d1aee4d09e28b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,87 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:54Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 83/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-028-S0.pdf)
+
+Considerando a preocupação do Governo Regional no domínio da qualidade e a sua necessidade de acompanhamento, desenvolvimento e divulgação junto dos agentes económicos;
+
+Considerando que já foi realizada a primeira reunião do Conselho Regional da Qualidade, na qual se concluiu a necessidade de proceder a algumas alterações à composição e ao modo de funcionamento daquela Comissão por forma a torná-la mais eficaz;
+
+Assim, nos termos da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, O Governo Regional resolve o seguinte:
+
+1. On.º 1 da Resolução n.º 129/99, de 5 de Agosto, passa a ter a seguinte redacção:
+
+“1 - A Comissão Regional de Qualidade é composta por um presidente, que é o representante da Região Autónoma dos Açores no Conselho Nacional da Qualidade e por vogais designados por cada uma das seguintes entidades:
+
+a) Presidência do Governo;
+
+b) Secretaria Regional dos Assuntos Sociais;
+
+c) Secretaria Regional da Agricultura e Pescas;
+
+d) Secretaria Regional do Ambiente;
+
+e) Secretaria Regional da Habitação e Equipamentos;
+
+f) Secretaria Regional da Educação e Cultura;
+
+9) Secretaria Regional da Economia;
+
+h) Câmara do Comércio e Indústria dos Açores;
+
+i) Associação de Jovens Empresários dos Açores;
+
+) Federação Agricola dos Açores;
+
+k) Associação de Consumidores da Região Açores;
+
+) União Geral dos Trabalhadores Portugueses -
+
+- UGT-Açores;
+
+m) Confederação Geral dos Trabalhadores Portugueses — CGTP-Açores;
+
+n) Universidade dos Açores;
+
+o) Associações de Defesa do Ambiente;
+
+Pp) Associação Portuguesa para a Qualidade - Delegação Açores;
+
+q) Instituto de Inovação Tecnológica dos Açores -
+
+- INOVA;
+
+r) Associação de Municípios da Região Autónoma dos Açores;
+
+s) Empresas certificadas, no âmbito do Sistema Português da Qualidade, com sede social ou delegação permanente na Região — um representante;
+
+t) Empresas com produtos certificados, no âmbito do Sistema Português da Qualidade, com sede social ou delegação permanente na Região - um representante;
+
+u) Entidades acreditadas, no âmbito do Sistema Português da Qualidade, com sede social ou delegação permanente na Região — um representante.
+
+2.0 n.º 4 da Resolução n.º 129/99, de 5 de Agosto, passa a ter a seguinte redacção:
+
+“4. A CRQ deverá reunir, ordinariamente, pelo menos, duas vezes por ano”.
+
+3. À Resolução n.º 129/99, de 5 de Agosto, é aditado um n.º 5, com a seguinte redacção:
+
+“5. A CRQ elaborará e aprovará o seu regulamento de funcionamento, o qual será homologado por despacho do Secretário Regional da Economia”. .
+
+4. À presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 29 de Junho de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

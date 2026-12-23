@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: 2143-2143
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-099-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2017-099-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/103-2017-108257282
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/103-2017-108257282
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2017-099-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:08:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e2ef20ff3e163d05dacfb4d22d2499c713c576e060190d375f265c2ab22574ec
+  source_sha256: f65d5978863f04bcd6085bc83b7caf26389ac3adc1b1c6c814c71593ff497ae1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:08:05Z'
+  checked_at: '2026-12-23T01:23:37Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 103/2017
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2017-099-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de dois prédios urbanos, denominados “Casas dos Botes Baleeiros”, destinados à guarda de botes baleeiros, sitos na Rua Eng.º Falcão, freguesia e concelho das Lajes do Pico;
+
+Considerando o pedido efetuado pelo Município das Lajes do Pico de cedência, a título definitivo e gratuito, dos prédios supramencionados;
+
+Considerando que o referido Município pretende efetuar a reabilitação/recuperação do conjunto dos cinco prédios que constituem as Casas dos Botes Baleeiros – dos quais fazem parte integrantes dois prédios da Região, sendo os restantes propriedade do Município das Lajes do Pico e do Clube Náutico das Lajes dos Pico – através da empreitada de reabilitação, integrada no projeto de beneficiação da zona ribeirinha da Vila das Lajes do Pico;
+
+Considerando o interesse público da reabilitação dos referidos imóveis e da zona ribeirinha daquela vila.
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e do artigo 6.º e seguintes do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, o Conselho do Governo resolve:
+
+1 - Autorizar a cedência, a título definitivo e gratuito, ao Município das Lajes do Pico, dos seguintes prédios:
+
+a) Prédio urbano, sito na Rua Eng.º Falcão, freguesia e concelho das Lajes do Pico, inscrito na matriz predial sob o artigo 531, descrito na Conservatória do Registo Predial sob o número 4571/20120224 e inscrito a favor da Região pela AP. 1238, de 24 de fevereiro de 2012;
+
+b) Prédio urbano, sito na Rua Eng.º Falcão, freguesia e concelho das Lajes do Pico, inscrito na matriz predial sob o artigo 532, descrito na Conservatória do Registo Predial sob o número 1873/19921012 e inscrito a favor da Região pela AP. 1319, de 24 de fevereiro de 2012.
+
+2 - A presente cedência visa a reabilitação do conjunto de imóveis denominados “Casas dos Botes Baleeiros”, iniciativa integrada no projeto de beneficiação da zona ribeirinha da Vila das Lajes do Pico, que será suportada pelo respetivo Município.
+
+3 - Em caso de incumprimento das condições da presente cedência, os bens revertem para o património da Região, por despacho do Vice-Presidente do Governo, ficando ainda sujeitos às demais restrições ao direito de propriedade previstas no artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A de 19 de maio.
+
+4 - O auto de cessão, que será elaborado pela Direção de Serviços do Património, constitui título bastante para efeitos de registo, cabendo ao Vice-Presidente do Governo Regional representar a Região no mesmo.
+
+5 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 27 de setembro de 2017. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

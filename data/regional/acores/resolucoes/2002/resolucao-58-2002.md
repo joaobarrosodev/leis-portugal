@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 433-433
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/58-2002-31081238
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/58-2002-31081238
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d7368d62b4bd4c593566c467e2ed89c214ffa60901771f9894c2afa4c6bd41a5
+  source_sha256: 934e210111b31ebb1c93af1af0806f81145097f79f0516152d38b4d5d904109c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:13Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 58/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-015-S0.pdf)
+
+Ao abrigo do Decreto Legislativo Regional n.º 2/95/A, de 20 de Fevereiro, que criou o Sistema de Incentivos da Região Autónoma dos Açores (SIRAA) e dos Decretos Regulamentares Regionais n.ºs 13/95/A, 6/99/A e 19/99/A, respectivamente de 28 de Julho, 12 de Abril e 21 de Dezembro, que o regulamentam, foram considerados elegíveis e seleccionados pelo Conselho Regional de Incentivos, na reunião de 18 de Fevereiro de 2002, diversos projectos de investimento no âmbito do Subsistema de Apoio à Actividade Produtiva dos Açores (SIRAPA). O referido sistema de incentivos foi entretanto substituído pelo Sistema de Incentivos para o Desenvolvimento Regional dos Açores (SIDER), criado pelo Decreto Legislativo Regional n.º 26/2000/A, de 10 de Agosto, o qual contém disposições transitórias aplicáveis às candidaturas apresentadas no âmbito do SIRAA e que não tenham sido objecto de decisão.
+
+Assim, ao abrigo do artigo 15.º do Decreto Regulamentar Regional n.º 13/95/A, de 28 de Julho, com a redacção conferida pelo artigo 1.º do Decreto Regulamentar Regional n.º 6/99/A, de 12 de Abril, e para efeitos do disposto nos n.ºs 3 e 4 do artigo
+
+22.º do Decreto Legislativo Regional n.º 26/2000/A, de 10 de Agosto, e do artigo 22.º do Decreto Regulamentar Regional n.º 6/2001/A, de 6 de Junho, sob proposta do Secretário Regional da Economia, o Governo Regional resolve o seguinte:
+
+1. Aprovar, nos termos e fundamentos da proposta apresentada, a transição para o SIDEL – Subsistema para o Desenvolvimento Local, dos projectos de investimento apresentados no âmbito do SIRAPA, cujas condições constam do mapa anexo à presente resolução, da qual faz parte integrante.
+
+2. Os encargos resultantes do referido projecto são suportados pelo Programa 10 – Sistemas de Incentivos, do Plano da Região.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 27 de Março de 2002. - O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+SIRAA - Sistema de Incentivos da Região Autónoma dos Açores
+
+SIRAPA - Subsistema de Apoio à Actividade Produtiva dos Açores

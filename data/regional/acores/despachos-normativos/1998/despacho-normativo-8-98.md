@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '35'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-1998-31010302
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/8-1998-31010302
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e85a612f29a641e06278d935a3186380a54cae63344b897f61ab79107dcb8643
+  source_sha256: 43510fdef4704e268c8af67bff0cde3bd7b8818faf18faa292f776093f3e33bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:33Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 8/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-003-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º do Decreto Regulamentar Regional n.º 13-A/97/A de 22 de Julho autorizo a seguinte transferência de verbas no orçamento em vigor do Secretário Regional da Presidência para as Finanças e
+
+Planeamento:
+
+careeremeserasesacnanaenonacas
+
+Con IE CE.
+
+REFORÇOS -
+
+ENLLAÇÕES +
+
+LESIGNEÇÕES
+
+INSCRIÇÕES
+
+"5 SECRETÁRIO REGIONAL DA PRESTDENCIA PARA us FINANÇAS £ PLANEAMENTO -
+
+- “2 DIPECÇÃO REGIONAL DO ORCAMENTE E TESQUEO \* -
+
+- ci CENTRO COMUM La DIRECÇÃO REGIONAL LU GRÇAMENTO \< TESOURO « "
+
+- ci eco ca DESPESAS COM O PESSOAL: - .
+
+- CI .G2 00 ABONOS VARIAVEIS OU EVENTUGIS: -
+
+- ot. HORAS EXTRADRDINARIAS 150 ”
+
+- ol. ÁJUDAS DE CUSTO 150 »
+
+- 01. Qurros ABONGS EM NUMERARIO OU ESFECIE ”
+
+- ADICIONAL À REMUNERAÇÃO DE 2% 370 »
+
+- AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: \*” ” OUTROS BENS NÃO DURADOUROS 270 ”
+
+- 04 DIRECÇÃO REGIONAL DE ORGANIZAÇÃO E ADMINISTRAÇÃO PUBLICA -
+
+- ot CENTRO COMUM DA DIRECÇÃO REGIONAL DE ORGANIZAÇÃO E ADMINISTRAÇÃO PÚBLI -
+
+- ca ”
+
+“ 01.00.00 = DESPESAS COM O PESSOAL : -
+
+- 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: - ” 01.01.01 = PESSOAL DOS QUADROS 1 480 +
+
+- 01.03.00 = SEGURANÇA SOCIAL: ”
+
+- 01.03.02 .= ABONO DE FAMILIA Bo -
+
+- 02.00.00 = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: ” ad 02.03.07 = TRANSPORTES 1 000 “
+
+- 02.03.10 = OUTROS SERVIÇOS 400 "
+
+- - \*
+
+“ = TOTAL DA ALTERAÇÃO NR. 0SO 2 000 2 000 «
+
+- = TOTAL DAS ALTERAÇÕES = 1322 457 1322 457 »
+
+A a A 8 6 DA 8 0 0 A 0 10 0 a
+
+10 de Dezembro de 1997. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral.

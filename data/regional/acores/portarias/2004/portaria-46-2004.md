@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '880'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-024-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-2004-31189449
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/46-2004-31189449
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 03c74663df4e98ad9c7e67feeea5843d65856ed3220a2bcbb32b8047d53ecca0
+  source_sha256: 9e95d98878247b676c02ecbf2dc2c0a2e1cad29d7fcdd8237623b67686ce2b3f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,83 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:55Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 46/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-024-S0.pdf)
+
+Considerando que o Regulamento (CE) n.º 639/2004, do Conselho, de 30 de Março, estabeleceu para as Regiões Ultraperiféricas, um conjunto derrogações relativas à gestão dos regimes de entrada/saída da frota e à retirada obrigatória de capacidades, previstas no Regulamento (CE) n.º 2371//2002, assim como, às condições de acesso às ajudas públicas para a modernização e renovação dos navios de pescas;
+
+Considerando a necessidade de acelerar a renovação da frota de pesca registada na Região Autónoma dos Açores;
+
+Ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e na alínea a) do artigo 13.º do Decreto Regulamentar Regional n.º 33/2000/A, de 11 de Novembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º — Alteração
+
+Os artigos 1.º, 3.º e 5.º do Regulamento de Aplicação da Acção 2.3.1 – Renovação da Frota, Medida 2.3 – Apoio ao Desenvolvimento das Pescas, Eixo 2 – Incrementar a Base Produtiva Regional, que se encontra publicado em anexo à Portaria nº 50/2001, de 19 de Julho, passam a ter a seguinte redacção:
+
+“Artigo 1º
+
+Objecto
+
+O presente regulamento estabelece o regime de apoio à construção de novas embarcações de pesca, nos termos do Regulamento (CE) nº 2792/99, do Conselho, de 17 de Dezembro, alterado pelos Regulamentos (CE) nº 1451/2001, do Conselho, nº 2369/2002, do Conselho e nº 639/2004, do Conselho, de 28 de Junho, de 20 de Dezembro e de 30 de Março, respectivamente.
+
+Artigo 3.º
+
+Promotores
+
+Podem apresentar candidaturas ao regime de apoio à renovação da frota:
+
+a) Os proprietários de embarcações legalmente registadas na frota de pesca da Região Autónoma dos Açores;
+
+b) As pessoas singulares e colectivas, com domicílio ou sede na Região Autónoma dos Açores, que exerçam ou pretendem exercer a actividade da pesca na ZEE dos Açores.
+
+Artigo 5.º
+
+Condições especiais de acesso
+
+1. São condições especiais de acesso para candidatura a este regime:
+
+a) ………………………………………………………
+
+b ) ……...........................................................………….
+
+i) .........………………………………………………
+
+ii) …….....................................………………………
+
+c) ................................................………………………
+
+2. Tratando-se de embarcações que pelas suas características a Direcção Regional das Pescas considere importante que sejam registadas na frota de pesca, a apresentação de contrapartida, poderá ser dispensada em casos excepcionais, devidamente justificados.
+
+Artigo 3.º
+
+Eficácia retroactiva
+
+A presente portaria produz efeitos a partir de 1 de Janeiro de 2003.
+
+Artigo 4.º
+
+Entrada em vigor
+
+A presente portaria entra em vigor na data da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 19 de Maio de 2004.
+
+O Secretário Regional da Agricultura e Pescas, Vasco Alves Cordeiro.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1414'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/91-1998-31020528
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/91-1998-31020528
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f1a0af2a24eb5ca18bf62cd0c73c1b46f18783caee4be142c28d26da6dfa58e3
+  source_sha256: e2be43d298f95096591b018721c04ac3c7683bd5b578ce99b94c7508fb58f4e6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:16Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 91/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-050-S0.pdf)
+
+Manda o Governo da Região Autónoma dos Açores, pela Secretaria Regional da Educação e Assuntos Sociais, publicar o seguinte:
+
+Nos termos, do n.º 2 do artigo 38.º do Decreto-Lei n.º 553//80, de 21 de Novembro, aplicado à Região Autónoma dos Açores pelo Decreto Regulamentar Regional n.º 35/81/A, de 21 de Julho é atribuído, para o ano lectivo de 1998/99, Paralelismo Pedagógico aos estabelecimentos de Ensino Particular da Região:
+
+1.º ciclo do ensino básico
+
+Casa de Infância de Santo António, Horta
+
+Colégio de São Francisco Xavier, Ponta Delgada Colégio de Santa Clara, Angra do Heroismo Externato “A Passarada”, Ponta Delgada
+
+Cooperativa de Ensino “A Colmeia”, Ponta Delgada
+
+2.º ciclo do ensino básico
+
+Colégio de Santa Clara, Angra do Heroismo
+
+Secretaria Regional da Educação e Assuntos Sociais.
+
+Assinada em 11 de Novembro de 1998.
+
+O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo de Meneses.

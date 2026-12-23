@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '176'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1985-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-1985-30976423
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-1985-30976423
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1985-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 22c8efe8594be7e448476624e7edd0904a2aefd530f2f2c6003c6f9d5d28c06a
+  source_sha256: 66998d1cdc0a42c0350de5716d814572ded1ce93bada63e89b785baf63a95862
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:40Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 59/85
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1985-019-S0.pdf)
+
+Considerando que importa reconhecer e incentivar a actividade das Sociedades Recreativas, cujas finalidades estatutárias se desenvolvem em prol do interesse geral e em cooperação com a Administração Regional.
+
+Considerando que a «Sociedade Recreativa Brianda Pereira» tem vindo a exercer uma actividade de interesse sócio-cultural, importante no meio em que se insere.
+
+Nestes termos, ao abrigo do disposto no artigo 1º do Decreto-Lei nº 52/80, de 26 de Março, o Governo Regional resolve declarar pessoa colectiva de utilidade pública a «Sociedade Recreativa Brianda Pereira», com Sede na Freguesia de Porto Judeu, Concelho de Angra do Heroísmo, nos termos e com os efeitos decorrentes do disposto no Decreto-Lei nº 460/77, de 7 de Novembro.
+
+Aprovada em Conselho, de 3 de Maio de 1985. — O
+
+Presidente do Governo Regional, João Bosco Mota Amaral.

@@ -26,12 +26,13 @@ publication:
   series: I
   supplement: null
   pages: '1217'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-071-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-071-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -50,14 +51,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/2-2009-31617405
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/2-2009-31617405
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-071-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 788b612635456ff4c0a404a29de745d0e8f0b36baa798f272b2e3425caaf3171
+  source_sha256: d6bcdfce01029f9c21fc527384a07c232f218512f14ef6bb40f95125b468664a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +77,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:38Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração n.º 2/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-071-S0.pdf)
+
+É rectificada a redacção da alínea v) do artigo 2.º, alterado pelo artigo 1.º do Despacho Normativo n.º 26/2009, de 27 de Abril, publicado no Jornal Oficial, I série, n.º 65, de 27 de Abril de 2009, que altera o artigo 2.º do Despacho Normativo n.º 6/2009, de 17 de Fevereiro, fixando as regras e os períodos de candidatura, para o ano de 2009 das medidas a favor das produções agrícolas locais do POSEI, do Prémio aos Produtos Lácteos, dos Pagamentos Complementares aos Produtores de Leite e da Ajuda ao Tabaco, no âmbito do Fundo Europeu Agrícola de Garantia (FEAGA) e das Medidas 2.1 e 2.2 do PRORURAL, das Medidas 212, 221, 222 e 232, do PDRu-Açores e da Retirada de Terras para a Protecção de Lagoas, no âmbito do Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER), nos termos seguintes:
+
+Onde se lê:
+
+“v) De Junho a Novembro de 2009, nos primeiros 10 dias de cada mês (períodos complementares):”, deve ler-se:
+
+“v) De Maio a Novembro de 2009, nos primeiros 10 dias de cada mês (períodos complementares):”
+
+28 de Abril, de 2009. - O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

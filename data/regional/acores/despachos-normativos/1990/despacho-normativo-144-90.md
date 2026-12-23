@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '445'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/144-1990-30948817
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/144-1990-30948817
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b2c7a5c91fd1b5491f2c4da9bda7d293f85f9df9431304b212fcea5b33826b58
+  source_sha256: 6bb3231b8e1be36a8769a2df3ad3a6e15ecc2034c4279dd2e96932c082715181
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:14Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 144/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-032-S0.pdf)
+
+O Decreto-Lein.º 103-A/90, de 22 de Março, estabelece que adeficiência motora dos cidadãos civis deve ser declarada por uma junta médica.
+
+Deste modo, importa, numa perspectiva de racionalização de recursos, definir para a Região Autónoma dos Açores as juntas médicas que procederão à emissão da declaração exigida.
+
+Assim, ao abrigo da alinea 9) do n.º 1 do artigo 229.º da Constituição determino: :
+
+$ único: Na Região Autónoma dos Açores a emissão da declaração exigida pela alínea a) do n.º 1 do artigo 3.º do Decreto-Lei n.º 103-A/90, de 22 de Março, é da responsabilidade das juntas médicas previstas no artigo 2.º da Portaria n. 15/83, de 19 de Abril, para a deslocação de doentes inter-“ilhas.
+
+11 de Julho de 1990. - O Secretário Regional da Saúde e Segurança Social, António Manuel Goulart Lemos de Menezes.

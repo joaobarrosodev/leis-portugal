@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '392'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-023-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/13-1995-30064545
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/13-1995-30064545
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e2eb59a34faa3a3f022bf1064be9285986e238fa28a168ace3e2085e87bcf47d
+  source_sha256: c43ed58ce85b108d1f503c8d2dfe0da1c96e436d6400334c48b97424a89af5ed
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:38Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 13/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-023-S0.pdf)
+
+A Portaria n.º 28/95, de 27 de Abril, que aprova o regulamento de aplicação da actividade - promoção dos produtos regionais, que integra a acção transformação e comercialização no âmbito da medida agricultura, do PEDRAA ||, do Quadro Comunitário de Apoio 1994-1999, publicada no Jornal Oficial, | série, n.º 17, de 27 Abril de 1995, p. 308 (29), contém algumas inexactidões que se rectificam.
+
+Assim, no artigo 6.º, n.º 1, onde se Iê: “(...) disposito (...)”, deverá ler-se: “(...) disposto (...)”.
+
+No artigo 7.º, n.º 1 onde se Iê: “O valor da ajuda referido no artigo anterior pode incidir (...)”, deverá ler-se:
+
+“O valor da ajuda referido no artigo seguinte pode incidir ().
+
+No artigo 12.º, onde se lê: “(...), no prazo máximo de 22 dias úteis a contar do termo do prazo previsto no artigo 9.º, deverá ler-se: “(...), no prazo máximo de 22 dias úteis a contar do termo do prazo previsto no artigo anterior”.
+
+Métodos de Selecção e Índice de Ponderação
+
+Acesso
+
+Avaliação curricular
+
+No artigo 16.8, n.º 1, onde se lê: “Para a prossecução dos objectivos referidos no artigo 13.º podem ser concedidas ajudas a: “, deverá ler-se: “Para a prossecução dos objectivos referidos no artigo 14.º podem ser concedidas ajudas ar”.
+
+No artigo 23.º onde se lê: “(...), no prazo máximo de 22 dias úteis a contar do termo do prazo referido no artigo 20.7”, deverá ler-se: “(...), no prazo máximo de 22 dias úteis a contar do termo do prazo referido no artigo anterior”.
+
+No artigo 25.º onde se lê: “(...) do apoio a acções que visem o desenvolvimento da apresentação e concepção de rótulos e embalagens e a promoção comercial dos produtos-”, deverá ler-se: “(...) do apoio a acções que visem o desenvolvimento da apresentação e concepção de rótulos e embalagens e a promoção comercial dos produtos”.
+
+No artigo 28.º, alínea a), ponto VI), onde se lê: “V1) Participação em locais de venda 750 0008;”, deverá ler-se:
+
+“Y1) Promoção em locais de venda: 750 0008;”.
+
+No artigo 33.º onde se lê: “(...), no prazo máximo de 22 dias úteis a contar do termo do prazo referido no artigo 30.º”, deverá ler-se: “(...), no prazo máximo de 22 dias úteis a contar do termo do prazo referido no artigo anterior”.
+
+No artigo 47.º n.º 1, onde se lê: “Para a prossecução dos objectivos referidos no artigo anterior podem ser concedidas ajudas a:”, deverá ler-se: “Para a prossecução dos objectivos referidos no artigo 45.º podem ser concedidas ajudas a”.
+
+No artigo 48.º, n.º 1, onde se lê: “O valor da ajuda referido no artigo anterior pode incidir..”, deverá ler-se: “O valor da ajuda referido no artigo seguinte pode incidir..”.
+
+No artigo 51.º, alínea a), onde se lê: “b) Candidaturas que integram a totalidade das ajudas previstas no artigo 46.º”, deverá ler-se: “b) Candidaturas que integram a totalidade das ajudas previstas no artigo 47.º.
+
+Depois do artigo 54.º, onde se lê: “Capítulo VII”, deverá ler--se: “Capítulo VI”.
+
+26 de Maio de 1995 - O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

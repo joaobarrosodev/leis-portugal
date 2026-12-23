@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1014'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-048-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/188-2000-31091958
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/188-2000-31091958
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4ed1f4b3e0c6093233104d4f9123d8cff485372ffbfa2854c14071e6937a2e1c
+  source_sha256: 5804008b9bde606c982d14f511533d3e08d9c287e05a011ee455f0841c427d45
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:23Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 188/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-048-S0.pdf)
+
+Pelo Decreto-Lei n.º 139/98, de 16 de Maio, foram desafectados do domínio aeroportuário do Estado o edifício da central termoeléctrica do Aeroporto de Santa Maria, com os equipamentos necessários à produção de energia eléctrica e a parcela de terreno em que a mesma está implantada.
+
+A central do Aeroporto, essencial ao abastecimento da ilha de Santa Maria em energia eléctrica, explorada há mais de dez anos pela Electricidade dos Açores, SA, passou, assim, a integrar o domínio privado da Região Autónoma dos Açores.
+
+A alteração dominial operada por aquele diploma teve por objectivo possibilitar o processo de transferência de propriedade dos bens mencionados para a Electricidade dos Açores, SA, entidade concessionária da produção, transporte e distribuição de energia eléctrica na Região Autónoma dos Açores.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a cedência definitiva e onerosa à EDA - -Electricidade dos Açores, SA, do prédio urbano sito ao Bairro Operário, Aeroporto de Santa Maria, freguesia de Vila do Porto, confrontando a Norte, Sul, Nascente e Poente com Fazenda Nacional, omisso na respectiva matriz predial, mas participado e descrito na Conservatória do Registo Predial de
+
+Vila do Porto com o n.º 01445/050899/Vila do Porto, composto por edifício de rés-do-chão e primeiro andar destinado à central termoeléctrica base do Aeroporto de Santa Maria e logradouro, sendo 998,2 m2 de área coberta e 3641,8 m2 de área descoberta, tudo avaliado em cem milhões de escudos.
+
+2. Determinar que a presente cedência configure um aumento do capital social da EDA, SA, em valor igual ao da correspondente avaliação, nos termos dos artigos 28.º e 89.º do Código das Sociedades Comerciais e consoante instruções a facultar ao representante da Região Autónoma dos Açores naquela sociedade.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 25 de Julho de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

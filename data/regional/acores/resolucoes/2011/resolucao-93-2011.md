@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1893'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-103-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2011-103-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/93-2011-31810689
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/93-2011-31810689
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2011-103-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e040b106aba8266874afb54e05945ab2145d7db02895bb792b3e8060282b4a2a
+  source_sha256: 4dec069a50c1918441988ce2c9bd9861824a70257fe9b4a92545b6eb2f5ae26d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:41Z'
+  checked_at: '2026-12-23T01:23:31Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 93/2011
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2011-103-S0.pdf)
+
+Considerando que, na ilha de São Miguel, a Estrada Regional n.º 1 – 1ª constitui a principal via de acesso à Vila da Povoação pelo lado sul da ilha;
+
+Considerando que no início do ano de 2011, ocorreu um deslizamento de terras no talude sobranceiro à referida estrada regional, na entrada poente da Vila da Povoação, que levou à interdição temporária da via e ao encerramento da circulação automóvel na estrada municipal de ligação àquela;
+
+Considerando que o Laboratório Regional de Engenharia Civil, na Nota Técnica n.º 2/2011, produzida na sequência deste incidente, concluiu pela instabilidade do talude e pelo risco de ocorrência novos deslizamentos e, consequentemente, pela precariedade das condições de segurança de pessoas e bens que circulem nas referidas vias de comunicação, bem assim dos moradores das casas situadas no lado sul da estrada regional;
+
+Considerando que o Laboratório Regional de Engenharia Civil, na referida nota técnica, recomendou a realização de uma intervenção no talude em questão, tendo em vista a sua consolidação e protecção contra a erosão superficial;
+
+Considerando que muito recentemente ficou concluído o projecto da estabilização do referido talude, havendo agora que promover a sua execução através de uma empreitada de obra pública;
+
+Considerando que se revelam necessárias à execução dos trabalhos projectados as parcelas de terreno e direitos a elas inerentes, identificadas na planta e mapa anexos à presente resolução;
+
+Considerando que os proprietários dos prédios de que fazem parte as parcelas a expropriar, assim como os demais interessados conhecidos, se encontram igualmente identificados no mapa anteriormente referido;
+
+Considerando que o interesse público e a urgência subjacentes à execução desta obra, impõem que seja atribuído carácter urgente à expropriação das mencionadas parcelas de terreno e dos direitos a ela inerentes;
+
+Considerando, por último, que o processo de expropriação e respectivos encargos, que se prevêem ser de € 66.488,48, conforme avaliação oportunamente efectuada, correm por conta da Região Autónoma dos Açores.
+
+Assim, nos termos da alínea i) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e dos artigos 15.º e 90.º, n.º 1, ambos do Código das
+
+Expropriações, aprovado pela Lei n.º 168/99, de 18 de Setembro, o Conselho do Governo resolve:
+
+1 - Declarar a utilidade pública, com carácter de urgência, da expropriação das parcelas de terreno e direitos a elas inerentes, identificadas na planta e no mapa anexos à presente resolução, da qual fazem parte integrante, por necessárias à execução da obra de estabilização do talude sobranceiro à Estrada Regional n.º 1 – 1ª, na entrada poente da Vila de Povoação, na ilha de São Miguel.
+
+2 - Autorizar a Região Autónoma dos Açores, através da Secretaria Regional da Ciência, Tecnologia e Equipamentos, a tomar a posse administrativa das mencionadas parcelas de terreno, já que tal acto se considera indispensável à execução da referida obra pública.
+
+3 - Conferir ao director regional dos Equipamentos e Transportes Terrestres, com autorização para subdelegar, os poderes suficientes para intervir, em representação da Região Autónoma dos Açores, no processo de expropriação.
+
+4 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz da Graciosa, em 25 de Junho de 2011. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.
+
+Anexos

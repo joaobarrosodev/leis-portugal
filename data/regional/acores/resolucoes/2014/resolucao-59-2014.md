@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '515'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-2014-31990378
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-2014-31990378
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 181608255fb3b8401f28b762989e0276e13c521d28adae8d1bfab801f066dde3
+  source_sha256: a65bcc54864bdf7bed69498bcb06d989be42a52a4aea7a3cb78704ef08eb6ed9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:18Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 59/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf)
+
+A Saudaçor – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A. é uma pessoa coletiva de direito público de natureza empresarial, que tem como objeto principal a prestação de serviços de interesse económico geral na área da saúde, o planeamento e a gestão do sistema regional de saúde e dos respetivos sistemas de informação, infraestruturas e instalações;
+
+Considerando que a Saudaçor, S.A. encontra-se a negociar a contratação e reestruturação de financiamentos no âmbito da gestão do Serviço Regional de Saúde de modo a otimizar os recursos e assegurar a continuidade da prestação dos serviços de saúde pelo SRS e Hospitais E.P.E. da Região;
+
+Considerando a oportunidade de reestruturação de financiamento sem aumentar o endividamento líquido da Saudaçor, S.A..;
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a concessão de um aval à Saudaçor – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 6 de março de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+FICHA TÉCNICA
+
+· Mutuante: Banco Internacional de Crédito
+
+· Mutuário: Saudaçor – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores, S.A.
+
+· Montante: 12.100.000,00€ (doze milhões e cem mil euros)
+
+· Natureza: Mútuo
+
+· Prazo Global: 60 meses, com início em 6 de novembro de 2013
+
+· Taxa de juro: Euribor (base 360 dias) a 6 meses, média aritmética simples das cotações do indexante no mês anterior ao período de contagem de juros, acrescida de um spread de 6%
+
+· Garantias: Aval da Região Autónoma dos Açores

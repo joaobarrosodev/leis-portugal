@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '773'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/227-1996-30926418
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/227-1996-30926418
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0baa3c0ca44a1f09f8735a134ec5584cb1eced5228b9e925ab81e0d07ec252c3
+  source_sha256: dfee864517caf268af7644c95b95d45824450dedcd009126d6603975c1aae691
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:51Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 227/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf)
+
+Considerando que a empresa “Serviço Açoriano de Lotas, EP - Lotaçor” desempenha um papel fundamental no desenvolvimento da pesca, na Região Autónoma dos Açores,
+
+Considerando que o capital estatutário da empresa se encontra desajustado à realidade económica-financeira actual.
+
+Assim, sob proposta dos Secretários Regionais das Finanças, Planeamento e Administração Pública e da Agricultura e Pescas, e ao abrigo do n.º 2 do artigo 6.º do Decreto Regional n.º 10/81/A, de 8 de Julho, e das alíneas f) e 1) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Aumentar o capital estatutário da empresa “Serviço Açoriano de Lotas, EP, - Lotaçor” de 3 000 0008 para 103 000 0008.
+
+2- O aumento realizar-se-á através de uma transferência, no montante de 100 mil contos, a ser processado pelo capítulo 40, divisão 04, subdivisão 01, classificação económica 08.01.01, do orçamento da Secretaria Regional das Finanças Planeamento e Administração Pública.
+
+3- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Angra do Heroismo, 16 de Setembro de 1996.- O Presidente do Governo, Alberto Romão Madruga da Costa.

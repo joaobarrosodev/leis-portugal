@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '1337'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/85-1999-31013232
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/85-1999-31013232
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c0297de4ff990c750c31e0eaf3939d3dd71d85e55b90b908985072d79d783617
+  source_sha256: 7bbc1db92914315f599ea81a7bf4132dc017155d3535997a04d056229ea535e3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,169 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:04Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 85/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-050-S0.pdf)
+
+Considerando que a Portaria n.º 100/97, de 18 de Dezembro, determina que no âmbito da educação extra-escolar podem ser criados Cursos Sócio-Profissionais.
+
+Assim, ao abrigo da atinea 4) do artigo 3.º e do artigo 10.º do Decreto-Lei n.º 338/79, de 25 de Agosto, e da alínea z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Educação e Assuntos Sociais, o seguinte:
+
+1.º - É criado na Região Autónoma dos Açores o Programa do Curso Sócio-Profissional de Artesanato.
+
+O conteúdo programático e a respectiva carga horária é publicada em anexo à presente portaria da qual faz parte integrante.
+
+O conteúdo programático e a respectiva carga horária, da componente educativo-cultural está já publicado pela Portaria n.º 92/98, de 10 de Dezembro.
+
+A duração do curso é fixada em 240 horas.
+
+As dúvidas resultantes da aplicação deste diploma serão resolvidas por despacho do Secretário Regional da Educação e Assuntos Sociais.
+
+6.º - À presente portaria entra em vigor a partir do dia seguinte ao da sua publicação.
+
+4º.
+
+5º.
+
+Secretaria Regional da Educação e Assuntos Sociais.
+
+Assinada em 3 de Dezembro de 1999.
+
+O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo de Meneses.
+
+Curso Sócio-Profissional
+
+Artesanato
+
+Programa
+
+Formação Profissional
+
+1. A Arte do Artesanato
+
+- Escamas de Peixe
+
+- Ráfia
+
+- Estanho
+
+- Pintura Aplicada .
+
+1.1. Qualidade
+
+- À qualidade como sistema
+
+- Controlo e manutenção
+
+2.1. Nos trabalhos em escamas de peixe
+
+Escamas de Peixe
+
+Tesoura
+
+- Cola
+
+- Canutil prateado
+
+- Tintas
+
+- Arame
+
+2.2. Nos trabalhos em ráfia
+
+- Ráfia
+
+- Arame
+
+- Agulha
+
+- Tesoura
+
+2.3. Nos trabalhos em estanho
+
+- Estanho
+
+- Boleadores
+
+- Esfuminhos
+
+- Cera
+
+- Resina
+
+- Cola
+
+- Algodão
+
+- Patine
+
+- Verniz
+
+- Cuios
+
+-X. ato
+
+- Duraldite
+
+- Pincéis
+
+- Lamparina
+
+- Alcool
+
+2.4 Pintura aplicada
+
+- Estopa
+
+- Tecido colorido a aplicar na estopa
+
+- Silicone
+
+- Cola v2
+
+- Pincel
+
+- Tinta “pebe line”
+
+- Tesoura
+
+3. Iniciação das Actividades
+
+- Técnicas - Consiste na realização das actividades.
+
+- Reprodução de moldes — À realização de cada modelo associa-se a habilidade, criatividade e a imaginação de cada executante.
+
+- Novas criações
+
+- Execução — Atendendo aos materiais utilizáveis executam--Se os mais diversos trabalhos.
+
+- Em escamas de peixe - Ramos de flores, quadros, estojos, etc.
+
+- Em ráfia — Cestos, cabazes, mobiliário em miniatura, fruteiras, porta-jóias, etc.
+
+- Em estanho — Aplicações em vidro, em espelho, em pedra, em madeira, molduras, quadros, etc.
+
+- Em pintura aplicada — Quadros, etc.
+
+4. Reflexão Conjunta
+
+- Avaliação
+
+- Criação de auto emprego.
+
+q:
+
+B\<>

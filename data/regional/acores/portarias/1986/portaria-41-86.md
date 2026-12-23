@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '317'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/41-1986-30969066
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/41-1986-30969066
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ddb85655271637c521cfd6c34271ef70cb9772cc519f0d7175467d9c7bbf2e95
+  source_sha256: e84f6e95f2d4e602a72939ae9dd8d578c9db33abccae529c15fc54f616d0bb10
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:59Z'
+  checked_at: '2026-12-23T01:22:51Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 41/86
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1986-020-S0.pdf)
+
+Em execução do disposto nos artigos 8º. e 11º. do Decreto Legislativo Regional nº. 5/86/A, de 18 de Janeiro;
+
+Usando das faculdades conferidas pelo Estatuto da Região Autónoma dos Açores-Lei nº. 39/80, de 5 de Agosto;
+
+Manda o Governo Regional dos Açores pelo Secretário Regional dos Assuntos Sociais:
+
+1º. — As mensagens a que se refere a alinea a) do nº. 1 do artigo 8º. do Decreto Legislativo Regional nº. 5/86/A, de 18 de Janeiro, terão os seguintes dizeres: «O Governo adverte que O uso do tabaco pode prejudicar a saúde».
+
+2º. — 1 — Os teores da nicotina e de condensação ou alcatrão contemplados na alinea b) do nº. 1 do artigo 8º. do Decreto Legislativo Regional nº. 5/86/A, de 18 de Janeiro, sujeitar-se-ão aos seg:tintes limites máximos por cigarro:
+
+a) Nicotina — 2,0mg
+
+b) Condensado ou alcatrão — 28mg
+
+2 — A classificação de teores a que se refere a alinea c) do mesmo preceito deverá
+
+corresponder, por cada cigarro, aos seguintes valores:
+
+a) «Baixo teor» — até 1,0mg de nicotina e 10mg de condensado ou alcatrão;
+
+— eme —————eem nn ——\*"m TD
+
+b) «Médio teor» — de 1,1 mg a 1,5mg de nicotina e de 1img a 20mg de condensado ou alcatrão;
+
+c) «Alto teor» — de 1,6mg a 2,0 mg de nicotina e de 2img a 28 mg de condensado ou
+
+alcatrão.
+
+3 — No caso de os valores dos teores de nicotina e condensado apurados não se inserirem no mesmo nível, prevalecerá, para efeitos de classificação, o mais elevado.
+
+3º. — Os teores mencionados no artigo antecedente serão determinados de acordo com as normas técnicas aplicáveis, aprovadas como normas
+
+portuguesas (NP).
+
+4º. — incumbe à Direcção Regional de Saúde, em sintonia com as ri des emitidas pelo
+
+Conselho de Prevenção do Tabagismo, assegurar o cumprimento do disposto nos artigos anteriores, socorrendo-se, para o efeito, da colaboração de serviços ou entidades devidamente habilitadas.
+
+5º. — A competência para o processamento das contra-ordenações previstas no artigo 10º. do Decreto Legislativo Regional nº. 5/86/A, de 18 de Janeiro, assim como para a aplicação das correspondentes sanções, será exercida:
+
+a) Pelos serviços de inspecção ou fiscalização que tiverem a seu cargo as áreas contempladas nos artigos 2º. e 3º. do referido Decreto Legislativo Regional ou por qualquer outra autoridade administrativa presente no local;
+
+b) Pelos serviços que, subsidiariamente, vierem a ser designados, nos termos do artigo
+
+34º. nº.2, do Decreto-Leinº. 433/82, de 27 de Outubro.
+
+Secretaria Regional dos Assuntos Sociais, 21 de Abril de 1986. — O Secretário Regional dos Assuntos Sociais, Caros Henrique da Costa Neves.

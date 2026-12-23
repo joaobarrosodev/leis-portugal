@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '520'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/130-1996-30914393
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/130-1996-30914393
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2b76c3d113c2d9ce52eb2cd1e8a83d32c5c2b7e09b35efe342de67717fd8f699
+  source_sha256: 3dc4ad3f0458cd98c1f9554f113f46a6f03881f48a66b750e86787c4cfc350ce
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,63 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:37Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 130/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-028-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º do Decreto Regulamentar Regional n.º 18/96, de 12 de Abril e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Habitação, Obras Públicas, Transportes e Comunicações:
+
+DORONCUMNEAAR RAMO REAL RANA Canna Ana a nano nan nn naus uno n nana anna senna aaa nana nn ana nana sunt atenua annransua ane cne nua nsea anna “DC DS = = REFORÇOS -
+
+“E A ID C.E. NA = DESIGNAÇÕES = ANULAÇÕES -
+
+\= INSCRIÇÕESCI) -
+
+RR OA O UU O NEMO OTAN NANA AMA NONO UMa anna memo ame uau
+
+\=) = SEC.REG. HABITAÇÃO, DBRAS PÚBLICAS, TRANSP. COMUN. = - “o = GABINETE DO SECRETARIO - -
+
+“ = = pa
+
+” 04 = DELEGAÇÃO DA GRACIOSA - “
+
+“ . = a
+
+- 91.00.00 = DESPESAS CON O PESSOAL: - .
+
+“ 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = “ “ 01.01.01 = PESSOAL DOS QUADROS = 1 100 «
+
+“ O1.01.11 = SUBSIDIOS DE FERIAS E DE NATAL. = 1 100 - “ o” = DELEGAÇÃO DO FAIAL . -
+
+. 01.00.00 = DESPESAS CON O PESSOAL: = .
+
+- Ot.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: = - “ OI.01.01 = PESSOAL QUADROS = 270 »
+
+- Ot.03.00 = SEGURANÇA SOCIAL: = -
+
+. 01.03.02 = ABONO DE FAMILIA - 270 -
+
+“ - = -
+
+. = = .
+
+“ . - o
+
+TOTAL DA ALTERAÇÃO NR, 026
+
+CROCORCANEUA ANE naun na nana Annan ana nn aa nn u na uau M inn an nan aan a nana nana manan anna de io a a TOTAL DAS RAÇÕES
+
+9 de Janeiro de 1996. - A Secretária Regional das Finanças, Planeamento e Administração Pública, Berta Maria Correia de Almeida de Melo Cabral.

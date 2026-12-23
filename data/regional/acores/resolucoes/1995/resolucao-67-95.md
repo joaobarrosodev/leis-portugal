@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '363'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/67-1995-30928771
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/67-1995-30928771
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c2c0aac85d6a945d15ad6336581daefd18873da9e4e1a585960731506b802dbe
+  source_sha256: 4e0f05e91676fcf603d6e2065caf7a448aafbda9d18040aa5c43a1857c1f17e7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:23Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 67/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-021-S0.pdf)
+
+Considerando que o ICEP - Investimentos, Comércio e Turismo de Portugal, é a instituição que coordena, a nível nacional, as campanhas intemacionais de promoção turística do País e das regiões turísticas,
+
+Considerando que a Região Autónoma dos Açores beneficiará desta colaboração, quer em termos de projecção das suas mensagens promocionais, quer em termos da relação custo/benefício das campanhas;
+
+Considerando, finalmente, que foi bem sucedida a campanha internacional do ano transacto, lançada nos termos de um protocolo celebrado com o ICEP.
+
+Assim ao abrigo do disposto na alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro, o Governo resolve:
+
+1- Aprovar o protocolo a celebrar entre a Secretaria Regional do Turismo e Ambiente, em representação da Região Autónoma dos Açores, e o ICEP - Investimentos, Comércio e Turismo de Portugal, com vista ao lançamento da campanha de promoção turística internacional dos Açores, no corrente ano, cujos custos importarão em 324 944 0008, no máximo.
+
+2- Delegar no Secretário Regional do Turismo e Ambiente o poder de outorgar no referido protocolo, em representação da Região Autónoma dos Açores.
+
+Aprovada em Conselho, Ponta Delgada, 10 de Maio de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

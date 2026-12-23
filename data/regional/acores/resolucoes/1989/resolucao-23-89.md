@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '145'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-1989-30940389
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-1989-30940389
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 53a888104f18621144b993296462992177a9ca792339db42f6f278070eb693d1
+  source_sha256: 54ed868369a47bee5cafebdc088ee08a5d0f76bbb53f7d2eab4b7a8bfaf4fbda
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:24Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 23/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-015-S0.pdf)
+
+Considerando a elevada qualidade de serviço que os Hotéis Bahia Palace e Monte Palace devem prestar, em conformidade com a sua categoria;
+
+Considerando que não existe no mercado local mão - -de-obra qualificada disponível, para ocupar os muitos postos de trabalho que foram criados nestas duas unidades hoteleiras;
+
+Considerando que, por tal facto, advêem para a empresa gestora daqueles hotéis custos adicionais com a formação dos trabalhadores nos próprios locais de trabalho.
+
+Assim:
+
+O Governo resolve, ao abrigo daalínea/) do artigo 9s, do Decreto Regional nº. 23/82/A, de 1 de Setembro, e nos termos do nº. 2 doartigo 17º. do mesmo diploma, conceder à empresa ESTÁ - GESTÃO DE HOTÉIS, S.A., um subsídio não reembolsável, no valor de 9 000 000%, a suportar pelo orçamento do Gabinete de Gestão Financeira do Emprego, nos termos da alínea a) do artigo 14º. do referido Decreto Regional, destinado a compensar aquela mesma empresa por um programa de formação profissional, visando a integração dos seus trabalhadores nos respectivos postos de trabalho.
+
+Aprovada em Conselho, Horta, 15 de Março de 1989. O Presidente do Governo, João Bosco Mota Amaral.
+
+"1H mm
+
+-—— [NM

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '357'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-1996-30929539
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/92-1996-30929539
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1ba36c7a993b57162d64a68e7a14ac7487bec4dbf493cc5e769ac34b31f862d1
+  source_sha256: 8f8ab483f10cddc3f813ddbab2206ae0cdfa9e022c899d54ae68d51c48d599a5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:29Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 92/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-021-S0.pdf)
+
+Considerando os resultados do concurso público n.º 7/95, para a execução da empreitada das obras do projecto integrado de abastecimento de água à ilha Terceira - 3.2 fase - distribuição no perímetro de ordenamento agrário do Cume/Agualva, aberto nos termos da Resolução n.º 187/95, de 9 de Novembro;
+
+Considerando, por outro lado, a concordância com as condições da Comissão que procedeu à análise das propostas, segundo os critérios de apreciação fixados no processo do concurso.
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 7.ºSenon.º1 do artigo 13.º, ambos do Decreto-Lei n.º 55/95, de 29 de Março, conjugados com a alinea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Governo resolve:
+
+1- Autorizar a adjudicação ao concorrente Somague, Sociedade de Construções, SA, da empreitada 7/95, de execução da 3.º fase das obras do projecto integrado de abastecimento de água à ilha Terceira - distribuição no perimetro de ordenamento agrário do Cume/
+
+!Agualva, em regime de série de preços, pelo custo total de 223 816 2983, ao qual acresce o IVA, à taxa de 13%, e com o prazo de execução de 365 dias.
+
+2- Aprovar a minuta do contrato.
+
+3- Autorizar a celebração do respectivo contrato, entre o Instituto Regional de Ordenamento Agrário - IROA e a Empresa Somague, Sociedade de Construções, SA.
+
+Aprovada em Conselho, Ponta Delgada, 9 de Maio de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '926'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-046-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/51-2001-31073487
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/51-2001-31073487
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 609fdc8831645d92899310c082085ba15a7c9def97e27fc5a831142979f18357
+  source_sha256: 666aeb350e55fa073565dadfd07d9e65ae598b527a3938ba343ba98a1d8b8ca7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:41Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 51/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-046-S0.pdf)
+
+Considerando que em 1 de Janeiro de 2002 entra em circulação o Euro fiduciário, data a partir da qual os cidadãos, as empresas e a Administração Pública terão de efectuar as suas transações em Euros;
+
+Considerando que, o n.º 7 da Resolução n.º 172/2000, de 7 de Dezembro, determina que todos os actos legislativos ou regulamentares da competência do Governo que envolvam a fixação de montantes monetários, devem ser elaborados necessariamente na unidade euro;
+
+Assim, os preços máximos de venda ao público dos combustíveis líquidos e gasosos, constantes do Despacho Normativo n.º 27-A/2001, de 15 de Junho, publicado no Jornal Oficial, I série, n.º 24, passam a ser fixados em euros nos seguintes termos:
+
+1. Os preços máximos de venda ao público de combustíveis líquidos, em euros, são os seguintes:
+
+a) Gasolina com teor de chumbo igual ou inferior a 0,013g por litro, classificada pelos códigos da Nomenclatura Combinada (NC) 2710 00 27 a 2710 00 32 – 0.883 por litro, fornecida nos postos de abastecimento;
+
+b) Gasolina com aditivo substituto do chumbo, classificada pelos códigos NC 2710 00 32 001662 -
+
+- 0.923 por litro, fornecida nos postos de abastecimento;
+
+c) Gasóleo, classificado pelo código NC 2710 00 69-
+
+- 0.509 por litro, fornecido a granel ou em taras, nos postos de abastecimento;
+
+d) Fuelóleo para a produção de electricidade -
+
+- 0.112 por quilograma, fornecido a granel nas instalações das companhias distribuidoras em cada ilha;
+
+e) Fuelóleo para outros consumos – 0.197 por quilograma, fornecido a granel nas instalações das companhias distribuidoras em cada ilha;
+
+f) Petróleo iluminante – 0.538 por litro, fornecido a granel ou em taras, nos postos de revenda;
+
+g) Petróleo carburante – 0.538 por litro, fornecido a granel ou em taras, nos postos de revenda.
+
+2. Os preços máximos de venda ao público de gases de petróleo liquefeitos, em euros, são os seguintes:
+
+a) Butano em garrafas – 0.678 por quilograma, ao público, no estabelecimento do revendedor;
+
+b) Butano em garrafas – 0.718 por quilograma, ao público, no local de consumo;
+
+c) Butano canalizado – 0.678 por quilograma, no local de consumo;
+
+d) Butano a granel – 0.623 por quilograma, ao público, nas instalações dos industriais.
+
+3. Ospreçosreferidosnosnúmerosanterioresjáincluem o Imposto sobre o Valor Acrescentado (IVA).
+
+7 de Novembro de 2001. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.

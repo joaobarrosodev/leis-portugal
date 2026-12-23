@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '220'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-1999-31014540
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/30-1999-31014540
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 188999796477c69eabceb15d2d2fb58687ba4f6ea3b4afd25235eb18587959e5
+  source_sha256: 4bdef8be48cbc61a63aeb646ec6464f47fe1ddeedbaaca6a09389a41fbe0b7cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:17Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 30/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-008-S0.pdf)
+
+Considerando a política de habitação do sétimo Governo Regional no âmbito de apoio à habitação a custos controlados;
+
+Considerando que a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos procedeu à abertura de um concurso destinado à cedência de um terreno sito à Rua Arcanjo Lar com a área de 7 186,67 m2, freguesia de São José, em Ponta Delgada, destinado à construção de habitação a custos controlados;
+
+Considerando que, de harmonia com o resultado do concurso supra referido, foi por despacho do Secretário
+
+Regional da Habitação e Equipamentos de 11 de Janeiro do ano em curso, autorizada a cedência do terreno acima identificado ao consórcio Ediçor, Edificadora Açoreana Limitada/Somague, Sociedade de Construções, Sociedade Anónima;
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, 0 Governo Regional resolve o seguinte:
+
+1- Ratificar o Despacho do Secretário Regional da Habitação e Equipamentos, de 11 de Janeiro de 1999, exarado na informação n.º 54/DRH, de 5 de Janeiro do mesmo ano.
+
+2- Autorizar a celebração do contrato promessa de cedência nos termos do disposto no ponto 2 das Cláusulas Gerais do Caderno de Encargos patenteado no concurso para cedência do terreno em causa.
+
+3- Delegar no Director Regional da Habitação poderes para outorgar no contrato promessa de cedência e no contrato definitivo, em nome e representação da
+
+Aprovada em Conselho do Governo, Vila do Porto, 11 de Fevereiro de 1999. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

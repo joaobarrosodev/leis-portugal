@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '428'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/265-1983-30983512
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/265-1983-30983512
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 345142b71aeaddf0a511d5726e06d1bdcd6a72aae2fda295a5da04e0c9ff2ff3
+  source_sha256: 163c5dbbcb01eaf77f3491ae33addb265de3f9702689330267a6a6ac232fdd2d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:12Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 265/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-049-S4.pdf)
+
+, Considerando a Secretaria Regional das Finanças urgente a implantação de um sistema informático de processamento de dados;
+
+O Governo resolve adjudicar, provisoriamente, à firma IBM Portuguesa nos termos previstos no Capítulo 1, Secção II, ponto A, alinea d), do cademo de encargos:
+
+1) a aquisição dos sistemas informáticos descritos
+
+na sua proposta pelo valor FOB de
+
+13.223.720$00, ficando a cargo da Secretaria Regional das Finanças as despesas de embalagem, seguros, transporte, honorários de despachante e imposto de Transacção as quais, são neste momento estimadas pelo fornecedor em
+
+4.160.000$00
+
+2) a aquisição da programação necessária ao desenvolvimento das aplicações descritas nos anexos do caderno de encargos, pelo valor de
+
+1.750.000$00
+
+3) a aquisição do software base para os sistemas referidos em 1) pelo valor de 1.027.116$00/ano
+
+4) a manutenção dos sistemas acima referidos, a qual fica sujeita a contratos renováveis e actualizáveis anualmente.
+
+Aprovada em Conselho, em 20 de Dezembro de 1983. — O Presidente do Govemo Regional, João Bosco Mota Amaral.

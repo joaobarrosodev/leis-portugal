@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '678'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/186-1990-30947009
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/186-1990-30947009
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cdbeee069adce3262a105ef3384eb14ba189ba284c659c52945e131b1812dee6
+  source_sha256: 1d8724345e077a5c7dc728dd49e7f41da976bef464760f3540719c5345e20906
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:14Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 186/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-052-S1.pdf)
+
+Considerando a prática anterior do Governo Regional de apoiar o desenvolvimento de associações que prossigam actividades que visem a formação cultural, técnica e profissional dos trabalhadores, designadamente as associações sindicais, e reiterando o respeito integral pelos princípios da liberdade e da autonomia sindicais constitucionalmente consagrados;
+
+Assim, e no uso da competência atribuída pelo artigo 229.8, n.1, alínea 9), da Constivição, o Governo resolve:
+
+1 - Conceder ao Sindicato dos Trabalhadores da Administração Pública um subsídio reembolsável no valor de 6 500 0008, destinado à aquisição de um imóvel para a instalação da sede da sua Secção Regional dos Açores.
+
+2 - O Subsídio referido no número anterior será suportado através do orçamento privativo do Gabinete de Gestão Financeira do Emprego, Capítulo 02, classiicação económica 09.06.03.
+
+3 - O reembolso será efectuado em prestações mensais, iguais e sucessivas, no valor de 65 000$ cada uma, vencendo-se a primeira no último dia do mês seguinte ao da utilização do subsídio.
+
+4- A falta de pagamento de uma das prestações implica o vencimento imediato das restantes.
+
+5 - Para garantia do efectivo cumprimento do estabelecido nos números anteriores, será constituída garantia real sobre o imóvel a adquirir, a favor da Região Autónoma
+
+dos Açores.
+
+Aprovada em Conselho, Vila do Porto, 19 de Dezembro de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

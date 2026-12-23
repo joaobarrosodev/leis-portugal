@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1315'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-2004-31200565
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/130-2004-31200565
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1d409de7e69894d4e0f48c30457c0d805eea18eff4e462e98792b72e9e69b20c
+  source_sha256: 20399e161a1a233a5a075c68736707abfedc99c61a09c6850bcef8c1363d5395
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:58Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 130/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-038-S0.pdf)
+
+O Plano Regional de Saúde é um instrumento fundamental de planeamento estratégico para o desenvolvimento da Saúde na Região Autónoma dos Açores, em ordem a melhor prosseguir as atribuições da Secretaria Regional dos Assuntos Sociais neste domínio, estabelecidas no artigo 2.º do Decreto Regulamentar Regional n.º 17/2002/A, de 10 de Julho.
+
+Os seus objectivos principais são: fazer o diagnóstico da Saúde na Região, definir as orientações estratégicas para o Serviço Regional de Saúde e apresentar os programas fundamentais que contribuem para operacionalizar as mudanças no mesmo, em constante articulação entre a Secretaria Regional dos Assuntos Sociais, através da Direcção Regional da Saúde, e todas as Unidades de Saúde da Região.
+
+Através do despacho n.º 662/2003, publicado no Jornal Oficial, II Série n.º 33, de 14 de Agosto, foi constituído um grupo de trabalho com o objectivo de elaborar o Plano Regional de Saúde 2004-2006, que oportunamente concluiu os seus trabalhos.
+
+Na sua elaboração procedeu-se à consulta pública de um leque bastante alargado de entidades que, directamente e indirectamente, têm relação com a área de saúde que assim deram o seu contributo: Unidades de Saúde da Região, Saudaçor, Câmaras Municipais, Conselhos de Ilha, Serviço Regional de Protecção Civil e Bombeiros dos Açores, Ligas dos Amigos dos Hospitais da Região, Núcleo Regional dos Açores da Liga Portuguesa Contra o Cancro, Sindicatos representativos dos trabalhadores específicos do sector da Saúde existentes na Região e Estruturas Regionais das Ordens de Profissionais do sector da Saúde.
+
+Importa, assim, proceder à aprovação deste instrumento de gestão e operacionalizar a sua execução.
+
+Assim, nos termos das alíneas a) e dd) do artigo 60.º e do n.º 3 do artigo 61.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e de acordo com o disposto no n.º 1 do artigo 50.º do Decreto Legislativo Regional n.º 28//99/A, de 31 de Julho, o Conselho do Governo resolve:
+
+1. Aprovar o Plano Regional de Saúde 2004 – 2006.
+
+2. Encarregar a Secretaria Regional dos Assuntos Sociais, através da Direcção Regional da Saúde, de proceder à mais ampla publicitação do Plano Regional da Saúde, nomeadamente por todas as entidades, públicas e privadas, com intervenção e/ou responsabilidade na área da saúde.
+
+3. A operacionalização e execução do Plano Regional de Saúde 2004 – 2006 obedece ao disposto no artigo 50.º do Decreto Legislativo Regional n.º 28//99/A, de 31 de Julho.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 30 de Agosto de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

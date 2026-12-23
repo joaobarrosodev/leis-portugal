@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '354'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-009-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2004-31181241
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2004-31181241
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9b2a078313ed4e7f07de7dc0e10a7f4853cace9aed9182ea718577f167be0507
+  source_sha256: 6eed682960e5cd69fe41b7b97be6441270f3d05aeff21c48ec613f8bb8a4e873
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:58Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 11/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-009-S0.pdf)
+
+A fim de permitir o preenchimento dos lugares vagos no quadro de pessoal da Assembleia Legislativa Regional dos Açores, tendo em vista assegurar o regular funcionamento dos serviços deste organismo, torna-se necessário proceder ao descongelamento de admissão, de acordo com os artigos
+
+12.º e 13.º do Decreto-Lei n.º 41/84, de 3 de Fevereiro, aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 5/87/A, de 26 de Maio.
+
+Assim, a Mesa da Assembleia Legislativa Regional, ao abrigo da alínea c), do n.º 1, do artigo 48.º da Resolução n.º 24/98/A, de 4 de Novembro, resolve:
+
+Descongelar e autorizar a admissão para o quadro de pessoal da Assembleia Legislativa Regional dos Açores, para o ano de 2004, de pessoal não vinculado à Administração, de acordo com o mapa seguinte:
+
+Grupo de Pessoal/Categoria N.º de Lugares
+
+Pessoal Técnico-Profissional
+
+Técnico-Profissional de Arquivo 1
+
+Pessoal Auxiliar
+
+Telefonista 1
+
+Auxiliar Administrativo 1
+
+10 de Março de 2004. - O Presidente da Assembleia Legislativa Regional dos Açores, Fernando Manuel Machado Menezes.

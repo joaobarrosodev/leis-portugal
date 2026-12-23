@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '745'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/192-1992-30934310
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/192-1992-30934310
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:33Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d8202645c9cf97d6bfa3bcb6b616c4663e228dd281402527edbfeb080774d47b
+  source_sha256: b47370533c1470602f316e3cf1f15ac6239bd13ac41bbcbe6bd6aa18f439f462
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:33Z'
+  checked_at: '2026-12-23T01:23:00Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 192/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-039-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º do Decreto Regulamentar Regional n.º 12/92/A, de 18 de Março e por proposta
+
+de Sua Excelência o Presidente do Governo Regional, autorizo a seguinte transferência de verbas no orçamento em vigor da Presidência do Governo:
+
+O A 0 A A E O O O O 0 6 0 0 0 00 0
+
+«DC ps = REFORÇOS ”
+
+“E A.1D CE. NA DESIGNAÇÕES = ANULAÇÕES + "PP. UV. u. = INSCRIÇÕES(T) “
+
+o O O 0 A 3 O 0 a 0 0 a 0 O O O 0 4 0
+
+"02 PRESIDENCIA DO GOVERNO REGIONAL ”
+
+“o GABINETE DO PRESIDENTE, GABINETE DOS SUBSECRETARIOS, SECRETARIA GERAL “ “ = E DIRECÇÃO DE EMIGRAÇÃO "
+
+“ oz = GABINETE DE EMIGRAÇÃO E APOIO AS COMUNIDADES ACOREANAS “ ” 01.00.00 = DESPESAS COM O PESSOAL: \*
+
+“ 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: “ « 01.01.01 = PESSOAL DOS QUADROS 100 «
+
+” 01.01.02 = PESSOAL ALEM DOS QUADROS . 150 »
+
+- 01.01.06 = PESSOAL EM QUALQUER OUTRA SITUAÇÃO 300 » “ 01.02.00 = ABONOS VARIAVEIS OU EVENTUAIS: ” ” 01.02.05 = OUTROS ABONOS EM NUMERARIO OU ESPECTE so w " 01.02.05 = OUTROS ABONOS EM NUMERARIO OU ESPECIE fd ” A = ADICIONAL A REMUNERAÇÃO DE 2% so "
+
+- 01.02.05 = DUTROS ABONOS EM NUMERARIO OU ESPECIE -
+
+- B = REMUNERAÇÃO COMPLEMENTAR I sso “
+
+“so = REMUNERAÇÃO COMPLEMENTAR ”
+
+” 06 = APOIO ADS MEDIA ”
+
+“ oz = COBERTURA RADIOFONICA ”
+
+ad 11.00.00 = DUTRAS DESPESAS DE CAPITAL: “ “ 11.02.00 = DIVERSAS 6 000 w
+
+\* o3 = APOIO A CONUNICACAO SOCIAL. PRIVADA “ “ 05.00.00 = SUBSIDIOS: =" - “
+
+” 05.01,00 = SOCIEDADES OU QUASE SOCIEDADES NÃO FINANCEIRAS: = ” ” 05.01.02 « EMPRESAS PRIVADAS 14 000 “
+
+“ o4 = RENOVACAO TECNOLOGICA = “
+
+” = = “
+
+“ 08.00.00 = TRANSFERENCIAS DE CAPITAL: = a “ 08.01.00 = SOCIEDADES E QUASE SOCIEDADES NÃO FINANCEIRAS: = ” “ 08.01.02 = EMPRESAS PRIVADAS = 8 000 » “ = = “
+
+” = - ”
+
+“ = - em
+
+“ = . mma
+
+“ = TOTAL DA ALTERAÇÃO NR. 077 = 14 600 14 600 » e 0 6 0 O 1 6 O da 0 O O O 4 0 0000 4 04 00 0 ” = TOTAL DAS ALTERAÇÕES a 14 600 14 600 »
+
+o 6 O O O O A a O O O O 6 O 0 08 006 00 80 4 60 4 6 1
+
+4 de Setembro de 1992. - O Secretário Regional das Finanças e Planeamento, Guafter José Andrade Furtado,

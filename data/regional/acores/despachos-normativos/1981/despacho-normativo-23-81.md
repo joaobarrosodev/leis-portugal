@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '121'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-1981-30993947
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-1981-30993947
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6c60bd04ad9ea52acfaa182206d1f0db3d1eb8b091de823d538a3847b0a15d83
+  source_sha256: 2ae4cfdc6a38c027c7d76721b2755442b378e88bb0138a0a6babf4b62ee52686
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:27Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 23/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-017-S0.pdf)
+
+Considerando os condicionalismos do Ensino Particular da Região, em especial, no que se refere aos docentes com habilitação ou mesmo com habilitação suficiente para a concessão de diploma de Ensino Particular,
+
+Determino:
+
+1 — AVALIAÇÃO NO ENSINO
+
+PREPARATÓRIO
+
+1.1 — Os enunciados das provas globais finais dos Estabelecimentos de Ensino Particular com Paralelismo Pedagógico, elaborados de acordo com os parágratos 1.º e 3.º do número 5.4 do despacho n.º 7,81, de 27. Jan. 81, do Senhor Secretário de Estado da Educação e Juventude, serão submetidos a parecer do conselho Pedagógico da Escola Preparatória Oficial de cuja área dependem, o qual apresentará sugestões de correcção, desde que tal se mostre necessário.
+
+1.2 — Os directores dos estabelecimentos particulares enviarão à DROP um exemplar de cada enunciado, acompanhado do parecer do Conselho Pedagógico da Escola Oficial, assim como da constituicão da equipa que os elaborou.
+
+1.3 — A realização das prevas poderão ser fiscalizadas por um protessor nomeado pela DROP, sob
+
+proposta do Conselho Pedagogico da Escola Oficial.
+
+2 — AVALIAÇÃO NO ENSINO SECUNDÁRIO,
+
+UNIFICADO (9.º Ano de Escolaridade)
+
+2.1 — O estabelecimentos particulares com paralelismo pedagógico utilização os pontos do 9.º Ano de Escolaridade elaborados pela Escola Secundária Oficial de cuja área pedagógica dependem.
+
+2.2 — Os delegados de disciplina dos estabelecimentos particulares poderão reunir com os membros das equipas, a que se retere o ponto 5 do Despacho n.º 19,81, de 27 Fev., do Senhor Secretário de Estado da Educação e Juventude, antes destes elaborarem os respectivos pontos, ou mesmo durante a sua elaboração se a equipa assim o julgar necessário.
+
+2.3— A realização das provas prestadas nos estabelecimentos particulares serão tiscalizadas por um protessor da Escola Secundária Oficial, nomeado pela DROP, sob proposta do seu Conselho Pedagógico.
+
+Secretaria Regional da Educação e Cultura, 23 de Abril de 1981. — O Secretário Regional da Educação e Cultura, Jose Guilherme Reis Leite.
+
+tão I SERIE — NUMERO 17

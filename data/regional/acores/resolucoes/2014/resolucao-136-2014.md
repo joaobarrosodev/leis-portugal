@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 1917-1918
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-108-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-108-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/136-2014-58973806
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/136-2014-58973806
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-108-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 664c6cfc36ab590885b2290534f95fec74f55826f11aab11dff560b95b7eb154
+  source_sha256: 46d64ae61e5e00c230549e1ac3b5adbcc079451f26678e5372448a38bd8c5d62
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:24Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 136/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-108-S0.pdf)
+
+Considerando o regime da cooperação técnica e financeira entre a administração regional e a administração local, aprovado pelo Decreto Legislativo Regional n.º 32/2002/A, de 8 de agosto;
+
+Considerando que os investimentos relativos à construção, reconstrução ou grande reparação de edifícios sede de juntas de freguesia podem ser objeto de cooperação financeira direta, nos termos da alínea f) do n.º 1 do artigo 4.º do Decreto Legislativo Regional n.º 32/2002/A, de 8 de agosto;
+
+Considerando que os investimentos referidos no ponto anterior são da competência dos municípios, de acordo com o artigo 3.º do Decreto Legislativo Regional n.º 33/84/A, de 6 de novembro, e que a cooperação financeira direta nesta área deverá ser exercida diretamente com os municípios onde as sedes de juntas de freguesia se situam, nos termos da alínea d), do artigo 6.º do Decreto Legislativo Regional n.º 32/2002/A, de 8 de agosto;
+
+Nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1- Aprovar a cooperação financeira direta relativamente à remodelação do edifício sede da Junta de Freguesia de São Pedro, no concelho de Angra do Heroísmo, referida no quadro constante do anexo da presente Resolução.
+
+2- Transferir para o município de Angra do Heroísmo a verba aprovada, por Portaria do Vice-Presidente do Governo dos Açores, através do Programa 1 - Competitividade, Emprego e Gestão Pública, Projeto 1.7 - Cooperação com as Autarquias Locais, Ação 1.7.3 - Cooperação financeira com as freguesias, classificação económica 08.05.02.Y, das Orientações a Médio Prazo 2013 – 2016, após a celebração dos respetivos contratos ARAAL, nos termos do n.º 2 do artigo 9.º do Decreto Legislativo Regional n.º 32/2002/A, de 8 de agosto.
+
+Aprovada em Conselho do Governo Regional, em Santa Cruz das Flores, em 16 de setembro de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+ANEXO
+
+UNID. EURO
+
+MUNICÍPIO FREGUESIA CUSTO COMPARTICIPAÇÃO
+
+Angra do Heroísmo São Pedro 183.750,00 90.000,00

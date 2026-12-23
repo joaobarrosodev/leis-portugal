@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '242'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-1984-30972058
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/27-1984-30972058
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 273f6d0b2e2a30c18ea5a3475fe368ac5a3ea8b95ab949af597952f2e08773aa
+  source_sha256: 122a9b10009fb1ffad50a2aa67d2a3a47a293ede2483b580fc4076230016f4f4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:04Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 27/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-014-S0.pdf)
+
+Verificando-se a necessidade de estabelecer o calendário venatório na Ilha Terceira, para o ano de 1984, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+An. 1º
+
+1. É estabelecido o seguinte calendário venatório:
+
+a) Coelho — De 1 a 31 de Janeiro e do último Domingo de Julho até 31 de Dezembro.
+
+b) Codorniz — De 1 de Novembro até ao segundo Domingo de Janeiro, aos Domingos e Feriados Nacionais.
+
+c) Galinhola — Caça ao «Salto» de 1 de Novembro até 31 de Dezembro aos Domingos e Feriados
+
+- Nacionais.
+
+d) Pombo Torcaz — De 1 de Setembro a 3t de Outubro e de 1 de Fevereiro até 31 de Março aos Domingos, Quintas e Feriados Nacionais.
+
+e) Pombo da Rocha — De 1 de Janeiro até 31 de Dezembro.
+
+2. É proibida a caça de narceja e aves de rapina.
+
+An. 2º
+
+1. Caça da codorniz — são proibidos grupos de mais de 2 caçadores e é permitido um máximo de 20 peças por caçador. .
+
+2. Caça da galinhola — É proibida a caça de espera e grupos de mais de 2 caçadores, sendo permitido um máximo de 5 peças por caçador.
+
+3. Caça do pombo torcaz — Só é permitido um máximo de 10 peças por caçador.
+
+Ant. 3º
+
+É estabelecida a seguinte zona de caça permanente ao coelho bravo, pelos métodos legais:
+
+De toda a linha da costa limitada para o interior da seguinte forma: partindo da Vinha Brava para nascente
+
+a a to é
+
+pela E.R. nº 2 — 1º até ao cruzamento da Canada da Ribeirinha seguindo por esta até E.R. nº 1 — 1º, seguindo pela Canada da Praia até à Ribeira Seca pela R.nº.1 — 1º. seguindo a E.M. 513, Belo Jardim até à Casa da-Ribeira continuando a E.M. 513, “seguindo paraa E.R.nº. 1— 1º. ao sítio do Pico Celeiro, voltando pela E.M. 1030, até à estrada E.M. 514 Fontinhas segundo pela E.R. nº. 4 — 2º. até à Agualva seguindo a
+
+1 — 1º. até à Canada do Cruzeiro nas Quatro Pbsiras seguindo pela E.M. nº. 523 até a E.R.nº.3 —
+
+1º (Estrada Angra-Biscoitos) até ao Pico Gordo, seguindo pelo Caminho Florestal Pico Gaspar até à E.R. nº. 5 — 2º, até ao Km. 9, seguindo pelo Caminho Florestal do Viveiro seguindo pelas Ladeirinhas até ao Escampadouro E.M. 501, seguindo por esta ao C.M.
+
+1011 até à Fonte Faneca, ligando por uma linha de
+
+limite o Caminho 1011 com o C.M. 1013 (Caminho das Veredas) seguindo até à E.R. nº. 3 — 1º até à Vinha Brava.
+
+Ant. 4º
+
+É estabelecida a seguinte zona de protecção à caça da codorniz: Zona para nascente da linha limitada pela Canada do Porto freguesia dos Biscoitos e Canada do Caldeiro E.R. nº 3 — 1º que liga Biscoitos-Angra até à Vinha Brava, descendo pela E. R.A.N.2 — 1º até à Rua 5 de Outubro.
+
+Secretaria Regional da Agricultura e Pescas, 3 de Abril de 1984. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+E aa fo e mo lada = CT O ST TT Ceasa

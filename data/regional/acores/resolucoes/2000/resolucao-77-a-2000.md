@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '493'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-017-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-017-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-a-2000-31066210
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-a-2000-31066210
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-017-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0f16d8b8d9a926b6aaa1e418f2755053c41fcd1897ce76a67e44116e38a1b40a
+  source_sha256: 118845e4bda2d87b30c2f4058426618e464a497e49ac1a7b1b32e1ac3d6a9d4f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:59Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 77-A/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-017-S1.pdf)
+
+Considerando que o porto da Calheta, na ilha de São Jorge, tem muitas limitações, nomeadamente em termos de comprimento de cais acostável, bacia de manobra e calado máximo das embarcações que o demandam;
+
+Considerando que as condições de operacionalidade principalmente para ondulação do quadrante Oeste, são muito limitadas, encerrando frequentemente à navegação;
+
+Considerando que a actual estrutura não dá resposta eficaz às solicitações dos sectores produtivos do conselho da Calheta, nomeadamente nas trocas comerciais em navios de tráfego local com as ilhas mais próximas e pescas;
+
+Considerando que o Governo Regional já providenciou o estudo e a elaboração do projecto de execução das obras necessárias à melhoria das condições de operacionalidade do referido Porto, estando o início das mesmas previsto no Plano para o ano 2000;
+
+Considerando que 9 porto da Calheta se encontra sob jurisdição da Junta Autónoma dc Porto da Horta;
+
+Considerando que o Governo Regiona! providenciará atempadamente às necessárias transierências de verbas do Orçamento da Região Au:ónoma dos Açores para o orçamento privativo da Junta Autónoma do Porto da Horta, tendo em vista o financiamento da obra em apreço.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alineasb) ez) do artigo 6” º do Estatutu Político-Administrativo da Região Autónoma dos ac res, e au abrigo das disposições conjugadas da alínea e) do n.º: dn artigo 8.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, da alínea a) do nº2 do artigo 48.º, do artigo 60.º e do n.º 1 do artigo 62.º do Decreto-Lei n.º 59/99, de 2 de Março, e do n.º 1 do artigo 4.º, do artigo 27.2 e do n.º 1 do artigo 79.º do Decreto--Lei n.º 197/99, de 8 de Junho, o Governo Regional resolve o seguinte:
+
+1- Autorizar a Junta Autónoma do Porto da Horta a tançar o concurso público internacional, com vista à adjudicação da empreitada de obras de melhoramento da operacionalidade do porto da Calheta, na ilha de São Jorge, pelo valor estimado de 1 700 000 0008, com exclusão do IVA, pelo prazo de execução de 24 meses.
+
+2 - Delegar no Secretário Regional da Economia competências para aprovar os respectivos programa de
+
+concurso e caderno de encargos, bem como a
+
+nomeação das comissões de abertura e de análise das propostas.
+
+Aprovada em Conselho do Governo, Veias, São Jorge, 15 de Fevereiro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

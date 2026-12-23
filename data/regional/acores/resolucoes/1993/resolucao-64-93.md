@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '446'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/64-1993-30930442
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/64-1993-30930442
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4936ac6e5be96361575b374c824ee7fbe8d86f631dede339d41ba8ac8a78daf8
+  source_sha256: 048ff0d30ea4523cecc811854a0eca607e828f34d5161bead475af72d36ec8be
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:38Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 64/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-028-S0.pdf)
+
+Considerando que o Ministério da Justiça pretende dotar a Vila do Nordeste de duas moradias, destinadas a habitação dos Magistrados que desloca para aquela comarca, em comissão de serviço;
+
+Considerando a dificuldade em obtenção de terrenos aptos a construção urbana e com localização condigna naquela Vila;
+
+Considerando a disponibilização, pela ex-Secretaria Regional do Equipamento Social, de dois lotes no loteamento da Região na Vila do Nordeste, para aquele fim;
+
+Considerando, finalmente, que a aceitação dos referidos lotes, para inscrição no Património do Estado, é da competência do Ministro das Finanças, nos termos do Decreto-“Lei n.º 31.156, de 13 de Março de 1941.
+
+Assim, no uso da faculdade de administrar e dispor do património regional, que lhe é conferida pela alínea 4) do artigo 56º do Estatuto Potítico-Administrativo da Região Autónoma dos Açores, o Govemo resolve:
+
+1- Autorizar as Secretarias Regionais das Finanças, Planeamento e Administração Pública, e da
+
+Habitação, Obras Públicas, Transportes e
+
+Comunicações a procederem à cedência, em
+
+propriedade plena, ao Ministério das Finanças, dos lotes de terreno com os números três e quatro, sitos à “Erva Má", freguesia de Nordeste, concelho de Nordeste, com as áreas de
+
+258,10 m2 e 344,50m2, respectivamente, omissos na respectiva matriz predial, mas participados por se destinarem a construção urbana, e descritos na Conservatória do Registo Predial de Nordeste, sob os n.ºs 00904/Nordeste e 00905/!Nordeste.
+
+2- Autorizar os directores regionais do Tesouro e da Habitação, ou em quem eles delegarem, a representarem a Região Autónoma dos Açores na referida cedência.
+
+Aprovada em Conselho, Ponta Delgada, 7 de Julho de 1993. - O Presidente do Govemo, João Bosco Mota Amaral

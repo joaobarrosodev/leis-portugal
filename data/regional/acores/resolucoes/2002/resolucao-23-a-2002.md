@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '106'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-003-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-003-S1.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-a-2002-31075713
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/23-a-2002-31075713
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-003-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ee4babe8115a800c8d8c376fcf207d579fd81db7ba28e596c0d563c3c2c09e71
+  source_sha256: d2e309b45aee4de7091da2e34a0962bb0645caf68891e106ca3ded22a7880b1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:08Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 23-A/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-003-S1.pdf)
+
+Considerando que, ao abrigo da Resolução n.º 121/95, de 13 de Julho, o Fundo Regional dos Transportes contraiu um empréstimo bancário, junto de um Sindicato de Bancos, liderado pelo Banco Comercial dos Açores no montante de
+
+7.481.968,46 (sete milhões, quatrocentos e oitenta e um mil, novecentos e sessenta e oito euros e quarenta e seis cêntimos), destinado a assegurar, no âmbito dos transportes, os meios técnicos e financeiros necessários à reestruturação do sector portuário na Região Autónoma dos Açores;
+
+Considerando que, neste contexto, através da Resolução n.º 169/95, de 25 de Setembro, foi criada a taxa de reestruturação portuária, a qual constitui receita própria do Fundo Regional dos Transportes;
+
+Considerando que, de acordo com as condições estabelecidas no respectivo contrato de empréstimo, apenas é obrigatório cativar 110% do valor correspondente ao encargo do serviço de dívida, por cada período de contagem, sendo permitido ao Fundo Regional dos Transportes movimentar o valor excedente;
+
+Considerando o forte temporal ocorrido entre os dias 20 e 26 de Dezembro de 2001, que provocou significativos danos no molhe sul do Porto da Praia da Vitória e que esta destruição afecta a operacionalidade do sector comercial daquele porto, com graves prejuízos para os operadores portuários;
+
+Considerando, ainda, que compete ao Fundo Regional de Transportes assegurar a aplicação de medidas de apoio aos transportes que lhe forem determinadas superiormente.
+
+Assim, no uso dos poderes que lhe são conferidos pelas alíneas c) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alínea e) do n.º 1 do artigo 10.º do Decreto Legislativo Regional n.º 8/2001/A, de 21 de Maio, do artigo
+
+17.º do Decreto Regulamentar Regional n.º 8/2001/A, de 4 de Julho, mantidos em vigor por força do n.º 1 do artigo 15.º da Lei n.º 79/98, de 24 de Novembro, dos artigos 35.º e 36.º do Código do Procedimento Administrativo, e da alínea g) do n.º 1 do artigo 2.º do Decreto Legislativo Regional n.º 5/90/A, de 16 de Maio, o Governo Regional resolve o seguinte:
+
+1. Autorizar o Fundo Regional dos Transportes a dispor, no âmbito das suas competências, do valor remanescente do encargo do serviço de dívida, por cada período de contagem, decorrente do empréstimo bancário contraído por aquele Fundo Regional, junto do referido Sindicato de Bancos, tendo em vista a reposição das condições de operacionalidade do sector comercial do Porto da Praia da Vitória, afectadas pelo temporal ocorrido entre os dias 20 a 26 de Dezembro de 2001.
+
+2. Delegar nos Secretários Regionais da Economia e da Habitação e Equipamentos competências para autorizarem o Fundo Regional de Transportes a transferir para a Junta Autónoma do Porto de Angra do Heroísmo as verbas que se mostrarem necessárias à execução dos trabalhos para reparação e
+
+reabilitação do Porto da Praia da Vitória, na parte não comparticipada por fundos comunitários.
+
+3. A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 11 de Janeiro de 2002. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

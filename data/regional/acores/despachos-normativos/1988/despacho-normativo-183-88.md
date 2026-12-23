@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '1001'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/183-1988-30931706
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/183-1988-30931706
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c61fdf435c10642930affbe8186b28a7b702b38e20a7b99f2f7d4fb8defcb21f
+  source_sha256: e296960bc4547463b284a30308bb59ffe1561070352700b963fc87f08b781ace
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:15Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 183/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-050-S0.pdf)
+
+1 - Por despacho conjunto de 16 de Setembro de 1988, publicado no Jornal Oficial, nº. 42, 1 série, de 27 de Outubro de 1988, foi declarada a Utilidade Turística a título prévio, pelo prazo de três anos, a um campo de golfe que a Sociedade Verde Golfe - Campos de Golfe dos Açores, S.A., pretende ampliar nos lugares dos Aflitos e Outeiro
+
+da Égua, pertencente, respectivamente às freguesias de Fenais da Luz e Calhetas, dos respectivos conceihos de Ponta Delgadae Ribeira Grande, S.Miguel, tendo sido fixados diversos condicionamentos, sob pena de revogação e subsequente cessação dos efeitos de Utilidade Turística.
+
+2 - Nos termos do artigo 16º%., nº. 4, conju, ado com o artigo 17%. do Decreto-Lei nº. 423 83, de 5 de Dezembro e atentos os pressupostos cons— tantes do artigo 4º. do mesmo diploma, bem como os montantes de investimento e decapital próprio e a rentabilidade do empreendimento, determina-se quea empresa proprietária do citado empreendimento goze, durante o prazo de Utilidade Turística, dos seguintes benefícios fiscais:
+
+a) Isenção de contribuição predial, contribuição industrial e do imposto complementar - secção B, relativamente aos rendimentos provenientes dos mesmos;
+
+b) Isenção das Taxas a que se refere a alínea b) do nº. 1 doartigo 16º., do Decreto-Lei nº. 423/83, de 5 de Dezembro;
+
+c) Os benefícios de atribuições automática previstos nos artigos 18º., 19%. e 20%., do Decreto-Lei nº. 423/83, de 5 de Dezembro.
+
+17 de Novembro de 1988. O Secretário Regional das Finanças, Raul Gomes dos Santos. O Secretário Regional dos Transportes e Turismo, Tomaz Garcia Duarte Júnior.
+
+a ease rr
+
+«e re ee rem

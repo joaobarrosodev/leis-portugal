@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '790'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-051-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-051-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/169-1989-30947710
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/169-1989-30947710
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-051-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 28b928336e62393b18d8f2640d7cb15b4dbffd0a9306d89f2c04754f6532aac8
+  source_sha256: 3b2a36c4699e58ae69025715194b934eb39787de5a8b9b2ce8c81c3e8a2454e0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,115 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:16Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 169/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-051-S0.pdf)
+
+Considerando o Decreto Legislativo Regional n.º 1/85/A, de 25 de Março, e os Decretos Regulamentares Regionais n.º 11/85/A e n.º 2/88/A, respectivamente de 3 de Junho e de 9 de Janeiro, que defineme regulamentam o regime de cooperação financeira entre a administração regional autónoma e a administração local em obras de abastecimento de água às populações, previstos no Plano a Médio Prazo 1989-1992 da Região;
+
+Considerando que, face âalteração no ritmo de execução de algumas obras financiadas, há necessidade de se rever a Resolução n.º 75/89 de 25 Julho;
+
+Considerando, finalmente, a existência de trabalhos a mais cuja importância e urgência justificam a sua inclusão no sistema de cooperação financeira.
+
+O Governo, nos termos do Decreto Regulamentar Regional n.º 2/88, de 9 de Janeiro, resolve:
+
+1 - O investimento municipal objecto de cooperação financeira indirecta a partir de 1989 consta do anexo
+
+2 - Os investimentos municipais objecto de cooperação financeira da administração regional autónoma em cada um deles, constam dos anexos II e IH.
+
+3 - Fica derrogada a Resolução n.º 75/89, de 25 de Julho.
+
+Aprovada em Conselho, Horta, 21 de Novembro de 1989. - O Presidente do Governo, Jodo Bosco Mota Amaral.
+
+QUADRO I
+
+COOPERAÇÃO FINANCEIRA INDIRECTA
+
+QUADRO II
+
+COOPERAÇÃO FINANCEIRA
+
+MISTA (PARTE DIRECTA)
+
+COOPERAÇÃO
+
+(CONTOS)
+
+COOPERAÇÃO
+
+DESIGNAÇÃO DA OBRA 1989
+
+MUNICÍPIO
+
+Bonificação da taxa de juros
+
+nos termos do artigo 5.º do
+
+Decreto Regulamentar
+
+Regionalnº 11/85/A de 3
+
+de Junho
+
+Substituição da conduta adutora
+
+Cobras) Hora Reforço do abastecimento
+
+H
+
+orta de água à cidade da Horia
+
+QUADRO HI
+
+COOPERAÇÃO FINANCEIRA DIRECTA
+
+COOPERAÇÃO
+
+MUNICÍPIOS ANO DE DESIGNAÇÃO DAS OBRAS 1989 CANDIDATURA (CONTOS)
+
+1987 Abastecimento de água a Santo Espírito - 1.t fase 30000 Vila do
+
+Porto
+
+Abastecimento de água a Santo Espírito - 24fase 42000 1986 Sancamento básico ao Conselho de Ponta Delgada (1.º ano de execução) 67000 Ponta
+
+Delgada
+
+1987 Saneamento básico ao Conselho de Ponta Delgada (2º c 3º anos de execução; 94 000 Lagoa
+
+1989 Abastecimento de água ao Concelho - 3.º fase 60 000 vila Abastecimento de água à Zona Alta da Vila 18 500 Franca
+
+do Campo Saneamento básico daas Ruas de São Lázaro, da Igreja, da Lombuha « Grota do Calhau 1989 na freguesia de Água D'Alto 10000
+
+Angra do
+
+Heroísmo
+
+1987 Abastecimento de água à Altares/ Doze Ribeiras BARRO Velas 1986 Abastecimento de água ao Norte Grande « Reforço da Beira e Santo Amar 40 000 São Roque . , . a
+
+do Pico 1987. Abastecimento de água à São Miguel Arcanjo e Terra Alta 13.500 Substituição da tubagem de fibrocimento por Madalena — 1986 PVC na Madalena, Areia Larga e Outeiro 12000
+
+ANO DE
+
+MUNICÍPIOS CANDIDATURA
+
+Hona
+
+abastec:mento de água
+
+Lajes das
+
+Flores Fazenda e Lomba

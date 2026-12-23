@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1000'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-037-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-037-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/90-2002-31098873
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/90-2002-31098873
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-037-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: dba259b5bac3b17dbf8067a357b0ee44f1ef171a08796c25d5399e03508764c4
+  source_sha256: 961998bf1ef54e1c004eb06cd95c771b6b552604cbc5d0a3f2015bfe818cc74b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,179 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:39Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 90/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-037-S0.pdf)
+
+A Portaria n.º 79/2002, de 22 de Agosto, foi publicada com uma série de inexactidões, nomeadamente no que concerne à regulamentação da comparticipação das famílias pela utilização dos ATL‘s das IPSS com acordos de cooperação com a Segurança Social, não identificando em cada uma das suas cláusulas, a respectiva divisão em números e alíneas.
+
+Por forma a proceder-se a uma correcta leitura da regulamentação da comparticipação das famílias pela utilização dos ATL‘s das IPSS com acordos de cooperação com a Segurança Social, opta-se pela revogação expressa da Portaria n.º 79/2002, de 22 de Agosto, procedendo-se à sua correcta publicação, renumerando-a devidamente.
+
+Assim, ao abrigo do artigo 14.º, do Decreto Regulamentar Regional n.º 4/2002/A, de 21 de Janeiro, manda o Governo da Região Autónoma dos Açores, pela Secretaria Regional dos Assuntos Sociais, o seguinte:
+
+1. A tabela de comparticipações familiares para Centros de Actividades de Tempos Livres (ATL‘s) das instituições que mantêm acordos de cooperação com a segurança Social, a que se refere o Decreto Regulamentar Regional n.º 4/2002/A, de 21 de Janeiro, é estabelecida pela tabela anexa, que faz parte integrante desta portaria.
+
+2. A regulamentação da comparticipação das famílias pela utilização dos ATL‘s das IPSS com acordos de cooperação com a Segurança Social, é a constante do regulamento anexo a esta portaria, de que faz parte integrante.
+
+3. A presente portaria produz efeitos a 23 de Agosto de
+
+4. É revogada a Portaria n.º 79/2002, de 22 de Agosto.
+
+Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 3 de Setembro de 2002.
+
+A Secretária Regional dos Assuntos Sociais, Maria Fernanda da Silva Mendes.
+
+Tabela de comparticipações familiares para centros de actividades de tempos livres
+
+1.º) Até 100,00 • 6,50 • 15,00 •
+
+2.º) 101,00 • a 167,50 • 11,00 • 24,50 •
+
+3.º) 167,51• a 234,50 • 26,50 • 42,50 •
+
+4.º) 234,51 • a 334,50 • 36,00 • 69,00 •
+
+5.º) 334,51 • a 499,00 • 55,00 • 88,00 •
+
+6.º) Mais de 499,00 • 81,00 • 110,00 •
+
+Regulamento das comparticipações dos utentes e seus familiares pela utilização dos Centros de Actividades de Tempos Livres (ATL‘s), das Instituições a que se refere o Decreto Regulamentar Regional n.º 4/2002/A, de 21 de Janeiro.
+
+I
+
+Determinação da comparticipação familiar
+
+1. A comparticipação familiar é determinada de acordo com a tabela de comparticipações familiares para os ATL’s.
+
+2. A comparticipação familiar corresponde à tabela de comparticipações familiares quando os utentes beneficiam do serviço cinco dias por semana.
+
+Valor da Comparticipação Familiar
+
+Com Lanche Com Almoço
+
+Escalão de Rendimentos
+
+Per Capita
+
+(com base no valor do
+
+Salário Mínimo Nacional
+
+3. Sempre que se verifique existirem utentes que beneficiem dos serviços em número de dias inferior ao referido no número anterior, a comparticipação deverá ser calculada segundo valores diários, a pagar mensalmente, de acordo com a seguinte fórmula:
+
+CF = CFMxNDx4SEM
+
+em que:
+
+CF- corresponde à comparticipação familiar a pagar, pela frequência inferior a cinco dias
+
+CFM - corresponde à comparticipação familiar mensal relativa ao escalão da tabela
+
+ND - número dias frequentados pela criança
+
+4SEM - corresponde a 4 semanas
+
+II
+
+Cálculo do rendimento per capita
+
+Os utentes e seu familiares participarão nas despesas mensais de acordo com a capitação do agregado familiar, calculado com base na seguinte fórmula:
+
+C=R-(I+H+S+P)
+
+12N
+
+em que:
+
+C – Rendimento per capita;
+
+R – Rendimento familiar anual bruto referente ao ano fiscal anterior;
+
+I – Impostos e contribuições pagas no ano anterior, tendo em conta no que diz respeito aos impostos, para além dos elementos constantes na última declaração de rendimentos, os eventuais reembolsos ou pagamentos a final relacionados com essa declaração e efectuados no decursos desse ano;
+
+H – Encargos com aquisição ou arrendamento da habitação do agregado familiar até um máximo de 4750 •;
+
+S – Encargos com saúde incluídos na última declaração fiscal de rendimentos;
+
+P – Importâncias comprovadamente suportadas e não reembolsadas respeitantes aos encargos com as pensões a que o familiar esteja obrigado por sentença ou por acordo judicialmente homologado;
+
+N – Número de pessoas que compõem o agregado familiar.
+
+1. Para efeitos do número anterior, considera-se agregado familiar do utente o conjunto de pessoas ligadas entre si por vínculo de parentesco, ou de outras situações equivalentes, que com o utente vivam em economia comum, independentemente do parentesco biológico que com estes mantenham.
+
+1.1. Salvo situações excepcionais devidamente justificadas, a composição do agregado familiar deve ser a mesmo que foi considerada aquando da última declaração fiscal de rendimentos.
+
+2. Para efeitos do cálculo da comparticipação pela forma prevista em 1, considera-se como rendimento familiar anual bruto referente ao ano anterior, R, o somatório dos rendimentos declarados à administração fiscal, no ano anterior, pelo conjunto das pessoas que constituem o agregado familiar, sem prejuízo do disposto no número anterior.
+
+III
+
+Dúvidas na determinação da capitação
+
+Quando existam dúvidas na determinação da capitação, ou quando tal determinação não se possa fazer por insuficiência de elementos de informação resultantes de fenómenos de exclusão social, ou outros não imputáveis ao utente, o processo será encaminhado para o Instituto de Acção social, entidade que desenvolverá as necessárias averiguações e comunicará à Instituição qual o escalão a atribuir.
+
+IV
+
+Rendimentos de desempregados e pensionistas
+
+1. Os membros do agregado familiar que se encontrem em situação de desemprego farão prova dessa condição através de declaração passada pelos Serviços de Segurança Social, indicando a data da última contribuição efectuada e certificando a inscrição na Agência para a Qualificação e Emprego e o valor da prestação do desemprego que eventualmente recebam.
+
+1.1. Para produção da declaração acima prevista, os Serviços de Segurança Social desenvolverão junto das Agências para a Qualificação e Emprego, as diligências oficiosas necessárias à obtenção da informação necessária.
+
+2. Os membros do agregado familiar que sejam beneficiários, a qualquer título, de pensões ou outros benefícios sociais, incluindo o Rendimento Mínimo Garantido, farão prova dessa condição através de declaração passada pelos serviços competentes da segurança Social, que incluirá o valor anual atribuído.
+
+V
+
+Rendimentos de lavradores, agricultores e trabalhadores agrícolas
+
+1. Sempre que a declaração de rendimentos inclua valores resultantes da actividade agro-pecuária ou agrícola, deverão os mesmos ser verificados pelos Serviços de Desenvolvimento Agrário, sendo-lhe atribuído, quando não seja possível determinar com rigor o seu valor, um rendimento presumível anual em função das características da exploração e das ajudas ao rendimento recebidas.
+
+2. O rendimento dos trabalhadores agrícolas, que sejam simultaneamente trabalhadores por conta própria e por conta de outrem, é determinado pela soma do seu rendimento presumível anual com o montante auferido nos dias de trabalho prestados.
+
+3. Quando a declaração de rendimentos inclua rendimentos fundiários provenientes de prédios rústicos, será calculado um rendimento anual presumível com base na tabela constante no anexo I.
+
+4. O rendimento anual presumível quando for inferior a catorze vezes o Salário Mínimo Nacional será considerado igual àquele valor.
+
+VI
+
+Rendimento de comerciantes e de pessoas colectivas
+
+1. Quando não seja possível determinar com rigor o rendimento auferido por comerciantes, ou o derivado de empresas e outras pessoas colectivas, será atribuído um rendimento presumível de acordo com o quadro constante do anexo II.
+
+1.1. Quando o rendimento presumível determinado for inferior a catorze a Remuneração Mínima Mensal garantida por lei será considerado igual àquele valor.
+
+VII
+
+Revisão de escalão
+
+1. Sempre que a situação económica do agregado familiar se altere significativamente, nomeadamente em resultado de desemprego, doença ou desagregação da família, pode ser requerida pelo utente a revisão do escalão em que o mesmo foi enquadrado.
+
+1.1. O processo de revisão será enviado pela Instituição ao Instituto de Acção Social, que averiguará a situação do agregado familiar e comunicará à Instituição o escalão a atribuir.
+
+VIII
+
+Redução da comparticipação familiar mensal
+
+1. Haverá lugar a uma redução de 20% na comparticipação familiar mensal sempre que se verifique a frequência de um ATL, abrangido pelo presente Regulamento, por mais que um membro do mesmo agregado familiar.
+
+1.1. Caso se verifique a frequência de duas ou mais instituições, por parte de dois ou mais elementos do mesmo agregado familiar, esta redução processar--se-á em relação a cada utente, sendo para o efeito necessáriaaapresentaçãodasrespectivasdeclarações de frequência, passadas pelas instituições frequentadas.
+
+2. Haverá uma redução de 25% na comparticipação mensal nos seguintes casos:
+
+a) Quando o serviço ou equipamento não forneça alimentação ou o utente não usufrua das refeições pelo mesmo fornecidas;
+
+b) Quando o período de ausência, devidamente justificada, exceda cinco dias não interpolados.

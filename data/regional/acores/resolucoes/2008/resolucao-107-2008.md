@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2568'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-132-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-132-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/107-2008-31544805
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/107-2008-31544805
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-132-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ea21afaa087f3a0c644511d107b0fd7f38f1c492aee6efe60d3fbfa9a559bef6
+  source_sha256: bab6c7d78745b211a9a15d8f06e84c160de3ca0a038345eb2d70133cfd7b6762
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:57Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 107/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-132-S0.pdf)
+
+A Santa Casa da Misericórdia de Lajes das Flores tem desenvolvido actividades de grande relevância social no apoio aos idosos, merecendo o reconhecimento do Governo Regional e a disponibilidade para manter e reforçar o apoio técnico e financeiro que lhe tem vindo a ser prestado.
+
+Considerando que se torna necessário a criação de condições condignas para o alojamento de idosos no Concelho de Lajes das Flores.
+
+Nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo da alínea e) do n.º 1 do artigo 18.º do Decreto Legislativo Regional n.º 30/2007/A, de 27 de Dezembro, o Conselho do Governo resolve:
+
+Ponto único – Autorizar o Secretário Regional dos Assuntos Sociais a celebrar, nos termos do Despacho Normativo n.º 70/99, de 1 de Abril, um acordo de
+
+cooperação-investimento com a Santa Casa da Misericórdia de Lajes das Flores, com o objectivo de assegurar os custos com a construção do edifício do lar de idosos de Lajes das Flores e respectivo equipamento, prevendo uma comparticipação financeira até ao montante de €2.000.000,00 (dois milhões de euros).
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 30 de Junho de 2008. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

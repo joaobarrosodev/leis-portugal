@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '3405'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-177-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-177-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/106-2010-31778138
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/106-2010-31778138
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-177-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d222e86163fc2cda63bcd26a619776f9b6b476977d85bd6ea2b1a5280065c450
+  source_sha256: 003b1f9d38f5cb5f271f3f03de8e65f2895df82cd2cc1f9dd84bcc37d1c257bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:46Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 106/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-177-S0.pdf)
+
+Considerando que a Portaria n.º 38/2008, de 13 de Maio, com as alterações introduzidas pelas portarias nº16/2009, de 9 de Março, nº 34/2009, de 13 de Maio e nº 83/2010, de 23 de Agosto, aprovou em anexo, o Regulamento de aplicação da Medida 1.2 “Instalação de Jovens Agricultores”, do Eixo 1 ”Aumento da Competitividade dos Sectores Agrícola e Florestal”, do Programa de Desenvolvimento Rural da Região Autónoma dos Açores 2007-2013, abreviadamente designado por PRORURAL.
+
+Considerando que as condições exigidas para apresentação do pedido de pagamento relativo à 2ª fracção do prémio à primeira instalação, podiam inibir os fins preconizados para esse prémio, pelo que é necessário introduzir alterações ao referido Regulamento, de modo a introduzir alguns ajustamentos ao regime previsto mais consentâneos com os objectivos pretendidos;
+
+Assim, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas, ao abrigo da alínea l) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+O artigo 16.º do Regulamento de aplicação da Medida 1.2 “Instalação de Jovens Agricultores”, do Eixo 1 ”Aumento da Competitividade dos Sectores Agrícola e Florestal”, do PRORURAL, aprovado pela Portaria n.º 38/2008, de 13 de Maio, com as alterações introduzidas pelas portarias nº16/2009, de 9 de Março, nº 34/2009, de 13 de Maio e nº 83/2010, de 23 de Agosto, é alterado passando a ter a seguinte redacção:
+
+“Artigo 16.º
+
+Apresentação dos pedidos de pagamento
+
+Os pedidos de pagamento são apresentados, por via electrónica, no portal do IFAP, IP, (www.ifap.pt), devendo ser entregues ou remetidos por correio registado nos SDA’s, nos 30 dias seguintes, em duplicado (original e uma cópia), devidamente assinados e acompanhados dos documentos exigidos, em duas fracções:
+
+a) Primeiro pedido de pagamento, relativo à primeira fracção e correspondente a 75% do valor do prémio, após a celebração do contrato de financiamento, da instalação e da confirmação da posse de pelo menos 50% dos prédios rústicos que integram a exploração;
+
+b) Segundo pedido de pagamento, relativo à segunda fracção e correspondente a 25% do valor do prémio, após a conclusão da execução material dos investimentos previstos no plano empresarial, ou, caso o plano empresarial não preveja a realização de investimentos, 24 meses após a celebração do contrato de financiamento, estando, em ambos os casos, a respectiva concessão dependente da verificação, pela entidade gestora da medida, do cumprimento daquele contrato.”
+
+###### Artigo 2.º
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação e produz efeitos a 1 de Janeiro de 2010.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 2 de Novembro de 2010.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

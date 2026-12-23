@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '83'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-005-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-005-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/25-1984-30968196
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/25-1984-30968196
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-005-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 677324849c46ee792128d63b71ee4d6ec20b954b28c0565346c771f614af1f84
+  source_sha256: a953785e698856fe6a4a35d59d7a483edc99ece026cdc362e35d138c8a0b009a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:05Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 25/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-005-S0.pdf)
+
+Artº 4º — 1 — Na Região Autónoma dos Açores será permitido aos cidadãos titulares de carta exclusivamente válida para a condução de tractores agrícolas, isentos da prestação da prova do teste escrito, o averbamento da classe de automóveis ligeiros desde que satisfaçam as condições referidas neste despacho:
+
+2— O averbamento referido no número
+
+anterior será apenas válido para esta Região Autónoma.
+
+Artº 2º — Para efeitos da obtenção do averbamento da classe referida de automóveis ligeiros deverão os condutores em causa satisfazer as condições seguintes:
+
+a) terem, pelo menos, 50 anos de idade, feitos até 31 de Dezembro de 1984, e
+
+carta de tractores agrícolas há pelo menos 15 anos;
+
+b) terem um cadastro como condutor do qual não conste qualquer penalização
+
+por transgressão que implique interdição de conduzir;
+
+c) apresentarem certificado de registo criminal comprovativo de que não se encontram suieitos a qualquer das situações descritas no nº 2 dc artº 46º do
+
+Código da Estrada;
+
+d) terem a necessária robustez psicofísica, comprovada através de apresentação do usual atestado médicosanitário;
+
+e) obterem aprovação em prova oral sobre
+
+regras e sinais do Código da Estrada e seu Regulamento, com apresentação
+
+através de escola de condução relativa a um mínimo de 15 lições teóricas. Esta aprovação terá a validade de dois anos, findos os quais o interessado terá, a seu pedido, que comprovar mediante nova
+
+prova que continua apto em termos das referidas regras e sinais de trânsito;
+
+f) obterem aprovação em prova prática, igualmente com apresentação através
+
+de escola de condução relativa a um
+
+mínimo de 15 lições práticas.
+
+Artº 3º — Em relação aos condutores de tractores agrícolas que, aquando da obtenção da respectiva carta, se tenham submetido à prova do teste escrito para efeitos de obtenção do averbamento relativo à condução de outros tipos de veículos, aplicar-se-ão as normas regulamentares em vigor.
+
+Artº 4º — Este despacho entra em vigor quinze dias após a respectiva publicação.
+
+Secretaria Regional dos Transportes e Turismo, 25 de Janeiro de 1984. — O Secretário Regional os
+
+Transportes e Turismo, Aberto Rornão Madruga da «Costa.
+
+[EO O qua a ni a a al DO O a a a Cs 2

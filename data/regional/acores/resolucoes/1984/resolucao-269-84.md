@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '682'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/269-1984-30987494
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/269-1984-30987494
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4560c50b48f605d3d0989c75081f0becfe8a458afd71042d4855d82e5fddcb66
+  source_sha256: 66ba785c68111e6ae41cb5b2f277818817511f1d5fb289a5ea3e1d9e55fbdd0f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,71 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:26Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 269/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf)
+
+A experiência governativa dos últimos anos revelou--se incontestavelmente positiva. Estão lançadas as bases de um verdadeiro desenvolvimento económico e social com a consequente melhoria da qualidade de vida do Povo Açoreano.
+
+Alguns reajustamentos nos esquemas de actuação do Governo revelam-se, contudo, necessários, na nova etapa agora iniciada, ditados fundamentalmente pela necessidade de conferir ao Executivo uma renovada eficácia, particularmente em área tão sensível na economia da Região como é a agro-pecuária.
+
+Considera-se vantajoso concentrar a tutela dos mecanismos de intervenção pública nos circuitos da produção dos bens agro-pecuários básicos para a economia regional, nomeadamente em carnes de bovino e suino, leite e lacticínios e açúcar, já que o domínio dos instrumentos de intervenção no mercado destes sectores chave, numa perspectiva europeia que a próxima adesão à C.E.E. por si só determinaria, permitirá melhorar a acção governativa e atingir uma maior operacionalidade.
+
+É, nesta perspectiva que se insere a proposta do novo quadro de competências a atribuir às Secretarias Regionais da Agricultura e Pescas e do Comércio e Indústria, cujas linhas-base são pautadas pelos principios da economia de mercado e pelos objectivos da própria Política Agrícola Comum, enquadrados pela realidade concreta da economia açoreana.
+
+As transferências de tutela que a seguir se enunciam e que são ditadas pela necessidade de conferir legitimidade imediata à actuação da Secretaria Regional da Agricultura e. Pescas no novo quadro, não esgotam contudo este projecto de reestruturação. A curto prazo, prevêm-se outras alterações orgânicas, determinadas pelo objectivo 'de imprimir uma nova dinâmica à actuação dos poderes públicos na economia agro-pecuária e das pescas, pelo incentivo do sector privado, impulsionando o seu sentido associativista e promovendo a sua co-responsabilização na condução dos destinos destes sectores da economia regional.
+
+Assim, o Governo r solve:
+
+1. Atribuir o seguinte quadro de competências à Secretaria Regional da Agricultura e Pescas, sem prejuízo do que se encontra disposto no Decreto Regulamentar Regional nº 12/83/A, de 21 de Abril:
+
+a) A competência para fixar preços à produção, independentemente das adequações que essa fixação venha a sofrer no período de pré-adesão à Comunidade e após a efectiva entrada em vigor dos regimes das «or ganizações comuns de mercado»;
+
+b) A competência para assegurar o controlo da qualidade da produção agro-pecuária e das pescas;
+
+c) A tutela sobre as estruturas de intervenção na produção;
+
+d) O controlo das compras no exterior de produtos agro-alimentares susceptíveis de intervenção junto da produção;
+
+e) A competência para fixar regimes e níveis de preços de produtos de 1? transformação decorrentes de matérias primas locais susceptíveis de intervenção;
+
+f) A tutela da indústria de 1º transformação com base em matérias primas locais, incluindo a dos sectores de transformação, pelo frio, em molhos ou por outros processos dos produtos resultantes da pesca;
+
+£) A emissão de parecer obrigatório e vinculativo sobre as compras no exterior de matérias primas e produtos alimentares;
+
+h) A tutela da actividade de apanha, transformação e comercialização de algas e outras plantas aquáticas.
+
+2. Atribuir o seguinte quadro de competências à Secretaria Regional do Comércio e Indústria, sem prejuízo do disposto no Decreto Regulamentar Regional nº 28/81/A, de 2 de Maio:
+
+a) À competência para fixar regimes e níveis de pregos para todos os produtos de 2? transformação;
+
+b) A competência para fixar regimes e níveis de pregos para produtos alimentares de 12 transformação que não decorram de matérias primas locais;
+
+c) A competência para fixar regimes de preços para produtos de 12 transformação que embora decorrentes de matérias primas locais, não estão sujeitos a intervenção na produção dessas matérias-primas;
+
+d) A tutela da indústria alimentar de 22 transformação;
+
+e) A tutela da indústria agro-alimemar de 12. transformação nos casos em que a matéria-prima laborada não seja local;
+
+f) A competência para a execução das operações de comércio com o exterior relativas a todos os produtos alimentares, condicionada pela obrigatoriedade de parecer prévio da Secretaria Regional da Agricultura e Pescas;
+
+£) A competência para colmatar as rupturas de abastecimento de todos os produtos alimentares;
+
+h) A competência para o controlo da qualidade dos produtos transformados em qualquer estádio do circuito a jusante da produção.
+
+Aprovada em Conselho, em 5 de Dezembro de 1984.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral. .

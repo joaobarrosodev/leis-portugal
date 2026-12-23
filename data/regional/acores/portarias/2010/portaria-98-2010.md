@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3229'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-167-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-167-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/98-2010-31778112
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/98-2010-31778112
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-167-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 45f34492b926f78f7ad066d33450ac9ad8fd45fd9dc93e062dd6123d8daad1a5
+  source_sha256: e974ffe74650fc919d45661a4799ca16f8c4c63ba4a5517e56a98a7c58561486
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,53 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:46Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 98/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-167-S0.pdf)
+
+Pelo Decreto Legislativo Regional n.º 49/2006/A, de 11 de Dezembro, alterado e republicado pelo Decreto Legislativo Regional n.º 17/2009/A, de 14 de Outubro, foram criados os quadros regionais de ilha, nos quais foram integrados todos os trabalhadores dos quadros da administração regional.
+
+Pela Portaria n.º 2/2010, de 27 de Setembro, do Vice-Presidente do Governo Regional, transitaram, para os correspondentes quadros regionais de ilha, o pessoal não docente dos quadros dos estabelecimentos de ensino não superior da Região Autónoma dos Açores, Face a esta transição e tendo em conta as necessidades prementes de actualização, desde já, do quadro regional da ilha do Corvo do pessoal em regime de contrato de trabalho em
+
+funções públicas por tempo indeterminado, urge reformular e actualizar este quadro face às novas designações das carreiras de regime geral da função pública.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Vice-Presidente do Governo Regional nos termos do n.º 1 do artigo 2.º do Decreto Legislativo Regional n.º 49/2006/A, de 11 de Dezembro, alterado e republicado pelo Decreto Legislativo Regional n.º17/2009/A, de 14 de Outubro, o seguinte:
+
+###### Artigo 1.º
+
+(Quadro regional da Ilha do Corvo do pessoal em regime de trabalho em funções públicas por tempo indeterminado)
+
+O Quadro regional da ilha do Corvo do pessoal em regime de contrato de trabalho em funções públicas por tempo indeterminado, constante do anexo IX do Decreto Regulamentar Regional n.º 20/2008/A, de 20 de Outubro, é substituído pelo anexo ao presente diploma que dele faz parte integrante.
+
+###### Artigo 2.º — Norma revogatória
+
+É revogado o anexo IX do Decreto Regulamentar Regional nº 20/2008/A, de 20 de Outubro.
+
+###### Artigo 3.º — Entrada em vigor
+
+O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Vice-Presidência do Governo.
+
+Assinada em 18 de Outubro de 2010.
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila.
+
+Anexo
+
+a)Remuneração nos termos do Decreto Regulamentar nº 14/2008, de 21 de Julho.

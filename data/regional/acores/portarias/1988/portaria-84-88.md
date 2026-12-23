@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1005'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/84-1988-30939157
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/84-1988-30939157
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: df8ae574314f65bfc2aba85d5b5f03b97f732f90894cbdaa326004a923278708
+  source_sha256: e296960bc4547463b284a30308bb59ffe1561070352700b963fc87f08b781ace
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:24Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 84/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-050-S0.pdf)
+
+Considerando que a Assembleia Municipal de Angra do Heroísmo, ao estabelecer a orgânica dos serviços municipais de acordo com o disposto no Decreto-Lei nº. 116/84, de 6 de Abril, aplicado à Região pelo Decreto Legislativo Regional nº. 32/84/A, de 2 de Novembro, e com redacção da Lei nº. 44/85, de 13 de Setembro, criou um Departamento de Serviços Técnicos;
+
+Considerando que o Município, através dos seus orgãos, entende que urge prover desde já o respectivo lugar de director do Departamento de Serviços Técnicos e que, pelo perfil do cargo, importa revelar a experiência adquirida nos próprios serviços, nomeadamente no exercício de ranções de chefia na área de actividade respectiva.
+
+Considerando que o nº. 7 doartigo 72. do Decreto-Lei nº. 116/84, tal como aplicado à Região pelo Decreto Legislativo Regional nº. 32/84/A, e com a redacção introduzida pela Lei nº. 44/85, prevê que, excepcionalmente, possa ser dispensada, mediante diploma adequado, sob proposta da câmara aprovada pela assembleia municipal, a posse das habilitações literárias normalmente exigidas para o provimento de lugares de director de departamento municipal;
+
+Considerando que a Assembleia Municipal de Angra do Heroísmo deliberou, por unanimidade, aprovar a proposta da Câmara no sentido de o lugar de director do Departamento de Serviços Técnicos poder ser provido por funcionário dos respectivos serviços pertencente ao grupo de pessoal técnico possuidor da experiência acima referida;
+
+onsiderando o disposto no artigo 6º. do Decreto Legislativo Regional nº. 32/84/A, de 2 de Novembro:
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Administração Pública, o seguinte:
+
+12. - Éalargadaa área de recrutamento para provimento do lugar de director do Departamento de Serviços Técnicos da Câmara Municipal de Angra do Heroísmo a funcionários pertencentes ao grupo de pessoal técnico com reconhecida competência e experiência comprovada no exercício de funções de chefia, dispensando-se, para O efeito, a posse de curso superior que confira O grau de licenciatura.
+
+2º. - A deliberação de nomeação deverá ser acompanhada, para publicação, do currículo do nomeado.
+
+14 de Novembro de 1988. O Secretário Regional da Administração Pública, António Manuel Goulart Lemos de Menezes.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '756'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/481-1987-30971995
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/481-1987-30971995
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:00:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ca8bbe5a2f0d6c861999649421a8a51eeeec55226f79653d6604753bffe619ca
+  source_sha256: 196eb60f98f5c89fba8b0ae27efb936f9332145d7dc7dbae8a3d4f1b4a70cc44
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:00:17Z'
+  checked_at: '2026-12-23T01:22:54Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 481/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-051-S1.pdf)
+
+Considerando que muitos dos serviços prestados pela Administração para satisfazerem as solicitações dos cidadãos, implicama utilização de impressos próprios e/ou de valores selados;
+
+Considerando que a aquisição dos impressos ou de valores selados se faz, grande parte das vezes, em local diverso daquele em que é prestado O serviço, provocando incômodos e perda de tempo desnecessá-- rios ao público utente;
+
+Considerando o propósito do IJ Governo Regional de aproximar a Administração do Cidadão, bem como racionalizar os procedimentos dos seus serviços;
+
+O Governo resolve o seguinte:
+
+1 - Os serviços c organismos da Administração Re-Bgional dos Açores que prestem serviços que impliquem a utilização de impressos e/ou valores selados ficam obrigados a disporem desses produtos no respectivo local, de modo a evitar que o público tenha que deslocar-se para os adquirir.
+
+2 - Caso seja necessário, poderão os serviços criar um fundo de maneio destinado àaquisição dos valores selados e impressos necessários à sua actividade.
+
+3 - Para o efeito do número anterior e no prazo miximo de 30 dias a contar da data da publicação da presente resolução, os serviços deverão solicitar ao Secretário Regional das Finanças, a autorização respectiva para a criação dos fundes de maneio, cujo montante variará de acordo com as necessidades.
+
+4 - Os serviços deverão afixar em local visível ao público que vendem os impressos, ou valores selados necessários, bem como cópia da presente resolução.
+
+Aprovada em Conselho, Santa Maria, 17 de Dezembro de 1987 — O Presidente do Governo - João Bosco Mota Amaral.

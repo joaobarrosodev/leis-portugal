@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '270'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/53-1991-30933670
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/53-1991-30933670
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f3ef384be6ae3fae7cfc39dc511756bb35c3db815e615a89340ed5ff8f6685f4
+  source_sha256: a749b6e91159933d4f962e9a6b0b9d7c7cbf0ca96fc57d8f4c2f5ed1ebb6397e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:50Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 53/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-012-S0.pdf)
+
+Considerando que as características específicas dos Açores, relativamente ao processo de desenvolvimento sócio--económico, significativamente marcado pelo isolamento atlântico e por uma tradicional corrente migratória dos seus naturais, confirmam potencialidades antropológicas e etnológicas, histórico-culturais, ecológicas e gastronómicas, que influenciaram a decisão de desenvolver tendencialmente o turismo, paralelamente aos outros sectores que lhe servem de suporte;
+
+Considerando que tais características são, porém, susceptíveis de limitar o acesso à informação e à formação, bem como retardadoras do recurso à permanente inovação tecnológica, torna-se pertinente incluir os Açores num programa de formação à distância, no sector turístico-hoteleiro, com a finalidade de melhorar a gestão de pequenos empreendimentos e fomentar a criação de outros, de forma a poderem contribuir para o desenvolvimento regional e a aperfeiçoar a qualidade do serviço pelos mesmos prestado;
+
+Considerando que os objectivos do Programa “Projecto ARCIPELAGO”, desenvolvido no âmbito do CEDEFOP - “Centro Europeu para o Desenvolvimento da Formação Profissional - e que abrange Portugal, Espanha e Grécia, são fundamentalmente os seguintes:
+
+a) Conceber e experimentar simultaneamente, nos três países participantes, em regime de cooperação transacional, um modelo inovador de formação profissional à distância no sector do turismo, contribuindo para a melhoria das capacidades profissionais dos gestores de pequenas e médias empresas turísticas e hoteleiras;
+
+b) Atenuar e, se possível, eliminar, pela via do referido modelo, as assimetrias e dificuldades regionais, em matéria de acesso à formação profissional, existentes em ilhas de pequena e média dimensão e em zonas de montanha e agricolas, distantes dos centros urbanos e dos locais onde é ministrada a formação profissional;
+
+c) Permitir, após adequada avaliação, a generalização da experiência a outros sectores, por forma a contribuir para a formação contínua dos trabalhadores activos.
+
+Considerando, por último, não só o aspecto inovador, mas também a importância que o “Projecto ARCIPELAGO” postula.
+
+Assim, ao abrigo do artigo 2.º do Decreto Legislativo Regional n.º 5/88/A, de 11 de Março, e da alínea a) do artigo 2.º do Decreto Regulamentar Regional n.º 70/88/A, de 17 de Novembro, o Governo resolve:
+
+1 - Assegurar os meios fisicos, técnicos e financeiros necessários à aplicação do “Projecto ARCIPELAGO”, na Região Autónoma dos Açores.
+
+2 - Atribuir à Secretaria Regional da Juventude e Recursos Humanos, através da Divisão de Estudos e Formação da direcção regional do Emprego e Formação Profissional, a responsabilidade do “Projecto ARCIPELAGO” na Região.
+
+3 - Assumir os encargos da contrapartida do cofinanciamento nacional, relativos ao desenvolvimento das acções de formação na Região e que respeitem a custos com formadores e outro pessoal, equipamentos, funcionamento, acompanhamento e apoio técnico e administrativo, sendo certo que a contrapartida comunitária obedecerá às regras estabelecidas nos respectivos quadros de apoio.
+
+4 - Apoiar as actividades de coordenação e avaliação do Programa, nos planos nacional e transnacional, financiando a participação da Região, através da Secretaria Regional da Juventude e Recursos Humanos, na "Comissão Nacional de Gestão do Projecto ARCIPELAGO”.
+
+5 - Autorizar a Secretaria Regional da Juventude e Recursos Humanos a afectar, no ano económico de 1991, a verba de 7 500 0008, através do Gabinete de Gestão Financeira do Emprego, destinada a custear as despesas a realizar com o “Projecto ARCIPELAGO”.
+
+Aprovada em Conselho, Angra do Heroísmo, 28 de Fevereiro de 1991. - O Presidente do Governo, João Bosco Mota Amaral,

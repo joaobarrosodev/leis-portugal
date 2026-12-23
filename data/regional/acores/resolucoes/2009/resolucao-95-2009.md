@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1690'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-084-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-084-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/95-2009-31617442
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/95-2009-31617442
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-084-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a3053b351332f5f8305c5164fe0e149710279a96e3c824dd4f437c04a8b9f33b
+  source_sha256: ae8b6b3ce28ad17a0d8976ea83a5531c61b107cdc39bd4d68c335a4d6f9d4642
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:10Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 95/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-084-S0.pdf)
+
+Considerando que os reflexos da actual conjuntura económica e financeira sobre as pessoas e as empresas, exigem que seja tomado um conjunto de medidas que lhes permita ajudar a ultrapassar as actuais dificuldades, nomeadamente no cumprimento das respectivas obrigações para com a Segurança Social;
+
+Considerando a importância que reveste o facto das dívidas para com a Segurança Social estarem abrangidas por planos de regularização, tanto ao nível do incentivo ao pagamento dos créditos em dívida, como também na possibilidade dos devedores poderem solicitar documento comprovativo em como têm a sua situação perante a Segurança Social regularizada, de forma a poderem recorrer aos mecanismos financeiros de apoio concedidos pelo Governo Regional;
+
+Considerando as recentes alterações verificadas através da Lei do Orçamento de Estado para 2009 nos processos de execução de dívidas à Segurança Social, particularmente os artigos
+
+13.º e 13.º-A do Decreto-Lei n.º 42/2001, de 9 de Fevereiro, adaptado à Região através do Decreto Legislativo Regional n.º 40/2002/A, de 23 de Dezembro, quanto ao número máximo de prestações mensais da dívida exequenda;
+
+Nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. As pessoas colectivas com dívidas à Segurança Social que, pela sua situação económica, não possam solver a dívida de uma só vez, poderão requerer junto ao Instituto de Gestão de Regimes de Segurança Social, através dos Centros de Prestações Pecuniárias (Angra do Heroísmo; Horta; Ponta Delgada), onde corra termos o processo executivo, o seu pagamento
+
+em prestações mensais, observados os demais requisitos legalmente exigidos e as alterações ao quadro legal e regulamentar que venham a verificar-se, nos termos seguintes:
+
+a) Dívida de contribuições:
+
+i) Em 36 prestações com o valor mínimo de € 96 por prestação;
+
+ii) Em 60 prestações mensais, quando a dívida exequenda for superior a € 48.000,00, não podendo cada prestação ser inferior a € 960,00;
+
+b) Dívida de cotizações: 12 prestações mensais, não podendo cada prestação ser inferior a € 96,00;
+
+c) Em ambas as situações referidas nas alíneas anteriores deve ser prestada garantia idónea pelo valor total da dívida à data do pedido (inclui capital, juros e custas), acrescido de mais
+
+2. A Secretária Regional do Trabalho e da Solidariedade Social deverá proceder à imediata execução e divulgação da presente Resolução.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 18 de Maio de 2009. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

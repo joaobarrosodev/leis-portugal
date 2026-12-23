@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '395'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-021-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/78-2005-31271180
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/78-2005-31271180
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a573fba5318b0a662851fe709f95ff4090db8fe10ca43f6bbf7d19668d76fdb3
+  source_sha256: d5bfbfcb57bbe01b9d1fbb87a7ee1e9bde313ad8d34d72de99dae385ab3eced2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:08Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 78/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-021-S0.pdf)
+
+Considerando que a LOTAÇOR – Serviço Açoriano de Lotas, EP, pretende ver concessionada uma área terrestre de 2.313,61 m2, integrada no domínio público sob jurisdição da Administração dos Portos das Ilhas de São Miguel e Santa Maria, SA (APSM), destinada à construção do seu edifício sede, no qual funcionarão também serviços administrativos da Direcção Regional das Pescas e Inspecção Regional das Pescas, bem como à construção de casas de aprestos dos pescadores cujas embarcações de pesca estacionam na valência das Pescas do Porto de Ponta Delgada;
+
+Considerando que o uso privativo daquela parcela de terreno se reveste de particular interesse para que o exercício da actividade piscatória se faça em melhores condições de operacionalidade em terra;
+
+Considerando que a localização das entidades públicas que prestam serviços relacionados com a actividade da pesca deve obedecer ao princípio da proximidade das suas instalações com os pescadores;
+
+Considerando que, em conformidade com o n.º 2 do artigo
+
+18.º do Decreto-Lei n.º 468/71, de 5 de Novembro, os usos privativos que exijam a realização de investimentos em instalações fixas indesmontáveis e que sejam considerados de utilidade pública, serão objecto de contrato administrativo de concessão;
+
+Considerando que, de acordo o artigo 19.º do referido diploma legal, são de utilidade pública os usos privativos que como tal forem declarados pelo Conselho do Governo;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Declarar de utilidade pública o uso privativo pela LOTAÇOR, EP, de uma parcela de terreno com a área de 2.313,61 m2
+
+, integrada em zona do domínio
+
+público sob jurisdição da Administração dos Portos das Ilhas de São Miguel e Santa Maria, SA (APSM) limitado a norte pela Rua Engenheiro Abel Ferin Couto, a sul por barrocas do Mar, a Nascente por duas edificações implantadas em terreno do domínio público, uma da APSM (habitação) e a outra da empresa Navel (oficinas) e a poente por acesso da área portuária às Barrocas do Mar, identificada na planta anexa à presente Resolução, da qual faz parte integrante, e que tem por fim a construção do edifício sede da LOTAÇOR, EP, bem como de casas de
+
+aprestos dos pescadores, nos termos do disposto no n.º 2 do artigo 18.º e artigo 19.º do Decreto-Lei n.º 468/71, de 5 de Novembro e no artigo único do Decreto-Lei n.º 145/80, de 22 de Maio.
+
+2. Delegar poderes no Secretário Regional da Economia a competência para aprovar a minuta do contrato de concessão do uso privativo a celebrar entre a Administração dos Portos das ilhas de São Miguel e Santa Maria, SA (APSM) e a LOTAÇOR – Serviço Açoreano de Lotas, EP, nos termos do disposto no artigo 35.º do Código do Procedimento Administrativo.
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas
+
+– São Jorge, em 27 de Abril de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2558'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-129-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-129-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/74-2010-31761244
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/74-2010-31761244
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-129-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 52146974a73c5b79073f84fd041501881dc65f459e16f23ff52cd3643c863250
+  source_sha256: f0176d09749f8becdf6ce9abec5338f34acc9bf1c549db0935362cfc502a37d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,55 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:44Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 74/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-129-S0.pdf)
+
+O Decreto Legislativo Regional nº 23/2007/A, de 23 de Outubro de 2007, veio aprovar o Regulamento da Actividade Marítimo-Turística dos Açores (RAMTA).
+
+No âmbito do supra referido Decreto Legislativo Regional, é da competência da direcção regional na área dos transportes marítimos a emissão dos certificados de lotação de segurança, mas somente das embarcações de recreio no exercício da actividade marítimo-turística, pelo que urge alterar a Portaria n.º 5/2008, de 11 de Janeiro.
+
+Assim:
+
+Nos termos do artigo 20º do Decreto Legislativo Regional nº 23/2007/A, de 23 de Outubro de 2007, manda o Governo Regional, pelo Secretário Regional da Economia, o seguinte:
+
+###### Artigo 1.º — Alterações à Portaria n.º 5/2008, de 11 de Janeiro
+
+São alterados os artigos 1.º e anexo I da Portaria n.º 5/2008, e passam a ter a seguinte redacção:
+
+«Artigo 1.º
+
+É aprovado o modelo de certificado de lotação de segurança das embarcações de recreio em actividade marítimo-turística, que se encontra no anexo I á presente portaria.
+
+ANEXO I
+
+Modelo de certificado de lotação de segurança
+
+###### Artigo 2.º — Revogações
+
+É revogado o anexo II à Portaria n.º 5/2008, de 11 de Janeiro.
+
+###### Artigo 3.º — Entrada em Vigor
+
+O presente diploma entra em vigor no primeiro dia do mês seguinte ao da publicação.
+
+Secretaria Regional da Economia.
+
+Assinada em 30 de Julho de 2010.
+
+O Secretário Regional da Economia, Vasco Ilídio Alves Cordeiro.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1036'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-038-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-038-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/32-1998-31018340
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/32-1998-31018340
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-038-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9d8fe6811d655da19815af7d7773f003dd802c7d3f8aada2699ab9d2f1a87a86
+  source_sha256: c53efd144cdc4ee580a808ee3f02ee943ac08feaa0764bd468fb37767f752af0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:01Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 32/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-038-S0.pdf)
+
+É rectificada a Resolução n.º 165-A/98, de 10 de Julho.
+
+Assim, no preâmbulo onde se lê:
+
+“Decorrendo naturalmente desta lógica actuante, entendeu o Presidente do Governo Regional dos Açores, por seu despacho de 9 do corrente, criar o Centro de Promoção da Reconstrução, organismo que coordenará o esforço da reconstrução a empreender no parque arquitectónico e habitacional,
+
+deverá ler-se:
+
+“Decorrendo naturalmente desta lógica actuante, entendeu o Presidente do Governo Regional, por seu despacho de 9 do corrente, determinar a criação do Centro de Promoção da Reconstrução, organismo que coordenará o esforço da reconstrução a empreender no parque habitacional”.
+
+Non.º1,n.º6en.º 7 onde se lê:
+
+“1 — O Centro de Promoção da Reconstrução (CPR), criado por despacho do Presidente do Governo Regional, é um grupo de trabalho, de carácter técnico, dirigido à coordenação de
+
+todo o esforço, de reconstrução a empreender no parque habitacional destruído e degradado por efeito da crise sísmica iniciada na madrugada do dia 9 de Julho de 1998.
+
+6- O Conselho Coordenador é constituído pelas seguintes elementos, nomeados por despacho do Secretário Regional da Habitação e Equipamentos:
+
+a) O Coordenador;
+
+b) Um Coordenador-Adjunto;
+
+c) O Delegado da Secretaria Regional da Habitação e Equipamentos na ilha do Pico;
+
+do) Um vogal, em representação da Direcção Regional da Habitação;
+
+e) Um vogal, em representação da Direcção Regional da Segurança Social, nomeado sob proposta do Secretário Regional da Educação e Assuntos Sociais.
+
+7 - Os membros do Conselho de Coordenador auferirão uma gratificação, a determinar por despacho conjunto dos Secretários Regionais da Presidência para as Finanças e Planeamento e da Habitação e Equipamentos”,
+
+deverá ler-se:
+
+“1 — É criado o Centro de Promoção da Reconstrução (CRP), grupo de trabalho: de carácter técnico, dirigido à coordenação de todo o esforço de reconstrução a empreender no parque habitacional destruído e degradado por efeito da crise sísmica iniciada ma madrugada do dia 9 de Julho de
+
+6- O Conselho Coordenador é constituído pelos seguintes elementos, nomeados por despacho do Secretário Regional da Habitação e Equipamentos:
+
+a) O Coordenador;
+
+b) Um Coordenador-Adjunto;
+
+c) O Delegado da Secretaria Regional da Habitação e Equipamentos na ilha do Pico;
+
+d) Um vogal, em representação da Direcção Regional da Habitação;
+
+e) Um vogal, em representação da Direcção Regional da Solidariedade e Segurança Social, nomeado sob proposta do Secretário Regional da Educação e Assuntos Sociais.
+
+7 —- Os membros do Conselho Coordenador auferirão uma gratificação, a determinar por despacho conjunto dos Secretário Regionais da Presidência para as Finanças e Planeamento, da Habitação e Equipamentos e Adjunto da Presidência”. - o.
+
+25 de Agosto de 1998. - O Chefe do Gabinete, Luís Jorge de Araújo Soares.

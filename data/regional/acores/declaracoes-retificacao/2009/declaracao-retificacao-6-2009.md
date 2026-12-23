@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2372'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-120-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-120-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-2009-31650032
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-2009-31650032
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-120-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3de8711bf5509204f54364df200758f76e7b9ebf7f095b4177f268e598c224b9
+  source_sha256: 5da2209cfcb2f51b5ddc742aee4eb1a479d71824ac9227f8f0f76453fa301539
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:58Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Declaração de Rectificação n.º 6/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-120-S0.pdf)
+
+Considerando que a Portaria n.º 56/2009, de 8 de Julho, que regulamenta a obtenção da carta de caçador e aprova os respectivos requerimentos, publicada no Jornal Oficial, I série, n.º 107, de 8 de Julho de 2009, saiu com uma inexactidão no seu Artigo 8.º , que se rectifica.
+
+Assim, onde se lê:
+
+“Artigo 8º
+
+Validade de exame para obtenção da carta de caçador
+
+1 – Os candidatos que tenham ficado aptos no exame para a concessão da carta de caçador, a que se refere o n.º 5 ou o n.º 6 do Artigo 1.º, devem requerer a sua emissão nos 30 dias úteis seguintes à realização do respectivo exame em que obtiveram aprovação, no impresso que consta do Anexo II do presente diploma, ao qual deverão ser juntos os documentos mencionados no n.º 2 do Artigo 48.º, do Decreto Regulamentar Regional n.º 4/2009/A, de 5 de Maio.
+
+4 - ……………………….”, deverá ler-se:
+
+“Artigo 8.º
+
+Validade de exame para obtenção da carta de caçador
+
+1 – Os candidatos que tenham ficado aptos no exame para a concessão da carta de caçador, a que se refere o n.º 1 ou o n.º 2 do Artigo 2.º, devem requerer a sua emissão nos 30 dias úteis seguintes à realização do respectivo exame em que obtiveram aprovação, no impresso que consta do Anexo II do presente diploma, ao qual deverão ser juntos os documentos mencionados no n.º 2 do Artigo 48.º, do Decreto Regulamentar Regional n.º 4/2009/A, de 5 de Maio.
+
+21 de Julho de 2009. - O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

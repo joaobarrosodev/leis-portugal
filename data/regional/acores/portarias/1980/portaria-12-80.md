@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '106'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-1980-30994477
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-1980-30994477
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d8c2a68c8687845ea040d856425b1ff96bce08c7f5228e25c9134313d1c8ed3b
+  source_sha256: 4d64d6c67f41460ef99c0e5d2daee4999863cad1fa598f99c7683a8a11954488
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:35Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 12/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-011-S0.pdf)
+
+A experiência colhida da aplicação da Portaria n.º 36/78, de 23 de Junho, que regulamenta a captura de crustáceos na Região Autónoma dos Açores, impõe sensíveis alterações ao regime então estabelecido, nomeadamente uma regulamentação que permite adequada protecção aos stocks de crustáceos, de modo especial para o cavaco.
+
+Assim, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Pescas, 0 seguinte:
+
+Artigo 1.º — à. E proibido, na Região Autónoma dos
+
+Açores, capturar, reter a bordo, descarregar, vender, comprar, transportar e
+
+fornecer a estabelecimentos hoteleiros e'
+
+similares e ao público exemplares das
+
+espécies indicadas, com comprimentos,
+
+em centimetros, inferiores a:
+
+LAGOST
+
+CAVACO
+
+SANTOLA ..
+
+2. Os comprimentos a que se retere o
+
+número anterior são medidos entre o
+
+olho e a raiz da cauda, excepto no caso da Santola, em que a medida se refere ao diâmetro maior da carapaça.
+
+“
+
+ABRIL DE 1980 .
+
+Janeiro;
+
+b) Cavaco — de 1 de Abril a 30 de
+
+Setembro.
+
+Artigo $.º — 1. As infracções ao disposto na presente Portaria são punidas 'com, multa de
+
+5.000$00 a 10.000$00.
+
+2. Além das sanções prevista no n.º -
+
+anterior, serão os espécimes apreendidos e vendidos em hasta pública e apreendido o material utili na sua captura.
+
+3. O produto das infracções ao disposto na presente portaria, livre de despesas e impostos, constitui receita da Região.
+
+Artigo 6.º — Todos os casos omissos da presente Portaria serão resolvidos por despacho do Secretário Regional da Agricultura e Pescas,
+
+Artigo 7.º — Fica revogada a Portaria n.º 36/78, de 23 de Junho.
+
+Artigo 8.º — A presente Portaria entre em vigor trinta dias após a sua publicação.
+
+Secretaria Regional da Agricultura e Pescas, 17 de Março de 1980. — O Secretário Regional da Agricultura e Pescas, Ezequiel de Melo Moreira da Silva.

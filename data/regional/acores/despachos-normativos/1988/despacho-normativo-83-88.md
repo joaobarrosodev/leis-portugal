@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '535'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/83-1988-30932912
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/83-1988-30932912
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4eee250f3bd9f0082739cdaad3a8c7604567863f23177eb45eb124919d11c3f4
+  source_sha256: 276a15ea75271d58096c0e0fa03f04595864bd4d1f0b6579314b599135200c64
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,57 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:31Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 83/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-028-S0.pdf)
+
+Considerando que, na Região e, em especial, no Ensino Particular, se faz sentir a falta de professores devidamente habilitados;
+
+Determino, ao abrigo do nº. 1 do artigo 103º, do Decreto-Lei nº. 553/80, de 21 de Novembro, aplicado à Região pelo Decreto Regulamentar Regional nº. 35/81/A, de 21 de Maio, o seguinte:
+
+1 - O nº. 4 do Despacho Normativo nº. 77/85, publicado no Jornal Oficial | Série, nº. 23 de 2 de Julho, passa a ter a seguinte redacção:
+
+“4 - O(s) Director(es) do(s) E.E.P.(s) deve(m) possuir
+
+a habilitação própria adequada ao nível de ensino
+
+ministrado no E.E.P. e exigido para o mesmo nível
+
+do Ensino Oficial.
+
+4.1. - Exceptuam-se:
+
+a) Os Directores que, à data da aplicação na Região
+
+do Estatuto do Ensino Particular e Cooperativo
+
+- Decreto-Lei nº. 553/80, já estavam nomeados
+
+e possuiam o respectivo diploma de Director de
+
+E.E.P.;
+
+O Director de E.E.P. com dois ou mais níveis
+
+de ensino, o qual deve possuira habilitação própria para o nível máximo de ensino nele ministrado;
+
+c) O Director de E.E.P., cujo nível máximo deensino é o 2º. ciclo do Ensino Básico, desde que seja docente profissionalizado, embora para outro nívei superior de ensino”.
+
+b)
+
+2 - Este Despacho Normativo produz efeitos a partir do ano lectivo de 88/89, inclusivé.
+
+8 de Junho de 1988. O Secretário Regional da Educação e Cultura, António Maria Ornelas Ourique Mendes.

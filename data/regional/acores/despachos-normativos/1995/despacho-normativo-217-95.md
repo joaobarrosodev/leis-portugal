@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '696'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/217-1995-30917028
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/217-1995-30917028
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 346b3894dbdc6c08d521fdeb2fbaa1d8dfd88e1e166ef8e3d9a91aa01c1a58ab
+  source_sha256: 5778bbe9c31cb604bbcc0b260421aa9e78e904b7c5c82bbf924341fd20041630
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:57Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 217/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-040-S0.pdf)
+
+Considerando que a competitividade que caracteriza a modema economia assentam, cada vez mais, na qualificação dos recursos humanos;
+
+Considerando que a evolução científica e tecnológica obriga as instituições a prosseguir, empenhadamente, uma formação profissional que garanta a competitividade e eficácia dos seus funcionários;
+
+Considerando que a prossecução de tais desideratos implicam a utilização de formadores qualificados, designadamente em áreas específicas, que não existem na Região;
+
+Assim, ao abrigo do disposto nos artigos 10.º e 11.º do Despacho Normativo n.º 465/94, de 28 de Junho, conjugado com o disposto no n.º 2 do n.º 3 da Portaria n.º 50/94, de 15 de Setembro, autorizo o Centro de Formação da Administração Pública dos Açores, da Direcção Regional de Organização e Administração Pública, a praticar, em relação aos seus formadores externos, recrutados fora da Região, os valores máximos do custo horário co-financiáveis, no âmbito do Fundo Social Europeu, estabelecidos nos seguintes quadros:
+
+Formadores recrutados no estrangeiro
+
+Tipos de Formação
+
+Níveis de Formação de Saída (a)
+
+(a) De acordo com a estrutura dos níveis de formação definida no anexo Il do Despacho Normativo n.º 465/94, de 28 de Junho.
+
+Formadores recrutados no continente
+
+Tipos de Formação
+
+Prática
+
+Níveis de Formação de Saída (a)
+
+(a) De acordo com a estrutura dos níveis de formação definida no anexo Il do Despacho Normativo n.º 465/94, de 28 de Junho.
+
+21 de Setembro de 1995. - O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Silva.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '177'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-009-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-009-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-1993-30924040
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/9-1993-30924040
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-009-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e84b9eccd67714a5377944b29f908ef2adf2b0c5e47c2f066fa7eb34f7c6b0c7
+  source_sha256: b09b465ffc8d2828f046c96b40d343b2a56e459ac474e6df7ff596d211db81d4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:01Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 9/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-009-S0.pdf)
+
+Considerando que, de acordo com o disposto na alínea b) do n.º 2 do artigo 20.º do Decreto-Lei n.º 248/85, de 15 de Julho, o ingresso na categoria de técnico auxiliar de 2.º classe está condicionado à posse de curso de formação profissional de duração não inferior a dezoito meses;
+
+Considerando que o n.º 3 do artigo 20.º do Decreto-Lei n.º 248/85, de 15 de Julho, permite que sejam reconhecidas outras habilitações como adequadas ao provimento emlugares das carreiras técnico-profissionais;
+
+Manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional das Finanças, Planeamento e Administração Pública, ao abrigo da alínea b) do artigo 4.º do Decreto Legislativo Regional n.º 13/86/A, de 21 de Abril, e no uso dos poderes conferidos pela alínea 9) do n.º 1 do artigo
+
+229.º da Constituição, o seguinte:
+
+O estágio de desenho de construção civil (nível Il) ministrado pelo Instiutto do Emprego e Formação Profissional de Venda Nova, de Março a Agosto de 1988, é reconhecido como habilitação adequada ao provimento em lugares da carreira de desenhador, categoria de 2.º classe do grupo de pessoal técnico--profissional, nível 3.
+
+Secretaria Regional das Finanças, Planeamento e Administração Pública.
+
+Assinada em 18 de Novembro de 1992.
+
+O Secretário Regional das Finanças, Planeamento e Administração Pública, Gualter José Andrade Furtado.
+
+PRESIDÊNCIA DO CONSELHO
+
+DE MINISTROS
+
+Deciaração de rectificação n.º 13/93
+
+de 30 de Janeiro
+
+Para os devidos efeitos se declara que o Decreto Regulamentar Regional n.º 44/92/A, publicado no Diário da República, n.º 268, de 19 de Novembro de 1992, cujo original se encontra arquivado nesta Secretaria-Geral, saiu com a seguinte inexactidão, que assim se rectifica:
+
+No artigo 18.º, n.º 3, onde Iê "Transitam, igualmente, para a categoria de técnico-adjunto de 2.º classe de biblioteca” deve ler-se “Transitam, igualmente, para a carreira de técnico-adjunto de biblioteca”.
+
+Secretaria-Geratda Presidência do Conselho de Ministros, 18 de Janeiro de 19983. - O Secretário-Geral, França Martins.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '870'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-043-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-043-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/143-2001-31066247
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/143-2001-31066247
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-043-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:01Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fbcb821d27e9ae58539bc5beeff9a3cb08f4da909364cf00697d80b357d3667d
+  source_sha256: 581e5c8fe926301f5f2e7e8f86175eb7711bb9c3bb49669ce8b00dd8eaa14954
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:01Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 143/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-043-S0.pdf)
+
+Considerando que o desenvolvimento integrado da Região Autónoma dos Açores, designadamente do turismo, passa também pela melhoria das infra-estruturas dos aeroportos e aeródromos regionais e das suas condições de operacionalidade;
+
+Considerando que o aeroporto da ilha do Pico necessita de alterações nas actuais infra-estruturas de construção civil da pista e strip, de modo a permitir a operação de aeronaves do tipo Boeing 737-300, Airbus 319 e Airbus 320, obrigando à aquisição de terrenos circundantes à pista;
+
+Considerando que já está em fase final o processo de concurso público para adjudicação da empreitada de ampliação da pista do aeroporto da ilha do Pico;
+
+Considerando que, após várias tentativas, ainda não se encontra regularizada a situação dos proprietários de cada uma das parcelas de terreno necessárias à ampliação da pista;
+
+Considerando o interesse público subjacente à ampliação da pista do aeroporto da ilha do Pico e a sua repercussão no desenvolvimento da ilha do Pico;
+
+Considerando que a previsão do montante de encargos a suportar com a presente aquisição é de 50 000 000$ ( 249.398,95 euros);
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e dos artigos 10.º e seguintes e do n.º 1 do artigo 90.º do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de Setembro, o Governo Regional resolve o seguinte:
+
+1. Declarar a utilidade pública urgente das parcelas de terreno identificados no quadro em anexo, que faz parte integrante da presente resolução, necessárias à obra de ampliação da pista do aeroporto da ilha do Pico;
+
+2. Autorizar a Região Autónoma dos Açores, através da Secretaria Regional da Economia, a tomar posse administrativa das parcelas de terreno em causa, por serem indispensável à imediata execução da obra;
+
+3. Conferir ao Secretário Regional da Economia, com autorização para delegar, os poderes necessários para intervir em representação da Região Autónoma dos Açores nos processos de expropriação;
+
+4. Revogar a Resolução n.º 36/2001, de 12 de Abril.
+
+Aprovada em Conselho do Governo, Angra do Heroísmo, 9 de Outubro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

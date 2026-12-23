@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1120'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/150-1999-31015263
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/150-1999-31015263
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f6ce504e6e5ad553e3109eb82af7ff877bd7b0d78a49c892dd4d937dbd960643
+  source_sha256: 6f1901165be5771d2ff8fe54ec43bc6dd5a943b365ea6c22c77fc47699af05b5
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:22Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 150/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-039-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é titular de um prédio urbano sito à Rua dos Moinhos, 14, na freguesia da Ribeira Quente, concelho da Povoação;
+
+Considerando a solicitação da Junta de Freguesia da Ribeira Quente no sentido do prédio em questão lhe ser cedido para apoio a actividades culturais e recreativas;
+
+Considerando que a Região Autónoma dos Açores pode disponibilizar o referido imóvel;
+
+Considerando ainda a falta de infraestruturas vocacionados para fins culturais, recreativos e de apoio a actividades infantis e juvenis naquela freguesia.
+
+Assim, nos termos da alínea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1, Autorizar a cedência, a título definitivo e gratuito, à Junta de Freguesia da Ribeira Quente do prédio urbano, propriedade da Região Autónoma dos Açores, sito à Rua dos Moinhos, 14, inscrito na respectiva matriz predial urbana com o artigo 430 e descrito na Conservatória do Registo Predial da Povoação com o n.º 249/Ribeira Quente, destinado exclusivamente a fins culturais, recreativos e de apoio a actividades infantis e juvenis.
+
+teme e CÊ
+
+TO
+
+Praia da Vitória Com. Gros. De motoc. Peças acess.|9.379.078,00/9.379.078,00| 2
+
+«| Pont. Final
+
+EUA 8,00)
+
+[o fogos)
+
+2. Acessionária não poderá dar outra finalidade ao imóvel ora cedido sob pena de o mesmo reverter para a
+
+3. A reversão a que se refere o ponto anterior será efectuada por despacho conjunto dos Secretários Regionais da Presidência para as Finanças e Planeamento e da Habitação e Equipamentos.
+
+4. Delegar poderes no Director Regional da Habitação, ou em quem ele designar, para outorgar em nome e representação da Região Autónoma dos Açores na respectiva cessão.
+
+Aprovada em Conselho do Governo, Madalena, Pico, 15 de Setembro de 19399. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

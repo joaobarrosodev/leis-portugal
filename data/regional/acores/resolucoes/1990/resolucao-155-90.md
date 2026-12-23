@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '556'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/155-1990-30945187
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/155-1990-30945187
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0116061d4e57e0f31823b4ecded3ad5d90f256850af10a1e3ea96fb3872e8e82
+  source_sha256: 737b68ee817aa339eb62c43932dd8ef252bf7ca9e0ebd8dae2007e60b5604866
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:05Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 155/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-046-S0.pdf)
+
+Considerando que na execução, em curso, da “Empreitada de Construção do Prolongamento do Cais A-800m ZH do Porto de Ponta Delgada” houve que estudar a alteração de algumas partes da obra convencionada;
+
+Considerando, por outro lado, que essas alterações, introduzidas de mútuo acordo com a sociedade adjudicatária, foram derivadas de as batimétricas do fundo natural estarem mais baixas do que o previsto no respectivo projecto e de não se mostrar necessário substituir áreas significativas de pavimentação.
+
+Assim, ao abrigo do artigo 17.2, n.º 1, alínea 9), do Decreto Regulamentar Regional n.º 3/90/A, de 30 de Janeiro, o Governo resolve:
+
+1 - Suprimir os trabalhos já acordados com o empreiteiro relativos a áreas a pavimentar, varões de transmissão de carga nas lajes dos pisos e quantidades a dragar, no valor aproximado de 240 mil contos.
+
+2 - Autorizar a execução de trabalhos a mais, no valor de 190 166 024$, de harmonia com o orçamento fornecido pelo empreiteiro, a preços base do contrato, quanto aos similares da empreitada, e a preços unitários, quanto aos demais trabalhos para os quais não existam preços contratuais.
+
+3 - Ordenar a entrega ao empreiteiro do projecto de alteração.
+
+Aprovada em Conselho, Ponta Delgada, 31 de Outubro de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

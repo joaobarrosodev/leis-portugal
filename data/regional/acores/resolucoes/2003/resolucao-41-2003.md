@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '493'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-014-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/41-2003-31139217
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/41-2003-31139217
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6c69d7a6e8c2cc82bf41a43b6e59200587b63803adf46c86eed9436be6a72155
+  source_sha256: 453769532a85eae879dfdf6f8e53bd02759643c95327a3082ad6f12e0872b20e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:37Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 41/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-014-S0.pdf)
+
+Considerando que a Igreja do Senhor dos Passos, na Ribeira Grande, São Miguel foi classificada como imóvel de interesse público pelo Decreto n.º 39 175, de 17 de Abril de
+
+Considerando que a fachada da actual Igreja do Senhor dos Passos integra-se dentro do estilo barroco, iniciado nos Açores em São Miguel onde se gera um modelo de igreja tendencialmente barroco, pela planta, volumetria, organização de alçados e decoração.
+
+Considerando o avançado estado de degradação da fachada que se tem vindo a acentuar, de forma acelerada, nos últimos anos;
+
+Considerando as responsabilidades do Governo Regional dos Açores, através da Secretaria Regional da Educação e Cultura, em matéria de conservação do património arquitectónico classificado da Região;
+
+Assim, no uso das competências que lhe são conferidas pelo disposto nas alíneas a), b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma, conjugado com o disposto no n.º 2 do artigo 7.º do Decreto Regional n.º 13/79/A, de 16 de Agosto e no artigo 7.º do Decreto Legislativo Regional n.º 16/2000/A, de 30 de Maio, o Governo Regional resolve o seguinte:
+
+1. Autorizar a execução da obra de conservação e restauro da fachada da Igreja do Senhor dos Passos, na Ribeira Grande, ilha de São Miguel.
+
+2. Assumir a comparticipação integral dos encargos com a referida obra, até ao montante máximo de
+
+• 300.000,00 (trezentos mil euros), a suportar por conta das dotações inscritas nos Orçamentos da Região, Capítulo 40 - Despesas do Plano, Programa
+
+25 - Património e Actividades Culturais, Projecto 25.2--Defesa e Valorização do Património Arquitectónico e Cultural, e de acordo com a seguinte repartição por anos económicos:
+
+2003 - • 120.000,00 (cento e vinte mil euros) 2004 - • 180.000,00 (cento e oitenta mil euros)
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 17 de Março de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

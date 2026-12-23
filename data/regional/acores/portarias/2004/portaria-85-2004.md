@@ -26,12 +26,13 @@ publication:
   series: I
   supplement: null
   pages: '1386'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-044-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -50,14 +51,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/85-2004-31223904
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/85-2004-31223904
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 1bbf1437ab300707d71fa6cf6289e035caadf6c0a7708cf664f0e101d8f5156f
+  source_sha256: f81de4960e499da18716d62e130fd4e6a3e3653fdcc76f508941f9b0990cf200
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -76,18 +77,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:58Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 85/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-044-S0.pdf)
+
+O “Regulamento das Condições Técnicas e de Segurança a Observar na Concepção, Instalação e Manutenção das Balizas de Futebol, de Andebol, de Hóquei e de Pólo Aquático e dos Equipamentos de Basquetebol Existentes nas Instalações Desportivas de Uso Público”, publicado em anexo ao Decreto-Lei n.º 100/2003, de 23 de Maio, foi aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 17/2004/A, de 22 de Abril. O n.º 2 do artigo 28.º daquele diploma regional estabelece que, por portaria dos membros do Governo Regional competentes em matéria de finanças e de desporto, seriam fixadas as condições em que as entidades responsáveis pelos equipamentos desportivos devem celebrar um contrato de seguro de responsabilidade civil que abranja o ressarcimento de danos causados aos utilizadores em virtude de deficientes condições de instalação e manutenção dos equipamentos desportivos.
+
+Pela Portaria n.º 1049/2004, de 19 de Agosto, a administração central estabeleceu as condições atrás referidas.
+
+Tendo em conta que interessa manter condições semelhantes nos Açores, pelo presente diploma procede-se à regulamentação referida, adoptando as soluções estabelecidas pela administração central, por forma a facilitar a aquisição da necessária cobertura e a manter condições de competitividade no mercado segurador.
+
+Manda o Governo Regional, pelos Secretários Regionais da Presidência para as Finanças e Planeamento e da Educação e Cultura, nos termos do n.º 2 do artigo 28.º do Decreto Legislativo Regional n.º 17/2004/A, de 22 de Abril, o seguinte:
+
+1. O contrato de seguro de responsabilidade civil a que se referem os números 1 e 2 do artigo 11.º do Regulamento anexo ao Decreto-Lei n.º 100/2003, de 23 de Maio, aplicado pelo Decreto Legislativo Regional n.º 17/2004/A, de 22 de Abril, deve incluir uma cobertura de danos causados aos utilizadores em virtude de deficientes condições de instalação e manutenção dos equipamentos desportivos, nos termos da legislação específica aplicável.
+
+2. A cobertura obrigatória referida no número anterior aos seguintes requisitos mínimos:
+
+a) Garante os danos causados por sinistros ocorridos durante a sua vigência, desde que reclamados até um ano após a data da sua cessação;
+
+b ) Tem um capital mínimo de €200 000, respeitante a cada anuidade, independentemente do número de sinistros ocorridos e do número de lesados envolvidos;
+
+c) Pode incluir uma franquia não oponível a terceiros lesados;
+
+d) Pode prever o direito de regresso da seguradora contra o civilmente responsável pelas indemnizações pagas por danos:
+
+i. Decorrentes de actos ou omissões do segurado ou de pessoas por quem este seja civilmente responsável, quando praticados em estado de demência ou sob a influência do álcool, de estupefacientes ou de outras drogas ou produtos tóxicos fora de prescrição médica;
+
+ii. Causados por qualquer infracção a disposições legais ou regulamentares relativas à actividade do segurado, bem como a inobservância de disposições regulamentadas por lei ou determinadas por autoridades públicas.
+
+3. A cobertura obrigatória do seguro pode excluir os danos:
+
+a) Causados por actuação dolosa do segurado ou de pessoa por quem ele seja civilmente responsável;
+
+b) Causados aos empregados, assalariados ou mandatários do segurado, quando ao serviço deste, desde que tais danos resultem de acidente enquadrável na legislação de acidentes de trabalho;
+
+c) Causados aos sócios, gerentes, representantes legais ou agentes da pessoa colectiva cuja responsabilidade se garanta e a quaisquer pessoas cuja responsabilidade esteja garantida pelo contrato de seguro, bem como ao cônjuge, pessoa que viva em união de facto com o segurado, ascendentes e descendentes ou pessoas que com eles coabitem ou vivam a seu cargo;
+
+d) Originados por motivo de força maior, nomeadamente os associados a tremores de terra, furacões, trombas de água, ciclones, inundações e quaisquer outros fenómenos naturais de natureza catastrófica;
+
+e) Causados por defeito do equipamento desportivo, pelos quais o respectivo produtor deva responder ao abrigo do regime jurídico que estabelece a responsabilidade civil do produtor.
+
+4. A empresa de seguros, uma vez paga a indemnização, fica sub-rogada até à concorrência da quantia indemnizada em todos os direitos, acções e recursos do segurado contra terceiro responsável.
+
+5. Sem prejuízo de quaisquer outras situações que se enquadrem no disposto no n.º 4, há lugar à sub--rogação da empresa de seguros nos direitos do segurado, contra os terceiros responsáveis pela instalação ou manutenção dos equipamentos, sempre que o sinistro tenha origem na deficiente execução destas operações.
+
+6. O segurado responde por perdas e danos por qualquer acto ou omissão voluntária que possa impedir ou prejudicar o exercício dos direitos de sub-rogação referido nos números anteriores.
+
+Secretário Regional da Presidência para as Finanças e Planeamento e Secretaria Regional da Educação e Cultura.
+
+Assinada em 6 de Setembro de 2004.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Educação e Cultura, José Gabriel do Álamo de Meneses.

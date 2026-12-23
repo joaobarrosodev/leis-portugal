@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '796'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/58-2000-31091876
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/58-2000-31091876
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 99e9f4bc77d4d47d6695b03055bdaf42afeae4d25cbf52f5ddb4e51316c511aa
+  source_sha256: 2f66b23a1222a54bd59d592a46c65ef62d806001a3aaeed9d7b377f49a7c842c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,91 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 9
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:34Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 58/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-033-S0.pdf)
+
+Ao abrigo do disposto no n.º 1 do artigo 15.º do Decreto Legislativo Regional n.º 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+1. É aprovado o calendário venatório da ilha de São Miguel, que consta do anexo à presente portaria e dela faz parte integrante.
+
+2. O calendário venatório aprovado nos termos do número anterior é válido para à época venatória de 2000/2001, a qual se inicia a 1 de Julho de 2000 e termina a 30 de Junho de 2001.
+
+###### Artigo 2.º
+
+O calendário venatório, constante do anexo à presente portaria, vigora em toda a ilha de São Miguel, incluíndo as áreas do Perímetro Florestal.
+
+###### Artigo 3.º
+
+1. Na presente época venatória é restringida a caça das seguintes espécies:
+
+Codorniz - É permitida a caça apenas aos Domingos, das 9:00 às 12:00 horas, pelo processo “de salto”, com o limite máximo de cinco peças por dia e por caçador;
+
+Coelho — É permitida a caça apenas aos Domingos, com o limite de duas peças por dia e por caçador. Nos grupos com cinco ou mais caçadores, é permitida a caça de dez peças por dia e por grupo;
+
+Narceja e pato - É permitida a caça aos Domingos, com o limite «máximo de cinco peças por dia e por caçador;
+
+Pombo da rocha - É permitida a caça aos Domingos, com o limite máximo de dez peças por dia e por caçador.
+
+2. É proibida a caça ao pombo da rocha com utilização de barco.
+
+3. É proibida a caça ao coelho com utilização de furão.
+
+###### Artigo 4.º
+
+Nas zonas de protecção à codorniz e na zona de protecção à galinhola, estabelecidas para a zona de São Miguel, é proibida a caça com espingarda.
+
+###### Artigo 5.º
+
+Na época venatória 2000/2001, é proibida a caça à galinhola e à perdiz.
+
+###### Artigo 6.º
+
+1. Na época venatória 2000/2001, nos meses de Julho a Janeiro e apenas aos Domingos é permitido usar cães de caça de espécies cinegéticas de pêlo, nomeadamente os cães utilizados na caça ao coelho (podengos), sem utilização de armas de fogo, nos terrenos cujas culturas assim o permitam, na zona compreendida entre a Estrada Regional nº1-1.ºe as Barrocas do Mar, em redor de toda a ilha de São Miguel, com excepção da zona compreendida entre a Ribeira do Purgar, que atravessa a Vila da Povoação e a Ribeira da Tosquiada, localizada no concelho de Nordeste.
+
+2. Excepcionalmente, nos meses de Fevereiro a Junho, só é permitido usar cães de caça de espécies cinegéticas de pêlo, nomeadamente os cães utilizados na caça ao coelho (podengos), no último Domingo de cada mês, na zona e nos termos estipulados no ponto anterior.
+
+###### Artigo 7.º
+
+É permitido usar cães de caça de espécies cinegéticas de pena, identificados como cães de parar, durante toda a época venatória 2000/2001, nos terrenos cujas culturas assim o permitam, à excepção das zonas assinaladas para protecção à codorniz, zona de protecção à galinhola e das zonas de sementeira assinaladas, no âmbito da recuperação do habitat da codorniz.
+
+###### Artigo 8.º
+
+É revogada a Portaria n.º 62/99, de 12 de Agosto.
+
+###### Artigo 9.º
+
+A presente portaria entra em vigor no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 5 de Julho de 2000.
+
+O Secretário Regional da Agricultura e Pescas, Fernando Rosa Rodrigues Lopes.
+
+Anexo
+
+Calendário venatório da ilha de São Miguel
+
+Coelho - Do primeiro Domingo de Novembro ao último Domingo de Dezembro;
+
+Codorniz - Do primeiro Domingo de Dezembro, ao primeiro Domingo de Janeiro;
+
+Pombo da rocha, narceja e pato - Do primeiro Domingo de Novembro ao último Domingo de Janeiro.

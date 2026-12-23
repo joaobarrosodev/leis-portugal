@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1206'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/72-1998-31019947
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/72-1998-31019947
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 355bd8d9975709fdbc0a2389d5c74e745c5a3630d4c75854e66ddd795940b3d5
+  source_sha256: 3b432d95e9a09e80de88bfa8dc76ddde399a3f54905d73a605308342ded8a4e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:14Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 72/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-045-S0.pdf)
+
+de 5 de Novembro -Administrativo, o seguinte:
+
+Considerando a Portaria n.º 45-A/98, de 13 de Agosto, que Artigo 1.º atribui uma ajuda à comercialização dos animais de espécie bovina, que tenham atingido o fim do seu ciclo produtivo, É alterado o nº 1 do artigo 5.º da Portaria n.º 45-A/98, de
+
+comercializados para o mercado do Continente; 13 de Agosto, passando a ter a seguinte redacção:
+
+“Artigo 5.º
+
+Pagamento
+
+1. O pedido de pagamento das ajudas objecto da presente portaria terá de ser formalizado junto do IAMA, até 15 de Novembro de 1998, acompanhado dos seguintes documentos:
+
+a) Documento sanitário de trânsito a emitir pelos serviços da Direcção Regional do Desenvolvimento Agrário;
+
+b) Cópia autenticada do conhecimento de embarque;
+
+c) Declaração do operador onde conste a identificação dos animais a embarcar e a identificação dos contentores utilizados;
+
+d) Duplicados das facturas relativas aos animais comercialziados”
+
+###### Artigo 2.º
+
+A presente portaria produz efeitos à data da sua publicação.
+
+Secretaria Regional da Agricultura, Pescas e Ambiente.
+
+Assinada em 20 de Outubro de 1998.
+
+O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues:Lopes.

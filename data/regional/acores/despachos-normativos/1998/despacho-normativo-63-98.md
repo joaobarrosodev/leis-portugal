@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '224'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/63-1998-31011595
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/63-1998-31011595
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6311e1067eda120639f5db947ee06ffa603215e64be362fc820a9a1fe0ad4b43
+  source_sha256: b7623d4ee25dc49149758afdbb31298f7ce27a4505a0eea577090606cb397e27
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:37Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 63/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-008-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º, do Decreto Regulamentar Regional n.º 13-A/97/A, de 22 de Julho e por proposta do Secretário Regional da tutela, autoriza a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Habitação e Equipamentos:
+
+o cr 0 O O 6 O O O O 0 O O
+
+“DC DS = = REFORÇOS ”
+
+"E A ID C.E. NA = DESIGNAÇÕES = ANULAÇÕES +» “PP. uu. = = INSCRIÇÕESCI) -
+
+00 a 0 0 6 6 A A O A O O O a
+
+” = - ”
+
+"07 = SECRETARIA REGIONAL DA HABITAÇÃO E EQUIPAMENTOS = “ “ = = ”
+
+” 03 = DIRECÇÃO REGIONAL DE OBRAS PÚBLICAS = ” ” o1 = CENTRO COMUM DA DIRECÇÃO REGIONAL DE OBRAS PÚBLICAS = ” “ = = ”
+
+“ 01.00.00 = DESPESAS COM O PESSOAL: = ”
+
+“ 01.02.00 = ABONOS VARIAVEIS OU EVENTUAIS: = “ “ 01.02.02 = HORAS EXTRADRDINARIAS = 2 soo " “ 01.03.00 = - EERURANÇA SOCIAL: = ”
+
+- oi.oa.03 = PRESTA COMPLEMENTARES = 2 500 » “ - = “
+
+“ = \< “
+
+“ = = ”
+
+” = - “
+
+” = - “
+
+« - = pa
+
+“ = anonimo nono, “
+
+” - TOTAL DA ALTERAÇÃO NR. 089 = 2 500 2 500 w
+
+on 0 O 0809 00 000 OO 0.0 0 0 0 0 0-0 0 00 O OO a 1 0 O
+
+21 de Dezembro de 1997. - O Secretário Regional da Presidência pará as Finanças e Planeamento, Roberto de Sousa
+
+Rocha Amaral.

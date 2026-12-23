@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '928'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/301-1995-30919588
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/301-1995-30919588
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 40d0fa1da261b1666cab3b9d287770617c086efa409bfc9d3c5407e2d3d53372
+  source_sha256: 9dbf518bc7f1b55502f3b7b68748d69d97ad225bcae72afe7d307baabfa283ee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:27Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 301/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-052-S1.pdf)
+
+Considerando que a Portaria n.º 86/95, de 21 de Dezembro, sujeitou o pão de farinha de trigo tipo 75 fabricado em unidades com peso entre 100 e 500 gramas inclusivé, ao regime de preços máximos;
+
+Considerando que importa, face ao agravamento dos custos de produção da indústria de panificação, rever os preços do pão.
+
+Ao abrigo do disposto no n.º 2 da Portaria n.º 74/91, de 19 de Dezembro, determino:
+
+1- Sãofixados os seguintes preços máximos para o pão de farinha de trigo tipo 75 fabricado em unidades com peso entre os 100 e 500 gramas, inclusivé, nas padarias e outros postos de venda a retalho:
+
+- Pão de 217 gramas - 35$00/unidade
+
+- Pão de 450 gramas - 71$50/unidade
+
+- Pão fabricado em unidades com outros pesos - -161$00/Kg.
+
+2 - É revogado o Despacho Normativo n.º 286/94, de 29 de Dezembro.
+
+3- O presente despacho normativo entre em vigor no dia 1 de Janeiro de 1996.
+
+22 de Dezembro de 1995. - O Secretário Regional da Juventude, Emprego, Comércio, Indústria e Energia, António José Gaspar da Silva.

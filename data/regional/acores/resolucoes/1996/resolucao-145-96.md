@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '539'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/145-1996-30924028
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/145-1996-30924028
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c4a190784a7532a39715dc5185e57909d00e5990f1d14316a6fb49440be4eba7
+  source_sha256: e288769835cf63b953f609a1d2e7b30c93ec6d241c5c3375b831f0ac907ae250
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:32Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 145/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-029-S0.pdf)
+
+Considerando que os Centros de Saúde e os Hospitais de Serviço Regional de Saúde necessitam de recorrer ao crédito,
+
+para regularizarem pagamentos de fornecimentos de medicamentos, material de consumo clínico e análises clínicas;
+
+Considerando, ainda, que importa estabelecer as condições gerais a que tal recurso terá lugar, atentas as manifestas vantagens do estabelecimento de uma linha de crédito global, que possibilite condições menos onerosas para os organismos que a ela recorrem.
+
+Assim, ao abrigo do n.º 1 do artigo 3.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Governo resolve:
+
+1- Através dos Secretários Regionais das Finanças, Planeamento e Administração Pública, e da Saúde e Segurança Social, estabelecer um protocolo com o Banco Comercial dos Açores, SA, que instituirá uma linha de crédito especial, destinada aos Centros de Saúde e aos Hospitais do Serviço Regional de Saúde, para dotar aqueles organismos com os meios financeiros destinados ao pagamento aos fornecedores de produtos farmacêuticos, material de consumo clínico, e laboratórios de análises clínicas e farmácias.
+
+2- Alinha de crédito reger-se-á pela ficha técnica constante do protocolo referido no número anterior e o montante máximo é de 1 700 mil contos, nele se incluindo o plafond já utilizado para pagamento às farMácias.
+
+3- Oscentros de saúde e os hospitais poderão utilizar a linha de crédito a instituir, mediante pedido de adesão, assinado por quem tenha poderes para os obrigar e aposto o selo branco respectivo, solicitando a abertura do crédito em conta corrente, indicando o valor máximo pretendido e declarando, expressamente, aceitar as condições indicadas na ficha técnica que constará do protocolo.
+
+4- O pedido de adesão deverá ser acompanhado dos seguintes elementos:
+
+a) Adeliberação do Conselho do Governo, sob proposta das Secretarias Regionais das Finanças, Planeamento e Administração Pública, e da Saúde e Segurança Social, de acordo com a legislação aplicável aos serviços e fundo autónomos;
+
+b) Declaração da Direcção Regional de Saúde e de cada serviço de saúde, consignando ao reembolso do saldo da conta corrente as dotações orçamentais destinadas às despesas a
+
+suportar por recurso à linha de crédito instituída.
+
+Aprovada em Conselho, Santa Cruz, Flores, 20 de Junho de 1996.- O Presidente do Governo, Alberto Romão Madruga da Costa.

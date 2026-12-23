@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '404'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-2003-31161241
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/12-2003-31161241
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 460461e1bcfc4fc53962faa828c636086a1e90d5e6e22f3bc58522625e59fb6e
+  source_sha256: 61e34e8448d30ae634232590c1b3c04a1b3c377599fab0f15bfe10bc15ac8844
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,49 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:49Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 12/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-010-S0.pdf)
+
+No âmbito do processo de auxílio de estado - regime de auxílios regionais - denominado Sistema de Incentivos à Redução do Impacte Ambiental e Renovação das Frotas no Transporte Colectivo Regular de Passageiros (SIRIART), que decorreu junto da Comissão Europeia no ano transacto, foi imposta a obrigatoriedade das empresas beneficiárias requererem, por cada autocarro apoiado, o cancelamento da matrícula de um outro afecto ao transporte colectivo de passageiros.
+
+Esta imposição decorre da própria natureza do SIRIART, dado que este tem como principal objectivo a renovação da frota adstrita ao transporte colectivo regular de passageiros, na óptica da melhoria deste serviço, da modernização das unidades de transporte e da redução do impacto ambiental por estas provocado, especificamente no que respeita às limitações dos níveis de poluição sonora e de emissão de gases.
+
+Nesse sentido, através da Portaria n.º 51/2002, de 20 de Junho, foi alterado o artigo 14.º da Portaria 21/2000, de 23 de Março, introduzindo-se-lhe um n.º 2, cuja redacção, no entanto, tem suscitado algumas dúvidas de interpretação relativamente ao momento em que as empresas beneficiárias deverão proceder ao cancelamento das matrículas dos autocarros cuja substituição se impõe por força do incentivo financeiro concedido ao abrigo do já referido sistema de incentivos, situação que se impõe clarificar.
+
+Assim, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Habitação e Equipamentos, ao abrigo do disposto na alínea g) do n.º 1 do artigo 227.º da Constituição, e nas alíneas a) e z) do artigo 60.º do Estatuto Político-Administrativo dos Açores, o seguinte:
+
+###### Artigo 1.º
+
+O n.º 2 do artigo 14.º da Portaria n.º 21/2000, de 23 de Março, introduzido pela Portaria n.º 51/2002, de 20 de Junho, passa a ter a seguinte redacção:
+
+« Artigo 14.º
+
+[...]
+
+2 - As empresas beneficiárias deverão obrigatoriamente requerer, por cada autocarro apoiado, o cancelamento da matrícula de um outro afecto ao transporte colectivo de passageiros.»
+
+###### Artigo 2.º
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Secretaria Regional da Habitação e Equipamentos.
+
+Assinada em 24 de Fevereiro de 2003.
+
+O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente.

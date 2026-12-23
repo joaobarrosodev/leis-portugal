@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '1050'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-074-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-074-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-2013-31960380
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-2013-31960380
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-074-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a74e12bf243569be6526ad6446e9a0e02f914f3c09048a844df33f84bd1cd235
+  source_sha256: 5befd91d9423880893a66c56b880f94daa696ff8330399a0c202a2d5b93d5edb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:08Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 77/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-074-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores detém uma participação direta na Sinaga
+
+– Sociedade de Industrias Agrícolas Açoriana, S.A. de 51%;
+
+Considerando que a Fábrica de Cervejas e Refrigerantes João Melo Abreu, Lda., desenvolve a sua atividade nos Açores desde 1893, onde já teve uma posição quase absoluta no mercado local de cervejas e refrigerantes, na qual detêm, ainda hoje, marcas com forte penetração no mercado, como sejam a cerveja “Especial Melo Abreu” e os refrigerantes “Kima”;
+
+Considerando que é objetivo do Governo Regional dos Açores aumentar a produção regional reduzindo a dependência do exterior, e incrementando as exportações do setor agroalimentar;
+
+Considerando as dificuldades financeiras com que se depara a Fábrica de Cervejas e Refrigerantes João Melo Abreu, Lda., em consequência da conjuntura recessiva que atravessamos;
+
+Assim, nos termos do artigo 3.º e n.º 1 do artigo 46.º do Decreto Legislativo Regional n.º 7/2008/A, de 24 de março na redação que lhe foi dada pelo Decreto Legislativo Regional n.º 17/2009/A, de 14 de outubro e alíneas a) e h) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar a Sinaga – Sociedade de Industrias Agrícolas Açorianas, S.A. a proceder à aquisição de 5% do capital social da Fábrica de Cervejas e Refrigerantes João Melo Abreu, Lda., e a subscrever, através do aumento do capital social da Fábrica de Cervejas e Refrigerantes João Melo Abreu, Lda. uma quota que lhe garanta uma participação total de até 15% do capital social.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 26 de junho de 2013. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

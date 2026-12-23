@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '344'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-024-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-1990-30941062
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-1990-30941062
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 46b058490cb2ce518a51296664163fa640dc27d5c5bbd32d27ebba3b5d1965a3
+  source_sha256: 5d2e42e0009f84dfbedc31965f727b3aafb7644485a21cccfdc6340548baabff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:35Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 77/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-024-S0.pdf)
+
+Considerando que as Cooperativas associadas da União de Cooperativas Agricolas de Lacticínios de São Jorge estão a realizar investimentos vultuosos, no sentido da sua modernização;
+
+Considerando que o esforço de modernização e reconversão da indústria de lacticínios de São Jorge merece o apoio prioritário do Governo;
+
+Considerando, por último, que, através da concretização dos investimentos em curso, as cooperativas jorgenses estão a contribuir para c reforço da estabilidade económico financeira da União, momeadamente para o aumento do seu capital social.
+
+Assim, ao abrigo do disposto no artigo 17.8, n.º 1, alínca g) do Decreto Regulamentar Regional n.º 3/90/A, de 3 de Janeiro, o Governo resolve:
+
+1 - Conceder às cooperativas de São Jorge, abaixo indicadas, subsídios a fundo perdido, nos seguintes valores:
+
+- Cooperativa Agrícola de
+
+Lacticínios do Norte
+
+Pequeno, SCRL 41 230 000$00
+
+- Cooperativa Agrícola de Santo
+
+Amaro, SCRL 38 655 000$00
+
+- Cooperativa de Leitaria da Beira,
+
+SCRL 29 140 000$00
+
+- Cooperativa Agrícola do Norte
+
+Grande, SCRL 14 416 000$00
+
+- Cooperativa de Leitaria das
+
+Manadas, SCRL 13 281 000400
+
+- Cooperativa Agrícola de Leitaria
+
+de Santo António, SCRL 13 278 000$00
+
+2 - Os subsídios oraconcedidos destinam-se a apoiar investimentos de modernização na área de Lransformação.
+
+3 - Os encargos decorrentes da presente Resolução serão suportados pelas verbas do programa 24 - Transformação e Comercialização de Produtos Agrícolas, do
+
+orçamento privativo do Instituto de Alimentação e Mercados Agricolas.
+
+4 - A aplicação dos subsídios, de acordo com o previsto no n.º 2, deverá ser comprovada mediante documentação adequada.
+
+Aprovada em Conselho, Angra do Heroismo, 23 de Maio de 1990. - O Presidente do Governo, João Bosco Mota Amaral.

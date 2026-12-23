@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '109'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-1980-30994489
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-1980-30994489
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:35Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 39c4f8b8b6a4e81a19ad202113ee123ca2d9b77f730057f1c222179648bf4ad9
+  source_sha256: d7d9a6f9db0b18b3023c87f087bbd1aa54db1d8b4bb40458960d530fb3c19aa8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:35Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-012-S0.pdf)
+
+Tendo sido revogados os n.ºs. 4.º e 5.º da Portaria n.º 24/78, de 7 de Junho, por se terem alterado substancialmente os preços das matérias primas para a produção de açúcar, nomeadamente a beterraba e as ramas, urge, no entanto, estabelecer o novo sistema de comercialização e preços deste produto.
+
+Nestes termos, usando das taculdades conferidas pela alinea d) do n.º 1.º do Art.º 229.º da Constituição, manda o Governo Regional dos Açores, pelos Secretários Regionais das Finanças e do Comércio e Indústria, o seguinte:
+
+1.º — Os preços de venda do açucar pela fábrica são os seguintes, por quilograma, incluindo o custo da embalagem (Peso Liquido e tara perdida):
+
+a) Aos armazenistas e retalhistas:
+
+Em partidas não inferiores a 1 001 kgs:
+
+em sacos de SO kgs ............
+
+em embalagens de 1 kg...
+
+Em partidas de 400 a 1 000 kg:
+
+em embalagens de 1 kg..............eeeseerereseese 35$00
+
+b) Aos industriais em partidas não inferiores a SUU kgs:
+
+em sacos de 5U kgs .............c sieesereasesesenes 34850
+
+2.º — À tábrica não é obrigada a satisfazer encomendas interiores a 400 quilogramas.
+
+3.º — Os preços de venda indicados no n.º 1.º entendem-se para a Região Autónoma dos
+
+Açores, na fábrica, sobre meio de transporte rodoviário, na ilha de S.Miguel, e nos cais de destino, também sobre meio de transporte rodoviário, nas restantes ilhas.
+
+4.º — O preço máximo de venda ao público, em todas as ilhas da Região, é o seguinte:
+
+Açúcar granulado, em embalagens de
+
+DKE ci rerereeceneereeeencenseensensass 37800
+
+5.º — À não satistação das encomendas efectuadas nos termos do estabelecido no número 1.º é equiparada à recusa de venda nos termos do Decreto-Lei n.º 41 204, de 24 de Julho de 1957.
+
+6.º — A presente portaria entra imediatamente em vigor.
+
+Secretarias ionais das Finanças e do Comércio e Indústria, 9 de Abril de 1980. — O Secretário Regional
+
+das Finanças, Raul Gomes dos Santos. — O Secretário
+
+Regional
+
+Comércio e Indústria, Américo Natalino de Viveiros.
+
+e vmar ares ai e e NUMERO 12
+
+SS

@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '322'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-019-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-2005-31246356
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/59-2005-31246356
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a2dfdaeaf2cd0d493481908066f2e6ea0ff69955b17045938f60600e5232a5db
+  source_sha256: 4f215952a0d780a7b949ed9cdcfa53fdad8317068dbc183e4944302ae015099d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,65 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:06Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 59/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-019-S0.pdf)
+
+O Fundo Regional Apoio às Actividades Económicas é proprietário de um imóvel sito na Rua de S. João, n.ºs 51 a 55, freguesia de São Sebastião, na cidade de Ponta Delgada, destinado a ser utilizado para a instalação de serviços públicos;
+
+Considerando que o seu actual estado de degradação não permite a sua utilização para a referida finalidade;
+
+Considerando que se torna necessário proceder à realização de obras tendentes à sua remodelação e adaptação aos pretendidos fins;
+
+Assim, ao abrigo do disposto nas alíneas b) e e) do artigo
+
+60.º do Estatuto Político-Administrativo, o Conselho do Governo resolve:
+
+1. Autorizar o Fundo Regional de Apoio às Actividades Económicas a lançar um concurso público com vista à adjudicação da empreitada de remodelação e adaptação de um imóvel sito na Rua de S. João, n.ºs
+
+51 a 55, freguesia de São Sebastião, na cidade de Ponta Delgada a serviços públicos, pelo valor estimado de € 1.250.000,00 (um milhão duzentos e cinquenta mil euros), com exclusão do IVA, ao abrigo do disposto na alínea e) do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 3/2004/A, de 28 de Janeiro, aplicável por força do disposto no n.º 1 do artigo 15.º da Lei n.º 79/98, de 24 de Novembro, e dos artigos 4.º e 79.º, n.º 1 do Decreto-Lei n.º 197//99, de 8 de Junho, e 47.º, n.º 1, 48.º n.º 1 e alínea a) do n.º 2 do Decreto-Lei n.º 59/99, de 2 de Março;
+
+2. Delegar no Secretário Regional da Economia, com poderes de subdelegação, as competências
+
+necessárias para aprovar o processo de concurso, assim como para praticar todos os actos que nos termos da lei sejam cometidos à entidade adjudicante, com excepção da adjudicação, nos termos dos artigos 35.º e 36.º do Código de Procedimento Administrativo e dos artigos 4.º, n.º 1 e 27.º do Decreto-Lei n.º 197/99, de 8 de Junho.
+
+3. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 1 de Março de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César. sistema universitário e o mercado de trabalho, exige que se desenhe novas estratégias de transição entre o mundo escolar e o mundo laboral.
+
+Considerando que as Estratégias Europeias para o Emprego (EEE), bem como o Plano Regional de Emprego (PRE), aconselham o desenvolvimento de medidas activas e preventivas que tenham em vista uma mais eficiente inserção dos jovens licenciados no tecido empresarial, incentivam a promoção do capital humano e propõem a criação do espírito empresarial, como pilares fundamentais de uma eficiente política de emprego.
+
+Considerando que importa que se crie um Plano de Estágios, integrado na Medida Operacional 4 do Plano Regional de Emprego – Estratégias de transição para a vida activa, que fomente a aproximação dos jovens estudantes universitários, desde o primeiro ano da universidade, às realidades laborais, sociais e económicas do tecido empresarial açoriano.
+
+Assim, nos termos das alíneas a), z) e aa) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e em execução da 4.ª Medida Operacional do Plano Regional de Emprego em vigor, anexo à Resolução n.º 122//2003, de 9 de Outubro, e, ainda, do artigo 2.º do Decreto Legislativo Regional n.º 28/2004/A, de 24 de Agosto, o Conselho do Governo resolve:
+
+1. Criar um Plano de estágios para jovens universitários, abreviadamente designado por ESTAGIAR U.
+
+2. O ESTAGIAR U visa, designadamente, os seguintes objectivos:
+
+a) Promover a transição do percurso escolar dos jovens universitários para a vida activa;
+
+b) Facilitar a inserção de jovens licenciados no tecido empresarial da Região.
+
+3. Os encargos decorrentes do financiamento do programa são suportados pelo orçamento privativo do Fundo Regional do Emprego e poderão ser cofinanciados pelo Fundo Social Europeu, no âmbito da medida 3.4 – Desenvolvimento do Emprego e da Formação Profissional – Planos de transição para a vida activa, do Programa Operacional para o Desen-volvimento Económico e Social dos Açores (PRODESA).
+
+4. O regulamento do ESTAGIAR U é aprovado por despacho normativo do Secretário Regional da Educação e Ciência.
+
+5. O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas-
+
+- São Jorge, em 27 de Abril de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

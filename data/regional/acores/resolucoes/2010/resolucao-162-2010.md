@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '3392'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-175-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-175-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/162-2010-31778133
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/162-2010-31778133
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-175-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f15ca52db23452062cf32ee85fca8244989228b8eca9be6c33ad610f2a8f1a36
+  source_sha256: 6b7d17b4a753ecce6b0c4e2899ebedf8118da8519c27855d35f7f426c4fa9674
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:32Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 162/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-175-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária dos prédios descritos na Conservatória do Registo Predial de Ponta Delgada, sob os números 3391 e 3392, urbanos, 2326 e 2327, rústicos, da freguesia de Arrifes, e inscritos nas respectivas matrizes prediais rústicas nos artigos números 198 secção 020, 192 secção 020, 202 secção 020 e 109 da secção 019, todos da referida freguesia e concelho de Ponta Delgada, com a área total de 53 620 m2.
+
+Considerando que o Governo Regional dos Açores realizou uma operação de loteamento que incidiu sobre os prédios supra citados, na qual se encontra prevista a implantação de um conjunto de equipamentos públicos e habitações, numa área localizada a Sul da Igreja dos Milagres.
+
+Considerando que o “SINDESCOM – Sindicato dos Profissionais de Escritório, Comércio, Indústria, Turismo, Serviços e Correlativos da Região Autónoma dos Açores”, é proprietário da primeira Escola Profissional privada da Região Autónoma dos Açores (R.A.A.), fundada em 1992 pela UGT/Açores, escola esta que assumiu a denominação de EPROSEC – Escola Profissional do Sindicato de Escritório e Comércio da Região Autónoma dos Açores
+
+Considerando que é intenção do Governo Regional dos Açores ceder ao SINDESCOM – Sindicato dos Profissionais de Escritório, Comercio, Industria, Turismo, Serviços e Correlativos da Região Autónoma dos Açores, um lote para construção das novas instalações da EPROSEC – Escola Profissional do Sindicato de Escritório e Comércio da Região Autónoma dos Açores, reforçando-se, assim, as respectivas condições de funcionamento, em estabelecimento único e em instalações mais adequadas.
+
+Considerando que através do Despacho n.º 484/2007, de 29 de Maio de 2007, foi declarado de utilidade pública o SINDESCOM – Sindicato dos Profissionais de Escritório, Comercio, Industria, Turismo, Serviços e Correlativos da Região Autónoma dos Açores.
+
+Considerando o manifesto interesse público inerente à construção daquela escola profissional, importando reforçar medidas para que todos os jovens possam encontrar no sistema formativo uma qualificação inicial adequada ou uma habilitação pertinente, aumentando o ritmo na formação profissional inicial já alcançado;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do n.º 1 do artigo 7.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1. Autorizar a cedência à SINDESCOM – Sindicato dos Profissionais de Escritório, Comercio, Industria, Turismo, Serviços e Correlativos da Região Autónoma dos Açores, a título definitivo e gratuito, do lote n.º 46, com área de 14033.30 m2, que confronta a norte, sul, nascente e poente com arruamento, constituído através da operação de loteamento número 1/2010, de 20 de Maio, e que incidiu sobre os prédios descritos na Conservatória do Registo Predial de Ponta Delgada, sob os números 3391 e 3392, urbanos, 2326 e 2327, rústicos, da freguesia de Arrifes, e inscritos nas respectivas matrizes prediais rústicas nos artigos números 198 secção 020, 192 secção 020, 202 secção 020 e 109 da secção 019, todos da referida freguesia e concelho de Ponta Delgada, com a área total de 53 620 m2.
+
+2. A cedência ora autorizada destina-se à construção de uma escola de formação profissional;
+
+3. O lote ora objecto de cessão reverterá para o património da Região Autónoma dos Açores se não lhe for dado o fim a que se destina a presente cedência ou se por qualquer motivo o SINDESCOM – Sindicato dos Profissionais de Escritório, Comercio, Industria, Turismo, Serviços e Correlativos da Região Autónoma dos Açores for extinto, ficando ainda sujeitos às demais restrições ao direito de propriedade definidas no artigo 8º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, que são objecto de registo, nos termos da mencionada disposição legal;
+
+4. Em resultado da cessão do lote mencionado no ponto 1 da presente resolução, fica o cessionário obrigado ao cumprimento do seguinte cronograma temporal:
+
+- Até 1 de Novembro de 2010 apresentação do projecto de execução e processo necessário ao lançamento de concurso público.
+
+- Até 31 de Dezembro de 2010 – lançamento do concurso público para a construção da nova escola profissional.
+
+5. Por motivos não imputáveis ao cessionário e devidamente fundamentados, poderão os prazos mencionados no número anterior ser prorrogados, por despacho do membro do governo com competência em matéria de qualificação profissional.
+
+6. O auto de cessão será elaborado pela Direcção de Serviços do Património e constitui título bastante para efeitos de registo.
+
+7. É revogada a Resolução do Conselho de Governo Regional n.º 138/2009, de 23 de Julho.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 31 de Outubro de 2010.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

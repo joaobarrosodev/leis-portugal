@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '294'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/77-1996-30920846
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/77-1996-30920846
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:49Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a7644693ad0821b917b88a528c2b06d517d0719938ce76ee8b2125f8ebcbceb1
+  source_sha256: eaf60315a60a0702cd4b63f4deb372cbd671bcbd4f2a4e2b7f1615936bac8670
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:49Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 77/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-016-S0.pdf)
+
+O artigo 110.º do Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de Abril, adaptado à Região pelo Decreto Legislativo Regional n.º 17/90/A, de 6 de Novembro, prevê a concessão aos docentes do estatuto de equiparado a bolseiro a que se refere os decretos-Leis n.ºs 272/188, de 3 de Agosto e 282/89, de 23 de Novembro, nos termos e condições constantes dos regulamentos aprovados pelo anexo ao despacho do Ministro da Educação n.º 208/ME/88, publicado no Diário da República, || série, n.º 20, de 24 de Janeiro de 1989.
+
+Tornando-se necessário defenir o número de vagas a atribuir ao pessoal docente para o ano escolar de 1996/97, bem como a sua distribuição pelos níveis de ensino,
+
+Determino:
+
+1. Onúmero máximo de vagas para a concessão do estatuto de equiparado a bolseiro para o ano escolar de 1996/97, é de 5, distribuídas do seguinte modo:
+
+IoteEmEciNO lOctOaIADO ND
+
+Educadores de infância e professores do 1.º ciclo do ensino básico - 2;
+
+Professores dos 2.º e 3.º ciclos do ensino básico e do ensino secundário - 3.
+
+2. Paraos docentes dos 2.º e 3.º ciclos do ensino básico e ensino secundário só poderá ser concedida uma vaga por grupo de docência.
+
+3. A Direcção Regional da Educação, nos termos do n.º3 do artigo 3.º do Decreto-Lei n.º 272/88, de 3 de Agosto, mandará publicar, no Jornal Oficial o nome dos candidatos aos quais for concedido o estatuto de equiparação a bolseiro.
+
+19 de Março de 1996. - O Secretário Regional da Educação e Cultura, António Bento Fraga Barcelos.

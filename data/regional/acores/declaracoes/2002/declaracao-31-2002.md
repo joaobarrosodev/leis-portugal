@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: 938-939
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/31-2002-31098854
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/31-2002-31098854
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:05:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ef00b2d6d4637d55f717667801478d54357ed9fb695cb1bfc25b2647dc9a1a65
+  source_sha256: d9485d0fb6f640f7689925fc0b7091a6657f403c610d2b0d44a97355901eaffd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,75 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:05:19Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 31/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-033-S0.pdf)
+
+A Portaria n.º 72/2002, de 1 de Agosto, que aitera a Portaria n.º 17/2001, de 1 de Março, que aprovou o Regulamento de Aplicação da Intervenção “Indemnizações Compensatórias” do Plano de Desenvolvimento Rural da Região Autónoma dos Açores, abreviadamente designado por PDRU-Açores, publicada no Jornal Oficial, | série, n.º 31, de 1 de Agosto de 2002, contém algumas incorrecções que se rectificam.
+
+Assim, na alínea c) do n.º 5 do artigo 5.º, onde se lê:
+
+“c) Ocorra algum caso de força maior, nomeadamente:
+
+deverá ler-se:
+
+“c) Ocorra algum caso de força maior, nomeadamente:
+
+í I SÉRIE - N.º 33 - 16-8-2002
+
+viii) Situações em que o beneficiário comprometeu--se a transferir parte da exploração, com vista à primeira instalação de jovens agricultores, desde que seja demonstrado que a viabilibilidade do projecto de primeira instalação aprovado depende dessa transferência.”
+
+No n.º 1 do Anexo Il do regulamento anexo à portaria, onde se lê:
+
+“1. a) Comexcepção das parcelas armadas, em socalcos
+
+ou terraços, ou com acidentes fisiográficos acentuados e delimitados, quando o valor do índice de qualificação fisiográfica da parcela (IQFP) (1) for de 4:
+
+i) Não são permitidas culturas anuais;
+
+i) A instalação de novas culturas arbóreas e arbustivas ou pastagens, apenas é permitida nas situações que os serviços da Direcção Regional do Desenvolvimento Agrário venham a considerar tecnicamente adequadas.
+
+b) Com excepção das parcelas armadas, em socalcos ou terraços, ou com acidentes fisiográficos acentuados e delimitados, quando..o valor do índice de qualificação fisiográfica da parcela (IQFP) for de 5:
+
+i) Não são permitidas culturas anuais, nem a instalação de novas pastagens;
+
+ii) É permitida a melhoria de pastagens naturais, mas sem mobilização do solo;
+
+ii) A instalação de novas culturas arbóreas e arbustivas, apenas é permitida nas situações que os serviços da Direcção Regional do
+
+Desenvolvimento Agrário venham a considerar tecnicamente adequadas.
+
+c) Autilização das zonas da parcela onde se localize(m) o(s) acidente(s) fisiográfico(s) acentuado(s) obedecerá às regras previstas nas alíneas a) e b), consoante o IQFP dessa parcela.”,
+
+deverá ler-se :
+
+“1. a) Com excepção das parcelas armadas, em socaicos
+
+ou terraços, ou com acidentes fisiográficos acentuados e delimitados, quando o valor do Índice de qualificação fisiográfica da parcela (IQFP) (1) for de 4:
+
+i) Não são permitidas culturas anuais;
+
+i) A instalação de novas culturas arbóreas e arbustivas ou pastagens, apenas é permitida nas situações que os serviços da Direcção Regional do Desenvolvimento Agrário venham a considerar tecnicamente adequadas.
+
+b) Com excepção das parcelas armadas, em socaicos ou terraços, ou com acidentes fisiográficos acentuados e delimitados, quando o valor do índice de qualificação fisiográfica da parcela (IQEP) for de 5:
+
+i) Não são permitidas culturas anuais, nem a que os serviços da Direcção Regional do instalação de novas pastagens; Desenvolvimento Agrário venham a considerar
+
+i) É permitida a melhoria de pastagens naturais, tecnicamente adequadas.”. mas sem mobilização do solo;
+
+iii) A instalação de novas culturas arbóreas e 3 de Agosto de 2002. - O Secretário Regional da Agricultura
+
+arbustivas, apenas é permitida nas situações e Pescas, Ricardo Manuel de Amaral Rodrigues.

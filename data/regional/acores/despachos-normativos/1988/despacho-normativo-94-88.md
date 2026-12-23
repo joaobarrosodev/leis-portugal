@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '613'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-032-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-032-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/94-1988-30932936
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/94-1988-30932936
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-032-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:12:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 43b1e2f9e0e9098a225be62f19936b0fe75b7edfd38220107386cc85d1d263c0
+  source_sha256: 36562a7f0475ac3c306319846935fcbd1261d1a6514c0f0dde63373662369fbd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +76,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:12:32Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 94/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-032-S0.pdf)
+
+A nova lei orgânica do Fundo Regional de Abastecimento - aprovada pelo Decreto Regulamentar Regional nº 4/88/A, de 12 de Janeiro - prevê que os membros do Conselho Directivo possam exercer o cargo em regime de tempo parcial, em regime de aculumação ou a tempo inteiro.
+
+O cargo exercido a tempo inteiro é equiparado, quando ao Presidente, a director de serviços e, quanto aos vogais, a chefe de divisão. Falta pois definir o regime das gratificações e abonos para os casos em que o cargo é exercido em regime de tempo parcial ou de acumulação.
+
+Assim, ao abrigo do artigo 7º do Decreto Regional nº 6/78/A, de 30 de Março, e do nº 4 do artigo
+
+4º do Decreto Regulamentar Regional nº 4/88/A, de 12 de Janeiro, determina-se:
+
+1 - O Presidente e os Vogais do Conselho Directivo do Fundo Regional de Abastecimento, que exerçam o cargo em regime de tempo parcial ou de acumulação, têm direito a uma gratificação mensal correspondente a 40% da remuneração base dos cargos dirigentes, sem exercício de competências de chefia, equiparados respectivamente a director de serviços ea chefe de divisão.
+
+2 - Quando se desloquem no exercício das suas funções, os membros do Conselho Directivo terão direito ao abono de transporte e ajudas de custo fixadas para Os cargos a queestão equiparados para efei - tos de remuneração, nos termos do número anterior.
+
+3- O presente despacho entra em vigor na data da sua publicação.
+
+15 de Julho de 1988. O Secretário Regional das Finanças, Raúl Gomes dos Santos. O Secretário Regional da Administração Pública, António Manuel Goulart Lemos de Menezes. O Secretário Regional dy Comércio e Indústria, António Costa Santos.

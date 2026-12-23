@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '218'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1991-30933628
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1991-30933628
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5b19415a0b63554c068a36bb26d3fb92e18d7571e01629ff01d2aae1ef9f8ef9
+  source_sha256: b654e1afed9d1d1f001174fa611d457d5129084ce65980597c8cb8674f8938f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:11Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-010-S0.pdf)
+
+A portaria nº 70/80, de 31 de Dezembro, regulamentou alguns aspectos da cobrança de contribuições para a segurança social e aprovou dois modelos de impressos relativos ao pagamento das mesmas.
+
+Entretanto, em resultado da criação da taxa social única e da organização dos serviços, torna-se necessário reformar esses impressos, de modo a adaptá-los às novas designações.
+
+Aproveita-se a oportunidade para proceder à reconversão dos impressos em causa num único modelo, de encontro às preocupações manifestadas pelo Governo de simplificar a administração e desburocratizar o seu relacionamento com os utentes.
+
+Assim, ao abrigo do disposto na alínea 1) do artigo 56.º do Estatuto da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Saúde e Segurança Social, o seguinte:
+
+É aprovado o modelo de guia de pagamento da taxa social única constante do anexo à presente portaria, da qual faz parte integrante.
+
+Secretaria Regional da Saúde e Segurança Social.
+
+Assinada em 1 de Fevereiro da 1991.
+
+O Sscretário Regional da Saúde e Segurança Social, António Manuel Goulart de Menezes.
+
+Anexo
+
+RAA GUIA DE PAGAMENTO - TAXA SOCIAL ÚNICA ÓDIGO CPP 000 SRSSS R
+
+Instituto de Gestão de Regimes de Situação Especial Taxa Nº Protocolo CIT) Segurança Social
+
+Centro de Prestações Pecuniárias nº Doc. ELTIITITITITO A 0000000000000
+
+O contribuinte referenciado (mês / ano de referência ) Comia do CPP
+
+Exmo. Sr.
+
+Nome
+
+[DD Terminal de Seg. Social
+
+[caixa Gerat de Depósitos
+
+o
+
+E 1
+
+Morada
+
+O numerário
+
+REGISTO DE ENTRADA
+
+- Contribuições / regime geral ............... serem
+
+Õ cheque n - Contribuições / trabalho suplementar Esc SO sobre.
+
+- - Juros de mora ........ Esc.: $S 00
+
+DD débito da conta nº - Prestações de acordo . Esc.: $00
+
+u | W - Coimas ... Esc.: S 00
+
+- Outros . Esc.: S 00
+
+Contribuinte nº

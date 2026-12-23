@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '358'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/44-1997-30908126
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/44-1997-30908126
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:36Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 75b2b29a12c7cc311acae7244ba70f175738bda013e097502f6880127c1cdb1a
+  source_sha256: 4a6b224e91f1f826b5b7eaf01e1915650cf4da329919ba1b9da43faf32a2577b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:36Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 44/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-026-S0.pdf)
+
+Sendo necessário, até que seja possível promover a sua alienação, regulamentar a atribuição das residências pertença do CFPA, e promover a actualização dos quantitativos cobrados pela sua utilização, manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Presidência para as Finanças e Planeamento e da Educação e Assuntos Sociais, nos termos da alinea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores:
+
+1. Ressalvando as situações já constituídas, apenas poderão ser atribuídas residências pertença do CFPA a funcionários daquele organismo.
+
+2. A cedência das residências é feita a titulo precário e por um ano, renovável por igual período, por despacho do director do Centro de Formação Profissional dos Açores, em caso algum podendo constituir relação jurídica de arrendamento.
+
+3. O fornecimento de energia eléctrica, água e ligação à rede telefónica são da exclusiva responsabilidade dos residentes, sendo interdita a ligação das residências às redes do CFPA.
+
+4. Pela utilização das residências do CFPA são devidos os seguintes quantitativos:
+
+a) Residências até T2 - 20 000$ mensais;
+
+b) Residências T3 e superiores - 25 000$ mensais.
+
+5. O quantitativo a pagar nos termos do número anterior nunca poderá exceder 20% do rendimento iliquido do agregado familiar.
+
+6. A importância correspondente à compensação devida, nos termos das alíneas anteriores, será descontada e contabilizada mensalmente nas folhas de vencimentos dos residentes.
+
+7. A presente portaria aplica-se aos actuais residentes, considerando-se 1 de Agosto de 1997 como data de início do período estabelecido no número anterior.
+
+8. Em caso de alienação a terceiros, fica o residente obrigado a promover a sua entrega, no prazo máximo de 60 dias, livre de pessoas e bens.
+
+9. São revogados os n.ºs 1 a 4, 10 e 11 do regulamento anexo à Portaria n.º 1/84, de 31 de Janeiro.
+
+10. A presente portaria produz efeitos a partir de 1 de Agosto de 1997.
+
+Secretarias Regionais da Presidência para as Finanças e Planeamento e da Educação e Assuntos Sociais.
+
+Assinada a 12 de Junho de 1997.
+
+O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral. - O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '744'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-1998-31015215
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-1998-31015215
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3c7c90daa7d496a6bb247dd31053e18832a60aec1ee007ecfdf32dafcd567a23
+  source_sha256: 46f05c424435bc89488d6bfa7b3ad13ac7c7313a052286e919aa94b6eaa73cfe
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +71,121 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 7
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:06Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 21/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-026-S0.pdf)
+
+A Direcção Regional da Educação Física e Desporto e seus serviços externos. pela função e responsabilidades que ocupou no fenómeno desportivo, têm necessidade de acompanhar a actividade desportiva que se desenvolve na Região. seja ela de carácter oficial ou particular. A mesma em relação Gabinete de Apoio à Comunicação Social.
+
+Por outro lado, a Portaria n.º 86/83, de 15 de Novembro, que regulamenta o acesso aos recintos desportivos, encontra--se desadequada face à actual orgânica do Governo, havendo. por isso, necessidade de a reformular.
+
+Assim, considerando o disposto no artigo 19.º da Lei n.º 1/190, de 13 de Janeiro, ao abrigo das alínea c) e 0) do artigo 56.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, manda o Governo da Região Autónoma dos Açores pelo Secretário Regional da Educação e Assuntos Sociais. o seguinte:
+
+###### Artigo 1.º
+
+1. São titulares do direito de livre entrada nos recintos desportivos:
+
+a) O Presidente e membros do Governo Regional;
+
+b) Membros do Gabinete do Secretário Regional da Educação e Assuntos Sociais;
+
+c) Director Regional da Educação Física e Despono.
+
+2. São ainda titulares do direito de livre entrada. quando em serviço oficial:
+
+a) Assessor para a Informação da Presidência do Governo, coordenador, chefes de delegação e redactores do Gabinete de Apoio à Comunicação Social;
+
+b) Directores de serviços e chefes de divisão da Direcção Regional da Educação Física e Desporto;
+
+c) Delegados da Direcção Regional da Educação Física e Desporto;
+
+d) Direitos dos Parques Desportivos;
+
+c) Técnicos da Direcção Regional da Educação Física e Desporto.
+
+###### Artigo 2.º
+
+O direito de livre entrada para os titulares dos cargos reteridos no artigo anterior tem âmbito regional.
+
+###### Artigo 3.º
+
+1 - Sob proposta do Director Regional da Educação Física e Desporto, poderá o Secretário Regional da Educação e Assuntos Sociais, mediante despacho, conceder o direito de livre entrada em recintos desportivos a entidades e autoridades diversas dos previstos no artigo 1.º, quando tal manifestamente se justifique.
+
+2- O Secretário Regional poderá delegar o exercício dessa competência no Director Regional da Educação Física e Desporto.
+
+###### Artigo 4.º
+
+1- Os cartões cujo modelo consta no anexo à presente portaria terão a validade que o despacho de autorização de utilização determinar, não podendo, contudo, exceder o ano civil em que forem emitidos.
+
+2 - Os cartões serão assinados pelo Director Regional da Educação Fisica e Desporto e autenticados com o selo branco da Secretaria Regional da Educação Assuntos Sociais
+
+3 - Os cartões serão obrigatoriamente restituidos sempre que haja alteração do motivo que justificou a sua concessão.
+
+###### Artigo 5.º
+
+A entrada poderá ser feita por qualquer acesso existente no recinto desportivo e efectuar-se-á mediante a apresentação do cartão de livre entrada referido no artigo anterior.
+
+###### Artigo 6.º
+
+Compete às associações de âmbito regional e local a regulamentação da concessão de livre entrada às restantes pessoas especificamente ligadas às
+
+###### Artigo 7.º
+
+As dúvidas suscitadas na aplicação do presente regulamento serão resolvidas por despacho do Director Regional da Educação Fisica e Desporto.
+
+Antigo 8.º
+
+É revogada a Portaria 86/83, de 15 de Novembro.
+
+Secretaria Regional da Educação e Assuntos Sociais.
+
+Assinada em 27 de Abril de 1998.
+
+O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Alamo Meneses.
+
+Anexo
+
+REGIÃO ab DOS AÇORES
+
+Sa
+
+C)
+
+SECRETARIA REGIONAL DA EDUCAÇÃO E ASSUNTOS.
+
+Foto
+
+SOCIAIS
+
+eis DIRECÇÃO REGIONAL DA EDUCAÇÃO FÍSICA E DESPORTO
+
+LIVRE ENTRADA EM RECINTOS DESPORTIVOS
+
+Âmbito Válidade
+
+Regional
+
+IR
+
+Nº.
+
+Este cartão é intransmissível não podendo ser usado por qualquer outra pessoa que não seja o titular.
+
+O Director Regional
+
+Modelo aprovado pela Portaria Nº. /9.,de. de

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '494'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-014-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/22-2003-31139218
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/22-2003-31139218
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d3df317ced09af188c264f5e060a7ac0292877430cebed3983e52f4831d07981
+  source_sha256: 453769532a85eae879dfdf6f8e53bd02759643c95327a3082ad6f12e0872b20e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:44Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 22/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-014-S0.pdf)
+
+De 3 de Abril
+
+Pelo Decreto Regulamentar Regional n.º 26/2002/A, de 11 de Setembro, foi fixado o regime de exercício de funções nas estruturas de orientação pedagógica e serviços especializados de apoio educativo das unidades orgânicas do sistema educativo, estabelecendo que todas as normas procedimentais a seguir na eleição dos órgãos internos das escolas são fixadas nos respectivos regulamentos internos.
+
+Por força do n.º 2 do seu artigo 2.º, aquele diploma é aplicável às áreas escolares que ainda se regem pelo Decreto Legislativo Regional n.º 2/98/A, de 28 de Janeiro.
+
+Nesse contexto, interessa criar condições para que, também no que respeita à eleição dos órgãos executivos e dos responsáveis pelas estruturas de orientação educativa das áreas escolares, sejam os regulamentos internos a fixar as questões de natureza processual, tal como já acontece em relação às restantes unidades orgânicas.
+
+Assim, ao abrigo do disposto no n.º 2 do artigo 9.º do Decreto Legislativo Regional n.º 2/98/A, de 28 de Janeiro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+1. Sem prejuízo do disposto na legislação aplicável, o processo eleitoral para os órgãos executivos das unidades orgânicas do sistema educativo, incluindo aquelas que se regem pelo regime transitório criado pelo Decreto Legislativo Regional n.º 2/98/A, de 28 de Janeiro, rege-se pelo que estiver estabelecido no respectivo regulamento interno.
+
+2. São revogados a Portaria n.º 24/99, de 13 de Maio, o Despacho Normativo n.º 148/80, de 4 de Dezembro, e o Despacho Normativo n.º 85/87, de 9 de Junho.
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 21 de Março de 2003.
+
+O Secretário Regional da Educação e Cultura, José Gabriel do Álamo Meneses.

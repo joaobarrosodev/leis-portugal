@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '396'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-2000-31060044
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/55-2000-31060044
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e78b607e1e40de0a3de4d21bf6e56fe120f19d5e22013611b4a2737197c28789
+  source_sha256: 255f9a1eee13e79d7be511ba7f19ef307236eb5cacdda00e19f9232ec0b9a785
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:53Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 55/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-013-S0.pdf)
+
+Considerando que a realização em 1998 e 1999 das 1.º e
+
+2.º Edições da Feira de Ciência e Tecnologia para além do alcance dos objectivos fixados, demonstrou a apetência da população e das empresas regionais para as áreas cientificas e tecnológicas;
+
+Considerando que, durante os últimos anos, o Governo Regional demonstrou, também, a sua grande aposta no desenvolvimento da sociedade da informação e do conhecimento;
+
+Considerando a utilidade de estender esta iniciativa a todas as ilhas dos Açores, 0 que só será viável através do recurso a uma embarcação com as caracteristicas adequadas;
+
+Considerando que o Governo Regional dos Açores, através da Secretaria Regional da Economia, é outorgante num Contrato de Prestação de Serviço de Transporte Maritimo de Passageiros e Viaturas entre as ilhas da Região Autónoma dos Açores com a Açortine — Transportes Marítimos, SA;
+
+Considerando que, nos termos da alínea b) do n.º 1 da Cláusula 18.º do referido contrato, o navio se considera fora de serviço em caso de requisição por parte do Governo Regionatl;
+
+Considerando o interesse público e a disponibilização a todos os cidadãos de todas as ilhas desta iniciativa, levada a cabo com o meio de transporte alvo do contrato;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resoive o seguinte:
+
+1- Requisitar, nos termos da alínea b) do n.º 1 da Cláusula 18.º do Contrato de Prestação de Serviço de Transporte Marítimo de Passageiros e Viaturas entre ilhas da Região Autónoma dos Açores com a Açorline — Transportes Marítimos SA, o navio Golfinho Azul no período compreendido entre 1 e 11 de Maio de 2000 para a realização da 3.º Edição da Feira de Ciência e Tecnologia 2000.
+
+2 - Nos termos do n.º 3 da Cláusula 20.º do referido contrato, será deduzida à mensalidade respectiva o montante proporcional ao período mencionado no número anterior.
+
+3- O Governo Regional dos Açores, através da Secretaria Regional da Economia, procederá ao pagamento da utilização do navio Golfinho Azul no âmbito da Feira de Ciência e Tecnologia 2000, no montante deduzido nos termos do n.º 2.
+
+4 - No período compreendido entre 15 de Abril e 11 de Maio, o Governo Regional dos Açores, através da
+
+verba inscrita no capítulo 40, despesas do plano, programa 17 — desenvolvimento da actividade científica e tecnológica — projecto 17.01 incremento dos recursos para a investigação científica e tecnológica, acção 17.01.09 — Desenvolvimento da Sociedade de Informação, procederá ao pagamento de 35 000 0008 para utilização do navio Golfinho Azul no âmbito da Feira de Ciência e Tecnologia 2000.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 15 de Março de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

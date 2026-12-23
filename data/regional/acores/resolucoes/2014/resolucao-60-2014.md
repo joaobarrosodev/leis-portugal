@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '516'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/60-2014-31990379
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/60-2014-31990379
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ca2fb71f3c5773c29a6657235dd0679e9aa960c317bf3e28f73ea3b553869830
+  source_sha256: a65bcc54864bdf7bed69498bcb06d989be42a52a4aea7a3cb78704ef08eb6ed9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,55 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:18Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 60/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-035-S0.pdf)
+
+O Hospital da Horta, E.P.E. é uma pessoa coletiva de direito público de natureza empresarial, dotada de autonomia administrativa, financeira e patrimonial, que tem como objeto principal a prestação de cuidados de saúde à população, designadamente aos beneficiários do Serviço Regional de Saúde e aos beneficiários dos subsistemas de saúde, ou de entidades externas que com ele contratualizem a prestação de cuidados de saúde, e a todos os cidadãos em geral;
+
+Considerando a oportunidade do Hospital da Horta, E.P.E. proceder à reestruturação de um financiamento promovendo a extinção de aval concedido em 2010;
+
+Considerando que a referida reestruturação não aumenta o endividamento líquido do Hospital da Horta, E.P.E.;
+
+Assim, nos termos do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de dezembro, o Conselho do Governo resolve:
+
+1 - Autorizar a concessão de um aval ao Hospital da Horta, E.P.E. nas condições constantes da ficha técnica anexa à presente resolução, da qual faz parte integrante.
+
+2 - A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 6 de março de 2014. - O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.
+
+FICHA TÉCNICA
+
+· Mutuante: Caixa Económica Montepio Geral
+
+· Mutuário: Hospital da Horta, E.P.E
+
+· Montante: 2.000.000,00€ (dois milhões de euros)
+
+· Natureza: Mútuo
+
+· Prazo Global: 4 anos, com início em 22 de dezembro de 2013
+
+· Período de carência: 1 ano
+
+· Pagamento de Juros: Trimestral e postecipados
+
+· Reembolso: Amortização em 6 prestações semestrais, de 250 mil euros em 2015 e de 375 mil euros nos anos seguintes
+
+· Taxa de juro:Euribor (base 360 dias) a 3 meses, média aritmética simples das cotações do indexante no mês anterior ao período de contagem de juros, acrescida de um spread de 5%
+
+· Garantias: Aval da Região Autónoma dos Açores

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '864'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-026-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-2003-31148316
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/47-2003-31148316
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 01ecc6ed40e9629ea9e282094376f039db4d991a4ec9a89249a560a238e4153a
+  source_sha256: bfc4f447474f88adcfdf782002d8628fde2f48c88a977af8dc038b5cceacc47b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,73 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 6
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:46Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 47/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-026-S0.pdf)
+
+Ao abrigo do disposto do n.º 1 do artigo 15.º de Decreto Legislativo Regional n.º 11/92/A, de 15 de Abril, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas o seguinte:
+
+###### Artigo 1.º
+
+1. É aprovado o calendário venatório da ilha das Flores, que consta do anexo à presente portaria e dela faz parte integrante.
+
+2. O calendário venatório aprovado nos termos do número anterior é válido para a época venatória de 2003/2004, a qual se inicia a 1 de Julho de 2003 e termina a 30 de Junho de 2004.
+
+###### Artigo 2.º
+
+O calendário venatório, constante do anexo à presente portaria, vigora em toda a ilha das Flores, incluindo as áreas do Perímetro Florestal.
+
+###### Artigo 3.º
+
+1. Na época venatória 2003-2004, é restringida a caça às seguintes espécies:
+
+Galinhola e Narceja – Permitida a caça pelo processo de “caça de salto” aos Domingos, Feriados Nacionais e Regionais, com o limite de duas peças por dia e por caçador;
+
+Pato – Permitida a caça aos Domingos, Feriados Nacionais e Regionais com o limite máximo de duas peças por dia e por caçador.
+
+2. É proibida a caça ao pombo da rocha com utilização de barco.
+
+###### Artigo 4.º
+
+Na época venatória 2003/2004, é proibida a caça à codorniz e à perdiz vermelha.
+
+###### Artigo 5.º
+
+É revogada a Portaria n.º 48/2000, de 20 de Julho.
+
+###### Artigo 6.º
+
+A presente portaria entra em vigor a 1 de Julho de 2003.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 6 de Junho de 2003.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.
+
+Anexo
+
+Calendário Venatório das Flores
+
+Coelho – De 1 de Julho de 2003 a 30 de Junho de 2004;
+
+Galinhola – De 5 de Outubro a 30 de Novembro de 2003;
+
+Pato e Narceja – De 1 de Novembro de 2003 a 25 de Janeiro de 2004;
+
+Pombo da Rocha – De 1 de Setembro de 2003 a 29 de Fevereiro de 2004.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '816'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-036-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-036-S1.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/122-a-2001-31066206
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/122-a-2001-31066206
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-036-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: df7dd90e0cabe945b051ee70de2954065161cc5245f8cc96c480f36b6d07b918
+  source_sha256: cc47e0193afcb29a41f18b7ec4dd7736af30830cdfada6bc280562158a53598e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:59Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 122-A/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-036-S1.pdf)
+
+Considerando que o processo de reprivatização do Banco Comercial dos Açores, SA (BCA) se iniciou com a publicação do Decreto-Lei n.º 91/95, de 9 de Maio, que aprovou a alienação, em duas fases sucessivas, de acções representativas de 66% do respectivo capital social;
+
+Considerando que o duplo objectivo pretendido com o início do processo de reprivatização do BCA, que consistiu na promoção do desenvolvimento dos negócios, através da especialização e promoção de ligações com parceiros fortes e, ao mesmo tempo, assegurar as suas características de banco regional, foi atingido;
+
+Considerando que a 3.ª fase de reprivatização do BCA se realizou por via do aumento do capital social do Banco, no âmbito do qual a Região Autónoma dos Açores alienou os direitos de preferência inerentes às acções de que era titular;
+
+Considerando que, desde que teve início o processo de abertura do seu capital social, o BCA foi objecto de profundas modificações, tanto ao nível de organização interna, como na área da especialização e segmentação dos respectivos negócios, entende o Governo Regional dos Açores que é chegado o momento de prosseguir o processo de reprivatizaçãodoBCA,medianteaaprovaçãoda4.ªfaseabrangendo uma parcela de acções que não exceda 14,484% do capital social da sociedade;
+
+Considerando, finalmente, que, nos termos do disposto na Lei n.º 11/90, de 5 de Abril, o processo da de reprivatização do BCA tem de ser aprovado por decreto-lei, sendo as condições finais e concretas da operação a realizar aprovadas por resolução do Conselho de Ministros, precedendo iniciativa e parecer favorável do Governo Regional dos Açores;
+
+Assim, no uso das competências que lhe são atribuídas pelas disposições conjugadas das alíneas b), e) e z) do artigo
+
+60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional, sob proposta do Secretário Regional da Presidência para as Finanças e Planeamento, resolve:
+
+1. Aprovar a proposta de anteprojecto de decreto-lei que tem por objecto o regime jurídico e as condições gerais da 4.ª fase de reprivatização do Banco Comercial dos Açores, a qual consistirá na alienação de um lote que não exceda 14,484% das acções representativas do seu capital social;
+
+2. Aprovar a proposta de resolução do Conselho de Ministros que define as condições finais e concretas da operação de reprivatização.
+
+3. Remeter as propostas referidas nos números anteriores e que constituem anexo integrante da presente resolução, acompanhadas dos documentos complementares que se revelem necessários, à Presidência do Conselho de Ministros nos termos e para efeitos do disposto no n.º 1 do artigo 17.º da Lei n.º 11/90, de 5 de Abril.
+
+Aprovada em Conselho do Governo, Horta, 5 de Setembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

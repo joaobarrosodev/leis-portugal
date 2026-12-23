@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '1221'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-072-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-072-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-2009-31617407
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/77-2009-31617407
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-072-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0fb8ba7b4336419354f983e5a694aaad73616ea4713b54d8fdb91eec286f5699
+  source_sha256: 958e7eb03384772353653f228be5f6a4ccf7d90f6c39aaef9a43eafa51d2edb6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:08Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 77/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-072-S0.pdf)
+
+Por despacho do Secretário Regional da Economia, ao abrigo de poderes delegados pela Resolução n.º 18/2006, de 9 de Fevereiro, foi adjudicado à empresa SATA Air Açores – Sociedade Açoriana de Transportes Aéreos a concessão do serviço aéreo regular no interior da Região Autónoma dos Açores, tendo o respectivo contrato de concessão sido celebrado pelo período de três anos, com inicio a 1 de Junho de 2006 e fim a 31 de Maio de 2009;
+
+Considerando que o Governo Regional dos Açores, de acordo com o procedimento previsto no n.º 1 do artigo 16.º do Regulamento (CE) n.º 1008/2008, do Parlamento Europeu e do Conselho, de 24 de Setembro, procedeu à imposição de obrigações de serviço público, aos serviços aéreos no interior da Região Autónoma dos Açores, as quais serão publicadas em breve no Jornal Oficial da União Europeia;
+
+Considerando que de acordo com o estabelecido no n.º 4 do artigo 17.º do mencionado Regulamento (CE) n.º 1008/2008, entre a data de publicação da nota informativa a que se refere o n.º 3 do artigo 17.º e a data-limite para a apresentação de propostas deve decorrer um período mínimo de dois meses;
+
+Considerando que o convite para apresentação de propostas para a exploração dos serviços aéreos regulares no interior da Região, será publicado no Jornal Oficial da União Europeia nos primeiros quinze dias do mês de Maio, razão pela qual o prazo para a entrega das propostas irá terminar no final do mês de Julho e que é necessário obedecer aos procedimento e prazos legais relativos ao concurso público estabelecidos no Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, razão pela qual a celebração do contrato de concessão só irá ocorrer no final do mês de Setembro;
+
+Considerando que é necessário assegurar as ligações aéreas inter-ilhas de 1 de Junho de 2009 a 31 de Setembro de 2009, atendendo a que numa região insular e dispersa como a Região Autónoma dos Açores, a fiabilidade dos transportes assumem particular relevância e que o transporte aéreo inter-ilhas é um serviço público essencial, e que o valor máximo do contrato será na ordem dos € 5.000.000,00 (cinco milhões de euros).
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar a realização de um ajuste directo com a empresa SATA Air Açores – Sociedade Açoriana de Transportes Aéreos, S.A., com vista à celebração de um contrato de concessão do serviço aéreo regular no interior da Região Autónoma dos Açores de 1 de Junho a 31 de Setembro de 2009, pelo valor de máximo de € 5.000.000,00 (cinco milhões de euros), nos termos do disposto na alínea c) do n.º 1 do artigo 24.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro.
+
+2. Delegar competências no Secretário Regional da Economia, para praticar todos os restantes actos atinentes a este procedimento que, nos termos do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, sejam cometidos ao órgão competente para a decisão de contratar ao abrigo do disposto no n.º 1 do artigo 109.º n.º 1 do mencionado Código, conjugado com o disposto na alínea e) do n.º 1 do artigo 18.º do Decreto Legislativo Regional n.º 30/2007/A, de 27 de Dezembro e alínea a) do n.º 1 do artigo 17.º do

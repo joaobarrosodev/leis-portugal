@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2409'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-129-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-129-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/112-2013-31974253
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/112-2013-31974253
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-129-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:07:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d01e982843a89fde1338855b3408b650192a97e6f34bbe1690328e4eba9fb6dc
+  source_sha256: b0a088c2922f73692268f72329b0e43f59d6ee72dcd3cc142f740802f6356c60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:07:11Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 112/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-129-S0.pdf)
+
+Considerando que, pela Resolução n.º 20/2011, de 2 de março, a Região Autónoma dos Açores cedeu, a título definitivo, pela quantia de 22 265,00€, à empresa Ilha Branca, Comércio de Combustíveis e Produtos Químicos, Ldª, a parcela de terreno com a área de 2 226,50 m2, para construir um posto de abastecimento de combustíveis, desanexada de um prédio rústico situado em Santo Amaro, Santa Cruz da Graciosa, a qual ficou inscrita na respetiva matriz predial sob o artigo1.888-P e descrita na Conservatória do Registo Predial de Santa Cruz da Graciosa sob o número 4073/20110617;
+
+Considerando que a empresa Ilha Branca, Comércio de Combustíveis e Produtos Químicos, Ldª, por motivos financeiros, não procedeu à construção do referido posto de abastecimento;
+
+Considerando, finalmente, que foi constituída para o efeito uma nova empresa, a Estrofemágica, Ld.ª, no âmbito do Programa Empreende Jovem;
+
+Assim, nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Politico-Administrativo da Região Autónoma dos Açores, conjugadas com a alínea b) do artigo
+
+8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de maio, o Conselho do Governo resolve:
+
+1- Autorizar a empresa Ilha Branca, Comércio de Combustíveis e Produtos Químicos, Ldª., a alienar à empresa Estrofemágica, Ldª., o prédio com a área de 2 226,50 m2, desanexado de um prédio rústico situado em Santo Amaro, Santa Cruz da Graciosa, o qual ficou inscrito na respetiva matriz predial sob o artigo 1 888 e descrito na Conservatória do Registo Predial de Santa Cruz da Graciosa sob o número 4073/20110617, que lhe havia sido cedido pela Resolução n.º 20/2011, de 2 de março.
+
+2- Revogar o ponto 2 da Resolução n.º 20/2011, de 2 de março.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 30 de outubro de 2013.
+
+- O Presidente do Governo Regional, Vasco Ilídio Alves Cordeiro.

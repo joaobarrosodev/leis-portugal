@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: null
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-1978-31008898
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/59-1978-31008898
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5bf1bc6a5b56a95cfe0f0cfa88f6d7add3da1658a0923bc736775c7cc235530d
+  source_sha256: 26d35c7a6210ab05d0431afa043db532aebae58c2a8aca704e52425bf1e249cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,99 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:00Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 59/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-025-S0.pdf)
+
+Tornando-se necessário um melhor apetrechamento das embarcações de pesca da Região, de modo a proporcionar-lhes um exercício mais rendoso da sua actividade, e em face do elevado número de pedidos formulados à Secretaria Regional da Agricultura e Pescas, quer para compra de equipamento, designadamente motores, sondas e radiotelefones, que são materiais que não beneficiam de qualquer bonificação de juros na medida em que não estão abrangidos pelas normas de bonificação constantes da Circular n.º 70-19 /77/DSOC, de 30 de Agosto de 1977, do Banco de Portugal, quer para compra de embarcações de pesca artesanal que, devido às condições aleatórias deste tipo de pesca, não podem ficar sujeitos aos prazos de pagamento das amortizações regulares;
+
+Manda o Governo Regional dos Açores,
+
+Ao abrigo do Decreto-Lei n.º 318-B/76, de 30 de Abril, com as alterações introduzidas pelo Decreto-Lei n.º 427-D/76, de 1 de Junho, pelos Secretários Regionais das Finanças e da Agricultura e Pescas, o seguinte:
+
+DEFINIÇÃO DO MODO DE CONCESSÃO DOS
+
+EMPRÉSTIMOS
+
+Art.º 1.º — Serão facultados à actividade da pesca na Região condições para o seu desenvolvimento, através da concessão de empréstimos reembolsáveis.
+
+Art. 2.º — Poderão beneficiar destes empréstimos todas as pessoas singulares ou colectivas cujo escopo seja o exercício da pesca.
+
+Art. 3.º — O reembolso dos empréstimos será efectuado através de descontos que os respectivos beneficiários efectuarão nas lotas sobre o valor bruto de cada pescaria da embarcação.
+
+Art. 4.º — Os interessados na concessão de empréstimos reembolsáveis deverão dirigir requerimentos, devidamente fundamentado, à Secretaria Regional da Agricultura e Pescas.
+
+, REFORÇOS OU .
+
+ART. RÚBRICAS INSCRIÇÕES ANULAÇÕES
+
+SECRETARIA REGIONAL DA AGRICULTU-
+
+SERVIÇOS PECUÁRIOS DE ANGRA DO
+
+Remunerações certas « permanentes:
+
+Pessoal dos quadros aprovados por lei
+
+Salários do pessoal dos quadros
+
+530 000800
+
+530 000500
+
+Art 5.º — |, À Secretaria Regional da Agricultura e Pescas informará os requerentes dos termos em que foi autorizado a respectiva pretensão;
+
+2. Até à completa regularização dos empréstimos concedidos não poderão as embarcações serem transaccionadas, sem autorização da Secretaria Regional da Agricultura e Pescas;
+
+Art. 6º — |. Após o deferimento o beneficiário apresentará uma declaração reconhecida notarialmente, em que se comprometa a efectuar os descontos para a amortização do empréstimo em todas as lotas onde a embarcação venda o seu pescado;
+
+2. Apresentará ainda o beneficiário documento comprovarivo do seguro da embarcação e apetrechos a favor da Secretaria Regional da Agricultura e Pescas;
+
+Artº 7.º — O financiamento será concretizado mediante a entrega da documentação comprovativa do investimento, na Secretaria Regional da Agricultura e Pescas.
+
+QUANTIFICAÇÃO DOS EMPRÉSTIMOS E SEU
+
+REEMBOLSO
+
+Art. 8.º — Os empréstimos serão concedidos até um montante máximo de 1 000 000$00 (um milhão de escudos), por cada pessoa singular ou colectiva que os requeira.
+
+Art. 9.º — 1. O reembolso dos empréstimos concedidos será feito parcelarmentepela entrega de uma quantia correspondente a 10% do valor bruto de cada pescaria da embarcação, a que se destinou o empréstimo.
+
+2. Entende-se como valor bruto da pescaria, a quantia - que resultar da venda do pescado, depois de excluidas todas as despesas obrigatórias pela legislação em vigor.
+
+Art. 10.º — 1. A taxa de Juro a aplicar a cada empréstimo será correspondente a 5% do valor do mesmo.
+
+2. Às Cooperativas cujo escopo seja o exercício das pescas não será praticada qualquer taxa de juro pelo. empréstimo reembolsável concedido.
+
+3H
+
+e
+
+DISPOSIÇÕES GERAIS
+
+Art. 1 1.º — Para atribuição das verbas correspondentes a cada empréstimo e enquanto não estiver criado um organismo coordenador, ficarão os Serviços de Lotas e Vendagens encarregados de todo o processo referente à concessão, controle, e reembolso, recebendo da Secretaria Regional da Agricultura e Pescas o valor de cada emprestimo contabilizando-o, efectuando o pagamento aos fornecedores e contabilizando os descontos vtectuados nas Lotas.
+
+Ar. 12º — Os Serviços de Lotas e Vendagens, enviarão à Secretaria Regional das Finanças até ao dia 15 de cada mês, com referê erência ao último dia do mês anterior, o balanço nominal dos empréstimos, e reembolsos efectuados.
+
+Art.
+
+13.º — Todos os casos omissos na presente
+
+Portaria serão resolvidos por despacho conjunto dos \*
+
+Secretários Regionais das Finanças e da Agricultura e Pescas.
+
+Secretarias Regionais das Finanças e da Agricultura e Pescas, 27 de Julho de 1978. — O Secretario Regional das Finanças. Raul Gomes dos Santos. — O Secretário Regional da Agricultura e Pescas, Germano da Silva Domingos

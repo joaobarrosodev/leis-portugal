@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '408'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-024-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-024-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-1994-30925204
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-1994-30925204
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-024-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bfaf3957ca4d857a396302e9d80d74e4cbfc06b1bd7229aad6d7c7df7b1ff960
+  source_sha256: f2e2685c5202a995130fdac4612925fe22de6d0c3edc88d34aa26d007372a08d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,69 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:02Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 21/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-024-S0.pdf)
+
+Considerando que o ordenamento do espaço rural constitui uma prioridade essencial para o desenvolvimento do meio rural.
+
+Considerando as conclusões resultantes dos estudos preliminares levados a efeito pelo IROA no bloco agrícola de Rosais, na ilha de São Jorge, que demonstraram a existência de estrangulamentos estruturais e infraestruturais, que condicionam o exercício da actividade agrícola e a sua necessária modemização.
+
+Assim, ao abrigo do disposto no artigo 16.2 do Decreto Legislativo Regional n.2 7/86/A, de 25 de Fevereiro, manda o Govemo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+12 É criado o Perímetro de Ordenamento Agrário de Rosais - São Jorge, com a área de 925 ha, cuja localização consta de planta anexa ao presente diploma e que dele faz parte integrante.
+
+22 Deve o IROA promover o estudo definitivo e a elaboração de projectos, no sentido de levar a cabo, de forma integrada, nesta área, operações de emparcelamento rural e de instalação de infraestruturas físicas (caminhos agrícolas, abastecimento de água e electrificação agrícola).
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 9 de Maio de 1994.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.
+
+PLANTA DE LOCALIZAÇÃO
+
+R a Mao a
+
+ij SS
+
+- pts e) /
+
+“ m ;
+
+fe do ij
+
+a ma 1) asd E
+
+E SIRES
+
+SPSS:
+
+SENSE S
+
+ESPESSAS
+
+\= ESSE
+
+E
+
+. a
+
+Fo 4
+
+| - PERÍMETRO DE ORDENAMENTO AGRÁRIO / ROSAIS
+
+935 HA

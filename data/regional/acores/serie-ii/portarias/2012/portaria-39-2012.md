@@ -22,12 +22,13 @@ publication:
   series: II
   supplement: null
   pages: 350-361
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2012-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2012-016-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/39-2012-31908479
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/39-2012-31908479
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2012-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5f39b66e75432321c74d4fac44f9ef7efefa3ff693b770f644da4c1a37c95d32
+  source_sha256: 8030ae3cb90dcda6e240b15936eb4cc6274511bccf35e121af6edcadf088b3d3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:00Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 39/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2012-016-S0.pdf)
+
+Através da publicação do Decreto Legislativo Regional n.º 7/86/A, de 25 de fevereiro, com as alterações introduzidas pelo Decreto Legislativo Regional n.º 11/89/A, de 27 de julho, foi instituída a Reserva Agrícola Regional - RAR. Com estas medidas pretendeu-se tornar possível a identificação, proteção e preservação dos solos com maior aptidão para a produção dos bens agrícolas, com o fim de garantir o desenvolvimento da agricultura no âmbito do correto ordenamento do território da Região, tendo sido publicada pela Portaria n.º 1/92, de 2 de janeiro, a Carta da RAR.
+
+O progresso e a modernização da agricultura açoriana, verificados nos últimos anos, levou a uma significativa melhoria das condições socioeconómicas das populações que a ela se dedicam, tornando-se necessário proceder à alteração do regime jurídico que disciplina a utilização dos solos integrados na Reserva Agrícola Regional, de forma a continuar a assegurar a sua preservação e o seu adequado uso, salvaguardando o bem-estar das populações rurais e a criação de riqueza. Neste âmbito foi publicado o Decreto Legislativo Regional n.º 32/2008, de 28 de julho, que define o Regime Jurídico da Reserva Agrícola.
+
+Como última fase deste processo de modernização da gestão da RAR, compete ao IROA, S.A, republicar a Carta de Reserva Agrícola Regional, tendo por base a carta publicada em 1992 e todas as alterações que desde aí se foram implementando com a entrada em vigor dos diversos Planos Municipais de Ordenamento do Território, e outras desafetações a solos da RAR, aproveitando-se o momento e as novas Tecnologias da Informação Geográfica, dar uma maior coerência aos limites da RAR, fazendo-os corresponder sempre que possível, a limites facilmente identificáveis no terreno, dando deste modo maior coerência à Reserva Agrícola Regional e facilitando a generalidade dos processos de tomada de decisão que envolvam solos da Reserva Agrícola Regional.
+
+Considerando que a Assembleia Municipal de Vila do Porto, na sessão ordinária de 17 de dezembro, aprovou, por maioria, a Revisão do Plano Diretor Municipal de Vila do Porto.
+
+Assim, em cumprimento do Decreto Legislativo Regional n.º 32/2008/A, de 28 de julho;
+
+Manda o Governo Regional, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+1 - A aprovação da republicação da Carta da RAR para o território do concelho de Vila do Porto, cuja delimitação que consta da planta anexa a esta portaria, e que dela faz parte integrante, em depósito na sede do IROA, S.A. fica a referida planta à escala 1:25000.
+
+16 de janeiro de 2012. - O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '302'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/51-1982-30996223
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/51-1982-30996223
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 99ebb2da73bb268ef5c56c8df0772e52d6693f7e43ec4bcbb3eae48c826dbea1
+  source_sha256: 0efac920d753decdce1af62d3b509bc9e7b0f2f1920e8b407f7399c09b4fd280
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,85 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:38Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 51/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-031-S0.pdf)
+
+Os montantes das taxas a cobrar pelos serviços prestados pela Direcção Regional dos Transportes Terrestres, não previstos nas tabelas nacionais em vigor, encontram-se desactualizados. .
+
+A actualização operada pelo presente diploma encontra a sua justificação no agravamento dos custos que a Direcção dos Transportes Terrestres suporta pela prestação daqueles serviços.
+
+Nestes termos. manda o Govemo Regional, pelo Secretário Regional dos Transportes e Turismo, o seguinte: -
+
+Artigo 1.º — É aprovadaa Tabela de Taxas a cobrar pela
+
+Direcção Regional dos Transportes Terrestres, anexa: ao presente diploma.
+
+Artigo 2.º — São revogadas as portarias n.ºs 27/77 e 28/77, ambas de 13 de Setembro.
+
+Artigo 3.º — A presente portaria produz efeitos a partir da data da sua publicação.
+
+Secretaria Regional dos Transportes e Turismo, 22 de Julho de 1982. — O Secretário Regional dos Transportes e Turismo. Alberto Romão Madruga da Costa.
+
+TABELA DE TAXAS A COBRAR PELA
+
+DIRECÇÃO REGIONAL DOS TRANSPORTES
+
+TERRESTRES
+
+I — VEÍCULOS
+
+Inspecções
+
+Marcação de nova data para inspecção de veículo automóvel
+
+IH — CONDUTORES
+
+1 — Antecipação de exame de condução
+
+2 — Adiamento de exame ..
+
+3 — Troca de data de exame ..
+
+4 — Juttificação de não comparência a exame...250$00
+
+II — TRANSPORTES
+
+Outras pretenções sobre licenças de aluguer:
+
+Prorrogações de prazo para preenchimento de licenças:
+
+1.º prorrogação 200800
+
+2.º prorrogação .
+
+3.º prortogação
+
+JV — EXPEDIENTE DIVERSO
+
+Pedidos ou assuntos não contemplacos nesta tabela ......... is de aacmesenteranaa 2
+
+O Secretário Regional dos Transportes e Turismo. Alberto Romão Madruga da Costa.
+
+Ee Sa
+
+1 e | Séries (om conjunto) ..
+
+t' ou ll Sério (em separado) .
+
+IN ou IV Série ...........
+
+Preço avulso por página

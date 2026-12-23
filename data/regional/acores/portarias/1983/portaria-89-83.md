@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '389'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1983-044-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/89-1983-30982897
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/89-1983-30982897
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1983-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 47ae7436d786b385b3693e73685cddd6eb19496c2cb7fcdf8223c9c43cbc5e25
+  source_sha256: c43b9f23cf6055ace0ff007e203754d5ab864f095b7a76f66b4d401105e7f8bf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,73 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 5
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:19Z'
+  checked_at: '2026-12-23T01:22:48Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 89/83
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1983-044-S0.pdf)
+
+No prosseguimento da execução de uma política energética que aponta para uma redução significativa do grau de dependência em que nos encontramos, através nomeadamente do desenvolvimento dos recursos hídricos e geotérmicos para a produção de electricidade, e na sequência de algumas acções já levadas a efeito, importa ir tomando algumas medidas com vista ao aproveitamento de outras fontes renováveis de energia.
+
+Considerando que a energia solar e a biomassa 'apresentam petspectivas de exploração interessantes, através de tecnologias já demonstradas mas pouco
+
+conhecidas na Região, importa criar um esquema de apoio à realização de empreendimentos naqueles domínios que, por qualquer forma, possam promover o recurso àquelas formas de energia nos Açores.
+
+Nestes termos, usando dos poderes que lhe confere a alínea d) do artigo 229º da Constituição, manda o Govemo Regional dos Açores, pelos Secretários Regionais das Finanças e do Comércio e indústria, o seguinte:
+
+###### Artigo 1.º
+
+1º A Secretaria Regional do Comércio e Indústria poderá subsidiar a realização de empreendimentos visando o aproveitamento da energia soiar directa e da biomassa que possam promover, na Região, o recurso àquelas fontes de energia.
+
+2º De entre os empreendimentos abrangidos pelo número anterior salientam-se:
+
+— as instalações solares para aquecimento de água;
+
+— os empreendimentos que visem a produção de biometano para utilização directa ou produção de electricidade:
+
+3º Excluem-se do presente esquema de apoio as instalações domésticas.
+
+###### Artigo 2.º
+
+O subsídio a conceder não poderá exceder 40% do custo do empreendimento. sm custos directos, incluindo-se naquele os encargos com a organização do projecto.
+
+###### Artigo 3.º
+
+1º Os requerimentos para atribuição de subsídio,
+
+dirigidos ao Secretário Regional do Comércio e
+
+Indústria, deverão ser acompanhados dos seguintes elementos.
+
+— descrição geral do empreendimento, incluindo o tempo previsto para a sua execução;
+
+— justificação do interesse do empreendimento para o proponente;
+
+— estimativa de custo, perspectivas de viabilidade económica e modalidade de financiamento prevista;
+
+— outros elementos susceptíveis de esclarecimento na apreciação do pedido de subsídio.
+
+2º — Todos os pedidos serão examinados pela Direcção Regional de Energia, que, no prazo de 30 dias a contar da data da entrada do pedido, apresentará o processo a despacho do Secretário Regional do Comércio e indústna.
+
+###### Artigo 4.º
+
+O valor total dos subsídios a conceder em cada ano fica dependente da verba para o efeito inscrita no Orçamento do Governo Regional.
+
+###### Artigo 5.º
+
+A presente Portaria entra em vigor no dia seguinte ao da sua pubicação no Jornal Oficial.
+
+Secretarias Regionais das Finanças e do Comércio e Indústria, 27 de Junho de 1983. — O Secretário Regional das Finanças, Álvaro Cordeiro Dâmaso. — O Secretário Regional do Comércio e Indústria, Américo Natalino de Viveiros.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '459'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-036-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-036-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/154-1987-30965587
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/154-1987-30965587
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-036-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:58Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 85d362e3e108cbaee6b846b65581796a2f82eef1144258de5accf93cf6a4cc03
+  source_sha256: b340b2c6f967f1433a5e29b0a2abbbafdbbe8bc253f3e1fdafd44f2077421a60
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:58Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 154/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-036-S0.pdf)
+
+Nos termos do nº. 1 doartigo 18º. do Decreto Legislativo Regional nº. 16/83/A, de 28 de Abril, e do Regulamento dos Concursos de Ingresso e Acesso dos Qu .sos de Pessoal dos Serviços e Organismos da Secretaria Regional do Trabalho, é aprovado o programa da prova de conhecimentos dos concursos para provimento nos lugares de motorista de transportes colectivos de 2!. classe do quadro de pessoal da Secretaria Regional do Trabalho, anexo ao presente despacho.
+
+- 31 de Agosto de 1987 - O Secretário Regional da Administração Pública - António Goulart Lemos de Menezes - O Secretário Regional do Trabalho - Manuel Ribeiro Arruda.
+
+PROGRAMA DA PROVA DE CONHECIMENTOS
+
+DOS CONCURSOS PARA PROVIMENTO NOS
+
+LUGARES DE MOTORISTA DE TRANSPORTES
+
+COLECTIVOS DE 2º. CLASSE DO QUADRO DE
+
+PESSOAL“ DA SECRETARIA REGIONAL DO
+
+TRABALHO
+
+1. Nos concursos para provimento nos lugares de motorista de transportes colectivos de 2%. classe do quadro de pessoal da Secretaria Regional do Trabalho, a prova de conhecimentos prevista no artigo 44º. do Regulamento dos Concursos para lugares de ingresso e Acesso dos Quadros de Pessoal dos Serviços e Organismos da Secretaria Regional do Trabalho, revestirá a natureza de prova escrita de acordo com o disposto nos números seguintes:
+
+2. A prova de conhecimentos revestirá a natureza de prova escrita, terá a duração de 3 horas e constará do seguinte:
+
+2.1. Prova de Língua Portuguesa:
+
+a) Pequena composição escrita sobre tema dado;
+
+b) Resumo escrito de texto dado;
+
+c) Passagem de frases do presente para O futuro ou passado ou vice-versa, respeitando as regras de concordância;
+
+d) Passagem de frases do discurso directo para o indirecto ou vice-versa.
+
+2.2. Prova de matemática:
+
+a) Operações elementares com números inteiros;
+
+b) Resolução de problemas simples envolvendo pagamentos e trocas ou outras situações similares
+
+2.3. Prova de conhecimentos técnicos sobre condução de viaturas:
+
+a) Questão teórica sobre código de estrada;
+
+b) Questão teórica sobre normas de segurança e manutenção.
+
+3. A prova teráaclassificação de 20 valores, devendo o respectivo texto indicar a cotação atribuída a cada um dos respectivos problemas ou questões.
+
+4. Serão excluídos os candidatos que obtenham classificação inferior a 10 valores.
+
+5. Os textos das provas serão elaborados por um ou mais funcionários designados pelo Secretário Regional do Trabalho, podendo recorrer a elementos estranhos à Secretaria Regional do Trabalho.
+
+6. Os textos a que se refere o número anterior serão mantidos no maior sigilo em envelopes lacrados que apenas serão abertos no momento do início das respectivas provas.
+
+7. Os candidatos deverão numerar e rubricar todas as folhas que integram a sua prova as quais serão agrafadas pelos membros do júri presentes ou pelos funcionários ou agentes designados para a entrega, recolha e vigilância das provas.
+
+8. Não é permitido a consulta de quaisquer livros ou apontamentos.
+
+9. O recurso a qualquer meio fraudulento usado durante a prestação da prova, assim como a troca de impressões sobre o seu conteúdo durante o decurso da mesma, determina a sua anulação. .
+
+T > ISÉRIE NÚMERO 36
+
+—-= sn
+
+eme rem
+
+—— meteram

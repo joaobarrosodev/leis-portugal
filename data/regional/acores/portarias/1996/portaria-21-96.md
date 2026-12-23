@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '310'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-1996-30922009
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/21-1996-30922009
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 19762a01b3118432c1970b770ea22f3f1d07de4b5b281397333be1b58b8dd5af
+  source_sha256: 839f210bbb3cff823ee8c8904e2bf3e01751b0b3d4bb4d27c57300782faba042
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:43Z'
+  checked_at: '2026-12-23T01:23:06Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 21/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-017-S0.pdf)
+
+Considerando que persistem dificuldades no mercado da came de bovino com reflexos muito negativos sobre a produção açoriana;
+
+Considerando que o rigor do Inverno que se fez sentir no corrente ano, tem provocado um grande abaixamento da produção forrageira;
+
+Considerando que interessa possibilitar o escoamento de animais e de carne de espécie bovina para os mercados de consumo tradicionais;
+
+Manda o Govemo Regional dos Açores ao abrigo do disposto na alínea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+1. On1 da Portaria n.º 2/96, de 4 de Janeiro, é alterado passando a ter a seguinte redacção:
+
+“1. As ajudas instituídas pelas Portarias n.ºs 45/95, de 13 de Julho, 74/95, de 26 de Outubro, 76/95, de 9 de Novembro e 79/95, de 16 de Novembro,
+
+vigoram até ao dia 31 de Maio de 1996”
+
+2. Onº2 da Portaria n.º 2/96, de 4 de Fevereiro, com alteração introduzida pelo n.º 3 da Portaria n.º 8/96, de 1 de Fevereiro, passa a ter a seguinte redacção:
+
+“2. A quantidade máxima prevista no n.º 2 da Portaria n.º 74/95, de 26 de Outubro, é fixada em doze mil animais”
+
+3. Onº3da Portaria n.º 2/96, de 4 de Janeiro, com alteração introduzida peio n.º 4 da Portaria n.º 8/96, de 1 de Fevereiro, passa a ter a seguinte redacção.
+
+“3. Aquantidade máxima prevista no n.º 3 da Portaria n.º 76/95, de 9 de Novembro, é fixada em quatro mil animais”
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 8 de Abril de 1996.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

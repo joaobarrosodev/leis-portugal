@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: null
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-003-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-003-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-1989-30064507
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/1-1989-30064507
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-003-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:03:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 679c5a93ecbd64ede1795f2855e49f5cb60567c0cb7f86e61b69614faa65d303
+  source_sha256: 6e51942cab4e269c04e65ef580ad01407b3dd7dd36c51d7d2c0f2825914e44b2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:03:31Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 1/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-003-S0.pdf)
+
+Por ter sido publicado com inexactidões, no Jornal
+
+Oficial, 1 série, nº. 45, de 8 de Novembro de 1988, p. 864, o despacho da Mesa da Assembleia Regional dos Açores autorizando uma transferência de verbas, rectifica-se que:
+
+Na coluna Anulações e na rubrica, 06.00 Abonos diversos- Numerário, 06.01 Abonos diversos-Numerário - Senhas de presença, onde se lê: “10 900 " deve ler-se: "6 300".
+
+Na mesma colunae na rubrica 14.00 - Deslocações - Compensação de encargos, 14.01 - Ajudas de custo no País, onde se lê: "5 000" deve ler-se "9 300º.
+
+A rectificação efectuada produz efeitos a partir de 12 de Outubro de 1988.
+
+30 de Dezembro de 1988. Por delegação do Presidente da Assembleia Regional dos Açores. O Vice--Presidente, Renato Luis Pereira Leal.

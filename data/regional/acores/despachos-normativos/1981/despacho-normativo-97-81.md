@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '283'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/97-1981-31002190
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/97-1981-31002190
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 261f9f275c335972f6f2da7e526f4cdc85f9568fb6f936285fb141a316c9b4bf
+  source_sha256: ca5f265624183505ce513800982e10a785fe8087f4402ce4e26419201d7b51da
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:02Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 97/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-040-S0.pdf)
+
+Ao abrigo da resolução nº 116/81 do Governo Regional dos Açores, de 14 de Outubro de 1981 e nos termos do artº 3º do Decreto Regulamentar Regional nº 23/77:A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas no Orçamento da Secretaria Regional da Administração Pública em vigor:
+
+Transferências — Sector Público
+
+Serviços autónomos
+
+Horas extraordinárias
+
+RUBRICAS
+
+SECRETARIA REGIONAL DA ADMINISTRAÇÃO PÚBLICA
+
+DIRECÇÃO REGIONAL DA ADMINISTRAÇÃO E PESSOAL
+
+Assistência na doença aos servidores civis do Estado
+
+DELEGAÇÃO DA SECRETARIA REGIONAL DA ADMINISTRA
+
+ÇÃO PÚBLICA DE PONTA DELEGADA
+
+Prestações directas — Previdência social:
+
+REFORÇOS OL ANU! O)
+
+INSCRIÇÕES
+
+284 E SÉRIE — NÚMERO 40
+
+Abono de tamília
+
+Encargos com a saude
+
+Secretarias Regionais das Finanças e da Administração Pública, de 14 de Outubro de 1981. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional da Administração Pública, Jose Mendes Melo Abres.

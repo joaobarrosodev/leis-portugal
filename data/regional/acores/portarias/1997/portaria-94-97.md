@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '763'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/94-1997-30909081
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/94-1997-30909081
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7c8ad0a8fd21e49989f7d5df2f347ad33fee78b7e5008f6633e259a36c515e0f
+  source_sha256: 1b1e1170c33a51fbeb80611a91249d87c04d0bb78545ce360e6af2443e69a48c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,119 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:41Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 94/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-047-S0.pdf)
+
+A Portaria n.º 59/97, de 24 de Julho, foi publicada sem que lhe fosse anexado um formulário que a tornasse operativa.
+
+Paralelamente, achou-se conveniente clarificar alguns conceitos nela existentes.
+
+Assim, manda o Governo da Região Autónoma dos Açores, através dos Secretários Regionais da Habitação e Equipa-, mentos e da Educação e Assuntos Sociais, nos termos da alínea 0) do Estatuto Político-Administrativo da Região Autónoma dos Açores, da alinea e) do artigo 8.º e da alínea a) do artigo 11.º, ambos do Decreto Legislativo Regional n.º 29-A/96/A, de 3 de Dezembro, o seguinte:
+
+Antigo 1.º: A redacção do artigo 5.º da Portaria n.º 59/97, passa a ser a seguinte:
+
+Antigo 5.º
+
+(..)
+
+1- ne.
+
+2 - As rendas constituem receita da Região Autónoma do:
+
+Açores, incumbindo exclusivamente a esta suportar os custos de manutenção das habitações que, legalmente, cabem aos proprietários dos imóveis.
+
+Artigo 2.º: A redacção do artigo 6.º da Portaria n.º 59/97, passa a ser a seguinte:
+
+###### Artigo 6.º
+
+(..)
+
+1 - A verificação do cumprimento das formalidades legais relacionadas com a celebração das escrituras de compra e venda e dos contratos de arrendamento, bem como os procedimentos relativos ao registo predial dos imóveis, são da responsabilidade do Centro de Gestão Financeira da Segurança Social ou do Serviços de Registo e Gestão Predial da Secretaria Regional da Habitação e Equipamentos.
+
+Artigo 3.º: À Portaria n.º 59/97, de 24 de Julho, é aditado um anexo que dele faz parte integrante.
+
+Artigo 4.º: A presente portaria entra em vigor no dia da sua publicação.
+
+Secretarias Regionais da Habitação e Equipamentos e da Educação e Assuntos Sociais.
+
+Assinada em 7 de Novembro de 1997.
+
+O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses. - O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente.
+
+GOVERNO REGIONAL
+
+SECRETARIA REGIONAL DA EDUCAÇÃO E ASSUNTOS SOCIAIS SECRETARIA REGIONAL DA HABITAÇÃO E EQUIPAMENTOS
+
+Direcção Regional de Segurança Social e Direcção Regional de Habitação RELATÓRIO SÓCIO-ECONÓMICO E HABITACIONAL
+
+PROCESSONº [
+
+Exmo.s Senhores Despacho
+
+Director Regional da Habitação DRH/ DRSS
+
+Director Regional de Segurança Social
+
+Cabimento Orçamental: DRH/ DRSS
+
+1. IDENTIFICAÇÃO DO TITULAR:
+
+Profissão: Local de Trabalho:
+
+2. AGREGADO FAMILIAR:
+
+Nome do Titular:
+
+DÍVIDAS (Hipoteca/Instituição Bancária/Prestações):
+
+4. IDENTIFICAÇÃO DA “SITUAÇÃO-PROBLEMA”:
+
+5. IDENTIFICAÇÃO DA HABITAÇÃO (Condições de Habitabilidade):
+
+Tipo de Construção:
+
+Titularidade da Ocupação:
+
+Condições Higiénico-Sanitárias:
+
+Características Específicas do
+
+Estado de Conservação:
+
+Descrição :
+
+(Tipologia/Estado de Conservação)
+
+A cargo do grupo coordenador
+
+Localização(nome do proprietário ou
+
+do procurador / contacto )
+
+A cargo do grupo coordenador
+
+A cargo do grupo coordenador
+
+VALORDARENDA APOIADA: [1]
+
+O Técnico Superior Responsável:
+
+O Grupo Coordenador:
+
+ÉRIE - Nº 47 - 20-11-1997 767

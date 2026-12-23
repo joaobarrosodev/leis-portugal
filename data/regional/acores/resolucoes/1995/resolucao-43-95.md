@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '180'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-012-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/43-1995-30928164
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/43-1995-30928164
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6533184da6bae860e85afb26298af67366195b7c0922e972f15c9369be46e2da
+  source_sha256: e084cc165b1744654021fcfd895a464b7e2148eaa34f9b696802fed5fa086384
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:12Z'
+  checked_at: '2026-12-23T01:23:04Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 43/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-012-S0.pdf)
+
+Considerando que o preço de venda ao adquirente das areias provenientes da extracção por dragagem ainda não foi fixado, tal como estipula o n.º 5 da Resolução n.º 48/94. de 31 de Março;
+
+Considerando que são evidentes as dificuldades existentes. quanto à definição e obtenção do preço de custo por cada metro cúbico de areia extraída por dragagem, essencialmente devido às especificidades próprias de cada ilha da Região:
+
+Considerando, por outro lado, os limites máximos e mínimos dos previsíveis custos com a extracção de areia por dragagem. na Região Autónoma dos Açores, levando-se em linha de conta as experiências já realizadas,
+
+Considerando, finalmente, que continua a justificar-se a arrecadação, para o Fundo Regional dos Transportes e para as Juntas Autónomas dos Portos, duma taxa sobre o preço de venda ao adquirente das areias.
+
+Assim, ao abrigo do disposto no artigo 36.º do Decreto-Lei n.º 468/71 de 5 de Novembro, e no uso da competência que lhe confere a alínea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- On. 5 da Resolução n.º 48/94, de 31 de Março. passa a ter a seguinte redacção:
+
+"5.º O preço de venda máximo ao adquirente das areias provenientes da extracção será fixado por despacho do Secretário Regional da Habitação.
+
+Obras Públicas, Transportes e Comunicações, e terá em conta os seguintes factores:
+
+a) Taxa para a Junta Autónoma do Porto, que terá como limite 20% do preço de venda máximo;
+
+b) Contrapartida financeira para o Fundo Regional dos Transportes (FRT), que terá como limite 20% do preço de venda máximo”.
+
+2- A presente resolução entra em vigor na data da sua publicação.
+
+Aprovada em Conselho, Santa Cruz da Graciosa, 9 de
+
+Março de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '31'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2002-31075686
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2002-31075686
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bf07ec58d2572c4b811e9237b4f38be3a31f78f50a27ea4baf44bb002de11cfd
+  source_sha256: 84dcce2ec50a5b1a54b2a8b74bd4cebe01f50f2a3eaa891324df70f043a80a00
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,51 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:06Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 3/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-002-S0.pdf)
+
+Pela Resolução n.º 149-A/2000, de 28 de Setembro, rectificada pela Declaração n.º 39/2000, de 16 de Novembro, o Governo Regional autorizou a abertura de um concurso público internacional para a construção e aquisição de equipamentos do Matadouro da ilha Terceira e delegou no Secretário Regional da Agricultura e Pescas, competências para, no âmbito deste procedimento concursal aprovar o respectivo anúncio, o programa de concurso e o caderno de encargos, bem como aprovar a composição e nomear as comissões de acompanhamento do concurso;
+
+Através da Resolução n.º 152/2001, de 15 de Novembro, foram ratificados todos os actos processuais praticados pelo actual titular da Secretaria Regional da Agricultura e Pescas;
+
+Atendendo a que na sequência do acto público foi levantada a questão da falta da publicação de um aviso de esclarecimentos, o qual foi comunicado a todos os concorrentes;
+
+Considerando a impossibilidade de manter a regularidade do concurso;
+
+Uma vez que são aplicáveis ao regime das empreitadas os princípios norteados do regime de aquisição de bens e serviços, de entre os quais de destaca o Princípio da Publicidade, de acordo com as disposições conjugadas da alínea a) do n.º 1 do artigo 4.º e do artigo 8.º, ambos do Decreto-Lei n.º 197/99, de 8 de Junho;
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Anular o concurso público internacional para a empreitada de construção do matadouro da ilha Terceira, cujo concurso foi autorizado pela Resolução n.º 149-A/2000, de 28 de Setembro, rectificada pela Declaração n.º 39/2000, de 16 de Novembro, com prejuízo dos actos entretanto praticados;
+
+2. Encarregar o Secretário Regional da Agricultura e Pescas de proceder às comunicações da presente Resolução aos concorrentes e devolver-lhes as propostas;
+
+3. Autorizar ao abrigo das disposições conjugadas da alínea e) do n.º 1 do artigo 10.º do Decreto Legislativo Regional n.º 8/2001/A, de 21 de Maio, da alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 8/2001/A, de 4 de Julho, dos artigos
+
+48.º e 62.º a 65.º do Decreto-Lei n.º 59/99, de 2 de Março, do n.º 1 do artigo 4.º, do artigo 27.º e do n.º 1 do artigo 79.º do Decreto-Lei n.º 197/99, de 8 de Junho, o Secretário Regional da Agricultura e Pescas a lançar um novo concurso público com vista à adjudicação da empreitada para a construção do Matadouro da ilha Terceira, pelo preço estimado de 1 370 000 000$, ( 6 833 531,18), com o prazo máximo de execução de 540 dias;
+
+4. Delegar ao abrigo da alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 8/2001/A, de 4 de Julho, competências no Secretário Regional da Agricultura e Pescas para a prática dos seguintes actos relativamente ao procedimento previsto no número anterior:
+
+a) Aprovar o anúncio, o programa de concurso e o caderno de encargos;
+
+b) Aprovar a composição e nomear as comissões de abertura de concurso e de análise das
+
+propostas.
+
+5. Apresente resolução produz efeitos imediatos.
+
+Aprovada em Conselho do Governo, Ponta Delgada , 19 de Dezembro de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

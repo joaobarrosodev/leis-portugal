@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '163'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-008-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-008-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/27-1991-30932973
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/27-1991-30932973
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-008-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5ec21a023acc36b71323752e71ccb029aa687402151526c42ea401d6df0b9e23
+  source_sha256: 9b0f9e9d96a392721f245a28a2c2ca2f7a3fb8af7584520e8a19a81531a3fe5e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,67 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:44Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 27/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-008-S0.pdf)
+
+Pela Resolução n.º 86/89, de 1 de Agosto, foi criada uma comissão para acompanhar o processo de transferência para o sector cooperativo da Central Leiteira de São Miguel.
+
+Posteriormente, pela Resolução n.º 69/90, de 29 de Maio, as respectivas atribuições foram acrescidas, ao ser-lhe cometida a responsabilidade de analisar e dar parecer sobre as propostas de aquisição daquela unidade industrial.
+
+Efectuada a transferência, os trabalhos que subsistem não são de molde a justificar a manutenção em funções da comissão.
+
+Nestes termos, o Governo, ao abrigo da primeira parte da alínea d) do artigo 56.º do Estatuto da Região Autónoma dos Açores, resolve:
+
+1 - Extinguir a comissão criada pela Resolução n.º 86/89, de 1 de Agosto.
+
+2 - Encarregar a Secretaria Regional da Economia de executar e concluir quaisquer trabalhos ainda a cargo da mesma comissão.
+
+3-A presente resolução entra em vigor à data da sua publicação.
+
+Aprovada em Conselho, Angra do Heroísmo, 6 de Fevereiro de 1991. - O Presidente do Governo, João Bosco Mota Amaral.
+
+1.3 - Actividades a nível insular (jogos do Atlântico):
+
+(Contos)
+
+Numero ste |
+
+modalidades
+
+que desenvolvem +
+
+[EN | Despesa
+
+|
+
+Não desagregado. ... . o 13
+
+1.4 - Actividades a nivel nacional:
+
+(Contos)
+
+R
+
+umero de
+
+Has modalidades +
+
+que dese elveno é
+
+Despesa
+
+Não desagregado Ce 4 99 630

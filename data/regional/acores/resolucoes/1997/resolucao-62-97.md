@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '184'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/62-1997-30912010
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/62-1997-30912010
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:20Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5d783a148ee764dbe20a5d7085644608156c76913502c4e7b674a3d9507f287b
+  source_sha256: 6a0e95ca4bf0e06f163343bbb2a79128e50daae89d1943cad9e32752bec52a72
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:20Z'
+  checked_at: '2026-12-23T01:23:08Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 62/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-015-S0.pdf)
+
+Através da Resolução n.º 86/95, de 16 de Junho, o Conselho de Governo autorizou O lançamento do concurso público para arrematação da empreitada de construção do Laboratório para Apoio ao Programa de Escaravelho Japonês, em Angra do Heroismo, cuja adjudicação foi objecto da Resolução n.º 186/95, de 9 de Novembro. pelo preço giobal de 173 905 291$. acrescido de IVA, e com o prazo de execução de quatorze meses;
+
+Considerando que no decorrer da execução dos trabalhos da empreitada foi necessário proceder à execução de trabalhos a mais e a menos relacionados com a construção de um edifício anexo para instalação de uma Câmara de Fumigação. com a alteração do Sistema de Gás Butano, e remodelação da drenagem das águas pluviais;
+
+Considerando as avaliações efectuadas pela fiscalização, relativamente à proposta apresentada pelo adjudicatário, Construtora Ideal da Terceira, Lda., para execução dos trabalhos a mais e consequente trabalhos a menos, os quais foram já aprovados por despacho do Secretário Regional de Habitação e Equipamentos.
+
+Assim, ao abrigo dos poderes que lhe são conferidos pela alinea h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo do disposto no artigo 31.º do Decreto-Lei n.º 405/93, de 10 de Dezembro, e da alinea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 18/96/A, de 12 de Abril, o Governo resolve:
+
+1- Ratificar a aprovação dos trabalhos a mais, a executar pelo adjudicatário, Construtora Ideal da Terceira, Lda., no valor de 6 619 1248, acrescido de IVA.
+
+2- Ratificar a aprovação dos trabalhos a menos no valor de 6 435 6508, acrescido de IVA, em resultado das alterações do projecto.
+
+Aprovada em Conselho, Santa Cruz das Flores, 19 de Março de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

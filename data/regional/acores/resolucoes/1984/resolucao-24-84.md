@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '119'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-007-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-1984-30968228
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/24-1984-30968228
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: cfffece8a7cc2684d9549565dcca9bc53db24db701d53a5c4e9a3bdeab62b6f7
+  source_sha256: a04d0fd921d9fdc3ae7e018e1d42d52792d107ca3aa3fad575c2e2a5c4178ac2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:57Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 24/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-007-S0.pdf)
+
+O Sport Club Angrense, fundado em 1 de Dezembro de 1929, com estatutos aprovados pelo Governador do Distrito de Angra do Heroísmo em 16 de Novembro de 1942, tem prestado, ao longo destes anos, um relevante contributo no desenvolvimento desportivo e cultural na comunidade em que se insere.
+
+Assim sendo, e porque preenche os requisitos legais
+
+-Pcessários, O Governo, nos termos do Decreto-Lei nº 460/77, de 7 de Novembro e do Decreto-Lei nº 52/80, de 26 de Março, resolve o seguinte:
+
+Declarar o Sport Club Angrense, associação com sede em Angra do Heroismo, pessoa colectiva de utilidade pública.
+
+Aprovada em Conselho, em 15 de Fevereiro de 1984.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral.

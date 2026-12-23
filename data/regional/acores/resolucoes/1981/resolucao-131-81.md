@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '349'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-045-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1981-045-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/131-1981-31004556
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/131-1981-31004556
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1981-045-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:44Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9c4a04aa59ec23418a48cfcb522545c2bd5c291641afe24b9332c7f14c84071c
+  source_sha256: d7108d322f9ac44ddb5d174bf4c567964af2de32f69ed6139cdd9e1c4db84b0a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:44Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 131/81
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1981-045-S0.pdf)
+
+Compete àRegião tomecer habitação aos membros do Governo, aos titulares de cargo cujo provimento seja por disposição legal em comissão de serviço, bem como, aos funcionários e agentes requisitados em categoria igual e superior a técnico superior de 1.º classe, nos termos do art.>
+
+6.º do Decreto Regional n.º 8 77.A, de 17 d Maio, com a redacção que lhe toi dada pelos Decretos Regionais n.ºs 17 77 A, de 31 de Dezembro, e 11 78:A, de 19 de Julho, isto é, quando para o exercício do respectivo cargo tenham de mudar a sua residência.
+
+Não dispondo a Região de habitação para satistação do disposto no preceito legal acima citado, será concedido um subsídio mensal correspondente à renda, até ao limite maximo de 10 000500, de acordo com o preceituado no Decreto Regulamentar Regional n.º 5.81 A, de 24 de Janeiro. .
+
+Verifica-se a existência na Ilha Terceira, como consequeência do sismo de Janeiro do ano findo, de um alarmante défice habitacional, sobretudo no que respeita a fogos para arrendar que, praticamente, não surgem no mercado.
+
+Por outro lado, as habitações em construção pelo Governo Regional para os seus funcionários não se encontram, na sua grande maioria, ainda concluídas.
+
+Assim, o Govemo Regional resolve que:
+
+| — A título excepcional, e não existindo casas para arrendar pela Região ou pelo interessado na cidade de Angra do Heroismo, poderá a Região pagar o alojamento dos funcionários e agentes abrangidos pelo art.º 6.º do Decreto Regional n.º 8 77 A, de 17 de Maio, em estabelecimento hoteleiro ou em apartamentos ou quartos destinados a hospedagem.
+
+2 — A taculdade prevista no número anterior vigorara por um periodo de 6 meses a partir de 1 de Janeiro de 1981, e sera reconhecida, caso a caso, por despacho conjunto do membro do Governo interessado e dos Secretários Regionais das Finanças e da Administração Pública.
+
+À resente resolução produz efeitos a partir de 1 de Janeiro do corrente ano.
+
+Aprovado pelo Govemo Regional em 5 de Março de
+
+Presidencia do Governo. 17 de Novembro 1981. — O Presidente do Governo Regional, Joio Bosco Mota Amtaalo

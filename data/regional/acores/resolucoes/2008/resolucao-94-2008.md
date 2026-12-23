@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2119'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-118-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-118-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/94-2008-31523170
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/94-2008-31523170
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-118-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b523046af4b347e26b0a5d2d70cdf2a3adb1f92fa75d4eb37f3c8fbe584c0505
+  source_sha256: 41aa64f5bc4826642ca56785b1885aaefc07b062a503e4d169c5df16017e1405
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:56Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 94/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-118-S0.pdf)
+
+Considerando a necessidade de se proceder à substituição do representante da Região Autónoma dos Açores no processo de expropriação dos bens imóveis necessários à construção do troço da Variante à Estrada Regional n.º 6-2ª, entre a Via Circular e a Rotunda da Escola Tomás de Borba – São Carlos, Ilha Terceira, em virtude de se prever brevemente a cessação da comissão de serviço do Delegado da Secretaria Regional da Habitação e Equipamentos na Ilha Terceira, ao qual, pelo n.º 3 da Resolução n.º 67/2008, de 19 de Maio, haviam sido conferidos os poderes suficientes para intervir, em representação da Região Autónoma dos Açores, no referido processo de expropriação.
+
+Assim, nos termos da alínea bb) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e do n.º 1 do artigo 90.º do Código das Expropriações, aprovado pela Lei n.º 168/99, de 18 de Setembro, o Conselho do Governo resolve:
+
+1-O n.º 3 da Resolução n.º 67/2008, de 19 de Maio, passa a ter a seguinte redacção:
+
+“Conferir ao Director Regional de Obras Públicas e Transportes Terrestres, com autorização para subdelegar, os poderes suficientes para intervir, em representação da Região Autónoma dos Açores, no processo de expropriação.”.
+
+2-A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Angra do Heroísmo, em 6 de Junho de 2008. - O Presidente Do Governo Regional, Carlos Manuel Martins do Vale César.

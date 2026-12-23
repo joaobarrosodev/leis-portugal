@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '3'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-001-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-001-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/4-1978-31006288
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/4-1978-31006288
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-001-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ec3d4a7dda580d132d1805ea3df2a179bdd6e03454ff6c81b5d2236c9e590ad4
+  source_sha256: da866a5df20aae58eab64fb1895e66da6785b4e4bdb63cab27c3b337f7aff770
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:48Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 4/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-001-S0.pdf)
+
+O Governo Regional dos Açores reunido em plenário, em 11 de Janeiro de 1978, e nos termos do $ 3.º do art.º
+
+3.º do Decreto-Lei n.º 36 842, de 20 de Abril de 1948, resolveu:
+
+Autorizar a Secretaria Regional da Educação e Cultura a contratar ou a assalariar para serviço na Biblioteca Pública e Arquivo Distrital de Angra do Heroísmo o seguinte pessoal extraordinário:
+
+A — Pessoal Técnico
+
+1 Segundo conservador Letra 1
+
+1 Técnico auxiliar de 2.º classe ou 1.º classe Letra M-L B — Pessoal Administrativo
+
+12º Oficial +» N
+
+1 Escriturário-dactilógrafo » S
+
+Qu
+
+1 Caralogador de 2.º classe » Ss
+
+C— Pessoal Auxiliar
+
+1 Contramestre de encadernadores » R
+
+1 Auxiliar de oficinas » R
+
+1 Monitor vigilante Ss
+
+1 Terceiro mecanógrafo auxiliar » 8
+
+1 Fiel de depósitos » T
+
+2 Auxiliares de serviços gerais » U
+
+1 Ajudante de encadernador » U
+
+1 Aprendiz (Salário mínimo)
+
+Presidência do Governo Regional, 13 de Janeiro de 1978. — O Presidente do Governo Regional Regional.
+
+João Bosco Mota Amaral.

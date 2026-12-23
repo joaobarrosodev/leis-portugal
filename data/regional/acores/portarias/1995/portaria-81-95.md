@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '820'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-048-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-048-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/81-1995-30922669
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/81-1995-30922669
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-048-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:39:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 13e688f71e4ac54ce098e22df698ca87274d3852894520893cf60944adb11d2a
+  source_sha256: f3b6085861ea2d9f193003ec9c75339ea0f45fca9608dac2de0e7f6c09efe44a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,81 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:39:55Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 81/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-048-S0.pdf)
+
+Considerando que o Decreto-Lei n.º 384/93, de 18 de Novembro, aplicado à Região Autónoma dos Açores pelo
+
+“Decreto Legislativo Regional n.º 5/94/A, de 4 de Março, impõe
+
+uma fixação anual por portaria, a publicar até ao dia 30 de Novembro, do número de lugares atribuídos a cada um dos quadros de zona pedagógica;
+
+Considerando que importa proceder à revisão das dotações de lugares atribuídos a cada um dos quadros de zona pedagógica, fixados pela Portaria n.º 65/94, de 24 de Novembro, face à necessidade existente no sistema educativo de professores devidamente habilitados,
+
+Considerando que desta revisão não resulta aumento dos valores totais globais de cada um dos quadros de zona pedagógica;
+
+Ao abrigo do disposto no artigo 3.º do Decreto-Lei n.º 384//93, de 18 de Novembro, aplicado à Região Autónoma dos Açores pelo Decreto Legislativo Regional n.º 5/94/A, de 4 de Março, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Educação e Cultura, o seguinte:
+
+1.º- São fixados para o ano escolar de 1996/1997, o número de lugares de cada um dos quadros de zona pedagógica dos ensinos básico (2.º e 3.º ciclos) e secundário, criados pelo Decreto Legislativo Regional n.º 5/94/A, de 4 de Março, conforme consta dos mapas | e Il, anexos à presente portaria, da qual fazem parte integrante.
+
+- Érevogadaa Portaria n.º 65/94, de 24 de Novembro.
+
+Secretaria Regional da Educação e Cultura, 14 de Novembro de 1995.
+
+Assinada em 14 de Novembro de 1995.
+
+O Secretário Regional da Educação e Cultura, António Bento Fraga Barcelos.
+
+MAPA |
+
+Quadros de zona
+
+pedagógica
+
+Ponta Delgada
+
+Preparatório
+
+Grupos, subgrupos, disciplinas ou Especiatcados
+
+Edo.
+
+Fis.
+
+e Et EO
+
+[2 1- | ER 1
+
+EL EM
+
+REM
+
+els [rice]!
+
+po jriririecioeç(e]
+
+Edc. Totais
+
+MRC
+
+E DECO
+
+3 [3 E RES
+
+qro
+
+MAPA Il

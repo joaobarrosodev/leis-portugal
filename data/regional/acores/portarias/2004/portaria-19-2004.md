@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '526'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/19-2004-31181262
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/19-2004-31181262
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c349773dea3b9754c1a1fd7faef1597e8dfe49a5da7d8e7405ae9e373a2f5682
+  source_sha256: 7976e34d4d52f5565c1b8ca663f3a07737104a58567b206e72d3f058f66a11d7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,53 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:53Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 19/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-012-S0.pdf)
+
+Até à entrada em vigor da Portaria n.º 93/2003, de 27 de Novembro, verificava-se uma ausência de regras e de tabelas relativas às comparticipações dos utentes nas valências destinadas a apoiar a população idosa.
+
+Com a Portaria n.º 93/2003, de 27 de Novembro, procurou--se garantir uma igualdade de tratamento na utilização de serviços e equipamentos sociais do âmbito da Segurança Social, através da definição de critérios uniformes no cálculo das comparticipações dos utentes nas valências de apoio à população idosa.
+
+Todavia, a inexistência de regras e de tabelas relativas às comparticipações dos utentes, anteriormente à entrada em vigor da Portaria n.º 93/2003, de 27 de Novembro, deixava essas mesmas regras ao livre arbítrio das Instituições, existindo valores dispares de comparticipações dos utentes nas diferentes Instituições Particulares de Solidariedade Social da Região.
+
+Neste contexto, da aplicação da Portaria n.º 93/2003, de 27 de Novembro, resulta, em alguns casos, um aumento substancial das comparticipações dos utentes.
+
+Assim, no uso das faculdades concedidas pelos artigos
+
+2.º, alínea a) e 24.º, alínea j), da Orgânica da Secretaria Regional dos Assuntos Sociais, aprovada pelo Decreto Regulamentar Regional n.º 17/2002/A, de 10 de Julho, Manda o Governo Regional dos Açores, pelo Secretário Regional dos Assuntos Sociais, o seguinte:
+
+1. À Portaria n.º 93/2003, de 27 de Novembro é aditado um n.º 5.:
+
+“5. Da aplicação da presente portaria não pode resultar, em cada ano, um aumento das comparticipações dos utentes nas valências destinadas a apoiar a população idosa - Centros de Cuidados Continuados de Saúde, Residências/Recolhimentos para Idosos, Centros de Noite, Serviços de Apoio Domiciliário e Centros de Dia, superior a 10%.”.
+
+c) Desenvolvimento do jogo;
+
+d) Classificação das equipas participantes;
+
+e) Atribuição dos prémios.
+
+###### Artigo 24.º — Casos omissos
+
+Os casos omissos no presente regulamento são resolvidos pelo Director Regional da Juventude, Emprego e Formação Profissional.
+
+Secretaria Regional dos Assuntos Sociais.
+
+Assinada em 9 de Março de 2004.
+
+O Secretário Regional dos Assuntos Sociais, Francisco Manuel Coelho Lopes Cabral.

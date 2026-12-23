@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '812'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/79-1989-30947727
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/79-1989-30947727
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c8da68b2c5df595fdd8e371269b85239951804bfe3954bd9abe621fa9509d00d
+  source_sha256: b85defd87cd0bbadc6507aba743b7a994eb1cbe09fe3789313b381afe87b2884
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,61 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:47Z'
+  checked_at: '2026-12-23T01:22:56Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 79/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-052-S1.pdf)
+
+Considerando quea Portarian.? 62/85 de 6 de Setembro aprovou o regulamento de concessão de Bolsas de Estudo para grofessores/educadores de infância que frequentam o Curso de Educação Especial;
+
+Considerando a carência de professores especializados na Região Autónoma dos Açores e o aumento do número de crianças com necessidades educativas especiais; .
+
+Considerando, por último, a necessidade de actualizar as Bolsas de Estudo, não só dado o aumento de custo de vida, mas ainda pelo facto de constituir um incentivo aos professores/educadores de infância que frequentam ou venham a frequentar o referido curso.
+
+No uso das faculdades conferidas pelo Estatuto-Político-Administrativo da Região Autónoma dos Açores:
+
+Manda o Governo da Região Autónoma dos Açores, pelo. Secretário Regional da Educação e Cultura, o seguinte:
+
+###### Artigo 1.º
+
+O quantitativo das Bolsas de Estudo destinadas aos professores/educadores de infância, para a frequência
+
+RECEITA
+
+ORÇAMENTO Corrente Capital Contas Corrente de ordem
+
+eo
+
+EEN o E
+
+eee oo
+
+ES
+
+do Curso de Educação Especial nas Escolas Superiores de Educação de Lisboa e do Porto, passa a ter o valor de 20 000$.
+
+###### Artigo 2.º — O referido no artigo anterior tem efeitos a partir de 1 de Outubro de 1989. P
+
+###### Artigo 3.º
+
+rés Evo gada a Portaria n.º 66/86 de 9 de Julho de
+
+Secretaria Regional da Educação e Cultura.
+
+Assinada em 29 de Novembro de 1989.
+
+O Secretário Regional da Educação e Cultura, Aurélio Henrique Silva Franco da Fonseca.

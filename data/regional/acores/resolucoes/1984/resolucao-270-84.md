@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: 683-683
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/270-1984-30987495
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/270-1984-30987495
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4c1bddbbfddbb1001bf337d6dbf25c31bdb428dd8df0923846c985273e22434e
+  source_sha256: 66ba785c68111e6ae41cb5b2f277818817511f1d5fb289a5ea3e1d9e55fbdd0f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:26Z'
+  checked_at: '2026-12-23T01:22:50Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 270/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-047-S0.pdf)
+
+Na prossecução da política habitacional definida pelo Governo da Região Autónoma dos Açores com especial acuidade para as áreas degradadas, adquiriu glebas de terreno na zona da Serra de Santiago, concelho da Praia da Vitória na Ilha Terceira que depois de urbanizados, se destinam à cedência em posse plena aos ali residentes como tal classificados, em condições de preço que não ultrapassem os custos reais do terreno e das respectivas infraestruturas, para empreendimentos relativos à habitação social e à auto-construção de habitação própria.
+
+No uso da faculdade de administrar e dispor do património regional que lhe é conferida pelo artº 44º, alínea
+
+g), do Estatuto Político Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1) — Autorizar as Secretarias Regionais das Finansas e do Equipamento Social a proceder à cedência em propriedade plena, segundo as normas constantes da
+
+Resolução nº 54/81 e nº 48/84, publicadas, respectivamente, nos Jornais Oficiais 1º Série de 9 de Junho de 1981 e 27 de Março de 1984, aos interessados em construir habitação, em regime de auto-construção, de todos ou de alguns dos lotes definidos e integrados no terreno do Plano Parcelar de Urbanização da Serra de Santiago, concelho da Praia da Vitória, a que se refere a Resolução nº 2/83 de 29 de Março de 1983, publicada no Jornal Oficial nº 14 12 Série de 26 de Abril de 1983, gue declara a sua utilidade pública urgente.
+
+2) — Que a cessão de cada um dos lotes do terreno a que se refere o nº anterior será autorizada por despacho conjunto dos Secretários Regionais das Finanças e do Equipamento Social, escolhidos que sejam os cessionários de acordo com as regras constantes da citada Resolução nº 54/81 e da Portaria nº 30/81, publicada no Jornal Oficial de 14 de Julho de 1981.
+
+3) — Do despacho previsto no número anterior constarão obrigatoriamente os seguintes elementos:
+
+a) — Identificação do cessionário;
+
+b) — Descrição do lote a ceder;
+
+c) — Fixação do preço base do lote e da respectiva percentagem a pagar pelo cessionário, nos termos do nº 12 da citada Resolução nº 54/81.
+
+d) — Indicação da entidade ou funcionário que outorgará em representação da Região Autónoma dos Açores, na escritura de cessão.
+
+4) — Que o modelo geral de minuta das escrituras de cessão será elaborada pelos serviços competentes da Secretaria Regional das Finanças.
+
+Aprovada em Conselho, em 5 de Dezembro de 1984.
+
+— O Presidente do Governo Regional, João Bosco Mota Amaral.

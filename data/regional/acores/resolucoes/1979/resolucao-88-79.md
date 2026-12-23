@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '199'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1979-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/88-1979-31001487
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/88-1979-31001487
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1979-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ebffa717412791dcdb7e1c74b0a7327bbfc0b66fe6eaa0b01d5d791c01459f0c
+  source_sha256: e1198725793ac3f403c6c7eb66a55845059427bac92496ab020af44c96e2eb07
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:29Z'
+  checked_at: '2026-12-23T01:22:44Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 88/79
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1979-025-S0.pdf)
+
+O Governo Regional reunido em 20 de Setembro de
+
+1979 e nos termos do art.“ 3.º do Decreto Kegulamentar Regional n.º 23/77/A, de 4 de Agosto, resolveu: \*
+
+Autorizar os Secretários Regionais das Finanças e da Educação e Cultura a proceder a transferências de verbas no Orçamento da Secretaria Regional da Educação e Cultura no montante global de 3 U00 OU0SOU.
+
+Presidência do Governo Regional, 20 de Setembro de 1979. — O Presidente do Governo Regional, João
+
+\* Bosco Mota Amaral.

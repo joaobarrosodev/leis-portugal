@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '742'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/232-1997-30910938
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/232-1997-30910938
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 27a20c3469fe3ebfbdcbe76ceb783c22f7f4e5889c4916030cc4ec2f442107a6
+  source_sha256: 911bf38b86a67b1bd5a4e307b0b02c8199e343350bdf282b29ad7c0cf81d06dc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,73 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:14Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 232/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-046-S0.pdf)
+
+Considerando, a falta de moradias destinadas a habitação permanente, que satisfaça a crescente procura na freguesia das Furnas, concelho de Povoação;
+
+Considerando a necessidade reconhecida pelo Governo Regional de incentivar a construção de habitação própria e permanente, naquela freguesia;
+
+Considerando, a impossibilidade de se chegar a acordo, quanto à aquisição das parcelas de terreno necessárias à implantação do loteamento de auto-construção na freguesia das Fumas, no concelho da Povoação, identificadas na planta em anexo;
+
+Considerando, por último o interesse público subjacente à obra;
+
+Assim, ao abrigo do preceituado nos artigos 12.º e seguintes do Código das Expropriações, aprovado pelo Decreto-Lei n.º 438/91, de 9 de Novembro, e do disposto no artigo 71.º da Lei n.º 2/92, de 9 de Março, o Governo Regional resolve:
+
+1- Declarar a utilidade pública urgente das parcelas de terreno identificadas na planta em anexo e necessários à implantação do Conjunto Habitacional da freguesia das Furnas - concelho da Povoação.
+
+2- Autorizar a Região Autónoma dos Açores, através da Secretaria Regional da Habitação e Equipamentos a tomar posse administrativa das parcelas de terreno em causa, já que tal acto se considera indispensável à imediata concretização da obra.
+
+Aprovada em Conselho do Governo Regional, Angra do Heroismo, 24 de Outubro de 1997. - O Presidente do Governo, Carlos Manuel Martins do Vale César.
+
+if" Areas PROVAVvEIS A EXPROPRIAR
+
+FuRNAS
+
+A 1 z
+
+4872 w
+
+Lugo vê
+
+1 2. cão wo
+
+B
+
+C
+
+| Do tro é
+
+E
+
+656 we
+
+em
+
+É NOTA: A PARCELA DESIGNADA Tok F za
+
+Não a Paocosta . PoRSVE Toi
+
+CONSTRUÍDA Uria Morania AIcenTE
+
+HENTE.
+
+AToPOGANEA
+
+18-06-93
+
+E per

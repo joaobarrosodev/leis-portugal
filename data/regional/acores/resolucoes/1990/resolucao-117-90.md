@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '493'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1990-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/117-1990-30943046
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/117-1990-30943046
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1990-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:58:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d722dc690da734a19e53aa2d2f3b76953504035cd4131ea4001ad648d7bb414b
+  source_sha256: 4c9ba5608b3bacb1d6acd1d1c5c8f522e8e360b9a76db1f23d9389c616f2b680
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:58:50Z'
+  checked_at: '2026-12-23T01:22:57Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 117/90
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1990-035-S0.pdf)
+
+Considerando a necessidade urgente de ampliar o sistema
+
+electro-produtor da Região, designadamente com base nos recursos hídricos existentes;
+
+Considerando, por outro lado, a necessidade de assegurar a continuação, sem interrupções, dos trabalhos relativos à obra "Aproveitamentos Hidroeléctricos da Ribeira da Praia da ilha de São Miguel”.
+
+Assim, ao abrigo do disposto na alínea 9), n.º 1 do artigo
+
+229.8, da Constituição, artigo 104.º do Estatuto Político-Administrativo da Região, do Decreto-Lei n.º 171/83, de 2 de Maio, e em execução do n.º 1 do artigo 14.º do Decreto-Lei n.º 845/176, de 11 de Dezembro, com a redacção que lhe toi dada pelo Decreto-Lei n.º 154/83, de 12 de Abril, o Governo resolve:
+
+Declarar a utilidade pública urgente da expropriação das parcelas de terreno referenciadas com os n.ºs. 24, 25 e 42 nas plantas anexas necessárias à obra "Aproveitamentos Hidroeléctricos da Ribeira da Praia na ilha de São Miguel”, autorizando a Empresa de Electricidade dos Açores (EDA), EP, a tomar posse administrativa das mesmas, uma vez que tal acto se considera indispensável à concretização imediata da
+
+mencionada obra.
+
+Aprovada em Conselho, Santa Cruz das Flores, 19 de Julho de 1990. - O Presidente do Governo, João Bosco Mota Amaral.
+
+\=
+
+atavo
+
+GO ei e tm
+
+BD toma cpm o ta testa

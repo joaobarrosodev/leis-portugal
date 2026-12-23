@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: 184-355
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/105-1987-30961964
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/105-1987-30961964
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:27Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4ad007be3c90f3883dd41716fa914d81d16902326f47ff090a30b2d0ee7e2813
+  source_sha256: 7785e9dae427830e25470f2621843111f03baa055c5ebc3c44f934d09f180ad3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:27Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 105/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-014-S0.pdf)
+
+O Governo resolve criar, no Plano da Região Autónoma para 1987, o Projecto nº. 6.5 "Aquisição
+
+de material de DN SAS que são introduzidas no Programa nº. 6 "“Insta es e Actividades Desportivas" as seguintes alterações:
+
+contos
+
+11] a
+
+DESIGNAÇÃO
+
+DOTAÇÃO ANULAÇÃO
+
+[CO
+
+Projecto 6.4 - Conclusão de recintos
+
+desportivos não oficiais
+
+Projecto 6.5 - Aquisição de material de
+
+transporte
+
+- O Presidente do Governo - João Bosco Mota
+
+Aprovada em Conselho, Horta, 7 de Abril de 1987 Amaral.
+
+HD[D[["|[[ 0 0 8

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '313'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-029-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1980-31002221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/55-1980-31002221
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 54f1928fd4ea4f0c8b02c6fb889fd864f55ab730a93e36ce72512142c21cadd0
+  source_sha256: 39f9db71bd6fe78f2131aaf4f1e113e188d3462f6716a89f5641cfa630cbaa93
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:47Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 55/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-029-S0.pdf)
+
+SENHAS DE PRESENÇA E AS AJUDAS DE CUSTO DOS VOGAIS DO CONSELHO REGIONAL
+
+DE TURISMO
+
+Pelo Decreto Regulamentar Regional n.º 25/78/A, de 27 de Dezembro, foi criado o Conselho Regional de Turismo.
+
+Nos termos do artigo 18.º daquele diploma, os vogais do Conselho Regional de Turismo terão direito a senhas de presença e a ajudas de custo de deslocação nos termos da legislação aplicável.
+
+Usando das faculdades conferidas pelo Estatuto Provisório da Região Autónoma dos Açores, manda o Governo Regional dos Açores, pelas Secretarias Regionais dos Transportes e Turismo e das Finanças, aprovar o seguinte:
+
+1. É fixado em 250800 o valor das senhas de presença “a atribuir aos membros do Conselho Regional de Turismo.
+
+2. As ajudas de custo serão as correspondentes às categorias que os membros do Conselho tenham no seu trabalho profissional de harmonia com a tabela do funcionalismo público e as correspondentes aos vencimentos que aufiram, relativamente ao escalão mais próximo da mesma tabela, no caso de se tratar de membros do Conselho que não estejam sujeitos ao regime salarial dos funcionários públicos.
+
+Secretarias Regionais dos Transportes e Turismo e das Finanças, 5 de Agosto de 1980. — O Secretário Regional dos Transportes e Turismo, Alberto Romão Madruga da Costa — O Secretário Regional das Finanças, Raul Gomes dos Santos.
+
+ED] []]=.
+
+333 ,:qxÂ.Q« \<.xseeeeee

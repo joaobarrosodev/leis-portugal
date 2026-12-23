@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '555'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/82-1998-31012238
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/82-1998-31012238
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:08Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 11aa2f5fa11bd0d7188ab7972bd1457fa7696112c981f784d24fd5e6aa2cc4f8
+  source_sha256: 35f306aced1a82c6d45e54372022a0cec85f61d3ecc9571f4e02bf0ab66d23d2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:08Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 82/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-020-S0.pdf)
+
+A Assembleia Geral das Nações Unidas, através da
+
+Resolução n.º 47/5, decidiu que 1999 fosse declarado "Ano
+
+“ Internacional das Pessoas Idosas”, tendo em consideração a evolução demográfica mundial e em reconhecimento pelo contributo que a população idosa pode dar para a implementação de medidas experimentadas e de outras potencialidades para o desenvolvimento social e para a paz global no próximo século.
+
+A “Proclamação sobre o Envelhecimento” propõe que toda a popualção se empenhe na preparação especial para os estádios avançados da vida, e que as velhas e as novas geraçõs colaborem mutuamente para ser criado um interface ajustado entre a tradição e a inovação para o desenvolvimento económico, social e cultural.
+
+Torna-se necessário que a nivel da Região haja uma coordenação e preparação conveniente das celebrações propostas pelas Nações Unidas e a promoção dos “Princípios das Nações Unidas para as Pessoas Idosas”.
+
+Assim, nos termos da alínea 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1- Criara Comissão Regional para a celebração doAno Internacional das Pessoal idosas, adiante designada por Comissão, com o objectivo de preparar e organizar as celebrações desta efeméride.
+
+2- A Comissão é cômposta por um representante dos seguintes departamentos e instituições:
+
+a) Direcção Regional de Segurança Social;
+
+b) Direcção Regional de Saúde:
+
+c) Direcção Regional dos Assuntos Culturais;
+
+d) Direcção Regional da Habitação;
+
+e) Gabinete de Emigração e Apoio às Comunidades
+
+Açorianas;
+
+Diocese de Angra;
+
+União Regional das Misericórdias dos Açores;
+
+Secretariado Regional da União das IPSS;
+
+à Associação de Municípios da Região Autónoma dos Açores.
+
+se>
+
+3 - Compete à Comissão:
+
+a) Elaborar um programa de actividades para a celebração da efeméride o qual será aprovado pelo Secretário Regional da Educação e Assuntos Sociais;
+
+b) Promover e executar esse mesmo programa;
+
+c) Promover e celebrar o dia 1 de Outubro como “Dia Internacional do Idoso” em coordenação com os departamentos governamentais e
+
+demais instituições;
+
+d) Promover os “Princípios das Nações Unidas em
+
+“favor das Pessoas Idosas”;
+
+e) Apresentar e pronunciar-se sobre propostas de políticas para as pessoas idosas;
+
+f) Acompanhar e desenvolver todas as orientações das Nações Unidas e do Comité Nacional sobre a efeméride.
+
+4- A coordenação da Comissão será exercida pelo representante da Direcção Regional da Segurança Social, a qual dará o apoio administrativo necessário.
+
+5 - A Comissão elaborará um regulamento para o exercício das suas actividades, o qual será aprovado pelo Secretário da Educação e Assuntos Sociais.
+
+6 - Os membros da Comissão exercem as suas funções a titulo graciosa, sem prejuizo do reembolso das despesas de deslocação, transporte e representação e efectuadas no desempenho das tunções que lhes foram cometidas.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 17 de Abril de 1998. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

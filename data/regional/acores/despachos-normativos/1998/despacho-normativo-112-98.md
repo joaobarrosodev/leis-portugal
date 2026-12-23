@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '406'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-017-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/112-1998-31012195
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/112-1998-31012195
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c89bf6b7d603ad85b0830e880e3e474e4e3f030f9f87b6ea38bc6b4d1d077c9e
+  source_sha256: a70736424d655c21a6655d1ff15507127fb0d22c6c1674bff9b68ec42e7d2e78
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,89 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:41Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 112/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-017-S0.pdf)
+
+Por deliberação da Mesa da Assembleia Legislativa Regional, na sua reunião de 16 de Fevereiro de 1998 e nos termos do
+
+n.º 2 do artigo 25.º do Decreto Legislativo Regional n.º 9/86/A, de 20 de Março, foi autorizada a transferência de verbas no orçamento da Assembleia Legistativa Regional para o ano de 1998, que consta do mapa anexo.
+
+25 de Fevereiro de 1998. - O Presidente da Assembleia Legislativa Regional dos Açores, Dionísio Mendes de Sousa.
+
+Reforços Anulações
+
+inscrições (contos)
+
+(contos)
+
+Dep. Cap. Designação
+
+DESPESA
+
+01 01.00.00
+
+Despesas com pessoal
+
+01.01.00
+
+Remunerações certas e permanentes
+
+01.01.01 Pessoal dos quadros 1000
+
+01.01.05 Pessoal aguardando aposentação
+
+01.03.00 Segurança Social
+
+01.03.02 Abono de família 2050
+
+01.03.03 Prestações complementares
+
+02.00.00 Aquisição de bens e serviços correntes
+
+02.02.05 Roupas e caiçado 300
+
+02.03.06 Comunicações
+
+06.03.00 Diversas
+
+06.03.00D Grupos parlament. da amizade e cooperação 2 500
+
+06.03.00E Custos sociais
+
+Reforços
+
+inscrições
+
+(contos)
+
+Anulações
+
+(contos)
+
+Dep. Cap. Código Designação
+
+RECEITA
+
+Venda de bens e serviços correntes Serviços
+
+Diversos
+
+Reposições não abatidas nos pagamentos
+
+Total
+
+toEmEciNy. ticadaldivO

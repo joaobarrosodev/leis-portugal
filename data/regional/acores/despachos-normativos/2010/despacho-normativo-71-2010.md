@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '3400'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-176-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-176-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/71-2010-31778136
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/71-2010-31778136
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-176-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:45Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6c0d59381b83529fc4a4ae26241ef0c9e7bd7f422821690221fb0190e5449c98
+  source_sha256: 4ab75a84e24812ee6b719c62ea696e77bd625b29ac41127c4f9bc37ef5ddf625
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,71 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:45Z'
+  checked_at: '2026-12-23T01:23:30Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 71/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-176-S0.pdf)
+
+Considerando as propostas apresentadas pela Associação de Municípios da Região Autónoma dos Açores, abaixo designada por AMRAA, e o interesse do Jogo Instantâneo não apenas para os Municípios da Região, mas para a própria Região Autónoma dos Açores;
+
+Considerando o compromisso, assumido pela AMRAA, de canalização das receitas do “Jogo Instantâneo” para finalidades de interesse social, observando, desta forma, um fundamento essencial que, desde logo, presidiu à autorização inicial deste jogo;
+
+Considerando que o “Jogo Instantâneo” constitui uma importante fonte de receita da AMRAA;
+
+Considerando, por último, que o “Jogo Instantâneo” tem constituído, de facto, uma forma de combate ao jogo clandestino, captando, consequentemente, receitas que serão aplicadas em fins de interesse colectivo.
+
+Nos termos do n.º 2 do artigo 1.º do Decreto-Lei n.º 420/80, de 29 de Setembro, e dos n.ºs 1 e 2 do artigo 160.º e do artigo 166.º do Decreto-Lei n.º 422/89, de 2 de Dezembro, alterado sucessivamente pelo Decreto-Lei n.º 10/95, de 19 de Janeiro, pelo Decreto-Lei n.º 40/2005, de 17 de Fevereiro, e pela Lei n.º 28/2004, de 16 de Julho, determino o seguinte:
+
+1 – É renovada a autorização para a AMRAA explorar, na circunscrição territorial da Região Autónoma dos Açores, o jogo denominado “Jogo Instantâneo” – modalidade afim dos jogos de fortuna e azar em que a esperança de ganho reside essencialmente na sorte.
+
+2 – A presente renovação é concedida pelo prazo de cinco anos, eventualmente renovável.
+
+3 – Para determinação do resultado de exploração do “Jogo Instantâneo” (REJI), serão consideradas as seguintes variáveis:
+
+· PJI - Todos os proveitos obtidos anualmente;
+
+· CEB - Custo com a emissão de bilhetes;
+
+· CCA - Custo com comissões dos agentes sobre vendas e sobre prémios;
+
+· CCR - Custo com a cobrança da receita;
+
+· CP - Custo dos prémios;
+
+· CPP - Custo com publicidade e promoção exclusivamente do “Jogo Instantâneo”, sendo que será considerado até ao valor máximo de 5% sobre a totalidade de proveitos do “Jogo Instantâneo”;
+
+· CEE - Custo com a estrutura de exploração do jogo, designadamente as despesas de pessoal adstrito à exploração do “Jogo Instantâneo”, sendo que com este, será
+
+considerada a percentagem de 55% do total de custos anuais com pessoal da AMRAA, calculada com base na ponderação da afectação de recursos humanos da AMRAA à exploração do “Jogo Instantâneo”.
+
+4 – Tendo em conta o disposto no número anterior, o resultado de exploração do “Jogo Instantâneo” será apurado com base na seguinte fórmula:
+
+REJI = PJI – (CEB + CCA + CCR + CP + CPP + CEE)
+
+5.1 – Após o apuramento anual do resultado de exploração do “Jogo Instantâneo”, de acordo com a fórmula mencionada, o valor obtido será repartido de acordo com o deliberado em Assembleia Geral da AMRAA, sendo certo que serão integralmente aplicados em fins de interesse social, nomeadamente desportivos, culturais e de solidariedade social.
+
+5.2 – Da aplicação desse montante, a AMRAA, até 31 de Maio do ano seguinte ao resultado da exploração, deve enviar relatório discriminativo e justificativo à Inspecção Administrativa Regional (IAR).
+
+5.3 – Caso seja deliberado atribuir verbas aos municípios para serem estes a aplicá-las em fins de interesse social, os municípios devem enviar à IAR, até 30 de Abril do ano seguinte ao do recebimento dos valores, os documentos demonstrativos da sua aplicação.
+
+6 – O “Jogo Instantâneo” é objecto de Regulamento aprovado pelo Governo Regional.
+
+7 – O presente despacho normativo produz efeitos a partir de 1 de Janeiro de 2010.
+
+8 – O não cumprimento do presente despacho normativo implica a cessação imediata da actividade de exploração do “Jogo Instantâneo”.
+
+9 – É revogado o Despacho Normativo n.º 73/2008, de 20 de Agosto.
+
+2 de Novembro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

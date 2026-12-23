@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1332'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/85-a-1998-31020497
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/85-a-1998-31020497
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:15Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e742f90aba6672b979416c62337f983f9db4957d4cf37fee1cc1f880e613436a
+  source_sha256: 9ea75dc94b1af2c2b97a98742e1a259d86fc0f2b913f81ecf01ebd32e90f4a4a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,59 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:15Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 85-A/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-048-S2.pdf)
+
+Em cumprimento do disposto no artigo 3.º do Decreto-Lei n.º 384/93, de 18 de Novembro, alterado pelo Decreto-Lei n.º 16/96, de 8 de Março, aplicados à Região Autónoma dos Açores pelos Decretos Legislativos Regionais n.ºs 5/94/A e 1--A/9TIA, respectivamente de 4 de Março e 27 de Fevereiro, manda o Governo da Região Autónoma tos Açores, pelo Secretário Regional da Educação e Assuntos Sociais, o seguinte:
+
+1.º - São fixados para o ano escolar de 1999/2000, o número de lugares de cada um dos quadros de zona pedagógica dos ensinos básico (2.º e 3.º ciclos) e secundário, conforme consta dos mapas | e Il anexos à presente portaria, da qual fazem parte integrante.
+
+&- É revogada a Portaria n.º 93/97, de 20 de Novembro.
+
+Secretaria Regional de Educação e Assuntos Sociais.
+
+Assinada em 18 de Novembro de 1998.
+
+O Secretário Regional da Educação e Assuntos Sociais, José Gabriel do Álamo Meneses.
+
+Mapal
+
+Preparatório
+
+Grupos, subgrupos, disciplinas ou especialidades
+
+Quadros de Zona Pedagógica
+
+Angra do Heroismo
+
+Ponta Delgada
+
+os |]
+
+Grupos, subgrupos, disciplinas ou especialistas
+
+” F |Grp |Grp Educ.) Educ.
+
+c HorjA |B Eis. |M.R.€. | Totais]
+
+Ca BOBA
+
+penca Jo [o fefefefe fofo A efe lol
+
+EM GS BACOCASADOCOCOMMEA RARE
+
+Quadros de zona

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: null
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-021-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-021-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1994-30925192
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/17-1994-30925192
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-021-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f08f1f96514f20b79889140d8c91a1b0911601cefc33f50eb5e0a5f3b23683ac
+  source_sha256: 29173215a92b973f0167f9a05a06887b5a7dfeb87a9413ad010b09ed366da924
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +72,43 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:02Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 17/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-021-S0.pdf)
+
+Considerando que o Regulamento (CEE) n.º 3813/92, do Conselho, de 28 de Dezembro, relativo à unidade de conta e às taxas de conversão, veio estabelecer um novo regime agro-monetário;
+
+Considerando que através do Decreto-Lei nº 67/94, de 28 de Fevereiro, foram alterados os montantes fixados no Decreto-Lei n.2 81/91, de 19 de Fevereiro, relativo à melhoria da eficácia das estruturas agrícolas, com o objectivo de evitar que, da aplicação deste novo sistema resultasse uma redução do valor das ajudas em escudos;
+
+Considerando que, na sequência destes procedimentos, toma-se necessário alterar os valores das ajudas constantes da legislação complementar do Decreto Legislativo Regionat nº 10/91/A, de 10 de Agosto, o qual aplicou a esta Região o Decreto-Lei n.º 81/91, de 19 de Fevereiro;
+
+Assim, manda o Govemo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+O montante previsto no artigo 3.º da Portaria n.º 2/94, de 10 de Fevereiro, é alterado para 1240,9 ECUs.
+
+###### Artigo 2.º
+
+Esta portaria produz efeitos à data de entrada em vigor do Decreto-Lei n.º 67/94, de 28 de Fevereiro.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 6 de Maio de 1994.
+
+O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima.

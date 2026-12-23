@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '210'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-1980-30995179
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/37-1980-30995179
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:37Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c62230cd3ab60992cc777fff0d79772b25db6905a501904a06ca4710a007f5d6
+  source_sha256: 6ccc0fc393b716aa80c1d8700fff10d72de203e0a3b96c8d5291ff31b8fbdbeb
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:37Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 37/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-019-S0.pdf)
+
+APROVA LIMITES DE ACTUAÇÃO DO FUNDO
+
+REGIONAL DOS TRANSPORTES TERRESTRES
+
+1 — O Fundo Regional dos Transportes Terrestres, criado pelo Decreto Regional n.º 5/77, de 20 de Abril, tem vindo a exercer a sua missão dentro dos princípios consignados naquele diploma e de acordo com as orientações emanadas do Governo Regional através da Secretaria Regional dos Transportes e Turismo.
+
+2 — A sua actividade tem sido muito positiva, não só pelos resultados que se tem obtido a nível do equilíbrio das diversas empresas concessionárias dos transportes colectivos de passageiros em todas as ilhas, mas ainda pelo modo como se tem actuado nas ilhas onde existem Braves carências de transportes públicos, designadamente na criação de estruturas que se têm vindo a revelar como uma resposta eficaz às necessidades das populações. De salientar ainda o apoio que tem sido dado às Câmaras Municipais, cedendo-lhes abrigos para passageiros e sinalização reguladora de trânsito.
+
+3 — Há, no entanto, que, em alguns aspectos, regulamentar os modos de intervenção do Fundo Regional dos Transportes Terrestres, por forma a que a sua actividade seja cada vez mais um instrumento de apoio e não de recurso para a cobertura de déficits de exploração das empresas, no sentido de estas se responsabilizarem por uma gestão equilibrada.
+
+Nestes termos, usando das faculdades conferidas pelo Estatuto Provisório da Região Autónoma dos Açores, manda o Governo Regional dos Açores, pela Secretaria Regional dos Transportes e Turismo, conforme deliberação aprovada em Conselho em 10 de Abril de 1980, o seguinte;
+
+1 — A actuação do Fundo Regional dos Transportes Terrestres passará a orientar-se pelos seguintes tipos de apoio:
+
+a) Subsídios a fundo perdido a atribuir aos concessionários, relativamente a operações de crédito destinados à realização de investimentos no sector.
+
+b) Realização de Estudos e Projectos respeitantes ao sector visando uma melhor organização das empresas. ,
+
+c) Apetrechamento em equipamento e a assistência técnica aos concessionários que operam nas ilhas mais carecidas de recursos humanos, materiais e técnicos.
+
+d) Aquisição e cedência aos Municípios de abrigos para passageiros e sinalização reguladora de trânsito.
+
+e) Comparticipação e acções desenvolvidas no âmbito da Prevenção Rodoviária.
+
+f) A atribuição aos concessionários de um subsídio correspondente a uma bonificação relativa ao custo devidamente justificados, se virem a considerar formas de apoio directo às explorações deficitárias. do combustível em função da quilómetragem percorrida e dum consumo padrão.
+
+2 — Esta portaria será aplicada relativamente ao exercício de 1980, sem prejuízo de, em casos concretose Secretaria Regional dos Transportes e Turismo, 28 de Abril de 1980. — O Secretário Regiohal dos Transpertes e Turismo, Alberto Romão Madruga da Costa
+
+—smõmmí 00.0" IStittm NNteiRoO
+
+a
+
+Ce ea

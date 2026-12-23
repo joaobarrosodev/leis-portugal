@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '827'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/166-1998-31016838
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/166-1998-31016838
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f38127196ff73e09b8a56839b627365931a4f3440a8c26cd80c0809bbab19667
+  source_sha256: d30d34a9dd386ebaf16d45858e08a8958722a6f19aa4cd78481de4bba33d9778
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:26Z'
+  checked_at: '2026-12-23T01:23:11Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 166/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-030-S0.pdf)
+
+Considerando que:
+
+Os temporais de 31 de Outubro de 1997, devido à elevada pluviosidade caída, provocaram grandes caudais nas linhas
+
+de água existentes adjacentes à Estrada Regional n.º 2 —
+
+- 2.º de acesso à Freguesia da Ribeira Quente, danificando os aquedutos existentes por falta de capacidade de escoamento, além de causarem o aparecimento de novas linhas de água que precisam de ter continuidade sob a referida Estrada Regional, continuidade essa garantida com a construção de novos aquedutos, descarregadores, passagens hidráulicas e muros de suporte;
+
+À contratação desses trabalhos de reparação de novos, decorrentes das intempéries de Outubro de 1997, é aplicável o regime excepcional de contratação pública prevista na Lei n.º 130/97, de 23 de Dezembro, que prevê no n.º 2 do artigo
+
+2.º do Decreto-Lei n.º 243/96, de 19 de Dezembro, o procedimento de ajuste directo com dispensa de consulta prévia;
+
+O projecto dalguns desses trabalhos só agora foi concluído e constituem um processo de empreitada no valor de 130 000 contos para ser executado em doze meses.
+
+O Governo Regional, ao abrigo do disposto na alínea A) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, da Lei n.º 130/97, de 23 de Dezembro, do Decreto-Lei n.º 243/96, de 19 de Dezembro e da alinea
+
+e) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º
+
+26-B/97/A, de 30 de Dezembro, resolve o seguinte:
+
+Autorizar o procedimento de ajuste directo, com dispensa de consulta prévia, para execução da empreitada, por série de preços, de construção de aquedutos, passagens hidráulicas e descarregadores na Estrada Regional n.º 2 -
+
+- 2.º, da Ribeira Quente, concelho da Povoação, Ilha de São Miguel, pelo preço base de 130 000 contos, a acrescer do IVA à taxa legal em vigor, e com prazo de execução de doze meses.
+
+Aprovada em Conselho do Governo Regional, Madalena -
+
+- Pico, 7 de Junho de 1998.- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

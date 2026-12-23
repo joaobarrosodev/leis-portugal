@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '853'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-041-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2001-041-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/61-2001-31066244
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/61-2001-31066244
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-041-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:26Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2a24168db56b73fcd07c0e2606a0840021cd7366a71b66c9fd7edd013bd2abfa
+  source_sha256: 4b0ca345667d2b7bd7bb6a34a20ac445b21d615fe3a00bde7ddf774f59e954db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,169 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:26Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 61/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-041-S0.pdf)
+
+A Portaria n.º 17/2001, de 1 de Março, estabelece o regime de aplicação da intervenção “Indemnizações Compensatórias” do Plano de Desenvolvimento Rural da Região Autónoma dos Açores, abreviadamente designado por PDRU- Açores;
+
+Considerando que a aplicação deste diploma revelou a necessidade de se proceder à introdução de algumas alterações ao seu regime;
+
+Assim, ao abrigo do disposto na alínea a) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e na alínea a) do artigo 13.º do Decreto Regulamentar
+
+Regional n.º 33/2000/A, de 11 de Novembro, manda o Governo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º
+
+São alterados a alínea c) do n.º 1 e o n.º 2 do artigo 4.º, o n.º 2 do artigo 6.º do Regulamento aprovado pela Portaria n.º 17/2001, de 1 de Março, os quais passam a ter a seguinte redacção:
+
+“Artigo 4.º
+
+Beneficiários e condições de acesso
+
+a) ...........................................................................
+
+b) ...........................................................................
+
+c) Mantenham um encabeçamento máximo de 2,5 CN por hectare de superfície forrageira, nas superfícies com culturas destinadas à alimentação do gado.
+
+2. Para efeitos da determinação da superfície agrícola utilizada, bem como do encabeçamento da exploração, sempre que esta recorra a baldios para alimentação do seu efectivo pecuário, a área destes será considerada proporcionalmente ao número de cabeças que o utilizem e ao tempo de permanência no baldio, até ao limite máximo de 1 ha/CN/ano.
+
+Artigo 6.º
+
+Valor e limite das ajudas
+
+2. No caso da exploração abranger áreas em ilhas diferentes, os valores unitários a considerar para efeitos da atribuição da ajuda, serão os correspondentes à ilha onde se localiza a maior área de superfície agrícola utilizada.”
+
+###### Artigo 2.º
+
+É alterado o Quadro II.1 do Anexo II ao regulamento aprovado pela Portaria n.º 17/2001, de 1 de Março, repetindo--se, assim, a publicação integral deste em anexo a esta portaria.
+
+###### Artigo 3.º
+
+O presente diploma produz efeitos no dia imediato ao da sua publicação.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 20 de Setembro de 2001.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.
+
+1.1 Protecção solo
+
+contra a erosão
+
+1.1.1 Protecção do
+
+solo contra a acção
+
+da chuva
+
+1.1.2 Redução do
+
+escorrimento
+
+superficial
+
+⇒ IQFP > 1 – Manter o solo coberto durante a época das chuvas até à preparação do solo para a cultura de Primavera. Esta condição considerase assegurada no caso de realiza-ção de cultura de Outono-Inverno.
+
+⇒ IQFP > 3 – Apenas melhoria da pastagem natural sem mobilização do solo.
+
+⇒ IQFP > 2 - Mobilização sem reviramento do solo.
+
+⇒ IQFP > 3: Não utilização de mobilização contínua do solo.
+
+⇒ Novas instalações:
+
+⇒ IQFP > 4 - Não são permitidas novas instalações de culturas permanentes e pastagens, excepto em situações especiais, devidamente especificadas.
+
+Objectivo ambiental
+
+específico
+
+Impactes
+
+esperados
+
+Normas obrigatórias
+
+Anexo
+
+(A que se refere a alínea c) do n.º 1 do artigo 5.º ao regulamento aprovado pela Portaria n.º 17/2001, de 1 de Março) Sem prejuízo das normas comunitárias, nacionais e regionais relativas ao ambiente, higiene e bem estar animal, os beneficiários das Indemnizações Compensatórias devem cumprir as normas constantes dos quadros seguintes:
+
+Quadro II.1. Conservação do solo
+
+Objectivo ambiental
+
+específico
+
+Impactes
+
+esperados
+
+Normas obrigatórias
+
+1.2 Manutenção da
+
+fertilidade do solo
+
+1.1.3 Protecção da
+
+estrutura do solo
+
+1.2.1 Respeitar os
+
+princípios da
+
+fertilização racional
+
+⇒ IQFP > 1 – Realização da mobilização do solo segundo as curvas de nível.
+
+⇒ Maneio do gado compatível com a capacidade de carga do meio natural, que assegure a
+
+capacidade de regeneração do coberto vegetal e que contribua para conservação do solo. Encabeçamento nunca superior a 2,5 CN/ha.
+
+⇒ Explorações com áreas:
+
+• > 0,1 ha (culturas sob-coberto):
+
+- Dispor de uma análise de terra por estufa, cada 5 anos.
+
+• > 1 ha (culturas horto-frutícolas):
+
+- Dispor de uma análise de terra , cada 5 anos, se a exploração for contínua;
+
+- Dispor de uma análise de terra por bloco, cada 5 anos, se a exploração for descontínua.
+
+• > 5 ha (culturas industriais):
+
+- Dispor de uma análise de terra por cada 5 hectares, cada 5 anos, se a exploração for contínua;
+
+- Dispor de uma análise de terra por bloco, cada 5 anos, se a exploração for descontínua.
+
+• > 12 ha (agro-pecuária):
+
+- Dispor de uma análise de terra por cada 5 hectares, cada 5 anos, se a exploração for contínua;
+
+- Dispor de três análises de terra, recolhidas aleatoriamente, por cada 3 blocos, cada
+
+5 anos, se a exploração for descontínua.
+
+⇒ Dispor de análise da água de rega, cada 5 anos ⇒ Fazer registo das fertilizações em caderno de campo.
+
+\*IQFP - Índice de Qualificação Fisiográfica da Parcela – é um indicador que traduz a relação entre a morfologia da parcela e o seu risco de erosão e consta do modelo P1 do Sistema de Identificação Parcelar Agrícola.

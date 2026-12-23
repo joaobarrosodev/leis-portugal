@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '400'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/121-1984-30983553
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/121-1984-30983553
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:14:56Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0badfd3f61b2713c560fd60fcf137a23ed8ee0a750ec1dd72a64c072841ac0a8
+  source_sha256: c8e6b08e6cd37c6a8b4e94d8f822eb77e94dace109d9342fc10e87a7ed25a610
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:14:56Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 121/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-028-S0.pdf)
+
+importando esclarecer algumas dúvidas suscitadas pela aplicação do Despacho Normativo nº 11/83, de 1 de Março.
+
+Determino:
+
+1 — O crédito de quatro dias referido no nº 3 do Despacho Normativo nº 11/83, de 1 de Março, será gerido pelas direcções das associações sindicais de
+
+. DOdendo, se por tal optarem, acumular num membro da direcção o crédito de outros e acumular num mesmo mês de outros meses do mesmo ano escolar.
+
+2 — Para o efeito, as direcções das associações sindicais de professores remeterão ao respectivo órgão central uma proposta global das reduções de serviço dos seus membros, para homologação.
+
+3 — As faltas dadas para além das referidas no número anterior serão comunicadas ao respectivo órgão central com a discriminação dos membros das direcções quanto à sua identificação, categoria profissional e local de trabalho.
+
+4— Os «locais de trabalho» a que se refereonº 11 do Despacho Normativo nº 11/83, de 1 de Março, reportam-se a instalações escolares ou a outros locais considerados apropriados pelas associações sindicais.
+
+5 — A escolha dos locais considerados apropriados pelas associações sindicais não podem de algum modo prejudicar o normal funcionamento da escola, designadamente quando incidirem em locais que previamente foram já indicados em calendário para outras actividades de índole pedagógica.
+
+Secretaria Regional da Educação e Cultura, 31 de Maio de 1984. — O Secretário Regional da Educação e Cuttura, José Guilherme Reis Leite.

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: null
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-010-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1977-010-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-1977-31005138
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-1977-31005138
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1977-010-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f122df2d8ae2119d9acf5fc408c67d88d8eacd25ba7823046d6b01c700dcd1d1
+  source_sha256: 7f78ddc0ebdb2fd547cb0ad387b9ee28659b7aa9c7a69ca29534c2b5b0298644
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:53Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 29/77
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1977-010-S0.pdf)
+
+Torna-se necessário combater a poluição atmosférica provocada pelos fumos do escape dos motores dos veículos automóveis.
+
+Assim, nos termos da alínea c) do art.º 33.º do Estatuto Provisório da Região Autónoma aprovado pelos Decretos--Leis n.º 318-B/76 e 427-D/76, respectivamente de 30 de Abril e 1 de Junho, manda o Governo Regional dos Açores pela Secretaria Re gional dos Transportes e Turismo que, ao abrigo do art.º 2.º do Decreto-Lei n.º 39987, de 22 de Dezembro de 1954, ao art.º 16.º do Regulamento do Código da Estrada seja acrescentado um n.º 8, com a redacção seguinte:
+
+O limite normal de densidade dos fumos de escape dos motores dos veículos automóveis não deve exceder 50 H.s.U.
+
+Nos casos em que se verifique excesso mas este não ultrapasse 80 H.S.U. deverá ser adoptado o procedimento indicado na 1.º parte do n.º 5 do art.º 36.º do Código da Estrada.
+
+Se o valor medido ultrapassar 80 H.S.U. deve por sua vez ser adoptado procedimento idêntico àquele aplicável quando em inspecção se notam deficiências ou irregularidades referentes às condições de segurança do veículo.
+
+Compete à Direcção Regivnal de Transportes Terrestres a fixação das condições de medição dos valores indicados.
+
+Secretaria Regional dos Transportes e Turismo, 6 de Agosto de 1977. — O Secretário Regional dos Transportes e Turismo, José Pacheco de Almeida.

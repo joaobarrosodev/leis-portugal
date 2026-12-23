@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '207'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-015-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-015-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/116-1987-30962699
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/116-1987-30962699
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-015-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: de6af047905bc1b4b6fb7bb36e709fcad6ccd45c4ef81e2aae3ef9ff18b8c6c9
+  source_sha256: 8ea4d4e89c32ed849ad9deb1418c07d7d5556b7536c1105cdaddb742da4b5934
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:29Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 116/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-015-S0.pdf)
+
+Considerando que a partir do dia 1 de Muio do
+
+corrente ano vai ficar vago o lugar de Director do,
+
+Gabinete Regional de Gestão do Fundo de Desemprego previsto no Decreto Regulamentar Regional nº. 48/83/A, de 4 de Novembro.
+
+Considerando à impossibilidade de ser dado cumprimento ao disposto no arte. 28., nº. 2,at. a) do Decreto Regional nº. 9/80/A, de 5 de Abril, e tendo em conta o estabelecido nos nºs. 3e4 do mesmo artigo;
+
+O Governo resolve:
+
+Alargar a área de recrutamento para o cargo de Director do Gabinete Regional de Gestão do Fundo de Desemprego a licenciados em Orpanização e Gestão de Empresas, vinculados à Função Públicac, comex-— periência na respectiva área de actividade.
+
+Aprovada em Conselho em Angra do Heroismo, 23 de Abril de 1987 - O Presidente do Governo
+
+- João Bosco Mota Amaral.
+
+[WD —————————————
+
+[WWW Ww———D—————————
+
+wo

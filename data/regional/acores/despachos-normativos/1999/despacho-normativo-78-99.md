@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '353'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-016-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-016-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/78-1999-31017538
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/78-1999-31017538
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-016-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:10Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c71cc38085cef2f6725781178c185cecaf8baf0788b90ded6385e296a68ad4a4
+  source_sha256: e0f3863cf29cafcaf571b00d2eebdca85b301ac69b804db17d230d4f3db319f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,109 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:10Z'
+  checked_at: '2026-12-23T01:23:13Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 78/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-016-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º, do Decreto Regulamentar Regional n.º 2-A/99/A, de 16 de Março, e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Educação e Assuntos Sociais:
+
+a E E A O a
+
+“LC DS s = REFORÇOS ”
+
+“E A ID CE. NA = DESIGNAÇÕES ANULAÇÕES
+
+“PP. UU = = INSCRIÇÕESCI) “
+
+” os = SECRETARIA REGIONAL DA EDUCAÇÃO E ASSUNTOS SOCIAIS ” ” oa = DIRECÇÃO REGIONAL DA EDUCAÇÃO ”
+
+” 24 = ESCOLA BASICA INTEGRADA DAS FLORES ”
+
+” 91.00.00 = DESPESAS COM D PESSOAL : ”
+
+” 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: ” ” 01.01.01 = PESSOAL DOS QUADROS FO »
+
+" 01.01.05 = PESSOAL AGUARDANDO APOSENTAÇÃO 1 210 - ” 01.03.00 = SEGURANÇA SOCIAL : Ed ”
+
+” 01.03.03 = PRESTAÇÕES COMPLEMENTARES 500 ”
+
+” 42 = ESCOLA BASICA INTEGRADA DD CORVO ”
+
+” 0t.00.00 = DESPESAS COM Q PESSOAL - ”
+
+” 01.01.00 = REMUNERAÇÕES CERTAS E PERMANENTES: ” ” 0t.01.02 = PESSOAL ALEM DOS QUADROS 1 100 \* ” 01.01.03 = PESSOAL CONTRATADO A PRAZO I 1 100 ” ” so = DESPESAS DO PLANO “
+
+“ Z6 = PATRIMÓNIO E ACTIVIDADES CULTURAIS ”
+
+” o3 \* PROTECÇÃO E VALORIZAÇÃO DE ANGRA, PATRIMÓNIO MUNDIAL ” ” 06.00.00 = OUTRAS DESPESAS CORRENTES: -
+
+” 06.03.00 = DIVERSAS -
+
+“ 03 = CORRECÇÃO DE ANOMALIAS ARQUITECTÓNICAS 6 250 » ” 06.03.00 = DIVERSAS = ”
+
+” 04 = ESTUDOS SOBRE ANGRA DO HEROÍSMO PATRIMÓNIO MUNDIAL =1 2 500 “ ” 06.03.00 = DIVERSAS = “
+
+ad os = ACÇÕES DE ANIMAÇÃO RECREATIVA E EDUCATIVA, TURÍSTICO-CULTURAL E DE DIV a 750 ”
+
+- 07.00.00 = AQUISIÇÃO DE BENS DE CAPITAL: ”
+
+ad 07.01.00 = INVESTIMENTOS: ”
+
+“ 07.01.07 = MATERIAL DE INFORMATICA ”
+
+“ o1 RECONSTRUÇÃO E CONSERVAÇÃO DE IMÓVEIS 250 » ” 07.01.07 MATERIAL DE INFORMATICA ”
+
+” oz RESTAURO DE ELEMENTOS DE INTERESSE HISTÓRICO OU ARQUITECTÓNICO Soo » ” » 07.01.07 MATERIAL DE INFORMATICA ”
+
+“ os ESTUDOS SOBRE ANGRA DO HEROÍSMO PATRIMÓNIO MUNDIAL =1 soo ” ad 07.01.07 MATERIAL DE INFORMATICA = -
+
+” os ACÇÕES DE ANIMAÇÃO RECREATIVA E EDUCATIVA, TURISTICO-CULTURAL E DE DIV = 1 250 “ “\* 08.00.00 TRANSFERENCIAS DE CAPITAL: = ”
+
+\* 08.06.00 FAMILIAS: = ”
+
+” 08.06.02 PARTICULARES = \*
+
+End oa CORRECÇÃO DE ANOMALIAS ARQUITECTÓNICAS = a 000 » “ 08.06.02 PARTICULARES = -
+
+- 04 = ESTUDOS SOBRE ANGRA DO HEROÍSMO PATRIMÓNIO MUNDIAL =1 2 000 “
+
+e A O q O DO O O 3 0 0 0 0
+
+-D CDS - REFORÇOS ”
+
+“E AT CE. N/A DESIGNAÇÕES = ANULAÇÕES
+
+“PP UU. = INSCRIÇÕESCI) -
+
+“os SECRETARIA REGIONAL DA EDUCAÇÃO E ASSUNTOS SOCIAIS ” “ “0 DESPESAS DO PLANO ”
+
+“ 26 = PATRIMÓNIO E ACTIVIDADES CULTURAIS ”
+
+” oa PROTECÇÃO E VALORIZAÇÃO DE ANGRA. PATRIMÓNIO MUNDIAL ” “ 98.90.00 TRANSFERENCIAS DE CAPITAL: “
+
+” 98.06.00 FAMILIAS: -
+
+“ 08.06.02 PARTICULARES ”
+
+“ OS = ACÇÕES DE ANIMAÇÃO RECREATIVA E EDUCATIVA, TURÍSTICO-CULTURAL E DE DIV = 1 1 000 ” . :
+
+: . Ed
+
+uumananene . TOTAL DA ALTERAÇÃO NR. 003 “reto 11 BIO »
+
+- - TOTAL DAS ALTERAÇÕES = Bo 320 eo 320 »
+
+26 de Março de 1999. — O Director Regional do Orçamento e Tesouro, José António Gomes.

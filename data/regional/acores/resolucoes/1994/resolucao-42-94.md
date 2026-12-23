@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '222'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-011-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-011-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/42-1994-30928087
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/42-1994-30928087
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-011-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:05Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4db88bcac0db7024b520cf899b49c4cf35969517e51b53e1473d0895b747f534
+  source_sha256: 5ee2e94769b4f3b75ad38c1a4942654d1a9f95a1cb397ab835636a5d6d5c50e8
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:05Z'
+  checked_at: '2026-12-23T01:23:02Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 42/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-011-S0.pdf)
+
+Considerando que o Programa de Ocupação de Desempregados Sazonais (PODS) 93-94, criado pela Resolução n£ 114/93, de 4 de Novembro, tem constituído uma acção de inegável interesse, como forma de angariação de meios de subsistência para os trabalhadores da agricultura e das pescas que, com as intempéries registadas no Invemo, se vêem impedidos do desempenho da sua actividade normal;
+
+Considerando que aquele programa registou, no corrente ano, uma significativa aderência e uma permanência mais acentuada, o que originou que um maior número de famílias ficasse dependente do mesmo;
+
+Considerando que, em virtude de se estarem prolongando as condições climatéricas que estiveram na base da instituição deste programa, se justifica, a sua prorrogação.
+
+Assim, na sequência da citada Resolução n.º 114/93, de 4 de Novembro, ao abrigo das disposições da alínea e) do n.º 4 do artigo 2.2 do Decreto Regional n.º 16/82/A, de 9 de Agosto, e tendo em conta o disposto no artigo 2.2 do Decreto Legislativo Regional n.º 5/88/A, de 11 de Março, e na alínea a) do artigo 2.º do Decreto Regulamentar Regional n.º 70//88/A, de 17 de Novembro, o Governo resolve:
+
+1- Prorogar o prazo do Programa de Ocupação de Desempregados Sazonais (PODS) 93-94, criado pela Resolução n.º 114/93, de 4 de Novembro, até ao dia 31 de Março de 1994.
+
+2- Reforçar as verbas previstas para a execução do programa no ano de 1994, nos seguintes montantes:
+
+a) 21 000 0008, para os efeitos previstos na alínea a) do nº 3 da Resolução n.º 114/93;
+
+b) 5 000 0008, para os efeitos previstos na alínea b) do nº 3 da mesma resolução.
+
+Aprovada em Conselho, Horta, 2 de Março de 1994. - O Presidente do Govemo, João Bosco Mota Amaral.

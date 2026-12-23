@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '121'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-013-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-013-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/38-1982-30992985
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/38-1982-30992985
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-013-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:01:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0cdee77db7cf998cda447a6019d3543d67e8d24453716312bc62cf5e41acff7d
+  source_sha256: 53f7635c892875179f8c50deca2e329e6d40bb5670901cf8c444efc8c1062306
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:01:50Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 38/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-013-S0.pdf)
+
+Considerando que o processo relativo ao empréstimo contraído na Caixa Geral de Depósitos no montante de 40 000 000500 para a Obra de Abastecimento de Água à Vila da Madalena. Aeroporto e Freguesia de Bandeiras —
+
+— Pico. levada a eteito pela Câmara Municipal da Madalena do Pico, demonstra que o empreendimento se integra na previsão do Decreto Regional n.º 3/81/A, de 4 de Abril. e se enquadra no condicionalismo estabelecido no Decreto Regulamentar Regional n.º 55/81/A. cabendo-lhe uma bonificação à taxa de juro de 14% de harmonia com c art.º 6.º do último diploma citado:
+
+Considerando que aquele empréstimo beneficiou da bonificação de 5.25% por parte da Caixa Geral de Depósitos até 8 de Dezembro de 1981. após o que beneficiará apenas da bonificação de 2%:
+
+Considerando que a cláusula terceira do Protocolo assinado entre o Govemo Regional e a Caixa Geral de Depósitos em 8 de Janeiro de 1982. estabelece que os empréstimos contraídos ao abrigo da linha de crédito ali acordada, para a execução do D.R.R. n.º 55/81/A, beneticiam de uma bonificação de 2% pela Caixa Geral de Depósitos: -
+
+Considerando o disposto no n.º 2 do art. 2.º e no am. 7.º do D.R.R. n.º 55/81/A e que os Municípios devem manter--se em igualdade de condições dentro do escalão de bonifi-Cações que lhes coube. quanto aos encargos à suportar.
+
+No uso da competência que ihe é conterida pelo art. 9.º
+
+o ll tSERHE — NUMERO 15
+
+do Decreto Regulamentar Regional n.º 55/81/A. o Governo resolve:
+
+1 — Participar financeiramente na obra de Abastecimento de Água à Vila da Madalena, Aeroporto e Freguesia de Bandeiras. empreendida pela Câmara Municipal da Madalena do Pico concedendo uma bonificação à taxa de juro do empréstimo de 40 000 contos para o referido empreendimento contraído por aquela Câmara Municipal junto da Caixa Geral de Depósitos.
+
+2 — Considerar o empréstimo abrangido pelo escalão de boniticação de 14%. nos termos do art. 6.º do Decreto Regulamentar Regional n.º 55/81/A. sendo porém. até 8/12/81. a bonificação efectiva percentualmente igual ao diferencial de 9% entre a taxa líquida de financiamento a suportar pelo Município: (17%). tendo em conta a boniticação especial de que beneficiou e a taxa líquida que deveria “suportar (8%) de acordo com o Decreio Regulamentar Regional n.º 55/81/A e com o protocólo firmado entre os Governo Regional e a Caixa Geral de Depósitos em 8 de Janeiro de 1982.
+
+Aprovado em Conselho, em 7 de Abril de 1982.
+
+Presidência do Governa, 12 de Abril de 1982. — O Presidente do Govemo Regional, João Bosco Mota Amaral.
+
+\== 22 eee
+
+]]]J2]"]]""
+
+————""""""" esse”

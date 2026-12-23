@@ -271,6 +271,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:1084666163:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:1087366484:por
   label: null
   source: null
@@ -332,6 +336,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:1123539710:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:1124025203:por
   label: null
   source: null
 - type: cited_by
@@ -987,6 +995,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:1190804475:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:1190812228:por
   label: null
   source: null
@@ -1140,6 +1152,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:120696372:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:1207007435:por
   label: null
   source: null
 - type: cited_by
@@ -2319,6 +2335,14 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:217600830:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:219825750:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:219876339:por
   label: null
   source: null
@@ -2480,6 +2504,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:225125594:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:225214761:por
   label: null
   source: null
 - type: cited_by
@@ -2975,6 +3003,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:865301471:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:865776753:por
   label: null
   source: null
@@ -3332,6 +3364,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:893766142:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:893980842:por
   label: null
   source: null
 - type: cited_by
@@ -3788,6 +3824,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:924050176:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:924052191:por
   label: null
   source: null
 - type: cited_by

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '238'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-013-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-013-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/29-a-2001-31057326
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/29-a-2001-31057326
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-013-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 81d565c76d6c65dc1175e157af60b4cf2c724294f23976836254485dfbdf030d
+  source_sha256: 9a36b2d5052fdfd94840ec1149f1d99e81e0a73e837d03064cf7a95e4f8b3cc7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:47Z'
+  checked_at: '2026-12-23T01:23:17Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 29-A/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-013-S1.pdf)
+
+Considerando que a cotação do petróleo bruto no mercado internacional registou um decréscimo nos últimos meses;
+
+Considerando que é importante manter a estabilidade do mercado de combustíveis, tornando-se necessário actualizar a taxa do imposto sobre os produtos petrolíferos (ISP) do gasóleo;
+
+Assim, ao abrigo do disposto no n.º t do artigo 75.º do Decreto-Lei n.º 566/99, de 22 de Dezembro, com a redacção dada pelo n.º 3 do artigo 40.º da Lei n.º 30-C/2000, de 29 de Dezembro, e tendo em conta o disposto no n.º 4 da Resolução n.º 225/96, de 26 de Setembro, o Governo Regional resolve o seguinte:
+
+1. A alínea d) do n.º 1 da Resolução n.º 226/96, de 26 de Setembro, passa a ter a seguinte redacção:
+
+a) 15 000800, por 1.000 litros, aplicável ao gasóleo, classificado pelo código da Nomenclatura Combinada (NC) 27100069;
+
+2. A presente resolução entra em vigor a partir do dia 1 de Abril de 2001.
+
+Aprovada em Conselho do Governo, Horta, 22 de Março de 2001. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

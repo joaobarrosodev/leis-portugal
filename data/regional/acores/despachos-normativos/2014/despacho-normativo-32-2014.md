@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: 2090-2090
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-123-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-123-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/32-2014-58973785
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/32-2014-58973785
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-123-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c356d2c2251e4d203e7df1e98d418114f02f42de453ed68dc6a73dc5dab03312
+  source_sha256: 95875b11be4251d39b0814c0d70b8a69f9f58ff433b3e1f462f917f6dedf2e30
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:09Z'
+  checked_at: '2026-12-23T01:23:36Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 32/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-123-S0.pdf)
+
+Através do Despacho Normativo n.º 30/2012, de 7 de maio, foram fixados os períodos de apresentação de candidatura a contratos de cooperação valor-investimento, bem como adotado um formulário de proposta e estabelecidas as suas formas de submissão;
+
+Ora, volvidos dois anos desde a implementação das referidas medidas, a experiência entretanto colhida e a plena entrada em funcionamento do Sistema de Informação e Apoio à Decisão Social (SIADS), referido nos artigos 85.º e seguintes do Código de Ação Social dos Açores, aprovado pelo Decreto Legislativo Regional n.º 16/2012/A, de 4 abril, com as alterações introduzidas pelo Decreto Legislativo Regional n.º 21/2013/A, de 21 de novembro, e regulamentado pelo Despacho Normativo n.º 84/2012, de 6 de novembro de 2012, aconselham a revisão do mencionado Despacho Normativo n.º 30/2012, de 7 de maio;
+
+A Secretária Regional da Solidariedade Social, nos termos do disposto no n.º 1 do artigo 50.º, n.º 2 do artigo 51.º, n.º 1 do artigo 52.º e n.º 1 do artigo 53.º, todos do Decreto Legislativo Regional n.º 16/2012/A, de 4 abril, com as alterações introduzidas pelo Decreto Legislativo Regional n.º 21/2013/A, de 21 de novembro, determina o seguinte:
+
+1. A apresentação, pelas instituições, de propostas de celebração de contratos de cooperação
+
+– valor investimento decorre, numa primeira fase, nos meses de janeiro, fevereiro e março e, numa segunda fase, nos meses de julho, agosto e setembro, sem prejuízo de eventuais períodos complementares ou excecionais que possam vir a ser fixados por despacho do membro do Governo Regional com competência em matéria de solidariedade social.
+
+2. Em situações devidamente justificadas podem, a título excecional, ser apresentadas propostas fora dos prazos fixados no número anterior, dependendo contudo a sua apreciação, de decisão liminar favorável.
+
+3. A apresentação de propostas de celebração de contratos de cooperação – valor eventual pode ser efetuada a todo o tempo.
+
+4. A apresentação de propostas de celebração de contratos de cooperação, independentemente da sua tipologia, é submetida por via eletrónica, através do Sistema de Informação e Apoio à Decisão Social (SIADS).
+
+5. É revogado o Despacho Normativo n.º 30/2012, de 7 de maio.
+
+6. O presente despacho produz efeitos à data da sua assinatura, com exceção do previsto no n.º 1, que produz efeitos a partir de 1 de janeiro de 2015.
+
+30 de outubro de 2014. - A Secretária Regional da Solidariedade Social, Andreia Martins Cardoso da Costa.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '280'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-1980-31000723
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/53-1980-31000723
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:46Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: fe43fd6f2c8ee173a8e5fd452b1e7edf3eb65ae68e3dba68707de2858dd6fe00
+  source_sha256: 0c7bbab1e5d1b06a7695bcb60b2385eb91155420fd4f5ebd4e2517b6b2891a85
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,127 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:46Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 53/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-026-S0.pdf)
+
+PREÂMBULO
+
+Considerando que, em virtude da implementação da Autonomia Regional, se encontram a exercer funções em departamentos regionais vários dirigentes, técnicos superiores e técnicos;
+
+Considerando que-após a vcorrência do abalo sísmicc do passado dia 1 de Janeiro alguns desses funcionários ficaram em situação tal, que, a não verem resolvido O seu problema de habitação a curto prazo, serão obrigados a deixar a Região;
+
+Considerando a dificutdade que houve em prover os referidos lugares;
+
+Considerando que aqueles quadros são absolutamente indispensáveis para o regular funcionamento das Secretarias Regionais e consequentemente para o desenvolvimento da Região:
+
+Torna-se conveniente tomar alguns medidas de carácter excepcional no aspecto da habitação, visando evitar que alguns quadros superiores da Administração Regional pegam a sua exoneração em virtude das consequências do sismo de 1 de Janeiro;
+
+Assim:
+
+Manda o Governo Regional dos Açores, ao abrigo do disposto na alinea d), n.º 1, do art.º 22.º, da Constituição, o seguinte:
+
+1 — E aprovado o Regulamento anexo a esta portaria
+
+ue rege o fornecimento de habitação a curto prazo, à dirigentes, técnicos superiores e técnicos que se encontram desalojados em virtude do sismo do dia 1 de Janeiro do corrente ano. .
+
+2 — Esta portaria entra em vigor na data da sua publicação,
+
+REGULAMENTO
+
+| — Beneficiarão da atribuição de habitação, a curto prazo, pela Região, os dirigentes, técnicos superiores e tecnicos exercendo funções em departamentos do Governo Regional nas Ilhas Terceira, Graciosa e São Jorge, que se encontram, ou venham a encontrar, sem habita-$ão em consequência do sismo do passado dia 1 de Janeiro.
+
+2 — À atribuição das casas será através do concurso documental perante a Secretaria Regional da Administração Públici a que poderão candidatar-se os dirigentes, Os técnicos superiores e os técnicos de acordo com Os seguintes critérios de preferência:
+
+a) Direito a habitação fornecida pela Região nos
+
+termos do Decreto Regional n.º 8/77/A;
+
+b) Maior categoria profissional;
+
+c) Natureza do vínculo à Administração Regional;
+
+d) Tempo de serviço na Administração Regional;
+
+e) Conjuge funcionário regional;
+
+t) Número de elementos de agregado familiar.
+
+3-a) À classificação dos dirigentes, técnicos superiores e tecnicos reteridos no n.º 1 resulta da aplicação da ponderação e coeficientes constantes do mapa anexo ao presente diploma.
+
+b) Dentro de cada situação, o número de pontos é multiplicado pelo respectivo coeficiente, sendo a classiticação obrida através da soma total dos pontos obtidos,
+
+e) À atribuição da habitação, caso à caso, será feita por despacho conjunto dos Secretários Regionais das qmanças, da Administração Pública e Equipamento Social.
+
+4-a) Pela ocupação das habitações referidas no n.º 1, com excepção dos casos referidos na alínea a) do n.º 2, será devida uma importância fixada em termos a definir postertormente por despacho conjunto dos Secretários Regionais das Finanças, da Administração Pública e do Equipamento Social.
+
+by À ocupação referida na alínea anterior cessará logo
+
+ue o funcionário deixe de exercer as funções que determinaram a atribuição da casa.
+
+5 — As habitações a atribuir aos dirigentes e funcionários em causa serão adequadas à satisfação das suas necessidades atendendo-se nomeadamente, para esse efeito, ao número de elementos do agregado familiar.
+
+6 — As dúvidas que se suscitarem na aplicação do presente regulamento, serão resolvidas por despacho dos Secretários Regionais da Administração Pública e do Equipamento Social.
+
+Presidência do Governo, 15 de Julho de 1980. O Presidente do Governo Regional, João Bosco Mota Amaral.
+
+5 DE AGOSTO DE 1980 . 281
+
+SECRETARIA REGIONAL DA ADMINISTRAÇÃO PÚBLICA
+
+ANEXO
+
+MAPA DE CLASSIFICAÇÃO
+
+| — DIREITO A HABITAÇÃO
+
+Com direito a habitação fornecida pela Região nos termos do Decreto Regional 8/77/A
+
+2 — CATEGORIA PROFISSIONAL
+
+a) Director Regional
+
+b) Director de Serviços
+
+c) Chefe de Divisão
+
+:d) Técnico Superior principal
+
+e) Técnico Superior de 1.º classe
+
+f) Técnico Superior de 2.º classe
+
+8) Outro pessoal técnico
+
+3 — NATUREZA DO VÍNCULO
+
+a) Requisitado ou em comissão de serviço
+
+b) Funcionário do Quadro
+
+c) Contrato além do quadro .
+
+4 — TEMPO DE SERVIÇO NA ADMINISTRAÇÃO REGIONAL V,L:MES
+
+5 — CÔNJUGE
+
+a) Funcionário Regional 2
+
+b) Funcionário das autarquias da Região 1
+
+6 — AGREGADO FAMILIAR 0,5: Pessoa
+
+O Presidente do Governo Regional, — João Bosco Mota Amaral. .

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '194'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/31-1982-30993884
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/31-1982-30993884
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:32Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c88eb4552c0a8f4b68a26dd12fcc97da2c2ba4c2f0e37d832d5a0523ab42f418
+  source_sha256: 274c39787ce15c0f522ae7bb2839f7672911b5962b201f7c5447892d7fd0ab24
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +73,39 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 1
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:32Z'
+  checked_at: '2026-12-23T01:22:46Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 31/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-020-S0.pdf)
+
+A inclusão da arte de pesca denominada gorazeira na alínea a) do Artigo 3.º do Regulamento para ó exercício da pesca com artes de anzol veio a revelar-se inadequada às realidades regionais, uma vez que impede, na prática, a utilização da chamada gorazeira de mão, arte tradicionalmente utilizada pela nossa actividade de pesca artesanal.
+
+Mostra-se, pois, necessário modificar a referida disposição.
+
+Nestes termos, manda o Governo Regional dos Açores. pelas Secretarias Regionais das Finanças e da Agricultura e Pescas, o seguinte: -
+
+Art. Unico: O Art. 3.º, alínea a). da Portaria n.º 54/81. de 24 de Novembro. passa a ter a seguinte redacção:
+
+###### Artigo 3.º — Os tamanhos mínimos dos anzóis cujo uso é permitidc
+
+\* nas artes mencionadas neste diploma são as seguintes:
+
+a) Palangre ou Troley:
+
+Anzóis cujo tamanho medido entre a parte superior d farpa e o bordo interior da haste deve corresponder a uma distância nunca inferior a 15 milimetros.
+
+Secretarias Regionais das Finanças e da Agricultura e Pescas, 4 de Maio de 1982. — O Secretário Regional das Finanças, Raúl Gomes dos Santos. — O Secretário Regional da Agricultura e Pescas. Adolfo Ribeiro Lima.

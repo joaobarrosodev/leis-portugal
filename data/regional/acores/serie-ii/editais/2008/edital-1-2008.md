@@ -23,12 +23,13 @@ publication:
   series: II
   supplement: null
   pages: 149-149
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/II-2008-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-13).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/II-2008-007-S0.pdf, 2026-12-23): texto do
+  próprio PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/edital/1-2008-31955221
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/edital/1-2008-31955221
+  content_url: https://jo.azores.gov.pt/pdf/jornais/II-2008-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-13T04:18:11Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0e202ae9dd405952b45179249ebda4bf09bdc3cab274fba538971506ae153957
+  source_sha256: a6c12319136e41b997cabb2e68e60f5427166f27d3888d9387bf75303ea00dd6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-13T04:18:11Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Edital n.º 1/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/II-2008-007-S0.pdf)
+
+Para efeitos do disposto no n.º 3 do artigo 68.º da Lei n.º 58/2005, de 29 de Dezembro, torna-se público que deu entrada na Direcção Regional do Ordenamento do Território e dos Recursos Hídricos, da Secretaria Regional do Ambiente e do Mar, um pedido de utilização privativa do domínio hídrico formulado pela Junta de Freguesia da Piedade, concelho das Lajes do Pico, relativo à construção de piscina e balneários anexos, que tem como objectivo a requalificação da zona balnear no lugar do Calhau, freguesia da Piedade, concelho das Lajes do Pico.
+
+A requalificação balnear passa pela intervenção de uma área útil total de 204,9 m2 e consiste na construção de piscina (100,19 m2), vestiários, instalações sanitárias, bar de apoio, arrumos, esplanada e acesso.
+
+Mais se informa os interessados que dispõem de um prazo de 30 dias contados a partir da afixação do presente edital e da sua publicação em Jornal Oficial, para apresentação de pedidos para a execução do mesmo propósito.
+
+A apresentação de novos pedidos deverão ser dirigidos, por qualquer meio e sob a forma escrita, aos seguintes serviços:
+
+· Direcção Regional do Ordenamento do Território e dos Recursos Hídricos, sita na Avenida Antero de Quental, n.º 9-C, 2.º Piso, 9500-160 Ponta Delgada, ou através do endereço de correio electrónico sra-drotrh@azores.gov.pt,
+
+· Serviços de Ambiente do Pico, Edifício Matos Souto – Piedade, 9930-210 Lajes do Pico 3 de Janeiro de 2008. - O Director Regional do Ordenamento do Território e dos Recursos Hídricos, José Virgílio de Matos Figueira Cruz.

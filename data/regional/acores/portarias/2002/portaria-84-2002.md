@@ -24,12 +24,14 @@ publication:
   series: I
   supplement: null
   pages: '967'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +50,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/84-2002-31098865
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/84-2002-31098865
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:42:38Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7a625c5f17d40c648aef5d8babd3019b50fb29ed5ec87274e4af18252111be47
+  source_sha256: 9c70f27e3c014163984bc70845a97c926ca13b0b7fef4607cf9e49a6b20a457e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +74,69 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:42:38Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 84/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-035-S0.pdf)
+
+A Portaria n.º 49/2002. de 13 de Junhc, estabelsce, para a Região Autónoma dos Açores, as normas complementares de execução do regime de apoio à reconversão e reestruturação das vinhas;
+
+Considerando que a experiência decurrente da aplicação do regime ali previsto, aconselha à modificação de algumas das suas disposições;
+
+Assim, manda o Governo da Região Autónoma dos Açores, ao abrigo da alínea z) do artigo 60 do Estatuto Político-“Administrativo da Região Autónoma dos Açores, pelo Secretário Regional da Agricultura e Pescas, o seguinte:
+
+###### Artigo 1.º — São alterados a alínea a) do artigo 6.º,0 n.º 1 do artigo 11.º
+
+eon.£3 do artigo 15.º, da Portaria n.º 49/2002, de 13 de Junho, que passam a ter a seguinte redacção :
+
+“Artigo 6.º
+
+Condicionantes da candidatura
+
+a) A melhoria das infra-estruturas fundiárias apenas é elegível quando realizada cumulativamente com qualquer das restantes medidas específicas, previstas no artigo 4.º;
+
+b)
+
+c)
+
+Artigo 11.º
+
+Compensação pela perda de receita
+
+1 - A compensação financeira pela perda de receita é aplicável, nos casos de replantação de vinhas instaladas, no valor de 1 500 €/ha, paga durante dois anos, após a comunicação do arranque, com a seguinte distribuição:
+
+a) 1.º ano: 750 Elna
+
+b) 2.º ano: 75C Elha
+
+Artigo 15.º
+
+Pagamento das ajudas
+
+2 - em
+
+3-A área de vinha será aferida pelas áreas declaradas na Ficha de Viticultor.”
+
+###### Artigo 2.º — Entrada em vigor
+
+O presente diploma produz efeitos à data da entrada em vigor da Portaria n.º 49/2002, de 13 de Junho.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 9 de Agosto de 2002.
+
+O Secretário Regional da Agricultura e Pescas, Ricardo Manuel de Amaral Rodrigues.

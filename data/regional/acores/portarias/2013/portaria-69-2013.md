@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '2040'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-104-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2013-104-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/69-2013-31965442
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/69-2013-31965442
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2013-104-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7d2bfac38c98a05ae91c36e330b2834509c64ced51f8cdd9c5d62a2f72ca8377
+  source_sha256: c83c707c21986ca7a25c206905d87c22f739639a529c4a5193479bb49f762e93
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,45 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:13Z'
+  checked_at: '2026-12-23T01:23:34Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 69/2013
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2013-104-S0.pdf)
+
+Considerando que nos termos do artigo 106.º, do Decreto Regulamentar Regional n.º 4/2009/A, de 5 de maio, não é permitida a caça nos dias em que se realizem atos eleitorais;
+
+Considerando que no dia 29 de setembro do corrente ano, se realizará o ato eleitoral para eleição dos órgãos autárquicos;
+
+Considerando que a interdição em causa implicará em algumas ilhas a redução do número de dias para a caça, estipulados através dos respetivos calendários venatórios;
+
+Considerando que a possibilidade de se poder substituir o domingo de caça, correspondente ao dia em que se realizará o ato eleitoral, pelo sábado que o antecede, não implicará qualquer aumento do nível de esforço de caça previsto nos calendários venatórios, não colocando em causa os princípios da gestão sustentável dos recursos cinegéticos e da atividade cinegética na Região Autónoma dos Açores;
+
+Assim, ao abrigo da alínea d), do n.º 1, do artigo 90.º, do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo Regional dos Açores, pelo Secretário Regional dos Recursos Naturais, o seguinte:
+
+###### Artigo 1.º
+
+É excecionalmente permitido, no sábado, dia 28 de setembro de 2013, o exercício da caça das mesmas espécies e nos mesmos termos previstos para o domingo, dia 29 de setembro de 2013, de acordo com o disposto no calendário venatório da respetiva ilha.
+
+###### Artigo 2.º — Entrada em vigor
+
+O presente diploma entra em vigor à data da sua publicação.
+
+Secretaria Regional dos Recursos Naturais.
+
+Assinada em 13 de setembro de 2013.
+
+O Secretário Regional dos Recursos Naturais, Luís Nuno da Ponte Neto de Viveiros.

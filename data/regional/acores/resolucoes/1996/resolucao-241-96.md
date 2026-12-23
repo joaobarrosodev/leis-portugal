@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '780'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/241-1996-30926438
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/241-1996-30926438
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: aa073f5dcf8bddc9c995fee2870bd42698a1a8f6e499f379538c53f5fd3bf4cc
+  source_sha256: dfee864517caf268af7644c95b95d45824450dedcd009126d6603975c1aae691
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:53Z'
+  checked_at: '2026-12-23T01:23:07Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 241/96
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1996-040-S0.pdf)
+
+Considerando a necessidade imperiosa de se imprimir uma maior celeridade ao Plano de Erradiação da Brucelosa Bovina na Região, o qual foi objecto da Decisão da Comissão das Comunidade Europeias n.º 94/526/CE, de 27 de Julho;
+
+Considerando que a eficácia daquele Plano impõe a aceleração do abate dos animais positivos, com vista a uma rápida erradicação desta doença;
+
+Considerando que, até final do corrente ano, terão de ser abatidos cerca de 3 000 animais, o que, em termos de compromisso financeiro, se traduz num acréscimo, que leva à necessidade de um reforço orçamental, só possível mediante o recurso ao crédito, por parte do Instituto de Alimentação e Mercados Agricolas (IAMA).
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 23/87/A, de 3 de Dezembro, o Governo resolve:
+
+1- Autorizar a concessão de um aval ao IAMA, nas condições constantes da ficha técnica anexa, a qual faz parte integrante desta resolução.
+
+2- A presente resolução entra imediatamente em vigor.
+
+Aprovada em Conselho, Angra do Heroismo, 16 de Setembro de 1996. - O Presidente do Governo, Alberto Romão Madruga da Costa.
+
+Ficha técnica
+
+Mutuante: Banco Mello Comercial, SA;
+
+Mutuário: Instituto de Alimentação e Mercados Agrícolas;
+
+Montante: 300 000 0008;
+
+Prazo de reembolso do empréstimo: sete anos;
+
+Forma de liquidação: As amortizações de capital serão efectuadas em prestações anuais iguais e sucessivas;
+
+Pagamento de juros: trimestral,
+
+Periodo de carência: dois anos;
+
+Taxa: Lisbor 3M+0,5%;
+
+Garantia: Aval do Governo Regional.

@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '655'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-029-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2012-029-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-2012-31833328
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/16-2012-31833328
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2012-029-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:48Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2169f79ef16e2ab3fc056cdb377cb2048b9c9e6552ba111915ce4a4af6088535
+  source_sha256: ca22a2eac0b1e49c23ea2f3861183dba0982149188cfb59df0eb3ab83d8e48c3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,41 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:48Z'
+  checked_at: '2026-12-23T01:23:32Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 16/2012
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2012-029-S0.pdf)
+
+A empresa ARSxV Ponta Delgada – Cuidados de Saúde e Vida, SA, manifestou a intenção de desenvolver nos Açores, um projeto de investimento que pretende contribuir para a diversificação e consolidação da oferta de serviços de saúde, designadamente nas áreas de cuidados continuados e dos cuidados de longo prazo, na Ilha de São Miguel.
+
+Considerando que esta intenção de investimento se enquadra nos pressupostos definidos no Plano Regional da Saúde 2009-2013, e que a entrada em funcionamento de uma unidade de saúde e de apoio social com estas características, terá um efeito de arrastamento nas atividades económicas, contribuindo para o surgimento de novas atividades e serviços complementares, ao que acresce a criação de postos de trabalho qualificados.
+
+Considerando que importa ao Governo dos Açores continuar a proporcionar uma dinâmica de investimento que procure favorecer a concretização de projetos estratégicos e com interesse para o desenvolvimento económico e social da Região.
+
+Considerando que foi apresentada pela APIA, Agência para a Promoção do Investimento dos Açores, E.P.E., a proposta de decisão sobre o reconhecimento do referido projecto como PIR, através da Deliberação n.º 1/2012, de 31 de janeiro de 2012;
+
+Nos termos das alíneas d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e ao abrigo do disposto no n.º 1 do artigo 7.º do Decreto Regulamentar Regional n.º 6/2011/A, de 15 de fevereiro, o Conselho do Governo resolve:
+
+1. Reconhecer o projecto “ARSxV Ponta Delgada”, destinado a uma unidade de saúde e de apoio social, no Concelho de Ponta Delgada, Ilha de São Miguel, promovido pela empresa ARSxV Ponta Delgada – Cuidados de Saúde e Vida, SA, como Projeto de Interesse Regional (PIR).
+
+2. Determinar que o presente reconhecimento seja válido por um período de 180 dias, a contar da data da publicação da presente resolução.
+
+3. Determinar que caso se verifiquem alterações nos pressupostos iniciais do projecto apresentado junto da APIA, Agência para a Promoção do Investimento dos Açores, E.P.E., ou
+
+incumprimento por motivos imputáveis ao promotor, tal constituirá a revogação imediata do presente reconhecimento.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, nas Velas – São Jorge, em 7 de fevereiro de 2012. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '1364'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-046-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-046-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/39-2003-31161258
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/39-2003-31161258
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-046-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:57Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 6b89e142ed5a43149a8f42a1b62a0eea03ac15f2c6100e1f6dc48a3c7a1f36fe
+  source_sha256: 96a3bc1b207ea26e93dfe3389e1a74f2c267f8507d3820bf920745ae7ab3c4e1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -69,20 +70,67 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 7
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:57Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 39/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-046-S0.pdf)
+
+Considerando a necessidade de reorganização da urgência hospitalar no âmbito do Serviço Regional de Saúde, tendente a uma progressiva e permanente diferenciação de todos os profissionais intervenientes na emergência médica.
+
+Considerando que a reestruturação dos serviços de urgência nos Hospitais da Região, respondendo a uma exigência funcional e organizativa do Hospital, constitui um passo fundamental para uma melhoria efectiva e sustentada dos cuidados de saúde, e uma medida essencial para uma melhor e mais racional política de recursos humanos e para uma programação e planeamento adequados dos investimentos nesta área.
+
+Considerando as competências dos órgãos de governo próprio da Região em matéria de gestão hospitalar.
+
+Nos termos das alíneas a) e d) do n.º 2 do artigo 11.º do Decreto Regulamentar Regional n.º 12/90/A, de 20 de Março, com a redacção do Decreto Regulamentar Regional n.º 8//94/A, de 23 de Julho, e do Decreto Regulamentar Regional n.º 4/97/A, de 11 de Março, determino:
+
+###### Artigo 1.º — Serviço de urgência
+
+1 - O serviço de urgência é considerado serviço de acção médica hospitalar.
+
+2 - Os serviços de urgência são serviços multidisciplinares e multiprofissionais que têm como objectivo a prestação de cuidados de saúde em todas as situações enquadradas nas definições de urgência e emergência médicas.
+
+3 - Consideram-se situações de urgência e emergência médicas aquelas cuja gravidade, de acordo com critérios clínicos adequados, exijam uma intervenção médica imediata.
+
+###### Artigo 2.º — Director do serviço
+
+A nomeação, o provimento, o estatuto remuneratório e a competência do cargo de director do serviço de urgência obedecem ao disposto na lei para o cargo de director de serviço hospitalar.
+
+###### Artigo 3.º — Equipas do serviço de urgência
+
+1 - No serviço de urgência devem exercer funções médicos da carreira com competência, preferencialmente, em emergência médica.
+
+2 - As equipas de médicos do serviço de urgência devem ter uma constituição adequada ao movimento assistencial do serviço.
+
+###### Artigo 4.º — Regulamento interno
+
+O serviço de urgência deve ter regulamento interno que contemple o modelo global de funcionamento, a estrutura hierárquica do serviço e a constituição das respectivas equipas multidisciplinares e multiprofissionais.
+
+###### Artigo 5.º
+
+Articulação com outros organismos e serviços O serviço de urgência deve manter uma relação estreita com todos os organismos existentes de intervenção em situações de urgência ou emergência e com as estruturas do sistema de prestação de cuidados de saúde em estreita articulação com a estrutura interna de prestação de cuidados intensivos das diversas áreas clínicas do hospital por forma a garantir a continuidade e qualidade de cuidados de elevada diferenciação.
+
+###### Artigo 6.º — Instalação dos serviços de urgência
+
+1 - Os serviços de urgência criados pelo despacho normativo serão instalados à medida que os hospitais reúnam as condições humanas, técnicas e financeiras para tal.
+
+2 - Sem prejuízo do disposto no número anterior, os serviços de urgência deverão estar instalados no prazo de 12 meses a contar da entrada em vigor do presente despacho.
+
+###### Artigo 7.º — Entrada em vigor
+
+O presente despacho entra em vigor no dia seguinte ao da sua publicação.
+
+22 de Setembro de 2003. - O Secretário Regional dos Assuntos Sociais, Francisco Manuel Coelho Lopes Cabral.

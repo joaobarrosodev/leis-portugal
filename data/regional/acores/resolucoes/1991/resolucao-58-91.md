@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '330'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/58-1991-30934279
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/58-1991-30934279
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:51Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: b9173f6315b1fe37807fd33a1b2eb6aa222f8c50776dc872bc6770bb1479e87b
+  source_sha256: d79ec43cf717d1e4a045720074b324e589bd32ae72b371fa7bffeef2a78f8d1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:51Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 58/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-014-S0.pdf)
+
+Considerando o relevante interesse do Projecto Geotérmico, quer em termos de política energética, como também pelos seus efeitos induzidos para a economia dos Açores;
+
+Considerando, ainda, que a Geotermia é uma fonte de energia com elevado potencial na Região Autónoma dos Açores.
+
+Assim, ao abrigo do disposto no n.º 1 do artigo 8º do Decreto Legislativo Regional n.º 23/87/A, de 3 de Dezembro, o Governo resolve:
+
+Conceder um aval à SOGEO, SA, para contracção de um empréstimo intercalar junto do Banco Comercial dos Açores, EP, até ao limite de 500 000 0008, a ser utilizado por tranches e liquidado, integralmente, em 31 de Julho de 1991.
+
+Aprovada em Conselho, Horta, 12 de Março de 1991. - O Presidente do Governo, João Bosco Mota Amaral.

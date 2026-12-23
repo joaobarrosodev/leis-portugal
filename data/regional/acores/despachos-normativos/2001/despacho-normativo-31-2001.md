@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '538'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-030-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2001-030-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/31-2001-31062324
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/31-2001-31062324
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2001-030-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 5bd3e7fe8a4a947b2f9c19e02bd3baf23928ad23eb72cf0099280b27103137f4
+  source_sha256: b087835b456a7021156b47b61871ff3b6e5f71077b67892f81bfa233bdf1fa50
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,87 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:39Z'
+  checked_at: '2026-12-23T01:23:18Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 31/2001
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2001-030-S0.pdf)
+
+Por deliberação do Conselho Administrativo da Assembleia Legislativa Regional, na sua reunião de 9 de Julho de 2001, foi autorizada a transferência de verbas no Orçamento para o ano de 2001, que consta do mapa anexo.
+
+9 de Julho de 2001. - O Presidente da Assembleia Legis-lativa Regional dos Açores, Fernando Manuel! Machado Menezes.
+
+Reforços
+
+Dep. Cap.| Código Designação Inscrições Anulações
+
+(Contos) (Contos)
+
+DESPESA
+
+01 01.00.00 DESPESAS COM PESSOAL
+
+01.01.00 Remunerações certas e permanentes:
+
+01.01.01a)| Pessoal do quadros 8 000
+
+01.01.08 Representação 3 000
+
+01.01.11 Subsídio de férias e de Natal 10 000
+
+01.03.00 Segurança Social:
+
+01.03.04 Contribuições para a Segurança Social
+
+02.00.00 AQUISIÇÃO DE BENS E SERVIÇOS:
+
+02.02.00 Bens não duradouros:
+
+02.02.02 Combustíveis e lubrificantes
+
+02.03.00 Aquisição de serviços:
+
+02.03.02 Conservação de bens
+
+02.03.03 Locação de edifícios
+
+02.03.06 Comunicações
+
+02.03.09 Seguros
+
+02.03.10 Outros serviços 5 320
+
+04.00.00 TRANSFERÊNCIAS CORRENTES:
+
+04.01.00 Administrações públicas:
+
+04.01.03 Serviços autónomos: 17 000
+
+04.01.03a)| Caixa Geral de Aposentações
+
+06.00.00 OUTRAS DESPESAS CORRENTES:
+
+06.03.00 Diversos:
+
+06.03.00a)| Despesas com a comparticipação na cobertura dos trabalhos do Plenário da ALRA
+
+06.03.00b)| Apoio à actividade parlamentar
+
+07.00.00 AQUISIÇÃO DE BENS DE CAPITAL:
+
+07.01.00 Investimentos:
+
+07.01.01 Terrenos
+
+07.01.03 Edifícios 25 000

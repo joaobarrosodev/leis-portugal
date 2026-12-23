@@ -95,6 +95,10 @@ relationships:
   label: null
   source: null
 - type: cited_by
+  target: pt:dre:1124025203:por
+  label: null
+  source: null
+- type: cited_by
   target: pt:dre:1129893852:por
   label: null
   source: null
@@ -132,6 +136,10 @@ relationships:
   source: null
 - type: cited_by
   target: pt:dre:1200778176:por
+  label: null
+  source: null
+- type: cited_by
+  target: pt:dre:1205186875:por
   label: null
   source: null
 - type: cited_by

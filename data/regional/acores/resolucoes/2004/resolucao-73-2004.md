@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '906'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-025-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/73-2004-31189458
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/73-2004-31189458
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 059459cea9b412b76baa526f0207f4c9b2534dcbf9382fa11c552fd7b528297b
+  source_sha256: bae8a472d9a0a3136b9539bfb6ca7c40558fe01e31bfcf509721b053b61135fa
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:53Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 73/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-025-S0.pdf)
+
+Considerando o regime de cooperação técnica e financeira entre a administração regional e a administração local, previsto no Decreto Legislativo Regional n.º 32/2002/A, de 8 de Agosto;
+
+Considerando que os investimentos relativos à construção, reconstrução ou grande reparação de edifícios sede de juntas de freguesia podem ser objecto de cooperação financeira directa, nos termos da alínea f) do n.º 1 do artigo 4.º do Decreto Legislativo Regional n.º 32/2002/A, de 8 de Agosto;
+
+Considerando que os investimentos referidos no ponto anterior são da competência dos municípios, de acordo com o artigo 3.º do Decreto Legislativo Regional n.º 33/84/A, de 6 de Novembro, e que a cooperação financeira directa nesta área deverá ser exercida directamente com os municípios onde as sedes de juntas de freguesia se situam, nos termos da alínea d), do artigo 6.º do Decreto Legislativo Regional n.º 32/2002/A, de 8 de Agosto;
+
+O Governo Regional, nos termos dos artigos 13.º e 14.º do Decreto Legislativo Regional nº 32/2002/A, de 8 de Agosto, resolve:
+
+1. Aprovar a cooperação financeira directa relativamente às sedes de juntas de freguesia referidas no quadro constante no n.º 3 desta Resolução.
+
+2. Transferir para os respectivos municípios a verba aprovada, por Portaria da Secretária Regional Adjunta da Presidência, através do Programa 30 -
+
+- “Administração Regional e Local” - Projecto 30.2 -
+
+- “Cooperação com as Autarquias Locais” do Plano Anual da Região Autónoma dos Açores e após a celebração do contrato ARAAL entre a administração regional e a administração local, nos termos do n.º 2 do artigo 9.º do Decreto Legislativo Regional n.º 32//2002/A, de 8 de Agosto.
+
+3. Sedes de juntas de freguesia a comparticipar:
+
+M U N IC ÍP IO F R E G U E S IA C U S TO C O M P A R T IC IP A Ç Ã O H orta C astelo B ranco 77.897 € 38.949 €
+
+P onta D elgada S ete C idades 50.000 € 25.000 € V ila do P orto S ão P edro 60.000 € 30.000 € Lagoa C abouco 25.000 € 12.500 €
+
+T otal 212.89 7 € 106.44 9 €
+
+Aprovada em Conselho do Governo Regional, Ponta Delgada, 2 de Junho de 2004. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '482'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/119-1991-30951428
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/119-1991-30951428
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:31Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a951c0c9f9f44701e0fc7ed586563b48a7791c3c6b4d9104b9692bce5e0a0485
+  source_sha256: 0a92a566096633b13aaaf69ee540366718acf12ffb8c716b186065a97fd936d0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:31Z'
+  checked_at: '2026-12-23T01:22:58Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 119/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-025-S0.pdf)
+
+Considerando que deve ser possibilitado aos docentes a aquisição de outras qualificações para a docência;
+
+Considerando que aos docentes pertencentes aos quadros de nomeação definitiva que pretendam realizar a profissionalização em serviço ou a conclusão da licenciatura em ensino (estágio integrado) deve ser permitida a manutenção do lugar do quadro de origem;
+
+Assim, ao abrigo do artigo 229.º, n.º 1, alínea 9) da Constituição, determino o seguinte:
+
+- O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado.
+
+1-Os docentes do quadro de nomeação definitiva a concluir a licenciatura em ensino (estágio integrado) ou colocados, por concurso, como professores do quadro de nomeação provisória nos 2.º e 3.º ciclos do ensino básico ou no ensino secundário e a realizar a profissionalização em serviço podem, uns e outros, ser deslocados até às respectivas conclusões.
+
+2 - A deslocação prevista no presente despacho normativo será autorizada por ano escolar sendo a respectiva remuneração-base suportada pelo serviço de origem.
+
+31 de Maio de 1991. - O Secretário Regional da Educação e Cultura, Aurélio Henrique Silva Franco da Fonseca.

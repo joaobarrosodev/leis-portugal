@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '872'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-050-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-050-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/196-1995-30925777
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/196-1995-30925777
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-050-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: bf07460f7159a98172632231b9e556fba4e34108f96ac8c7aec7e586645f73f1
+  source_sha256: cfb32c6b717dc24740805d8e5257960148a894c4881c9cea3cdfaf9f286cb7f0
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,31 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:41Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 196/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-050-S1.pdf)
+
+Considerando que a dívida da Região para com a Caixa Geral de Depósitos, respeitante às bonificações relativas à concessão de crédito para habitação própria, bem como as condições do respectivo pagamento, foram fixadas por protocolo celebrado em 30 de Setembro do corrente ano;
+
+Considerando que o Governo Regional obteve já a competente autorização, por parte da Assembleia Legislativa Regional, para efectivar o acordado.
+
+Assim, nos termos da alínia 9) do n.º 1 do artigo 229.º da Constituição, o Governo resolve:
+
+1- Proceder à emissão de 12 milhões e 280 mil obrigações no valor nominal de 1000$, cada uma, com vista ao pagamento de uma divida de idêntico valor para com a Caixa Geral de Depósitos.
+
+2 - Mandatar a Secretária Regional das Finanças, Planeamento e Administração Pública para aprovar todos os actos e contratos necessários à efectivação do empréstimo.
+
+Aprovada em Conselho, Ponta Delgada, 7 de Dezembro de 1995. - O Presidente do Governo, Alberto Romão Madruga da Costa.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '1246'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-047-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-047-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/179-1999-31013789
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/179-1999-31013789
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-047-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:12Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f05cee9a56cb84f9c7bc5ed94df5a7a8e9187aa3ed7988ae9acf3f4fac02004a
+  source_sha256: 8cc9a991c4679d7b8c01b5cbe03d864c685bb88f5a6472fe01f867dcd22d2e07
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:12Z'
+  checked_at: '2026-12-23T01:23:14Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 179/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-047-S0.pdf)
+
+No âmbito da elaboração dos planos de ordenamento das orlas costeiras, torna-se necessário proceder ao estudo de um conjunto de situações que carecem de intervenção a curto e médio prazo, no sentido do seu reordenamento e/ou protecção de bens e pessoas, ultimamente afectadas com maior frequência por acção invasora ou abrasiva.
+
+Entre esses casos estão as situações mais conhecidas de Calhetas, Bandejo e Mosteiros, em São Miguel, e Degredo, em Santa Cruz da Graciosa, para além de outras localidades confinantes com a orla marítima.
+
+Encontram-se neste momento em elaboração os Planos de Ordenamento Costeiro do Sul e Norte de São Miguel, de parte das ilhas Terceira e São Jorge, bem como os projectos para obras de protecção na orla marítima de São Roque, no concelho de Ponta Delgada, e da Atalhada e Relvinha, no concelho de Lagoa.
+
+Assim, nos termos das alíneas 1) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1- Criar um Grupo de Trabalho com o objectivo de, no âmbito dos Planos de Ordenamento das Orlas Costeiras, proceder ao levantamento e estudo das situações de localidades na orla costeira que carecem de intervenção a curto e médio prazo, no sentido do seu reordenamento e/ou protecção de bens e pessoas afectadas, por acção invasora ou abrasiva.
+
+2- O Grupo de Trabalho tem a seguinte constituição:
+
+a) Director Regional do Ambiente, que coordenará;
+
+b) Director Regional das Pescas;
+
+c) Director Regional da Habitação;
+
+o) Director Regional das Obras Públicas e Transportes Terrestres.
+
+3- No prazo de 90 dias, a contar da publicação da presente resolução, o Grupo de Trabalho deverá apresentar um relatório com as conclusões do estudo, indicando, nomeadamente, as situações detectadas e apresentando propostas sobre as intervenções a efectuar, com o respectivo calendário em função das prioridades.
+
+Aprovada em Conselho do Governo, Santa Cruz da Graciosa, 4 de Novembro de 1999.- O Presidente do Governo, Carlos Manuel! Martins do Vale César.

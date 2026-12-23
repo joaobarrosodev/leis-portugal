@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '452'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/272-1987-30965582
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/272-1987-30965582
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:42Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: f4b60d08e2d130933c0d67767c3cdd6be38247ae88368cc37db134af19e63ecd
+  source_sha256: e8b958b265ced80d38605995ceadbe63d64f7237751472cd58b1b3155245129a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:42Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 272/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-035-S0.pdf)
+
+Tendo TUNAPESCA - União dos Armadores Açorianos de Pesca do Atum, S.A., com sede no Pico, se candidatado aos apoios financeiros previstos no Decreto Regional 18/81/A de 27 de Outubro, pela construção de duas embarcações de pesca com 31 metros de comprimento cada, e, considerando que:
+
+- Os projectos de investimento podem ser considerados de interesse paraa reconversão da frota pesqueira industrial da Região integrando-se nos objectivos definidos no Plano a Médio Prazo 85/88 para o sector;
+
+- Estão verificadas as condições e preenchidos os requesitos estabelecidos nos artigos 3º. a 52. do Decreto Regional nº. 18/81/A. de 27 de Outubro
+
+- Os projectos estão conforme com todas as orientações e respeitam todos os limites estabelecidos naquele diploma e, ainda no Decreto Regulamentar Regional nº. 7/82/A de 4 de Março;
+
+- Os projectos fazem parte do conjunto de projectos apresentados à Comissão das Comunidades para candidatura aos apoios financeiros previstos no regulamento (CEE) nº. 4028/86.
+
+O Governo resolve:
+
+1. Atribuir um subsídio a fundo perdido no montante global de 31.000.000$00 (trintae um milhões de escudos) por cada embarcação.
+
+2. Proceder à compensação de juros da operação de crédito bancário no montante de 49.772.800$00 (quarenta e nove milhões, setecentos e Setenta e dois mil, oitocentos escudos) por cada embarcação;
+
+3. Que o valor dos subsídios sejam pagos em três prestações, de 20%, 50% e 30%, respectivamente no inicio, a meio e no final da construção de cada uma das embarcações;
+
+4. Que, na hipótese dos Projectos em questão virem a ser aprovados pela Comissão das Comunidades ao abrigo do Regulamento (CEE) nº. 4028/86 e consequentemente beneficiarem do subsídio concedido pelo FEOGA, o montante de subsídio a fundo perdido a atribuir pela Região não ultrapasse 10% do custo total do Investimento; que, no caso do subsídio já entregue ser superior aquele valor, ficará o beneficiário obrigado a reembolsar a importância correspondente à diferença verificada.
+
+5. Que na ocorrência da circunstância prevista no número anterior, o montante de crédito susceptível de compensação de juros não poderá ultrapassar o valor correspondente à diferença entre o custo total do Investimento por um lado, e por outro, a soma dos subsídios atribuídos.
+
+Aprovada em Conselho, Ponta Delgada, 27 de Agosto de 1987 - O Presidente do Governo - João Bosco Mota Amaral.

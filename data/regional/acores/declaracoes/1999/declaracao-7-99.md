@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '103'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-11-12).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/declaracao/7-1999-31013796
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/declaracao/7-1999-31013796
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-11-12T19:04:53Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 347d29c80c151deb03b202701fab471820e577d90392822458304febb2ac177d
+  source_sha256: dd256f54a0508c2506ebb1227d308218d4d9304e47e681b51cf6364d2b533fb4
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,83 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-11-12T19:04:53Z'
+  checked_at: '2026-12-23T01:23:12Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Declaração n.º 7/99
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1999-004-S0.pdf)
+
+O Despacho Normativo n.º 23/99, de 21 de Janeiro, que aprova as regras e os princípios que regem a formação profissional no Serviço Regional de Saúde, e publicado no Jornal Oficial, | série, n.º.3, de 21 de Janeiro de 1998, omitiu por lapso o
+
+Mapa Resumo dos Encargos com a Formação Profissional.
+
+Assim, publica-se agora o referido mapa:
+
+Mapa resumo dos encargos com a formação profissional
+
+Encargos com a Formação Profissional |
+
+Interna
+
+Externa
+
+Total
+
+1 Formandos
+
+1.2 Transportes
+
+1.3 Ajudas de Custo
+
+1.1 Inscrições
+
+1.4 Alojamentos Ê
+
+1.5 Vencimentos
+
+1.6 Subsídio de Refeição
+
+Sub-Total
+
+1.7 Encargos Obrigatórios
+
+2 Substituição dos Formandos
+
+2.1 Encargos Adicionais
+
+2.2 Subsídio de Refeição
+
+Sub-Total
+
+3 Formadores
+
+3.1 Honorários
+
+3.2 Transportes
+
+3.3 Ajudas de Custo
+
+3.4 Alimentação
+
+3.5 Alojamento O
+
+3.6 Encargos Obrigatórios O
+
+O O E
+
+Total] To Toi
+
+Co-Financiamento pelo 2 2 O O Total Final (Tota-FSE))... TT To
+
+22 de Janeiro de 1999. - O Subsecretário Regional Adjunto para a Saúde, Vitor Carneiro.

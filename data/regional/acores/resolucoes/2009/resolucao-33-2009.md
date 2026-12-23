@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '156'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2009-019-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/33-2009-31591912
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/33-2009-31591912
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2009-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4a3faafabdea98765cf1e0f2b5c66f9dcb9b5177210d44e72cbed1b85c496047
+  source_sha256: 7b8b7723673bfd90163e18b970acb971368028b4e6ee2323b871cb2ee58bd8e9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,47 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:04Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 33/2009
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2009-019-S0.pdf)
+
+Considerando que Secretaria Regional da Ciência, Tecnologia e Equipamentos (SRCTE) é o departamento do Governo Regional que propõe e executa a política regional no sector dos transportes terrestres;
+
+Considerando que a SRCTE já concluiu o Estudo sobre o novo sistema de transporte colectivo regular de passageiros a implementar na ilha das Flores;
+
+Considerando que estão a ser ultimadas as peças do concurso público internacional para a prestação de serviços de transporte público colectivo regular de passageiros, na ilha das Flores;
+
+Considerando que a Administração deve, sempre que possível, adoptar procedimentos que garantam a celeridade, a economia e a eficiência das suas decisões, em ordem a prosseguir eficazmente a realização do interesse público.
+
+Assim, nos termos das alíneas a), d) e e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, do artigo 35.º e seguintes do Código do Procedimento Administrativo, aprovado pelo Decreto-Lei n.º 442/91, de 15 de Novembro, na redacção dada pelo Decreto-Lei n.º 6/96, de 31 de Janeiro, da alínea e) do n.º 1 e do n.º 2 do artigo 18.º do Decreto Legislativo Regional n.º 30/2007/A, de 27 de Dezembro, da alínea a) do n.º 1 do artigo 17.º do Decreto Regulamentar Regional n.º 1/2008/A, de 28 de Janeiro, mantido em vigor por força do disposto no n.º 1 do artigo 15.º da Lei n.º 79/98, de 24 de Novembro, da alínea b) do n.º 1 e da alínea e) do n.º 2 do artigo 16.º, do artigo 20.º, do n.º 2 do artigo 40.º, do n.º 1 do artigo 67.º e dos n.ºs 1 e 3 do artigo 109.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro, o Governo Regional resolve o seguinte:
+
+1. Delegar no Secretário Regional da Ciência, Tecnologia e Equipamentos as competências para:
+
+a) Autorizar o lançamento do concurso público internacional para a prestação de serviços de transporte público colectivo regular de passageiros, na ilha das Flores;
+
+b) Aprovar as peças do procedimento e designar o jurí do procedimento;
+
+c) Proceder à adjudicação e autorizar a correspondente despesa, independentemente do seu valor;
+
+d) Aprovar a minuta do contrato a celebrar e nele outorgar em representação da Região;
+
+e) Praticar todos os demais actos que, nos termos da lei, no âmbito deste concurso, incumbam à entidade competente para a decisão de contratar.
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 16 de Janeiro de 2009.
+
+- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

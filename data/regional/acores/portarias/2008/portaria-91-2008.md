@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '4126'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-229-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-229-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/91-2008-31562546
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/91-2008-31562546
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-229-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:29Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e07c6ac81fc38da309a24b0612e96a5ef6cdee3706bfc04f8f3925617d98e078
+  source_sha256: a12dcafc9521f470ce69bb4340b1c0a03208831e10ded721a5caae57c53dff8a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:29Z'
+  checked_at: '2026-12-23T01:23:27Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 91/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-229-S0.pdf)
+
+Considerando que o local abrangido pelo projecto do empreendimento turístico "Aldeia da Urze" se encontra classificado no Plano de Ordenamento da Orla Costeira (POOC) da Ilha de São Jorge, aprovado pelo Decreto Regulamentar Regional n.º 24/2005/A, de 26 de Outubro, em Uso Florestal, nas Outras Áreas Naturais e Culturais e assinalado igualmente como local indicado para a implementação de Meios Complementares de Alojamento Turístico;
+
+Considerando que, de acordo com a aplicação conjugada do n.º 8 do artigo 10.º com o artigo
+
+27.º, ambos do Regulamento do POOC, aprovado e constante em anexo ao referido Decreto Regulamentar Regional n.º 24/2005/A, nas Outras Áreas Naturais e Culturais não são permitidas novas construções, sendo apenas admitidas obras de conservação, de recuperação e de ampliação do edificado existente;
+
+Considerando que o n.º 9 do artigo 10.º do Regulamento do POOC, prevê expressamente que possa ser excepcionado esse regime, quando se verifiquem razões de relevante interesse público;
+
+Considerando que a "Aldeia da Urze" contribuirá para a diversificação das actividades económicas de São Jorge, incrementando o sector do turismo e aumentando substancialmente a oferta hoteleira disponível em São Jorge;
+
+Considerando que este empreendimento trará inquestionáveis benefícios à ilha de São Jorge em termos sociais e económicos, não só pela sua promoção e pela captação de fluxos turísticos, mas também por empregar um considerável número de pessoal qualificado na área de hotelaria e turismo, aumentando em consonância a correlação frutífera com os estabelecimentos de ensino e formação profissional existentes na ilha de São Jorge para as referidas áreas;
+
+Considerando que a "Aldeia da Urze" se compromete a respeitar os valores ambientais, naturais e culturais característicos de São Jorge, mostrando-se disponível em aliar o empreendimento a futuras redes de desenvolvimento turístico que integrem a ilha de São Jorge;
+
+Manda o Governo Regional, pelo Secretário Regional da Economia e pela Secretária Regional do Ambiente e do Mar, nos termos do n.º 9 do artigo 10.º do Regulamento do Plano de Ordenamento da Orla Costeira da Ilha de São Jorge, aprovado pelo Decreto Regulamentar Regional n.º 24/2005/A, de 26 de Outubro, o seguinte:
+
+- É reconhecido o relevante interesse público do empreendimento turístico "Aldeia da Urze", na freguesia da Urzelina, Concelho das Velas, para efeitos do disposto no n.º 9 do artigo
+
+10.º do Regulamento do Plano de Ordenamento da Orla Costeira da Ilha de São Jorge, aprovado pelo Decreto Regulamentar Regional n.º 24/2005/A, de 26 de Outubro.
+
+Secretarias Regionais da Economia e do Ambiente e do Mar.
+
+Assinada em 10 de Novembro de 2008.
+
+O Secretário Regional da Economia, Duarte José Botelho da Ponte. - A Secretária Regional do Ambiente e do Mar, Ana Paula Pereira Marques.

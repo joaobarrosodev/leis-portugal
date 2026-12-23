@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: 1137-1138
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-064-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-064-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-2014-31999654
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/29-2014-31999654
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-064-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:18Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e37159d21451a9501d82c136c286cd2b7c6f49665249ec4562849f73fc137f13
+  source_sha256: 9b05ebaccd84e480f6d2cc1f0b401d307c2ec024f30ad603f04e986c7a331ccf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +73,51 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:18Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 29/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-064-S0.pdf)
+
+Considerando que, nos termos conjugados do nº 1 com as alíneas a), b) e l) do n.º 2 do artigo
+
+4.º do Decreto Legislativo Regional n.º 17/2007/A, de 9 de julho, compete ao Governo Regional definir a política cinegética na Região, promover as medidas e ações necessárias à sua concretização, bem como estabelecer taxas relacionadas com a atividade cinegética e fixar ou reduzir, em condições especiais, os respetivos montantes;
+
+Considerando que os caçadores, enquanto membros da sociedade civil, têm intervenção direta na execução da política cinegética definida pelo Governo Regional;
+
+Considerando que o sucesso da implementação de medidas de sensibilização e formação dos caçadores em matéria de conservação ambiental, utilização racional dos recursos cinegéticos, adoção de medidas de segurança e de boas práticas no exercício da caça, depende da existência de movimentos associativos pró-ativos e representativos dos caçadores;
+
+Considerando que dos atuais cerca de 3950 caçadores com carta de caçador regional válida, não estarão filiados a uma associação ou clube de caçadores regional mais de 20%, sendo que em algumas ilhas essa filiação é ainda bastante reduzida e, no caso da ilha das Flores, inexistente;
+
+Considerando ainda que as taxas relativas à emissão de licenças de caça são fixadas por portaria conjunta dos membros do Governo Regional com competência em matéria cinegética e de finanças, nos termos do n.º 3 do artigo 51.º do Decreto Legislativo Regional n.º 17/2007/A, de 9 de julho;
+
+Assim, tendo por objetivo fomentar o associativismo dos caçadores na Região Autónoma dos Açores, enquanto instrumento fundamental à prossecução de uma gestão cinegética que se pretende sustentável e eficaz, nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, n.º 1 e alíneas a), b) e l) do n.º 2 do artigo 4.º do Decreto Legislativo Regional n.º 17/2007/A, de 9 de julho, e ainda o n.º 3 do artigo
+
+51.º do Decreto Regulamentar Regional n.º 4/2009/A, de 5 de maio, o Vice-Presidente do Governo Regional e o Secretário Regional dos Recursos Naturais determinam:
+
+###### Artigo 1.º
+
+É concedido um desconto de 20%, nas épocas venatórias de 2014/2015 e 2015/2016, sobre o valor da taxa devida pela emissão de licença inicial de caça, aos caçadores que comprovem a sua filiação a um movimento associativo regional legalmente constituído e em atividade na Região.
+
+###### Artigo 2.º
+
+A presente Portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Vice-Presidência do Governo Emprego e Competitividade Empresarial e Secretaria Regional dos Recursos Naturais.
+
+Assinada em 23 de maio de 2014.
+
+O Vice-Presidente do Governo, Sérgio Humberto Rocha de Ávila. - O Secretário Regional dos Recursos Naturais, Luís Nuno da Ponte Neto de Viveiros.

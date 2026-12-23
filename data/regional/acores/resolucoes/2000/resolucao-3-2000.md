@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '148'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2000-31055638
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2000-31055638
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:03:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: aab68a8a83a2d2c5cf12aeee78850056cb1a72a976ce930e09720b5d73d925d8
+  source_sha256: 29c70690c8c9f99eb6d677087b8f83cc807be209ba58af82b7c67c85299b22a6
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:03:43Z'
+  checked_at: '2026-12-23T01:23:15Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 3/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-004-S0.pdf)
+
+O Perímetro de Ordenamento Agrário da Lagoa, na ilha de São Miguel, criado pela Portaria n.º 17/92, de 30 de Abril, constitui um núcleo agrícola com elevado potencial;
+
+Pretende-se iniciar uma intervenção integrada de ordenamento agrário no mencionado POA, designadamente ao nível da infraestruturação viária, lançando-se a empreitada de construção e beneficiação dos caminhos agricolas CS 1 (Atrás dos Frades), CS 2 e CS 2.1 (Canada do Vulcão), com uma extensão total de 5,1 quilómetros.
+
+Assim, no uso dos poderes que lhe são conferidos pela alinea b) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, e ao abrigo das disposições conjugadas da alinea e) do n.º 1 do artigo 8.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, da alínea a) do n.º 2 do artigo 48.º, do artigo 60.º e do nº 1 do artigo 62.º do Decreto-Lei n.º 59/99, de 10 de Dezembro, e do n.º1 do artigo 4.º, do artigo 27.º e do n..º 1 do artigo 79.º do Decreto-Lei n.º 197/99, de 8 de Junho, o Governo Regional resolve o seguinte:
+
+1- Autorizar a abertura de um concurso público para arrematação da empreitada de construção e
+
+beneficiação dos caminhos agrícolas CS 1 (Atrás dos Frades), CS 2 e CS 2.1 (Canada do Vulcão), todos do
+
+Perímetro de Ordenamento Agrário da Lagoa, na ilha de São Miguel, pelo preço base de 101 000 0008 e um prazo de execução de duzentos e sessenta e quatro dias.
+
+Delegar no Secretário Regional da Agricultura, Pescas e Ambiente competências para aprovar 0 respectivo programa de concurso, caderno de encargos e aviso de abertura, bem como para a nomeação das
+
+comissões de abertura e de análise das propostas.
+
+Aprovada em Conselho do Governo, Ponta Delgada, 6 de Janeiro de 2000. - O Presidente do Governo, Carlos Manuel Martins do Vale César.

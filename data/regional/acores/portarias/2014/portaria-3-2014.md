@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '93'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-007-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2014-007-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-2014-31979543
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/3-2014-31979543
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2014-007-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:44:16Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 240b724479881904cb5b07656e45ce74fc3b665c3dcb3815c5c8a36d31764a0f
+  source_sha256: 482c15761b63ea52616cd6c535d9593932ea7893e7b6cf84e6b3118c5db49100
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,20 +72,53 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:44:16Z'
+  checked_at: '2026-12-23T01:23:35Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 3/2014
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2014-007-S0.pdf)
+
+Tendo em conta as condições climáticas anormais, nomeadamente a acentuada e persistente diminuição de precipitação que se verificou na Região Autónoma dos Açores durante o ano de 2013 e que tem provocou uma seca significativa dos solos agrícolas e a consequente quebra na produção das culturas forrageiras de Primavera / Verão;
+
+Considerando que a seca repercutiu-se no aumento da procura de quantidades suplementares de alimento forrageiro, destinado a assegurar as necessidades normais de alimentação dos efetivos pecuários, como forma de colmatar as dificuldades sentidas;
+
+Considerando que a este período de seca significativa precedeu um outono/inverno com condições atmosféricas bastante adversas, que se traduziram em insistentes e contínuos períodos de chuva, ventos fortes e baixa luminosidade, provocando também quebras anormais na produção forrageira e causando desequilíbrios na gestão das disponibilidades alimentares;
+
+Considerando a necessidade de reduzir os efeitos negativos desse acentuado desequilíbrio, provocado por um outono/inverno anormalmente chuvoso e uma primavera/verão significativamente seca, que diretamente afetou as disponibilidades alimentares armazenadas, criando uma perturbação significativa na alimentação do efetivo bovino e, consequentemente, numa quebra de produção nas fileiras agroalimentares do leite e da carne associadas à produção animal regional;
+
+Considerando, ainda, ser essencial evitar quebras de consequências significativas para o volume da produção da Região Autónoma dos Açores, quer em termos socioeconómicos, quer no que concerne, especificamente, à sanidade e bem-estar animal, é reforçado o mecanismo extraordinário de auxílio e compensação à importação de alimentos para animais, previsto na Portaria n.º 81/2013, de 15 de outubro, com a finalidade de garantir o apoio à sustentabilidade das explorações agropecuárias, bem como à proteção da produção agropecuária regional;
+
+Assim, ao abrigo da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, manda o Governo Regional dos Açores, pelo Secretário Regional dos Recursos Naturais, o seguinte:
+
+###### Artigo 1.º
+
+É alterado o n.º 1 e aditado um n.º 3 ao artigo 2.º da Portaria n.º 81/2013, de 15 de outubro, os quais ficam com a seguinte redação:
+
+“Artigo 2.º
+
+1 – É concedida uma ajuda destinada à importação de produtos destinados à alimentação do efetivo pecuário, no montante de 0,10 euros por quilograma, de luzerna, feno e palha na forma prensada, até ao montante máximo regional de 8 500 (oito mil e quinhentas) toneladas.
+
+3 – A distribuição, por ilhas, do remanescente do montante previsto no n.º 1, é efetuada de acordo com as necessidades demonstradas e comprovadas nos termos do artigo 6.º.”
+
+###### Artigo 2.º
+
+O presente diploma entra em vigor no dia seguinte à sua publicação, e produz os seus efeitos à data de produção de efeitos da Portaria n.º 81/2013, de 15 de outubro.
+
+Secretaria Regional dos Recursos Naturais.
+
+Assinada em 17 de janeiro de 2014.
+
+O Secretário Regional dos Recursos Naturais, Luís Nuno da Ponte Neto de Viveiros.

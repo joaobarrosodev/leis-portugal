@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '242'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1993-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-1993-30930457
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/40-1993-30930457
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1993-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:57:39Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 128313452715093c48f34e9dd697ab9e305e921c7c9afd6b1f92f55897916b24
+  source_sha256: 661618e7b1b0bfd80c065520cbc3c5ec76bb2d39d2699ccc046c64d879866326
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:57:39Z'
+  checked_at: '2026-12-23T01:23:01Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 40/93
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1993-014-S0.pdf)
+
+Considerando que as Associações de Bombeiros Voluntários da Região são instituições altruístas e humanitárias de reconhecido mérito e relevante interesse para as comunidades que servem;
+
+Considerando que é preocupação do Governo Regional facilitar a prossecução dos seus objectivos.
+
+Assim, no uso da faculdade conferida pelas alíneas h) e 0) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1- Comparticipar, no ano de 1993, através do Fundo Regional de Abastecimento, nos encargos com a aquisição de combustíveis, efectuada por cada Associação de Bombeiros Voluntários da Região.
+
+2- Osmontantes aconcedera cada Associação serão fixados, por despacho conjunto dos Secretários Regionais das Finanças, Planeamento e Administração Pública, da Saúde e Segurança Social, e da Juventude, Emprego, Comércio, Indústria e Energia, e terão como base a área geográfica, população e número de viaturas de cada Associação.
+
+3- As verbas correspondentes aos montantes referidos no número anterior serão pagas directamente, pelo Fundo Regional de Abastecimento, às entidades fornecedoras das Associações e por estas indicadas.
+
+4- Os fomecimentos serão efectuados, ao longo do ano, mediante guias de requisição, assinadas pelos respectivos presidentes, e posteriormente enviadas, com a factura dos fornecedores, ao Fundo Regional de Abastecimento, para efeitos de pagamento.
+
+Aprovada em Conselho, Horta, 24 de Março de 1993. - O Presidente do Governo, João Bosco Mota Amaral.

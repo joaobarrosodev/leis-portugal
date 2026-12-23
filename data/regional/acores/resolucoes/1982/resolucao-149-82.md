@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '393'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-044-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-044-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-1982-30998728
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/149-1982-30998728
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-044-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:02:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 15442b8b7c462b820e601735210c3efe771693c145c6459d154b05416ebb4a0d
+  source_sha256: d8204e405509f43369aaf034a9a8a6f8bd12f36a7669dac98f1fe0d31d79d21e
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:02:14Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 149/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-044-S0.pdf)
+
+A Associação Humanité-ia de Bombeiros Voluntários da Calheta — S. Jorge foi fundada em 13 de Novembro de
+
+Não obstante a sua juventude, esta associação tem dado provas de inegável valor na reaização dos fins altruístas para que foi criada, pelo que a sua actuação não se pode considerar qualitativamente minorizada devido a essa mesma juventude.
+
+Na "realidade, a Associação tem enviado os máximos esforços para, por vezés com risco da própria vida dos-seus elementos activos, prosseguir os-objectivos que sé propôs realizar e “Que estão compilados no “artigo "1º dos seus Estatutos.
+
+Assim sendo, considerando que a declaração de utilidade pública contribuirá para minimizar os encargos desta coleétividade, através de isenções fiscais e redução de certas taxas:
+
+Considerando. por outro lado, a importância da acção a desenvolver por esta Associação no âmbito do Serviço Regional. de Protecção Civil;
+
+Nos termos do disposto no Decreto-Lei nº 460/77, de 7 de Novembro e no Decreto-Lei nº 52/80, "de 26 de Março, o Govermo resolve:
+
+Declarar a Associação Humanitária dos Bombeiros Voluntários da Calheta — S. Jorge, com sede na vila dá Calheta, pessoa colectiva de utilidade pública.
+
+Aprováda em.Conselho, em 24 de Novembro de 1982. — O Presidente do Governo Regional, João. Bosco Mota Amaral.

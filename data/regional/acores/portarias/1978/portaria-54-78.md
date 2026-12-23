@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '285'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1978-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/54-1978-31008265
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/54-1978-31008265
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1978-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:59Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 50b1ba50fb0560e3e5ceee41e6109900a331d31465df455b09d776754e127f09
+  source_sha256: 47b39940e5760ad1a020a5a9aee99f52c31c4b6b9abba7c3816a2efece72a93f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:59Z'
+  checked_at: '2026-12-23T01:22:43Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 54/78
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1978-022-S0.pdf)
+
+Tendo em vista a necessidade de integrar a totalidade dos Serviços de Saúde no esquema da Organização Hospitalar da Região e, considerando que foi atribuída a idoneidade ao Hospital Concelhio da Ribeira Grande para assistência obstétrica.
+
+Atendendo a que pelo Decreto-Lei N.º 47677 de 5/5/67 o Instituto Maternal deixou de ter a orientação das maternidades; ,
+
+\* Usando das faculdades conferidas pelo Estatuto Provisório da Região Autónoma dos Açores — Decreto-Lei N.º318-B/76 de 30 de Abril, com as alterações introduzidas pelo Decreto-Lei N.º 427-D/76 de 1 de Junho, determino que: : :
+
+“1 — seja integrada no Hospital Concelhio da Ribeira Grande a Casa da Natividade daquela Vila;
+
+2-— o pessoal que trabalha na Casa da Natividade e que continua a pertencer ao Instituto Maternal, seja no entanto deslocado para o Hospital Concelhio da Ribeira Grande.
+
+3 — a presente Portaria entra em execução imediatamente após a sua publicação. .
+
+Secretaria Regional dos Assuntos Sociais, 6 de Julho de 1978. — O Secretário Regional dos Assuntos Sociais, Rui Manuel Miranda de Mesquita.
+
+teem e
+
+\=" ..|.eggkYX.XY[DVE:.

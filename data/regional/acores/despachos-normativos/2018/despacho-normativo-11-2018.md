@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: 2015-2015
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-079-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-079-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2018-115585577
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2018-115585577
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-079-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:19:23Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 53938d3870a1d6e57d5e3dad5451941a1a5f94907bd0878cf54f0d78b8b267a7
+  source_sha256: fe1dd4e1d910cc02f3190e6fb481531ed32512ff7337c3f4c459f720c353fd91
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,53 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:19:23Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 11/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-079-S0.pdf)
+
+Os preços dos combustíveis têm incidência no custo de vida das populações, razão pela qual o Governo Regional procura que sejam os mais baixos possíveis.
+
+Considerando as variações do preço do petróleo no mercado internacional, bem como a cotação do euro face ao dólar, justifica-se proceder a uma correção no preço máximo de venda ao público do fuelóleo para a produção de eletricidade.
+
+Assim, nos termos conjugados do artigo 3.º e 8.º do Decreto Legislativo Regional n.º 6/91/A, de 8 de março, do artigo 1.º da Portaria n.º 25/2018, de 23 de março, e do artigo 2.º do anexo à Resolução n.º 15 /2010, de 27 de janeiro, manda o Governo Regional, pelo Vice-Presidente do Governo Regional e pelos Secretários Regionais dos Transportes e Obras Públicas e da Energia, Ambiente e Turismo, o seguinte:
+
+1 - Fixar os seguintes preços máximos de venda ao público do fuelóleo para a produção de eletricidade, fornecido a granel nas instalações das companhias distribuidoras em cada ilha:
+
+a) São Miguel – 500,62 €/TM;
+
+b) Terceira – 529,55 €/TM;
+
+c) Pico – 607,85 €/TM;
+
+d) Faial – 593,76 €/TM.
+
+2 - Os preços agora fixados incluem Imposto sobre o Valor Acrescentado (IVA).
+
+3 - É revogado o Despacho Normativo n.º 8/2018, de 25 de maio.
+
+4 - O presente despacho normativo produz efeitos a partir do dia 1 de julho de 2018.
+
+20 de junho de 2018. - O Vice-Presidente do Governo Regional, . - A
+
+Sérgio Humberto Rocha de Ávila
+
+Secretária Regional dos Transportes e Obras Públicas, . - A
+
+Ana Rêgo-Costa Amorim da Cunha
+
+Secretária Regional da Energia, Ambiente e Turismo, .
+
+Marta Isabel Vieira Guerreiro

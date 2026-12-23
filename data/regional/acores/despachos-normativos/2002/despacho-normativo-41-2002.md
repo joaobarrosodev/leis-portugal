@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '931'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-033-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-033-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/41-2002-31098850
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/41-2002-31098850
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-033-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:50Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 2bfd2ad262063ff3e5edc7fa531d41ba0617c5fb2fd1ec401f1bdc17b91f7d3e
+  source_sha256: d9485d0fb6f640f7689925fc0b7091a6657f403c610d2b0d44a97355901eaffd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:50Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 41/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-033-S0.pdf)
+
+O Decreto Legislativo Regional n.º 14/98/A, de 4 de Agosto, prevê que o financiamento dos estabelecimentos de educação pré-escolar pertencentes a instituições particulares de solidariedade social, as instituições sem fins lucrativos e outras instituições particulares que prossigam actividades no domínio da educação e do ensino, é efectuado com base no custo por criança.
+
+O financiamento em causa destina-se a fazer face às despesas com a componente educativa, nos termos do n.º 3 do artigo 24.º do Estatuto dos Estabelecimentos de Educação Pré-Escolar, aprovado pelo Decreto Regulamentar Regional n.º 17/2001/A, de 29 de Novembro.
+
+Assim, ao abrigo do n.º 2 do artigo 24.º do Decreto Legislativo Regional n.º 14/98/A, de 4 de Agosto, determino:
+
+1. Ofinanciamento da componente educativa prestada pelos estabelecimentos de educação pré-escolar que tenham celebrado acordo de colaboração com a Direcção Regional da Educação, nos termos do n.º 3 do artigo 18.º do Decreto Legislativo Regional n.º 14//98/A, de 4 de Agosto, é fixado em € 100,00/mês.
+
+2. Ovalor referido no número anterior é devido por dez vezes em cada ano escolar.
+
+3. Ospagamentos são efectuados em quatro prestações trimestrais ou conforme seja acordado faces às disponibilidades orçamentais.
+
+4. O presente despacho normativo produz efeitos a partir do ano escolar de 2002/2003.
+
+31 de Julho de 2002. - O Secretário Regional da Educação e Cultura, José Gabriel do Alamo de Meneses.

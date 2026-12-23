@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: '291'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-017-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-017-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/31-2005-31246346
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/31-2005-31246346
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-017-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:02Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 961a0dcb6b46d2cbd8008327bf691e58a2d280c182c2f986289512e70b21b1f9
+  source_sha256: 2c06148d8fd496c09a8f042a7de05b3d11cf8f6c3e8f2a1ead8f59f933068bcd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -74,18 +75,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:02Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 31/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-017-S0.pdf)
+
+A Portaria n.º 20/89, de 18 de Abril, veio regular e uniformizar o regime de preços dos serviços de prevenção, praticados pelos piquetes dos corpos de bombeiros, aquando da descarga dos combustíveis transportados a granel nos diversos portos da Região Autónoma dos Açores, prevendo o seu artigo 2.º uma actualização da tabela de preços que lhe está anexa, com efeitos a partir de 1 de Janeiro de cada ano.
+
+Assim, nos termos do artigo 2.º da Portaria n.º 20/89, de 18 de Abril, conjugado com os disposto nos artigos 8.º, 11.º e
+
+12.º do Decreto Regulamentar Regional n.º 38-A/2004/A, de 11 de Dezembro, manda o Governo da Região Autónoma dos Açores, pelo Vice-Presidente do Governo Regional e pelos Secretários Regionais da Habitação e Equipamentos e da Economia, o seguinte:
+
+1.º - Os preços a praticar pelas Associações da Bombeiros, como remuneração pela comparência, nos portos da Região da Autónoma dos Açores, de piquetes de prevenção à descarga de combustíveis transportados a granel, são os constantes da tabela anexa à presente portaria.
+
+2.º - A presente portaria reporta os seus efeitos a 1 de Janeiro de 2005.
+
+Vice-Presidência e Secretarias Regionais da Habitação e Equipamentos e da Economia.
+
+Assinada em 18 de Março de 2005.
+
+Tabela de preços dos Serviços do Piquete de Bombeiros de Prevenção às Descargas de Combustível a Granel
+
+O Vice-Presidente do Governo Regional, Sérgio Humberto Rocha de Ávila. - O Secretário Regional da Habitação e Equipamentos, José António Vieira da Silva Contente. - O Secretário Regional da Economia, Duarte José Botelho da Ponte.
+
+Preço/hora ou fracção superior a 15 minutos (S/IVA) Dias úteis Sábados/Domingos/Feriados
+
+Períodos Períodos
+
+Diurno Nocturno Diurno Nocturno
+
+08H00/19H00 19H00/08H00 08H00/19H00 19H00/08H00 Líquidos 58,00  69,62  77,37  101,50 
+
+Gás/Petróleo
+
+Liquefeito GPL 75,44  90,56  100,57  132,02 

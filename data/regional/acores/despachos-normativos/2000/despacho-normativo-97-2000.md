@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '610'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-025-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2000-025-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/97-2000-31075675
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/97-2000-31075675
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2000-025-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:17:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 9c5a6c080ed6554e05493d64087d33caf7364330b703761a03d8565c06a559d2
+  source_sha256: 078298b9fcb6180a5336a526efaa24c0beaaffb8cf1538d042380ee240dff2b1
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,61 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:17:43Z'
+  checked_at: '2026-12-23T01:23:16Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 97/2000
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2000-025-S0.pdf)
+
+Nos termos do artigo 2.º do Decreto Legislativo Regional n.º 19-A/98/A, de 31 de Dezembro, do n.º 4 do artigo 4.º do Decreto Legislativo Regional n.º 29-A/96/A, de 3 de Dezembro, e do n.º 1 do artigo 7.º do Decreto Regutamentar Regional n.º 2-A/99/A, de 16 de Março, por proposta dos Secretários Regionais da Presidência para as Finanças e Planeamento e da tutela, determino a aprovação dos orçamentos para 1999 dos seguintes serviços de saúde:
+
+Estabelecimento
+
+Centro de Saúde de
+
+Praia da Vitória
+
+Centro de Saúde de
+
+Ponta Delgada
+
+Centro de Saúde de
+
+Vila do Porto
+
+Hospital da Horta
+
+Hospital de Santo
+
+Espírito de Angra do
+
+Heroísmo
+
+Fundos Próprios Fundos Alheios
+
+Receita Despesa
+
+Total
+
+-84 411
+
+148 353 105 031
+
+35 849 44 762
+
+-115 318 -B6 758
+
+193 706 204 906
+
+8 de Junho de 2000. — O Presidente do Governo, Carlos Manuel! Martins do Vale César.

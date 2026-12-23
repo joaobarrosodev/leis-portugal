@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '2028'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-110-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2008-110-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/48-2008-31523154
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/48-2008-31523154
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2008-110-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:43:25Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 61176234cc8558f12155fa911051b1bb950e574d767d26aa3cd87ec7f99e70ce
+  source_sha256: 7a1f36311423f7bd471a4731b1b77ff40eb0d37c4723b38e102da0074120be4b
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,43 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:43:25Z'
+  checked_at: '2026-12-23T01:23:26Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 48/2008
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2008-110-S0.pdf)
+
+Considerando que o ordenamento do espaço rural constitui uma prioridade essencial para o ordenamento do território da Região;
+
+Considerando que, no âmbito do ordenamento do espaço rural da ilha de São Miguel, a Portaria n.º 19/94, de 16 de Junho, criou o Perímetro de Ordenamento Agrário de Vila Franca do Campo, com uma área de 1.686 hectares, e a Portaria n.º 8/95, de 23 de Fevereiro, alterada pela Portaria n.º 25/96, de 16 de Maio, criou o Perímetro de Ordenamento Agrário de Maia/Fenais da Ajuda, com uma área de 4.300 hectares;
+
+Considerando a necessidade de continuar a promover o ordenamento agrário através da melhoria das acessibilidades, do abastecimento de água e da electrificação das explorações agrícolas, de modo a garantir o pleno aproveitamento dos solos com maiores potencialidades e a dinamizar processos de emparcelamento;
+
+Considerando que a proximidade geográfica dos dois Perímetros permite um estudo integrado de forma a potenciar um melhor aproveitamento das infra-estruturas construídas ou a construir, designadamente em matéria de recursos hídricos disponíveis, e fazer face a estrangulamentos estruturais que ainda persistem e condicionam a actividade agrícola, particularmente na zona do planalto central que interliga estes Perímetros.
+
+Assim, ao abrigo do disposto no artigo 16.º do Decreto Legislativo Regional n.º 7/86/A, de 25 de Fevereiro, manda o Governo Regional dos Açores, pelo Secretário Regional da Agricultura e Florestas, o seguinte:
+
+1 – Os Perímetros de Ordenamento Agrário de Vila Franca do Campo e de Maia/Fenais da Ajuda, conjuntamente com a área de 1.823 hectares que os interliga, passam a constituir um único Perímetro de Ordenamento Agrário, com a área total de 7.809 hectares, e a designar-se de Perímetro de Ordenamento Agrário da Zona Central da ilha de São Miguel, conforme planta em anexo.
+
+2 – Compete ao IROA, S.A promover todos os estudos definitivos e a elaboração dos projectos necessários ao novo Perímetro, com vista a assegurar de forma integrada operações de emparcelamento e implementação de infra-estruturas físicas como caminhos agrícolas, redes de abastecimento de água à pecuária e electrificação agrícola
+
+3 – Com a publicação desta Portaria são revogadas a Portaria n.º 19/94, de 16 de Julho, a Portaria n.º 8/95, de 23 de Fevereiro e a Portaria n.º 25/96, de 16 de Maio.
+
+Secretaria Regional da Agricultura e Florestas.
+
+Assinada em 5 de Junho de 2008.
+
+O Secretário Regional da Agricultura e Florestas, Noé Venceslau Pereira Rodrigues.
+
+Anexo

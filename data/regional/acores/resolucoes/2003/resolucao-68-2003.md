@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '815'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/68-2003-31148296
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/68-2003-31148296
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 97481d0f9ed734d35f0f3fe11660fe3daa5ebb791856b6cee97a615bb383e871
+  source_sha256: eece06353be5a77910102af1b72694e9f56d946590eaf4efcbac1c1a782735ff
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:40Z'
+  checked_at: '2026-12-23T01:23:20Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 68/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-023-S0.pdf)
+
+Considerando que o transporte terrestre de doentes em ambulância na Região Autónoma dos Açores é assegurado pelas Associações Humanitárias de Bombeiros Voluntários, mas comparticipado financeiramente pelo Governo Regional, através do Serviço Regional de Protecção Civil e Bombeiros dos Açores, nos termos do Regulamento do Serviço de Transporte de Doentes em Ambulâncias, aprovado pela Resolução n.º 250/97, de 27 de Novembro;
+
+Considerando que o acentuado crescimento do serviço de transporte de doentes em ambulância verificado nos concelhos de Ponta Delgada, Angra do Heroísmo e Ribeira Grande não se coaduna com o actual número de efectivos afectos a esse serviço, tornando-se, por isso, necessário e urgente reforçar o contigente existente.
+
+Assim, nos termos da alínea g) do n.º 1 do artigo 227.º da Constituição, e das alíneas a ) e z ) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+i) Aumentar o número de tripulantes de ambulância (TA´s) nas Associações Humanitárias de Bombeiros Voluntários de Ponta Delgada, Angra do Heroísmo e Ribeira Grande, respectivamente para 19, 15 e
+
+ii) Alterar a tabela constante do Anexo II do Regulamento do Serviço de Transporte de Doentes em Ambulâncias, aprovado Resolução n.º 250/97, de 27 de Novembro.
+
+iii) Republicar em anexo à presente resolução, a tabelareferida no número anterior.
+
+iv) A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Velas - São Jorge, 20 de Maio de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

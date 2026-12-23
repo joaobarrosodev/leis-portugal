@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '845'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-050-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-050-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/263-1995-30918334
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/263-1995-30918334
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-050-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:11:14Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: af24e1612654569d8a0fe37013a18537c10216bcc99d4f8ad3d9d9b9343753d0
+  source_sha256: 6ec1888b8880392b2e4bf91012a8e5fa3f2ed936080f5ab5b7be9012704764a3
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,107 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:11:14Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 263/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-050-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 11.º, do Decreto Regulamentar Regional n.º 2/95/A, de 6 de Fevereiro, autorizo a seguinte transferência de verbas no orçamento em vigor, da Secretaria Regional das Finanças, Planeamento e Administração
+
+Pública:
+
+eccnncercurnanchpomcanrcaa seo na nan anh o one nU CA AMAM ANNA ADA NNNAN UNA NNE ANDAM NUN ARM UN M O nn nana nn mma mm m a nham ma nim “1 UCrSs = = REFORÇOS ”
+
+“Ee 1 b C.E. N/A = DESIGNAÇÕES = ANULAÇÕES FP Gu. = = INSCRIÇÕESCI) ”
+
+Der annDao Dea CAN a No ARARUNA ARO RUA ANO UNEM NAU ANDA URNA NONATO AU A O MO NOM NANA am
+
+- = “
+
+- = . - “
+
+-\<3 = SECRETARIA REGIONAL DAS FINANÇAS, PLANEAMENTO E ADMINISTRAÇÃO PÚBLICA = ”
+
+- os = SERVIÇO REGIONAL DE ESTATISTICA DOS AÇORES - -
+
+- = - “
+
+- o! = SERVIÇO REGIONAL DE ESTATISTICA DOS AÇORES ”
+
+- = DESPESAS COM O PESSOAL: -
+
+- = REMUNERAÇÕES CERTAS E PERMANENTES: = .
+
+- = PESSOAL DOS QUADROS - 300 »
+
+- = PESSOAL CONTRATADO À PRAZO = 150 -
+
+- = SUBSIDIO DE REFEIÇÃO = 170
+
+- = AQUISIÇÃO DE BENS E SERVIÇOS CORRENTES: = - = MATERIA DE SECRETARIA = 2.
+
+\= OUTROS BENS DURADOUROS = z “
+
+\= BENS NÃO DURADOUROS: = ”
+
+- = ROUPAS E CALÇADO = 109 -
+
+- = CONSUMOS DE SECRETARIA = 100 »
+
+- = OUTROS BENS NÃO DURADOUROS a 2so -
+
+- = AQUISIÇÃO DE SERVIÇOS: - “
+
+- = ENCARGOS DAS INSTALAÇÕES - zo “
+
+- = CONSERVAÇÃO DE PENS a 100 -
+
+- = LOCAÇÃO DE EDIFICIOS - 13 -
+
+“ = CONUNICAÇÕES = 263 »
+
+- = OUTROS SERVIÇOS \< 200 -
+
+“ = - “
+
+- - = ”
+
+- a . .
+
+- = . “
+
+« - - -
+
+a - - -
+
+« = = “
+
+a = - “
+
+- = - -
+
+- = = -
+
+. = = ”
+
+. - = “
+
+- - = “
+
+- - -
+
+- TOTAL DA ALTERAÇÃO NR. 122 =
+
+13 de Novembro de 1995. - A Secretária Regional das Finanças, Planeamento e Administração Pública, Berta Maria Correia de Almeida de Melo Cabral.

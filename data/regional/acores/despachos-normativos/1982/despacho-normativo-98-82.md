@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '348'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-034-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1982-034-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/98-1982-30996931
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/98-1982-30996931
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1982-034-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:15:40Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 17fac61b4700970b4af337e1f20f94bdbc2de6e79b765f3df6731186d2e8dd82
+  source_sha256: 3d79fc6ef21152f06e7187e56cd8d5d357bfdb0076c128c6ab675f2901c6639f
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:15:40Z'
+  checked_at: '2026-12-23T01:22:47Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 98/82
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1982-034-S1.pdf)
+
+Ao abrigo da resolução nº:92/82 do Governa Regional dos Açores, de 14 de Julho de 1982 e nas termos do artº
+
+3º do Decreto Regulamentar Regional nº:23/77/A, de 4 de Agosto, são efectuadas as seguintes transferências de verbas na Orçamento da Secretaria Regional dos Transportes e Turismo em vigor:
+
+SECRETARIA REGIONAL DOS TRANSPORTES E TU-
+
+RISMO
+
+GABINETE DO SECRETÁRIO REGIONAL, GABINETE
+
+TÉCNICO E REPARTIÇÃO DOS SERVIÇOS ADMINIS-
+
+TRATIVOS
+
+Remunerações certas e permanentes:
+
+Pessoal fora do serviço aguardando aposentação
+
+Remunerações de Pessoal Diverso
+
+DIRECÇÃO REGIONAL DE TURISVO
+
+Bens duradouros
+
+Bens não duradouros — Outros
+
+Aquisição de serviços — Encargos das Instalações
+
+Secretarias Regionais das Finanças e dos Fransportes e Turismo, 14 de Julho de 1982. — O Secretário Regional das Finanças, Raul Gomes dos Santos. — O Secretário Regional dos Transportes e Turismo, Alberto Romão Madruga da Costa.

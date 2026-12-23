@@ -21,12 +21,13 @@ publication:
   series: I
   supplement: null
   pages: '932'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +46,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/79-2003-31148327
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/79-2003-31148327
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:41Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: d29b68cede1b1d34f64385e03dbb77790e535588dcb81f8271c14dd19e926713
+  source_sha256: a8003936d9f481f4b3d43d29236f558f2876acb705b2650f1bae04af6f4bd80c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +72,85 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:41Z'
+  checked_at: '2026-12-23T01:23:21Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 79/2003
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2003-028-S0.pdf)
+
+Nos termos do n.º 1 do artigo 7.º, em conjugação com o disposto nos artigos 17.º e seguintes, do Decreto Regulamentar Regional n.º 29/2000/A, de 13 de Setembro, sob proposta do Secretário Regional da Educação e Cultura, e mediante o parecer favorável da Comissão Regional do Mercado Social de Emprego, o Governo Regional resolve o seguinte:
+
+1. Atribuir à ALTERNATIVA – Associação Contra as Dependências, pessoa colectiva n.º 512042209,
+
+com sede na Rua Coronel Chaves, 42, freguesia de São Pedro, concelho da Ponta Delgada, à qual foi reconhecido o estatuto de empresa de inserção, no âmbito do Mercado Social de Emprego, um apoio financeiro no montante total de • 36 029, referente ao processo de inserção de três desempregados em situação de desfavorecimento face ao mercado de trabalho, descriminado da seguinte forma:
+
+- Apoio financeiro ao investimento
+
+. Montante não reembolsável – • 3 250,00 . Montante reembolsável – • 1 625,00, sob a forma de empréstimo, sem juros, por sete anos, incluindo dois de carência.
+
+- Apoio financeiro ao funcionamento
+
+. Comparticipação da remuneração decorrente do contrato de trabalho a termo certo -
+
+- • 31 154,04, sendo ajustado em cada ano civil ao valor do salário mínimo, com o acréscimo previsto para a Região.
+
+2. Atribuir à Santa Casa da Misericórdia de Praia da Vitória, pessoa colectiva n.º 512011168, com sede na Rua de Jesus, 26, concelho da Praia da Vitória, à qual foi reconhecido o estatuto de empresa de inserção, no âmbito do Mercado Social de Emprego, um apoio financeiro no montante total de • 87 974,19 referente ao processo de inserção de oito desempregados em situação de desfavorecimento face ao mercado de trabalho, descriminado da seguinte forma:
+
+- Apoio financeiro ao investimento
+
+. Montante não reembolsável – • 3 534,43 . Montante reembolsável – • 1 767,21, sob a forma de empréstimo, sem juros, por sete anos, incluindo dois de carência.
+
+- Apoio financeiro ao funcionamento
+
+. Comparticipação da remuneração decorrente do contrato de trabalho a termo certo -
+
+- • 82 672,56, sendo ajustado em cada ano civil ao valor do salário mínimo, com o acréscimo previsto para a Região.
+
+3. Atribuir ao Grupo Social de Santo Agostinho, pessoa colectiva n.º 512042144, com sede na Canada da Penha de França, 117, freguesia de São Pedro, concelho de Angra do Heroísmo, ao qual foi reconhecido o estatuto de empresa de inserção, no âmbito do Mercado Social de Emprego, um apoio financeiro, não reembolsável, no montante total de
+
+• 31 002,21 referente ao processo de inserção de três desempregados em situação de desfavorecimento face ao mercado de trabalho, descriminado da seguinte forma:
+
+- Apoio financeiro ao funcionamento
+
+. Comparticipação da remuneração decorrente do contrato de trabalho a termo certo -
+
+- • 31 002,21, sendo ajustado em cada ano civil ao valor do salário mínimo, com o acréscimo previsto para a Região.
+
+4. Atribuir à CRESAÇOR – Cooperativa Regional de Economia Solidária, CRL, pessoa colectiva n.º 512049718, com sede na Rua São João de Deus, freguesia de Fajã de Baixo, concelho de Ponta Delgada, à qual foi reconhecido o estatuto de empresa de inserção, no âmbito do Mercado Social de Emprego, um apoio financeiro no montante total de • 69 948,70 , referente ao processo de inserção de seis desempregados em situação de desfavorecimento face ao mercado de trabalho, descriminado da seguinte forma:
+
+- Apoio financeiro ao investimento
+
+. Montante não reembolsável – • 4 220,09 . Montante reembolsável – • 2 110,04, sob a forma de empréstimo, sem juros, por sete anos, incluindo dois de carência.
+
+- Apoio financeiro ao funcionamento
+
+. Comparticipação da remuneração decorrente do contrato de trabalho a termo certo -
+
+- • 63 618,57, sendo ajustado em cada ano civil ao valor do salário mínimo, com o acréscimo previsto para a Região.
+
+5. Atribuir à SOL NASCENTE – Associação Particular de Solidariedade Social, pessoa colectiva n.º 512 051 526, com sede na Rua Direita, 79, freguesia de Salga, concelho de Nordeste, à qual foi reconhecido o estatuto de empresa de inserção, no âmbito do Mercado Social de Emprego, um apoio financeiro no montante total de • 99 817,43, referente ao processo de inserção de seis desempregados em situação de desfavorecimento face ao mercado de trabalho, descriminado da seguinte forma:
+
+- Apoio financeiro ao investimento
+
+. Montante não reembolsável – • 24 799,41 . Montante reembolsável – • 12 399,70, sob a forma de empréstimo, sem juros, por sete anos, incluindo dois de carência.
+
+- Apoio financeiro ao funcionamento
+
+. Comparticipação da remuneração decorrente do contrato de trabalho a termo certo -
+
+- • 62 618,32, sendo ajustado em cada ano civil ao valor do salário mínimo, com o acréscimo previsto para a Região.
+
+6. Os apoios referidos nos números anteriores constituem encargo do orçamento privativo do Fundo Regional do Emprego.
+
+Aprovada em Conselho do Governo Regional, Angra do Heroísmo, 25 de Junho de 2003. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

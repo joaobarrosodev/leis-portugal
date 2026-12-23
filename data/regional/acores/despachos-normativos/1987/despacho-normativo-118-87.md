@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '380'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-026-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1987-026-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/118-1987-30964054
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/118-1987-30964054
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1987-026-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:13:55Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 03d446ba79e7185ae006755c9e477a332c0d219c33f71412ec9362953c9c15d9
+  source_sha256: a7c12161d17f84093c045e9aa17af760b5e275adf54caaf31835f3ed6af9f8cd
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,45 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:13:55Z'
+  checked_at: '2026-12-23T01:22:53Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 118/87
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1987-026-S0.pdf)
+
+Considerando que o conteúdo da Prova de conheci - mentos específicos previsto no ponto 2.2 do Programa das provas de conhecimentos para admissão a estágio que fazem parte do concurso para monitor de formação profissional de 22. classeaprovado pelo Despacho Normativo nº. 177/84 de 16 de Outubro não se coaduna como perfilexigido para os Monitores
+
+IM4DEJULHODLIS! nn ——————
+
+de Formação Profissional de 2%. classe - área de informática, determino o seguinte:
+
+1 - No recrutamento para a categoria de Monitor de Formação Profissional de 2º. classe - área de Informática, o ponto 2.2 do respectivo Programa das provas de conhecimentos para admissão a estágio aprovado pelo Despacho Normativo nº. 177/84 de 16 de Outubro é substituído pelo seguinte:
+
+2.2 Prova de conhecimentos específicos (seis horas) incluirá várias questões no âmbito das matérias enunciadas nas alíneas seguintes:
+
+a) Conhecimento de computadores
+
+Prova geral de conhecimentos sobre Hardware, Software e Sistemas operativos, memórias principal e auxiliar ; bibliotecas e ficheiros em disco
+
+b) Conhecimento de uma linguagem de
+
+programação
+
+Cobol, Básic, Pascal, RPGII ou outra
+
+c) Conhecimento de um processador de texto Word Star, Writting Assistant; Display Write 3 ou outro
+
+d) Conhecimento de um sistema operativo CPM/86, MS-DOS, Turbo DOS, Niros ou outro.
+
+- 4 de Maio de 1987 - O Secretário Regional da Administração Pública - António Manuel Goulart Lemos de Meneses - O Secretário Regional do Trabatho - Manuel Ribeiro Arruda.

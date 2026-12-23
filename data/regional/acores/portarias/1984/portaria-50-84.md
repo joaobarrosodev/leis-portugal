@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '394'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-027-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1984-027-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/50-1984-30983547
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/50-1984-30983547
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1984-027-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:41:22Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 035ae685b4e0b300d77b4d8725c5d2a32d2cd1b49c6613f0d36b7539dafabe68
+  source_sha256: 2449a4361631d702c3fe2c652fabee24c09e6db467ea5ec5b845eaf718ddaabc
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,77 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:41:22Z'
+  checked_at: '2026-12-23T01:22:49Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 50/84
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1984-027-S1.pdf)
+
+A fim de fazer face aos agravamentos de custos de produção verificados desde Agosto de 1983, data em que foi fixado o preço do feite e ainda com vista a suportar o próximo agravamento dos preços dos combustíveis, procedeu-se à revisão dos preços do leite à produção e, consequentemente, dos preços dos produtos derivados.
+
+Nestes termos, manda o Governo Regional dos Açores, pelos Secretários Regionais das Finanças, da Agricultura e Pescas e do Comércio e Indústria, ao abrigo da alínea d) do artº 229º da Constituição, o seguinte:
+
+1º — Os preços do leite a pagar à produção, na Região Autónoma dos Açores, a partir do dia 16 de Maio, são os seguintes, por litro de leite:
+
+Leite de classe A .. .. 25850
+
+Leite de classe B .. 23850
+
+Leite de classe C.... «.. 10$50
+
+Nas localidades onde não existe
+
+classificação oficial ............... 248450
+
+2º — Os preços fixados no número anterior entendem-se para o leite com 3,4% de teor butiroso, sujeito à valorização ou desvalorização de $25 por décimo de matéria gorda.
+
+3º — 1. Os preços a praticar na venda do leite comum, tratado e embalado e do leite pasteurizado são os seguintes por litro:
+
+adia E aa a aaa ai a O .
+
+TIPOS DE LEITE
+
+EMBALAGENS
+
+Colocado nos estabelecimentos de retalho ou
+
+nas localidades -
+
+à disposição dos
+
+distribuidores
+
+Venda ao público
+
+nos estabelecimentos
+
+Venda ao domicílio
+
+2. Nas vendas para entrega à porta da fábrica, destinadas ao consumo nas localidades em que o fabricante embalador não possua serviço de distribuição ao retalhista será deduzida a importância de $80.
+
+4º — As entidades embaladoras beneficiarão de um subsídio de 4$00, a pagar pelo Fundo Regional de Abastecimento, por litro de leite comum, tratato e embalado, e de leite pasteurizado, vendido para consumo na Região.
+
+5º — O preço máximo de venda ao público de leite cru integral, sem pré-tratamento, nas fábricas, postos de recolha ou outros locais de venda, é de 28$50.
+
+6º — As fábricas, cooperativas e restantes fabricantes de lacticínios pagarão ao Fundo Regional de Abastecimento, até ao dia 15 de cada mês, a taxa de $80 por litro de leite recebido e transformado no mês anterior.
+
+7º — Fica revogada a Portaria nº 68/83, de 20 de Setembro.
+
+8º — Esta Portaria entra imediatamente em vigor.
+
+Secretarias Regionais das Finanças, da Agricultura e Pescas e do Comércio e Indústria, aos 5 de Junho de 1984. — O Secretário Regional das Finanças, Álvaro
+
+Cordeiro Dâmaso. — O Secretário Regional da Agricultura e Pescas, Adolfo Ribeiro Lima. — O Secretário
+
+Regional do Comércio e Indústria, Américo Natalino de Viveiros.

@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '544'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-033-S1.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1994-033-S1.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/102-1994-30925827
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/102-1994-30925827
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1994-033-S1.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:43Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 17356578e8d65b57a7590bd9145d062c689c817695d1490fb39ce188d0cfb985
+  source_sha256: a920851e40fbea1c7e7eadefb7a3d797ff46508dcac6056a0eabe6c9df17739a
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:43Z'
+  checked_at: '2026-12-23T01:23:03Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 102/94
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1994-033-S1.pdf)
+
+Os participantes na medida 2 - Formação profissional pré--qualificante, das medidas especiais de fomento do emprego (MEFE), criadas pela Resolução n.º 125/93, de 11 de Novembro, têm direito a uma bolsa de formação.
+
+As acções desenvolvidas no âmbito da referida medida são co-financiadas pelo Fundo Social Europeu, pelo que o valor da bolsa de formação terá de ser alterado tendo em conta os valores máximos das bolsas fixados na nova regulamentação da vertente Fundo Social Europeu do Quadro Comunitário de Apoio para 1994-1999.
+
+Assim, ao abrigo do disposto nas alíneas 6) e ?) do n.º 4 do artigo 2.º e no artigo 19.º do Decreto Regional n.º 16/82/A, de 9 de Agosto, e tendo em conta o disposto no artigo 2.º do Decreto Legislativo Regional n.º 5/88/A, de 11 de Março, o Governo resolve:
+
+1- On.º5 da Resolução n.º 125/93, de 11 de Novembro, passa a ter a seguinte redacção:
+
+a)...
+
+b) Bolsa de formação de montante equivalente a 50% do valor mais elevado da remuneração
+
+mínima garantida por lei, no âmbito da medida
+
+2- Apresente resoluçãoentra imediatamente em vigor.
+
+Aprovada em Conselho, Calheta, São Jorge, 20 de Julho
+
+de 1994. - O Presidente do Governo, em Exercício, António Manuel Goulart Lemos de Menezes.

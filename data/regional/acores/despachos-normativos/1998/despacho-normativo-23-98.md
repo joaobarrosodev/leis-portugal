@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '84'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1998-004-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-1998-31010333
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-1998-31010333
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1998-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:34Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ac718d882b96e4292ac81736f8807bbcba099f6b9a932b18896650df848516d3
+  source_sha256: cf78bf61c711e57f95b52d86ac9745243098ba7d0fd247fd61c6d4e254f8caee
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,97 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:34Z'
+  checked_at: '2026-12-23T01:23:10Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 23/98
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1998-004-S0.pdf)
+
+Ao abrigo do disposto no n.º 2, do artigo 12.º do Decreto Regulamentar Regional n.º 13-A/97/A, de 22 de Julho e por proposta do Secretário Regional da tutela, autorizo a seguinte transferência de verbas no orçamento em vigor da Secretaria Regional da Economia:
+
+O O 0 O O O 3 0 0 0
+
+“DC DS - REFORÇOS ”
+
+“E A ID CE. NA = DESIGNAÇÕES ANULAÇÕES a “PP. uu. = INSCRIÇÕESCI) ”
+
+O A 0 O O 6 0 6 A O 4
+
+os SECRETARIA REGIONAL DA ECONOMIA
+
+o1 GABINETE DO SECRETÁRIO
+
+ot CENTRO COMUM DO GABINETE DO SECRETÁRIO DESPESAS COM O PESSOAL:
+
+REMUNERAÇÕES CERTAS E PERMANENTES:
+
+PESSOAL DOS QUADROS
+
+PESSOAL EM QUALQUER OUTRA SITUAÇÃO
+
+so
+
+»
+
+o
+
+DESPESAS DO PLANO
+
+SISTEMAS DE INCENTIVOS AQ TURISMO
+
+[o SISTEMAS DE APOIO AO INVESTIMENTO PRIVADO OUTRAS DESPESAS CORRENTES:
+
+DIVERSAS
+
+TRANSFERENCIAS DE CAPITAL:
+
+SOCIEDADES E QUASE SOCIEDADES NÃO FINANCEIRAS:
+
+EMPRESAS PUBLICAS, EQUIPARADAS OU PARTICIPADAS EMPRESAS PRIVADAS
+
+FAMILIAS:
+
+EMPRESAS INDIVIDUAIS
+
+ACTIVOS FINANCEIROS:
+
+OUTROS SECTORES
+
+3 800
+
+1 209
+
+101 900
+
+FEPREEEEFE
+
+92 000
+
+SS8S888S8R
+
+asse8208888
+
+198 900
+
+DONDE EBD DA
+
+ERES RN
+
+MEXLESEXEFEAESAEKICRRSSASASRA SAR re xt
+
+- TOTAL DA ALTERAÇÃO NR. 064 = 198 940 198 940
+
+A O 0 O 0-6 O 0 0 00-00 0 0 0 0 0 O O O 0 2 0 09 009.60 0-0409 0 0-0 00-00 0 0 60 0 E 2.60 6 6 0 0 14 0
+
+15 de Dezembro de 1997. - O Secretário Regional da Presidência para as Finanças e Planeamento, Roberto de Sousa Rocha Amaral.

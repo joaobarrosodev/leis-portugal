@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '930'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-049-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1991-049-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/228-1991-30944667
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/228-1991-30944667
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1991-049-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:59:04Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 72c6312c14f2698da1db5b929f582e35c1727015ea996c9b3e1b5a6a0ebbe8c9
+  source_sha256: 185df70d5dffe5ba047330c72e724ee257bbfa93d53bb2f6d3c743c76fb4b93c
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:59:04Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 228/91
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1991-049-S0.pdf)
+
+Considerando que a Região Autónoma dos Açores é proprietária de uma parcela de terreno, com a área de 20300m2, sita à freguesia de São Pedro, concelho de Ponta Delgada, ilha de São Miguel, a qual integra o domínio privado da mesma Região;
+
+Considerando, por outro lado, o importante papel desempenhado pela Associação Humanitária dos Bombeiros Voluntários de Ponta Delgada e a necessidade de construção de um novo quartel;
+
+Considerando, finalmente, que tal necessidade, há muito sentida, constituiu o fundamento da cedência, pelo Instituto Regulador e Orientador dos Mercados Agrícolas, à Região, da referida parcela.
+
+Assim, no uso da faculdade conferida pela alínea 4) do artigo 56º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo resolve:
+
+1 - Ceder, a título definitivo e gratuito, à Associação Humanitária dos Bombeiros Voluntários de Ponta Delgada a parcela de terreno com a área de 20300m2, desanexada da parcela B do imóvel sito à fregueisa de São Pedro, concelho de Ponta Delgada, inscrito na matriz predial rústica sob o
+
+artigo n.º 1 secção b, denominado “Laranjeiras”, e descrita na Conservatória do Registo Predial de Ponta Delgada sob o nº 1025/São Pedro.
+
+2 - A parcela de terreno agora cedida destina-se, exclusivamente, à construção do novo quartel.
+
+3- A propriedade da parcela objecto da cedância reverterá para a Região, caso seja desrespeitado o disposto no número anterior.
+
+4- O auto de cessão, a elaborar pelos serviços competentes da Secretaria Regional das Finanças e Planeamento, constituirá título suficiente para a realização dos necessários registos.
+
+Aprovada em Conselho, Angra do Heroísmo, 20 de Novembro de 1991. - O Presidente do Govemo, João Bosco Mota Amaral.

@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '1012'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/89-1988-30939161
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/89-1988-30939161
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c291580969f25de58fe10848bad2895f73490ee06c8aecf150577d39912a6311
+  source_sha256: 99d32fee09b4402b6f3167663d910b72d8ab1d3ea63a44828dd652a4a91216db
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,29 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:24Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 89/88
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1988-051-S2.pdf)
+
+O mecanismo fundamental do regime de actualização de rendas de prédios urbanos destinados a fins não habitacionais estabelecido pelo Decreto legislativo Regional nº. 26/86/A, de 25 de Novembro, consiste na aplicação de um coeficiente a fixar anualmente pelo Governo Regional.
+
+Assim, em conformidade com c disposto no nº.
+
+1 do artigo 22. daquele diploma, manda o Governo da Região Autónoma dos Açores, pelos Secretários
+
+Regionais das Finanças e Planeamento, da Economia, e da Habitação e Obras Públicas, que o coeficiente de actualização das rendas dos contratos de arrendamento não rural para fins não habitacionais na Região Autónoma dos Açores, seja de 1,075, para vigorar durante o ano civil de 1989.
+
+20 de Dezembro de 1988. O, Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. O Secretário Regional da Economia, Alvaro Cordeiro Dâmaso. O Secretário Regional da Habitasão e Obras Públicas, Américo Natalino Viveiros.

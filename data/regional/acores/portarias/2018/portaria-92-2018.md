@@ -24,12 +24,13 @@ publication:
   series: I
   supplement: null
   pages: 2192-2192
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-096-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: unknown
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2018-096-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -48,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/92-2018-115798476
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/92-2018-115798476
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2018-096-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:45:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 89e71131cb678a881e79400659d30a7c8be7904baad033d6e8527978608d8d9f
+  source_sha256: ef17c798b103f197f58d8444f989d40cde146fc107c6ccec5241835b78e850cf
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,20 +73,53 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 2
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:45:06Z'
+  checked_at: '2026-12-23T01:23:38Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Portaria n.º 92/2018
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2018-096-S0.pdf)
+
+Considerando que, nos termos conjugados do nº 1 com as alíneas a), b), i) e l) do n.º 2 do artigo 4.º do Decreto Legislativo Regional n.º 3/2018/A, de 22 de fevereiro, compete ao Governo Regional definir a política cinegética na Região, promover as medidas e ações necessárias à sua concretização, bem como estabelecer taxas relacionadas com a atividade cinegética e fixar ou reduzir, em condições especiais, os respetivos montantes;
+
+Considerando que os caçadores e as associações de caçadores, enquanto membros da sociedade civil, têm intervenção direta na execução da política cinegética definida pelo Governo Regional;
+
+Considerando que o sucesso da implementação de medidas de sensibilização e formação dos caçadores em matéria de conservação ambiental, utilização racional dos recursos cinegéticos, adoção de medidas de segurança e de boas práticas no exercício da caça, depende da existência de movimentos associativos pró-ativos e representativos dos caçadores;
+
+Considerando que muitos dos atuais caçadores com carta de caçador regional válida, não estarão filiados a uma associação ou clube de caçadores regional, sendo que em algumas ilhas essa filiação é ainda bastante reduzida;
+
+Considerando que na sequência da publicação da Portaria n.º 29/2014, de 30 de maio, cinco Associações de Caçadores reativaram a sua atividade, nas respetivas ilhas;
+
+Considerando que as taxas relativas à emissão de licenças de caça são fixadas por portaria conjunta dos membros do Governo Regional com competência em matéria cinegética e de finanças, nos termos do n.º 3 do artigo 16.º do Decreto Legislativo Regional n.º 3/2018/A, de 22 de fevereiro;
+
+Assim, tendo por objetivo fomentar e reforçar o associativismo dos caçadores na Região Autónoma dos Açores, enquanto instrumento fundamental à prossecução de uma gestão cinegética que se pretende sustentável e eficaz, nos termos da alínea d) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, n.º 1 e alíneas a), b), i) e l) do n.º 2 do artigo 4.º do Decreto Legislativo Regional n.º 3/2018/A, de 22 de fevereiro, o Vice-Presidente do Governo Regional e o Secretário Regional da Agricultura e Florestas determinam:
+
+###### Artigo 1.º
+
+É concedido um desconto de 20%, na época venatória de 2018/2019, sobre o valor da taxa devida pela emissão de licença inicial de caça, aos caçadores que comprovem a sua filiação a um movimento associativo regional, legalmente constituído e em atividade na Região.
+
+###### Artigo 2.º
+
+A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+
+Vice-Presidência do Governo, Emprego e Competitividade Empresarial e Secretaria Regional da Agricultura e Florestas.
+
+Assinada a 24 de julho de 2018.
+
+O Vice-Presidente do Governo Regional dos Açores, O Secretário
+
+Sérgio Humberto Rocha de Ávila. -
+
+Regional da Agricultura e Florestas, João António Ferreira Ponte.

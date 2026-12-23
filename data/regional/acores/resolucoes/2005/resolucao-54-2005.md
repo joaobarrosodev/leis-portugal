@@ -23,12 +23,13 @@ publication:
   series: I
   supplement: null
   pages: '254'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2005-014-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/54-2005-31246330
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/54-2005-31246330
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2005-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:05:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: a22550e157cca4c6fea863e75f135ae14709f9d0b2ddbc13b928cfc2f1df4d97
+  source_sha256: e711d2d085ee34c361c2860986975cbc135302264cb1723a839009698d1883c9
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +74,49 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:05:06Z'
+  checked_at: '2026-12-23T01:23:23Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 54/2005
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2005-014-S0.pdf)
+
+Considerando que o desenvolvimento económico da Região está directamente relacionado com o dinamismo do sector do turismo, o qual passa, entre outras medidas, pela divulgação e promoção do destino “Açores” de forma estruturada e sistematizada;
+
+Considerando que as recomendações da Organização Mundial do Turismo relativas à promoção turística aconselham a diminuição da intervenção directa do Estado, a favor do desenvolvimento de parcerias entre o sector público e privado;
+
+Considerando que, neste sentido, as acções de promoção turística devem ser objecto de contratualização com entidades associativas empresariais representativas;
+
+Considerando que a ASSOCIAÇÃO TURISMO DOS
+
+AÇORES – CONVENTION AND VISITORS BUREAU,
+
+abreviadamente designada TURISMO DOS AÇORES, é uma associação de direito privado, sem fins lucrativos, tendo por objecto exclusivo a promoção da Região como destino turístico e a qualificação da oferta turística regional;
+
+Considerando que a TURISMO DOS AÇORES foi
+
+reconhecida pela Confederação do Turismo Português, organismo de cúpula do associativismo empresarial do turismo nacional, como representativa dos agentes económicos do sector do turismo da Área Promocional dos Açores;
+
+Considerando que a TURISMO DOS AÇORES, nesta sequência, foi reconhecida pelo ICEP como Agência Regional de Promoção Turística;
+
+Considerando que a TURISMO DOS AÇORES é um veículo privilegiado da promoção turística dos Açores e carece de apoio financeiro para a realização dos seus fins;
+
+Assim, nos termos das alíneas e) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Conselho do Governo resolve:
+
+1. Autorizar o Fundo Regional de Apoio às Actividades Económicas (FRAE), ao abrigo da alínea e) do n.º 1 do artigo 9.º do Decreto Legislativo Regional n.º 3//2004/A, de 28 de Janeiro, e atribuir à associação TURISMO DOS AÇORES, nos termos da alínea a) do artigo 2.º do Decreto Legislativo Regional n.º 31//2002/A, de 17 de Julho, e da alínea m) do n.º 1 do artigo 4.º da orgânica do FRAE, aprovada pelo Decreto Regulamentar Regional n.º 12/2003/A, de 19 de Fevereiro, um apoio financeiro no montante de € 2.000.000,00 (dois milhões de euros), destinado à realização dos seus fins, durante o ano de 2005, designadamente a divulgação e promoção do
+
+destino “Açores”;
+
+2. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 21 de Março de 2005. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

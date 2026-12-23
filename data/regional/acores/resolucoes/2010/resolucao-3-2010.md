@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '47'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-004-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2010-004-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2010-31713782
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/3-2010-31713782
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2010-004-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:06:19Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: e344a1dc88264ef61cbe299a3624a1d8368ebebe9a69a4acedd356e107107416
+  source_sha256: d1beca7909e56434bfc9fad223a5b342057faced01bb1e38b6b1b45fb5854b49
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +73,39 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:06:19Z'
+  checked_at: '2026-12-23T01:23:28Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Resolução n.º 3/2010
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2010-004-S0.pdf)
+
+Considerando que a Cofaco Açores, SA, construiu, em 1993, uma unidade fabril sita à Rua da Lapinha, na Vila de Rabo de Peixe, concelho da Ribeira Grande, que se reveste do maior interesse económico para o sector das pescas da Região, com um forte impacto positivo ao nível do emprego, assumindo, assim, também uma relevante dimensão social;
+
+Considerando que as instalações industriais daquela empresa ocupam dois terrenos, com a área total de 9.870 m2, propriedade da Região Autónoma dos Açores;
+
+Considerando que a Cofaco Açores, SA, por várias vezes manifestou interesse na cedência definitiva dos terrenos em questão, por forma a regularizar uma situação que remonta à data da construção do complexo industrial de Rabo de Peixe, tendo proposto para essa aquisição o mesmo preço por que adquiriu três terrenos, com a área de 7.130 m2, à Câmara Municipal da Ribeira Grande;
+
+Assim, nos termos da alínea e) do n.º 1 do artigo 90.º do Estatuto Político-Administrativo da Região Autónoma dos Açores conjugada com o artigo 6.º e seguintes do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, o Conselho do Governo resolve:
+
+1 -Autorizar a cedência, a título definitivo, pelo valor de € 7.106,40 (sete mil cento e seis euros e quarenta cêntimos), à Cofaco Açores, SA de dois terrenos, identificados no número seguinte, os quais encontram-se inseridos no complexo industrial da mencionada empresa, sito à Rua da Lapinha, na Vila de Rabo de Peixe, concelho da Ribeira Grande, regularizando-se, assim, uma situação que remonta à data da construção daquele complexo industrial;
+
+2 -Os prédios, cuja cedência ora é autorizada, encontram-se inscritos na matriz predial sob os artigos 3774º/urbano e 3775º/urbano, ambos da Vila de Rabo de Peixe, concelho da Ribeira Grande, com a área, respectivamente, de 3.820m2 e 6.050 m2, a que correspondem as descrições na competente Conservatória do Registo Predial com os números
+
+3.660/20060120/Rabo de Peixe e 3661/20060120/Rabo de Peixe, e inscritos a favor da Região Autónoma dos Açores pelas inscrições números Ap.10/2006.01.20 e Ap.11/2006.01.20;
+
+3 -A presente cedência fica sujeita às restrições ao direito de propriedade fixadas no artigo 8.º do Decreto Legislativo Regional n.º 11/2008/A, de 19 de Maio, as quais serão devidamente registadas;
+
+4 -O auto de cessão será lavrado pela Direcção de Serviços do Património, o qual constitui título bastante para todos os efeitos legais, incluindo os do registo.
+
+Aprovada em Conselho do Governo Regional, em Ponta Delgada, em 5 de Janeiro de 2010. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

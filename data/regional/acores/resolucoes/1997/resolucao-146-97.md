@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '429'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-1997-30909142
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/146-1997-30909142
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:06Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: c6532b3ce1f0a5a3dca0c5478f0cff8a3ea07c1508077774a79af7170fe2e54e
+  source_sha256: fe41785d765b50c5090c430e707f1a4de71e112255566d5b9569598da2f46ec2
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,35 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:06Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 146/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-031-S0.pdf)
+
+Considerando que o edifício do Centro de Saúde da Povoação não se encontra nas melhores condições, principalmente no que se refere à organização dos espaços.
+
+Considerando que o objectivo será realizar uma ampliação e uma beneficiação adequando os espaços para prestação de Cuidados de Saúde.
+
+Assim, ao abrigo da alínea 9) do n.º 1 do artigo 18.º do Decreto Regulamentar Regional n.º 18/96/A e de acordo com onº2- e) do artigo 7.º do Decreto-Lei n.º 55/95, de 29 de Março de 1995, o Conselho de Govemo resolve:
+
+1 - Autorizar a abertura de concurso público internacional para a empreitada de beneficiação do Centro de Saúde da Povoação, pelo preço base estimado de 500 000 contos.
+
+2- Delegar, ao abrigo do n.º 4 do artigo 9.º do Decreto-“Lei n.º 55/95, competências no Secretário Regional da Educação e Assuntos Sociais, para os seguintes actos decisórios ou de aprovação:
+
+Aprovação do programa de concurso e caderno de encargos.
+
+Nomeação da Comissão de Análise e delegação na mesma para proceder à audiência prévia, de acordo com os n.ºs 1 e 5 do artigo 67.º do Decreto-Lei n.º 55/95.
+
+Aprovada em Conselho do Governo Regional, Povoação, 4 de Julho de 1997.- O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

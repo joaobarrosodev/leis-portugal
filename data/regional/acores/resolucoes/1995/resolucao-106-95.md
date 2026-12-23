@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '464'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-1995-30921989
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/106-1995-30921989
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:56:24Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 0ae431899830d97edb52206d44ec454bf99df57dadd8db41c6d11b2a87918b66
+  source_sha256: 3b77e108259427ac214b1744f398f304d9d958d3bcf92c9ad7e8a18a70e7bd1d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:56:24Z'
+  checked_at: '2026-12-23T01:23:05Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 106/95
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1995-028-S0.pdf)
+
+Considerando o pedido de cedência, formulado pela Associação de Agricultores da ilha do Pico, de um prédio urbano de que a Região Autónoma dos Açores é proprietária, em São Roque do Pico;
+
+Considerando que o referido prédio se destina a ser utilizado no âmbito do Programa de Reforço das Organizações de Agricultores, que visa, nomeadamente, a melhoria da capacidade técnica e de gestão das explorações agro-pecuárias.
+
+Assim, no uso da faculdade que lhe é conferida pela alínea
+
+h) do artigo 56.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Govemo resolve:
+
+1- Ceder, a título precário e gratuito, à Associação de Agricultores da ilha do Pico, o prédio urbano sito à Rua Coronel Linhares de Lima, em São Roque do Pico, inscrito na respectiva matriz predial sob o n.º 630, destinado a sede da mencionada associação de agricultores.
+
+2 - Constituem encargo da cessionária as obras de adaptação e conservação do imóvel cedido, que ficam a pertencer ao prédio, uma vez finda a cessão, e cuja realização carece de parecer favorável da cedente.
+
+3- Oimóvel cedido regressa à posse da Região Autónoma dos Açores, quando não seja utilizado para o fim para que foi cedido, ou deixem de ser cumpridas as demais condições fixadas no auto de cessão.
+
+4- O auto de cessão será elaborado pelos serviços competentes da Secretaria Regional das Finanças, Planeamento e Administração Pública.
+
+Aprovada em Conselho, Vila Nova, Corvo, 27 de Junho de 1995. - O Presidente do Governo, João Bosco Mota Amaral.

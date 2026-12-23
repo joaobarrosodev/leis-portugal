@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '735'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-022-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-2002-022-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2002-31086636
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/resolucao/110-2002-31086636
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2002-022-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:04:17Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 7fb28e2d2fe7e4130c177e50f59b7247edc9819110a047a78e920f8e50146e1f
+  source_sha256: 53b1d96451995ecfd67126b851746c8c5a65beb923382bdabcb83d70c8abdb25
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:04:17Z'
+  checked_at: '2026-12-23T01:23:19Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Resolução n.º 110/2002
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2002-022-S0.pdf)
+
+Considerando que um dos objectivos do Programa do VII! Governo Regional assenta, quer no desenvolvimento do turismo, quer na formação e qualificação profissional;
+
+Considerando que a qualificação dos recursos humanos é dos pilares para o desenvolvimento do sector turístico na
+
+Considerando que a formação profissional na área do turismo e hotelaria pode ser promovida por uma entidade com personalidade jurídica autónoma, criando-se, para o efeito, uma associação sem fins lucrativos, denominada "Associação Açoriana de Formação Turística e Hoteleira”.
+
+Assim, nos termos das alíneas b) e z) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, o Governo Regional resolve o seguinte:
+
+1. Autorizar a participação da Região Autónoma dos Açores no património social da Associação Açoriana de Formação Turística e Hoteleira, no montante máximo de 25 000 €, verba que será suportada pelo orçamento do Gabinete de Gestão Financeira do Emprego.
+
+2. Aprovar os Estatutos da Associação.
+
+3. Delegar, com possibilidade de subdelegação, no Secretário Regional da Educação e Cultura, poderes de outorga, em representação da Região Autónoma dos Açores, no acto de constituição da associação.
+
+4. A presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+Aprovada em Conselho do Governo Regional, Horta, 13 de Maio de 2002. - O Presidente do Governo Regional, Carlos Manuel Martins do Vale César.

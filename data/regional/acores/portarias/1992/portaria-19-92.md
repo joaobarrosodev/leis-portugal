@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '355'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-019-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1992-019-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/19-1992-30949644
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/19-1992-30949644
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1992-019-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:47Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: ae761e15af74788dbb172d711bf2a2b56b9dfe13920b227558aff5c9c978d2f4
+  source_sha256: fc719eba66a1df4451a0525a3d7ba270e94e4ee4205670b783eac2e1be2ba090
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,81 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:47Z'
+  checked_at: '2026-12-23T01:22:59Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 19/92
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1992-019-S0.pdf)
+
+A Portaria n.º 20/89, de 18 de Abril, veio regular e uniformizar O regime de preços dos serviços de prevenção, praticados
+
+pelos piquetes dos corpos de bombeitos, aquando da descarga dos combustíveis transportados a granel, nos diversos portos da Região Autónoma dos Açores;
+
+Prevendo o parágrafo segundo uma actualização anual da tabela anexa áquela portaria, com efeitos a partir de 1 de Janeiro de cada ano;
+
+Manda o Governo da Região Autónoma dos Açores, pelos Secretários Regionais da Administração Interna, das Finanças e Planeamento e da Economia, ao abrigo da alínea d) do artigo 229.º da Constituição, o seguinte:
+
+1.º Os preços a praticar pelas Associações de Bombeiros, como remuneração pela comparência, nos portos da Região, de piquetes de prevenção, à descarga de combustíveis transportados a granel, são os constantes da tabela anexa.
+
+2º A presente portaria, produz efeitos desde 1 de Janeiro de 1992.
+
+Secretarias Regionais da Administração Interna, das Finanças e Planeamento e da Economia.
+
+« Assinada em 20 de Janeiro de 1992.
+
+O Secretário Regional da Administração Interna, Caros Herrique da Costa Neves. - O Secretário Regional das Finanças e Planeamento, Gualter José Andrade Furtado. - O Secretário Regional da Economia, Humberto Trindade Borges de Melo.
+
+Anexo
+
+Tabela de preços dos serviços do piquete de bombeiros de prevenção às descargas de combustíveis
+
+Preço/Hora ou fracção superior a 15 minutos (s/IVA)
+
+Dias úteis
+
+Sábados/Domin./Feriados
+
+Períodos
+
+Períodos
+
+Diurno
+
+8h00/19h00
+
+Líquidos
+
+Gás/Petrol.
+
+Liget - GPL
+
+Nocturno
+
+Diurno Nocturno
+
+19h00/8h00
+
+8h00/19h00 19h00/08h00
+
+8 415$00
+
+9 119600 10 945$00 12 160$50
+
+12 270850
+
+9 3506800
+
+15 955$50
+
+DD e———————————

@@ -21,12 +21,14 @@ publication:
   series: I
   supplement: null
   pages: '266'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -45,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/114-1997-30901643
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/114-1997-30901643
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:10:13Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 07a2f5ad3e2643df213eff338df80c9ace63560008a0e6e84f31170b4b3c5567
+  source_sha256: b0a073e8cb31e1c562cfbda5a9e47434a8be059f2fe43aa710df56186166523d
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -71,18 +73,33 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:10:13Z'
+  checked_at: '2026-12-23T01:23:09Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 114/97
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1997-020-S0.pdf)
+
+Considerando a elevada densidade de coelho bravo na ilha do Faial;
+
+Considerando ainda a necessidade de salvaguardr o sucesso das culturas agricolas anuais e plurianuais;
+
+Considerando que o actual calendário venatório, aprovado pela Portaria n.º 44/96, de 4 de Julho, e pelo Despacho Normativo n.º 3/97, de 9 de Janeiro, dá indícios de se revelar insuficiente, neste momento, para evitar os prejuízos causados pelos coelhos;
+
+Assim, ao abrigo do disposto no n.º 7 do artigo 13.º da Portaria n.º 13/94, de 21 de Abril, determino o seguinte:
+
+É permitida a caça ao coelho bravo, até ao dia 30 de Junho, com utilização de candeio, sem limite de peças, em toda a zona compreendida entre a orla maritima e o troço da E.R. n.º 1-2? que liga a Ribeira do Cabo ao Largo Jaime de Melo, seguindo depois pela E.R. nº 2- 2.º que vai em direcção à Ribeira Funda, passando pelo Cabouco Velho e prosseguindo finalmente pela E.R. n.º 1 - 1.º que liga a Ribeira Funda à Ribeira do Cabo, passando pela freguesia da Praia do Norte e Trupes e Areeiro, na freguesia do Capelo.
+
+O presente despacho normativo entra imediatamente em vigor.
+
+18 de Abril de 1997. - O Secretário Regional da Agricultura, Pescas e Ambiente, Fernando Rosa Rodrigues Lopes.

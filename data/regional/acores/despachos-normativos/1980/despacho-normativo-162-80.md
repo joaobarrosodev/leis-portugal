@@ -22,12 +22,14 @@ publication:
   series: I
   supplement: null
   pages: '508'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S2.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S2.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +48,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/162-1980-31003167
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/162-1980-31003167
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S2.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:16:09Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 4c9905361774c07b56799a78b885ddee008e194c46a9ce80e64c92210a6e7c0f
+  source_sha256: 651290f09d92188b9c3cd1215769ed4ae96a22031fdd554c827bc205b651aca7
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -72,18 +74,81 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:16:09Z'
+  checked_at: '2026-12-23T01:22:45Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Despacho Normativo n.º 162/80
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1980-043-S2.pdf)
+
+Ao abrigo da resolução nº 151/80: do Governo Regional dos Açores, de 11 de Dezembro de 1980 e nos termos do artº 3º do Decreto Regulamentar Regional nº 23/77:A, de 4 de Agosto, são etectuadas as seguintes
+
+S08 (15)
+
+transferências de verbas no Orçamento da Secretaria; Regional dos Assuntos Sociais em tiger
+
+SECRETARIA REGIONAL DOS ASSUNTOS SOCIAIS GABINETE DO SECRETÁRIO REGIONAL, SECRETARIA
+
+Remunerações certas e permanentes:
+
+Pessoal destacado de outros serviços do Estado
+
+Remunerações do pessoal diverso
+
+Subsídios de férias e de Natal
+
+Alimentação e alojamento:
+
+Subsídio de refeição
+
+INSPECÇÃO DE SAÚDE DA HORTA
+
+Remunerações certas e permanentes:
+
+Diuturnidades
+
+32 800$00
+
+32 800800
+
+2 000800
+
+. 3500500
+
+DIRECÇÃO REGIONAL DA SEGURANÇA SOCIAL
+
+Remunerações certas e permanentes:
+
+Pessoal dos quadros aprovados por lei
+
+DESPESAS DO PLANO
+
+PROGRAMA 12-APOIO À TERCEIRA IDADE
+
+Transferências-Sector público
+
+Serviços autónomos
+
+Outras despesas de capital
+
+Diversas
+
+13 100 000800
+
+13 100 000800
+
+13 200 600800 13 200 600800
+
+Secretarias Regionais das Finanças e dos Assuntos Sociais, 12 de Dezembro de 1980. — O Secretário, Regional das Finanças, Raul Gomes dos Santos. — U Secretário Regional dos Assuntos Sociais, Maria de
+
+Fatima da Silva Oliveira.

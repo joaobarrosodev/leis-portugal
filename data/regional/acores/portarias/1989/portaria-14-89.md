@@ -23,12 +23,14 @@ publication:
   series: I
   supplement: null
   pages: '135'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-014-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: not_in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto obtido por OCR do PDF oficial (https://jo.azores.gov.pt/pdf/jornais/I-1989-014-S0.pdf, 2026-12-23): OCR (Tesseract,
+  português) do número digitalizado, sem correção; cortado do título do ato ao título seguinte. O DRE só tem os metadados.
+  Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -47,14 +49,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-1989-30940379
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/portaria/14-1989-30940379
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-1989-014-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T18:40:28Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: efe4f0afa7d20104c5afa94a74b0d14d3abc4a8aea2e5036bd3f07c9ede7fb6d
+  source_sha256: 077703accc4de9f71ff760c82d1b082896b46a5ddbf2cf8376784f7d64a88f06
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -73,18 +75,37 @@ relationships: []
 article_structure:
   article_count: 0
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: OCR do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (OCR (Tesseract, português) do número digitalizado, sem correção),
+    cortado por regra; o conteúdo-fonte é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T18:40:28Z'
+  checked_at: '2026-12-23T01:22:55Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
 ---
 
 # Portaria n.º 14/89
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto obtido por OCR do número digitalizado do Jornal Oficial: pode ter erros, linhas trocadas ou partes em falta. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-1989-014-S0.pdf)
+
+Atendendo a que foram estabelecidos novos subsidios pará os utentes do Serviço Regional de Saúde que tenham de deslocar-se ao Continente ou inter-—ilhas para receber tratamento.
+
+Manda o Governo da Região Autónoma dos Açores pelos Secretários Regionais da Administração Interna, da Constituição e das Finanças e Planeamento, ao abrigo da alínea d) do artigo 229º, o seguinte:
+
+1º A comparticipação com alojamento e alimentação devida aos beneficiários da ADSE e seus acompanhan - .tes, quando deslocados por motivo de doença no Continente ou inter-ishas, é a seguinte:
+
+a) Estadia em estabelecimento de hotelaria:
+
+Comparticipação diária per capita 1 100$.
+
+b) Estadia em casa de familiar ou particular:
+
+50% do limite diário per capita, mencionado na alínea anterior.
+
+2º As crianças menores de 10 anos têm direito a 50% das quantias previstas nas tabelas constantes do número anterior.
+
+3º Esta Portaria produz efeitos a partir do mês seguinte Administração Interna, Carlos Henrique da Costa ao da sua publicação. Neves. O Secretário Regional das Finanças e do Pla-13 de Março de 1989. O Secretário Regional da neamento, Gualter José Andrade Furtado.

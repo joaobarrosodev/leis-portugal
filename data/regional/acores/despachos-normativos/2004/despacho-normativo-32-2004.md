@@ -22,12 +22,13 @@ publication:
   series: I
   supplement: null
   pages: '865'
-  pdf_url: null
+  pdf_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-023-S0.pdf
 entry_into_force_dates: []
 end_of_validity_date: null
 legal_status: in_force
 notes:
-- 'Fonte sem texto: o DRE não tem texto eletrónico nem PDF deste diploma; o registo tem só os metadados (verificado em 2026-10-23).'
+- 'Texto tirado do PDF do número completo (https://jo.azores.gov.pt/pdf/jornais/I-2004-023-S0.pdf, 2026-12-23): texto do próprio
+  PDF; cortado do título do ato ao título seguinte. O DRE só tem os metadados. Faz fé o PDF.'
 language: por
 version:
   kind: original
@@ -46,14 +47,14 @@ source:
   name: Diário da República Eletrónico
   official_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/32-2004-31189448
   metadata_url: null
-  content_url: https://diariodarepublica.pt/dr/detalhe/despacho-normativo/32-2004-31189448
+  content_url: https://jo.azores.gov.pt/pdf/jornais/I-2004-023-S0.pdf
   consolidated_url: null
   retrieved_at: '2026-10-23T19:18:00Z'
   retrieval_method: Endpoints screenservices (OutSystems) da aplicação web do DRE; não é uma API pública documentada; catálogo
     do Jornal Oficial dos Açores guardado pelo DRE
   source_modified_at: null
 integrity:
-  source_sha256: 3ca4ab4d94552d2b0c1a8e92429d6dc279de1f99f4a07fa7a8ab3f66025992cd
+  source_sha256: 61c1a217ef6d7d06d5f82a09d2e34d61924d6614325e31e8a320910f769f6a54
   source_sha256_scope: official_source_content_bytes
 provenance:
   collector: leis-portugal DRE
@@ -70,20 +71,55 @@ reuse:
 subjects: []
 relationships: []
 article_structure:
-  article_count: 0
+  article_count: 3
   section_count: 0
-  extraction_method: Classes de parágrafo do TextoFormatado do DRE
+  extraction_method: Texto do PDF oficial
 derived_material:
   machine_generated: true
-  notes: 'Sem texto na fonte: o SHA-256 identifica a resposta de metadados do DRE (JSON, chaves ordenadas).'
+  notes: Texto do número completo do Jornal Oficial dos Açores (texto do próprio PDF), cortado por regra; o conteúdo-fonte
+    é o PDF desse número, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-10-23T19:18:00Z'
+  checked_at: '2026-12-23T01:23:22Z'
   warnings:
-  - Sem texto e sem PDF no DRE; registo só com os metadados.
+  - Texto tirado do PDF do número completo do jornal; os quadros podem estar desformatados.
   errors: []
 ---
 
 # Despacho Normativo n.º 32/2004
 
-> O DRE não tem o texto deste diploma nem o PDF; este registo tem só os metadados.
+> Texto tirado do PDF do número completo do Jornal Oficial: os quadros podem estar desformatados. Faz fé o documento original. [Ver o número do jornal](https://jo.azores.gov.pt/pdf/jornais/I-2004-023-S0.pdf)
+
+de 3 d e Junho
+
+Considerando a elevada densidade do coelho bravo que se verifica na zonas denominadas de Paul de Cima e Alagoa, localizadas na freguesia de São Pedro, concelho de Vila do Porto, na ilha de Santa Maria;
+
+Considerando os elevados prejuízos que esta espécie tem vindo a provocar nas áreas plantadas com culturas agrícolas, nomeadamente milho, batata doce, feijão, ervilhas, pastagem e outras horticulturas;
+
+Considerando que o Calendário Venatório da Ilha de Santa Maria, aprovado pela Portaria n.º 54/2003, de 10 de Julho, se mostra, neste momento, manifestamente insuficiente para evitar aqueles prejuízos;
+
+Considerando a necessidade de se estabelecer zonas temporárias de caça ao coelho bravo como forma de corrigir a densidade desta espécie;
+
+Assim, ao abrigo do disposto no n.º 7 do artigo 13.º da Portaria n.º 8/94, de 21 de Abril, determino o seguinte:
+
+###### Artigo 1.º
+
+É criada uma zona de caça na Ilha de Santa Maria, na qual é permitida a caça ao coelho bravo, pelo processo de caça de espreita, todos os dias, sem limite de peças no período compreendido entre os dias 1 a 13 de Junho de
+
+###### Artigo 2.º
+
+A zona de caça criada nos termos do artigo anterior, possui os seguintes limites:
+
+Estrada Regional dos Anjos, em direcção aos Anjos, derivando para o Caminho da Assomada, seguindo por este até ao Caminho dos Milagres, seguindo por este até ao Caminho da Faneca até ao Caminho dos
+
+Piquinhos, derivando por este até à entrada do Caminho das Senhoras, seguindo por este até à Estrada Regional dos Anjos.
+
+###### Artigo 3.º
+
+O presente despacho normativo entra imediatamente em vigor.
+
+Secretaria Regional da Agricultura e Pescas.
+
+Assinada em 24 de Maio de 2004.
+
+O Secretário Regional da Agricultura e Pescas, Vasco Ilídio Alves Cordeiro.
