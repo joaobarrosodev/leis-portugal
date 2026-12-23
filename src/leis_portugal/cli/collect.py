@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-lista | eurlex-lote | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores"""
+"""collect dre | eurlex | eurlex-lista | eurlex-lote | eurlex-lote-gravar | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores"""
 
 from __future__ import annotations
 
@@ -129,6 +129,12 @@ def register(commands) -> None:
     eu_batch.add_argument("--grupos", type=int, default=None, help="Tratar no máximo N grupos.")
     eu_batch.add_argument("--workers", type=int, default=1, help="Descargas em paralelo (no máximo 4).")
     eu_batch.set_defaults(handler=collect_eurlex_batch)
+
+    eu_store = sources.add_parser("eurlex-lote-gravar", help="Gravar no acervo atos descarregados por eurlex-lote, depois da triagem de nomes. Sem rede.")
+    eu_store.add_argument("--origem", type=Path, required=True, help="Pasta de destino de eurlex-lote.")
+    eu_store.add_argument("--celex", type=Path, required=True, help="Ficheiro com os CELEX a gravar, um por linha: só os que passaram a triagem.")
+    eu_store.add_argument("--workers", type=int, default=4, help="Processos em paralelo (por omissão: 4).")
+    eu_store.set_defaults(handler=store_eurlex_batch)
 
     without_pt = sources.add_parser(
         "eurlex-sem-pt",
@@ -678,6 +684,18 @@ def collect_eurlex_batch(args) -> int:
     args.destino.mkdir(parents=True, exist_ok=True)
     write_failures(args.destino / "falhas.jsonl", summary.failures, sort_key="celex")
     return 1 if summary.failures else 0
+
+
+def store_eurlex_batch(args) -> int:
+    celex_list = args.celex.read_text(encoding="utf-8").split()
+    summary = eurlex_lote.store(acervo(args), args.origem, celex_list, workers=args.workers, progress=progress)
+    print(
+        f"Gravados: {summary.written}; já existiam: {summary.present}; não descarregados: {len(summary.not_downloaded)}; "
+        f"falhas: {len(summary.failures)}"
+    )
+    for item in summary.failures[:20]:
+        print(f"  {item['celex']}: {item['error']}", file=sys.stderr)
+    return 1 if summary.failures or summary.not_downloaded else 0
 
 
 def collect_eurlex_without_pt(args) -> int:

@@ -735,7 +735,7 @@ leis-portugal collect eurlex-lista --saida ../ue/lista.jsonl --workers 3
 leis-portugal collect eurlex-lote --lista ../ue/lista.jsonl --destino ../ue/bruto --workers 3
 ```
 
-O destino tem de ficar fora do repositório: os textos podem trazer nomes de pessoas e só entram depois da limpeza. Quando o HTML antigo perdeu quadros ou figuras, guarda-se também o texto do PDF. Contagens e ressalvas em [`reports/eurlex-fora-de-vigor.md`](reports/eurlex-fora-de-vigor.md).
+O destino tem de ficar fora do repositório: os textos podem trazer nomes de pessoas e só entram depois da limpeza. `collect eurlex-lote-gravar --origem ../ue/bruto --celex ../ue/gravar.txt` grava depois no acervo os atos dessa lista, sem rede e sem tocar nos que já existem. Quando o HTML antigo perdeu quadros ou figuras, guarda-se também o texto do PDF. Contagens e ressalvas em [`reports/eurlex-fora-de-vigor.md`](reports/eurlex-fora-de-vigor.md).
 
 #### Histórico de versões
 

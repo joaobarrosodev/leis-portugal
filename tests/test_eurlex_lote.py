@@ -241,3 +241,21 @@ def test_images_beside_the_text_are_skipped_and_counted():
     assert unpack(pack(content)) == content
     with pytest.raises(FetchError):
         CellarClient(Http("image/jpeg", "image/jpeg")).fetch_text(expression)
+
+
+def test_only_the_chosen_portuguese_acts_missing_from_the_collection_are_stored(repo_root: Path, tmp_path, capsys):
+    client = FakeBatch()
+    eurlex_lote.download(_list(client), tmp_path / "bruto", client_factory=lambda: client)
+    chosen = tmp_path / "celex.txt"
+    chosen.write_text("31973R0001\n", encoding="utf-8")
+    command = ["--root", str(repo_root), "collect", "eurlex-lote-gravar", "--origem", str(tmp_path / "bruto"), "--celex", str(chosen), "--workers", "1"]
+    assert main(command) == 0
+    [stored] = (repo_root / "data" / "european_union").rglob("*.md")
+    text = stored.read_text(encoding="utf-8")
+    assert "eu:celex:31973R0001:por" in text and "Texto do ato." in text
+    # O que já está no acervo não se toca; um ato sem português ou por descarregar não entra.
+    stored.write_text(text.replace("Texto do ato.", "Versão mais recente."), encoding="utf-8")
+    chosen.write_text("31973R0001\n31973R0003\n31973R0099\n", encoding="utf-8")
+    assert main(command) == 1
+    assert "Gravados: 0; já existiam: 1; não descarregados: 1; falhas: 1" in capsys.readouterr().out
+    assert "Versão mais recente." in stored.read_text(encoding="utf-8")

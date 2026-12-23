@@ -1,10 +1,11 @@
 """Recolha em lote dos atos da UE que faltam no acervo (quase todos já fora de vigor).
 
-Três passos:
+Quatro passos:
 
 1. `list_missing`: os CELEX que o CELLAR tem e o acervo não, com a vigência e os formatos em cada língua.
 2. `download`: metadados e ficheiros, em bruto, um `.json.gz` por grupo de atos. Retoma onde parou.
 3. `replay`: devolve cada ato guardado como uma `EurLexSource`, para a conversão normal, sem rede.
+4. `store`: grava no acervo os atos escolhidos, os que passaram pela triagem de nomes.
 
 A língua é a portuguesa quando existe com texto ou PDF. Senão, é a primeira das outras
 (`eu_translation.LANGUAGES`: inglês, francês, …), para traduzir depois. Os textos podem trazer nomes de
@@ -23,14 +24,18 @@ import tempfile
 import threading
 import time
 from collections.abc import Callable, Iterable, Iterator
+from concurrent.futures import ProcessPoolExecutor
 from dataclasses import dataclass, field
 from datetime import date
 from pathlib import Path
 from typing import Any
 
+from leis_portugal.domain.identifiers import eu_record_id
 from leis_portugal.errors import LeisPortugalError, MetadataError, NoSourceText
+from leis_portugal.infrastructure.repository import Acervo
 from leis_portugal.services.common import Progress, failure, run_parallel, silent
 from leis_portugal.services.eu_translation import LANGUAGES
+from leis_portugal.services.eurlex import EurLexIngestion
 from leis_portugal.sources.content import SourceContent
 from leis_portugal.sources.eurlex import mapper
 from leis_portugal.sources.eurlex.batch import BatchCellarClient, ReplayCellarClient, pack
@@ -360,3 +365,59 @@ def replay(root: Path) -> Iterator[tuple[dict[str, Any], EurLexSource]]:
         for entry in read_group(path):
             if "error" not in entry:
                 yield entry, EurLexSource(ReplayCellarClient(entry))
+
+
+@dataclass
+class StoreSummary:
+    written: int = 0
+    present: int = 0
+    not_downloaded: list[str] = field(default_factory=list)
+    failures: list[dict[str, str]] = field(default_factory=list)
+
+
+def _store_year(job: tuple[Path, Path, set[str]]) -> tuple[list[str], list[dict[str, str]]]:
+    root, folder, wanted = job
+    acervo = Acervo(root, index={})  # nenhum destes atos está no acervo: não vale a pena ler o índice
+    written: list[str] = []
+    failures: list[dict[str, str]] = []
+    for path in sorted(folder.glob("*.json.gz")):
+        for entry in read_group(path):
+            celex = entry["celex"]
+            if celex not in wanted:
+                continue
+            try:
+                if "error" in entry:
+                    raise MetadataError("O ato ficou por descarregar.")
+                if entry["language"] != "por":
+                    raise MetadataError(f"O texto descarregado está em {entry['language']}, não em português.")
+                EurLexIngestion(acervo).ingest(celex, EurLexSource(ReplayCellarClient(entry)))
+            except LeisPortugalError as exc:
+                failures.append(failure("celex", celex, exc))
+            else:
+                written.append(celex)
+    return written, failures
+
+
+def store(acervo: Acervo, root: Path, celex_list: Iterable[str], *, workers: int = 1, progress: Progress = silent) -> StoreSummary:
+    """Grava no acervo os atos de `celex_list` que ainda lá não estão, a partir do que `download` guardou.
+
+    Os que já existem não se tocam: a recolha normal pode ter trazido uma versão mais recente. Cada processo
+    trata um ano inteiro, porque dois atos só disputam o mesmo caminho dentro do mesmo ano."""
+    wanted = set(celex_list)
+    index = acervo.index()
+    missing = {celex for celex in wanted if eu_record_id(celex, "por") not in index}
+    summary = StoreSummary(present=len(wanted) - len(missing))
+    years: dict[str, set[str]] = {}
+    for celex in missing:
+        years.setdefault(celex[1:5], set()).add(celex)
+    seen: set[str] = set()
+    jobs = [(acervo.root, root / year, celexes) for year, celexes in sorted(years.items())]
+    with ProcessPoolExecutor(max_workers=max(1, workers)) as pool:
+        results = list(pool.map(_store_year, jobs))
+    for (_, folder, _), (written, failures) in zip(jobs, results, strict=True):
+        summary.written += len(written)
+        summary.failures += failures
+        seen.update(written, (item["celex"] for item in failures))
+        progress(f"{folder.name}: {len(written)} gravados, {len(failures)} falhas")
+    summary.not_downloaded = sorted(missing - seen)
+    return summary
