@@ -249,7 +249,7 @@ Logo, o recorrente não permitiu que este Supremo Tribunal apreciasse tal incons
 
 Assim, também nos termos do art. 70º, nº 1, b) da Lei 28/82, o acórdão recorrido não admite recurso para o Tribunal Constitucional.
 
-Por conseguinte, não admito o recurso do réu Pinto Leal para o Tribunal Constitucional".
+Por conseguinte, não admito o recurso do réu [nome] para o Tribunal Constitucional".
 
 15. É desta decisão que vêm interpostas, pelos arguidos A e B , as presentes reclamações.
 

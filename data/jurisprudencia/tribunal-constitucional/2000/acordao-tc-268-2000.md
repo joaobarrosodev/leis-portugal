@@ -85,7 +85,7 @@ Cons. Vítor Nunes de Almeida
 
 ACORDAM NO TRIBUNAL CONSTITUCIONAL:
 
-1. – F... e mulher, M... apresentaram, na delegação do Ministério Público junto do Tribunal Criminal de Lisboa, participação para procedimento criminal contra Manuel Dias Lopes Simões e outros, por factos ocorridos em 1991 e que alegaram serem indiciadores do crime de burla agravada, previsto e punido pelos artigos 313ºe 314º do Código Penal de 1982 (artigos 217º e 218º, do Código Penal de 1995).
+1. – F... e mulher, M... apresentaram, na delegação do Ministério Público junto do Tribunal Criminal de Lisboa, participação para procedimento criminal contra [nome] e outros, por factos ocorridos em 1991 e que alegaram serem indiciadores do crime de burla agravada, previsto e punido pelos artigos 313ºe 314º do Código Penal de 1982 (artigos 217º e 218º, do Código Penal de 1995).
 
 Por despacho de 15 de Maio de 1998, determinou-se o arquivamento dos autos, por se entender que não se verificavam indícios suficientes da prática do ilícito criminal.
 

@@ -116,7 +116,7 @@ Nas respetivas alegações de recurso, pronunciando-se, a título prévio, acerc
 
 (…)
 
-24. Como foi sublinhado supra, ao arguido Iúri Semedo foi aplicada a pena de 9 anos de prisão, pela prática do mesmo crime imputado a A., e à semelhança do decidido na decisão de condenação originária.
+24. Como foi sublinhado supra, ao arguido [nome] foi aplicada a pena de 9 anos de prisão, pela prática do mesmo crime imputado a A., e à semelhança do decidido na decisão de condenação originária.
 
 25. Quanto ao arguido A., com base na confirmação da decisão de 1ª instância, e com base no facto de a pena aplicada equivaler a 8 anos de prisão, poder-se-ia considerar, numa primeira análise, ser o recurso interposto inadmissível, por verificação do disposto no art. 400.º, n.º 1 al. f) do C.P.P., que estipula que “Não é admissível Recurso de acórdãos condenatórios proferidos, em recurso, pelas relações, que confirmem decisão de 1.ª instância e apliquem pena de prisão não superior a 8 anos”;
 

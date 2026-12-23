@@ -97,7 +97,7 @@ II. Fundamentos
 
 2. Na sequência das ilegalidades e irregularidades verificadas no Acórdão n.º 498/2010, referente às contas de 2007 dos partidos políticos, o Ministério Público promoveu a aplicação de coimas aos partidos e respetivos responsáveis pessoais pela prática de contraordenações várias, previstas e punidas na Lei n.º 19/2003.
 
-3. Para eventual contestação, foi a Promoção remetida aos ora arguentes no dia 22 de julho de 2011, por correio registado, dirigido à sede do Partido de que eram responsáveis. Na mesma data, foram igualmente remetidas, também por correio registado, cópias da Promoção, para efeitos de contestação, aos arguidos Vasco Mamede Leitão, Pedro Manuel Lopes Frade, Pedro Domingos da Graça Marques, José Fernando Freire Henriques, Albano Luís Pena Lemos Pires, Maria Natália Ferreira Guimarães e Paulo António Rodrigues de Noronha Trancoso.
+3. Para eventual contestação, foi a Promoção remetida aos ora arguentes no dia 22 de julho de 2011, por correio registado, dirigido à sede do Partido de que eram responsáveis. Na mesma data, foram igualmente remetidas, também por correio registado, cópias da Promoção, para efeitos de contestação, aos arguidos [nome], [nome], [nome], [nome], [nome], [nome] e Paulo António Rodrigues de Noronha Trancoso.
 
 4. As cartas referidas no número anterior vieram devolvidas ao Tribunal Constitucional, com menção de “Não reclamado. Devolvido”, em 4 de agosto de 2011, sem que nenhuma outra diligência de notificação se mostre operada com sucesso nos autos.
 
@@ -107,7 +107,7 @@ II. Fundamentos
 
 III. Decisão
 
-Pelo exposto, decide-se conceder provimento à arguição de nulidade, declarando-se nulo, quanto aos arguidos Alberto José Correia Mesquita, António Manuel de Freitas Arruda, Luís Filipe Carloto Marques, Vasco Mamede Leitão, Pedro Manuel Lopes Frade, Pedro Domingos da Graça Marques, José Fernando Freire Henriques, Albano Luís Pena Lemos Pires, Maria Natália Ferreira Guimarães e Paulo António Rodrigues de Noronha Trancoso, todo o processado nos presentes autos a partir do despacho que ordenou a notificação aos arguidos da Promoção do Ministério Público.
+Pelo exposto, decide-se conceder provimento à arguição de nulidade, declarando-se nulo, quanto aos arguidos Alberto José Correia Mesquita, António Manuel de Freitas Arruda, Luís Filipe Carloto Marques, [nome], [nome], [nome], [nome], [nome], [nome] e Paulo António Rodrigues de Noronha Trancoso, todo o processado nos presentes autos a partir do despacho que ordenou a notificação aos arguidos da Promoção do Ministério Público.
 
 Mais se determina a separação de processos quanto aos supra identificados arguidos.
 

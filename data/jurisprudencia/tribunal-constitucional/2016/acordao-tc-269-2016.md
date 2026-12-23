@@ -135,13 +135,13 @@ Bº- Pois, reconhecendo-se embora a com participação de coarguidos nos factos 
 
 Cº- Entende a defesa que tal não ocorreu pois não bastará a simples alegação, mas tal deve consubstanciar-se em provas e em concretos elementos capazes de serem elucidativos quanto a esta alegação.
 
-1º- O que define o papel preponderante é precisamente a capacidade de liderar e de dar ordens, sendo certo que o arguido e demais intervenientes referiram que o ora recorrente limitava-se a dar continuidade às ordens emanadas pelo coarguido Juliano Moura.
+1º- O que define o papel preponderante é precisamente a capacidade de liderar e de dar ordens, sendo certo que o arguido e demais intervenientes referiram que o ora recorrente limitava-se a dar continuidade às ordens emanadas pelo coarguido [nome].
 
-2º- e face ainda ao teor do quanto consta pelas declarações reproduzidas pelo coarguido Eugénio maio dando conta que o Juliano Moura tinha papel preponderante pois as ordens eram determinadas por aquele.
+2º- e face ainda ao teor do quanto consta pelas declarações reproduzidas pelo coarguido [nome] dando conta que o [nome] tinha papel preponderante pois as ordens eram determinadas por aquele.
 
 Assim,
 
-3º- E inconformado com esta decisão, o recorrente dela recorreu invocando violação do princípio da igualdade, pois o coarguido Eugénio nisso viu compensado na gradação da culpa pelo papel pouco determinante que tinha na execução de ordens, que eram emanadas pelo Juliano Moura.
+3º- E inconformado com esta decisão, o recorrente dela recorreu invocando violação do princípio da igualdade, pois o coarguido Eugénio nisso viu compensado na gradação da culpa pelo papel pouco determinante que tinha na execução de ordens, que eram emanadas pelo [nome].
 
 4º- Ao invés o ora recorrente desde logo e imediatamente com o fundamento precisamente na inconstitucionalidade desta apreciação, por violação do artigo 13 da CRP, reagiu em sede de recurso.
 
@@ -155,7 +155,7 @@ Contudo,
 
 No entanto,
 
-14º- Este Tribunal da Relação decidiu achar tais normas absolutamente conformes com os factos "sub judicie", olvidando justificação para este raciocínio, sendo certo que toda a prova imputa desígnios de orientação por parte do arguido Juliano Moura que não ao ora recorrente.
+14º- Este Tribunal da Relação decidiu achar tais normas absolutamente conformes com os factos "sub judicie", olvidando justificação para este raciocínio, sendo certo que toda a prova imputa desígnios de orientação por parte do arguido [nome] que não ao ora recorrente.
 
 Ou seja,
 
@@ -171,11 +171,11 @@ Ou seja,
 
 Nestes termos,
 
-20º- e porque, como referido, o recorrente continua inconformado com a decisão proferida por este Tribunal da Relação de Guimarães que decidiu julgar conformes com o texto constitucional mormente o artigo 13, 32, da CRP, ao entender que o ora recorrente tinha papel preponderante nos factos sub judicie sendo certo que em nenhum momento do julgamento tal apontam as provas, dando mesmo conta que acima deste arguido havia o coarguido Juliano Moura.
+20º- e porque, como referido, o recorrente continua inconformado com a decisão proferida por este Tribunal da Relação de Guimarães que decidiu julgar conformes com o texto constitucional mormente o artigo 13, 32, da CRP, ao entender que o ora recorrente tinha papel preponderante nos factos sub judicie sendo certo que em nenhum momento do julgamento tal apontam as provas, dando mesmo conta que acima deste arguido havia o coarguido [nome].
 
-21 Este coarguido é cidadão brasileiro, sendo certo, que entende a defesa estar a ser discriminado o ora recorrente em virtude da ausência daquele e da manifesta incongruência com a prova, já que pelo teor de todos os elementos de prova é enunciado como patrão o coarguido Juliano Moura.
+21 Este coarguido é cidadão brasileiro, sendo certo, que entende a defesa estar a ser discriminado o ora recorrente em virtude da ausência daquele e da manifesta incongruência com a prova, já que pelo teor de todos os elementos de prova é enunciado como patrão o coarguido [nome].
 
-Este facto foi aliás corroborado pelas declarações do coarguido Eugénio maio.
+Este facto foi aliás corroborado pelas declarações do coarguido [nome].
 
 22. Nada mais resultou em sentido contrário, na Pódio Bónus, limita-se a condenar o arguido pelo facto de ter ido proceder a levantar fatura junto da Gráfica (não contacta contabilista, clientes, vendedores, donos do imóvel, mas uma mero ata de expediente serviu para a conclusão exarada!!!).
 
@@ -195,7 +195,7 @@ C)- Atento o disposto nas alíneas b), c) e f) do nº 1 do artigo 70º da Lei do
 
 D)º- E ainda atento o disposto no artigo 67º da Lei do Tribunal Constitucional (com os efeitos previstos no artigo 68º seguinte),
 
-E)º- Designadamente a inconstitucionalidade por entendimento que o coarguido era quem tinha papel determinante nos factos sub judicie, que para prova de determinados factos foi violada a presunção de inocência e os mais elementares direitos de defesa, olvidando-se toda a prova documental que enunciava como titular das empresas o coarguido Juliano Moura e a demais prova, designadamente o declarado pelo coarguido Eugénio maio dando conta que quem emanava as ordens era o Juliano Moura, limitando-se ele e o ora recorrente a obedecer às mesmas.
+E)º- Designadamente a inconstitucionalidade por entendimento que o coarguido era quem tinha papel determinante nos factos sub judicie, que para prova de determinados factos foi violada a presunção de inocência e os mais elementares direitos de defesa, olvidando-se toda a prova documental que enunciava como titular das empresas o coarguido [nome] e a demais prova, designadamente o declarado pelo coarguido [nome] dando conta que quem emanava as ordens era o [nome], limitando-se ele e o ora recorrente a obedecer às mesmas.
 
 F)º- e também das normas que do todo coerente deste diploma legal lhes sejam direta ou indiretamente consequentes ou delas decorram.
 
@@ -209,7 +209,7 @@ H)º- que obriga a que «os preceitos constitucionais e legais relativos aos dir
 
 - O recorrente entende estar a ser discriminado, ao não ser notificado pela Inspeção Tributaria de qualquer ação inspetiva, de qualquer omissão de pagamento, ou irregularidade ...
 
-- O mesmo se diga no que tange ao co arguido Eugénio maio pois tinha as mesmas funções na empresa, pertença do coarguido Juliano Moura e viu o seu comportamento ser mais penalizado, entende ainda que viu serem-lhe imputados factos para os quais inexistiam provas para a incriminação, veja-se o respeitante a Pódio Bónus, viola-se também o disposto no artº 127 do CP.P.
+- O mesmo se diga no que tange ao co arguido [nome] pois tinha as mesmas funções na empresa, pertença do coarguido [nome] e viu o seu comportamento ser mais penalizado, entende ainda que viu serem-lhe imputados factos para os quais inexistiam provas para a incriminação, veja-se o respeitante a Pódio Bónus, viola-se também o disposto no artº 127 do CP.P.
 
 - Para uma mesma conduta desempenhada por ambos os arguidos o tribunal a quo penalizou gradativamente mais a pena do ora recorrente .
 
@@ -245,7 +245,7 @@ Resta a previsão da alínea b), do n.º 1, do artigo 70.º, da LTC.
 
 Neste âmbito, a com­petência atribuída ao Tribunal Constitucional cinge‑se ao controlo da inconstitu­ciona­lidade normativa, ou seja, das questões de desconformidade constitucional imputada a normas jurídicas ou a inter­pretações normativas, e já não das questões de inconstitucionalidade imputadas diretamente a deci­sões judi­ciais, em si mesmas consideradas. A distinção entre os casos em que a in­cons­titucio­nalidade é imputada a inter­pretação normativa daqueles em que é imputada direta­mente a decisão judicial ra­dica em que na primeira hipótese é discernível na decisão recorrida a adoção de um critério nor­mativo, ao qual depois se subsume o caso concreto em apreço, com ca­rácter de gene­ralidade, e, por isso, suscetível de aplicação a outras situações, en­quanto na segunda hipótese está em causa a aplicação dos critérios nor­mativos tidos por relevantes às par­ticularidades do caso concreto.
 
-O Recorrente, no requerimento apresentado, aponta o vício da inconstitucionalidade ao facto do tribunal da 1.ª instância não ter consignado, comunicado e fundamentado a alteração dos factos constantes da acusação, de ter sido considerado, contra a prova produzida, que o Recorrente havia participado na prática do crime de modo mais censurável que o coarguido Juliano Mora, e ainda da autoridade tributária não ter procedido a notificação para pagamento.
+O Recorrente, no requerimento apresentado, aponta o vício da inconstitucionalidade ao facto do tribunal da 1.ª instância não ter consignado, comunicado e fundamentado a alteração dos factos constantes da acusação, de ter sido considerado, contra a prova produzida, que o Recorrente havia participado na prática do crime de modo mais censurável que o coarguido [nome], e ainda da autoridade tributária não ter procedido a notificação para pagamento.
 
 O objeto da arguição de violação de parâmetros constitucionais não é, pois, qualquer norma ou interpretação normativa que o tribunal tenha utilizado como fundamento da decisão, mas sim as próprias decisões tomadas pelas instâncias recorridas e até a omissão de um ato administrativo.
 

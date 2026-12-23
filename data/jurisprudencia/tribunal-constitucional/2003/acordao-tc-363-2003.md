@@ -137,7 +137,7 @@ Do transcrito despacho de não admissão do recurso desejado interpor reclamou a
 
 6- Termos em que entendemos que se verificam os pressupostos do recurso interposto para o Plenário deste Tribunal Constitucional”.
 
-Por seu turno, a recorrida Maria Rosália Ferreira Vieira de Castro nada veio dizer pelo que toca à pretensão ora em apreço.
+Por seu turno, a recorrida [nome] nada veio dizer pelo que toca à pretensão ora em apreço.
 
 Cumpre decidir.
 

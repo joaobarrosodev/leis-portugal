@@ -207,7 +207,7 @@ Em sede de recurso só podem ser reconhecidas as questões suscitadas pelo recor
 
 Tal questão foi conhecida no acórdão proferido em 28/09/2006 onde, nomeadamente, se escreveu (a fls. 1226):
 
-‘não se vislumbra a alegada contradição entre o pedido e a causa de pedir uma vez que esta não se fundamenta no cometimento de burla pelos recorrentes mas na nulidade da venda, em 28/10/98, ao réu Carlos Renato, por a propriedade da herdade haver sido transmitida em 14/10/98 aos recorridos.
+‘não se vislumbra a alegada contradição entre o pedido e a causa de pedir uma vez que esta não se fundamenta no cometimento de burla pelos recorrentes mas na nulidade da venda, em 28/10/98, ao réu [nome], por a propriedade da herdade haver sido transmitida em 14/10/98 aos recorridos.
 
 Mas ainda que existisse ineptidão da p.i. por contradição do pedido com a causa e pedir, a correspondente nulidade processual (prevista no art. 193°, n°s 1 e 2, al. b) do C.P.Civ.) deve considerar-se sanada porque não foi arguida oportunamente (cfr. arts 202° e 204°, n° 1 do C.P.Civ)’...
 

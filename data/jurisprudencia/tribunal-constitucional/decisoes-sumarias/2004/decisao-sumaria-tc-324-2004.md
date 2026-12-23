@@ -300,7 +300,7 @@ Não há, assim, qualquer relevante omissão de pronúncia, capaz de manchar com
 
 (...)
 
-Importa ainda antes de se poder entrar no conhecimento do mérito dos recursos, encarar a alegação de vícios da matéria de facto previstos no artigo 410.º, n.º 2, do Código de Processo Penal, feita nomeadamente pelos arguidos recorrentes Herculano da Silva Santos (insuficiência e contradição insanável na fundamentação), e C. (insuficiência).
+Importa ainda antes de se poder entrar no conhecimento do mérito dos recursos, encarar a alegação de vícios da matéria de facto previstos no artigo 410.º, n.º 2, do Código de Processo Penal, feita nomeadamente pelos arguidos recorrentes [nome] (insuficiência e contradição insanável na fundamentação), e C. (insuficiência).
 
 Vícios sobre os quais, como se viu, o tribuna1 recorrido já se pronunciou abundantemente.
 

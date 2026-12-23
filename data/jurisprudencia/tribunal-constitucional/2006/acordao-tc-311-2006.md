@@ -185,9 +185,9 @@ Quanto á segunda questão, convém, em primeiro lugar, contextualizá-la.
 
 O Recorrente, nas Alegações de Recurso interposto para o Supremo Tribunal de Justiça ( Conclusões 1 a 3 ) refere que:
 
-1. Para a condenação pelo crime de homicídio na forma tentada, foi decisiva a convicção de que o alegado disparo foi efectuado a uma distancia de três metros do António Liberal.
+1. Para a condenação pelo crime de homicídio na forma tentada, foi decisiva a convicção de que o alegado disparo foi efectuado a uma distancia de três metros do [nome].
 
-2. Da fundamentação dos factos, consta o depoimento da testemunha Elisabete Garcia, que refere que o disparo foi efectuado a cerca de um metro; não havendo no texto da decisão qualquer menção a um disparo efectuado a uma distância de três metros.
+2. Da fundamentação dos factos, consta o depoimento da testemunha [nome], que refere que o disparo foi efectuado a cerca de um metro; não havendo no texto da decisão qualquer menção a um disparo efectuado a uma distância de três metros.
 
 3. O erro na apreciação da prova (testemunhal) é notório, porque perceptível pelo homem médio, decorre do texto da decisão e teve efeito condenatório, pelo que existe o vicio previsto no artigo 410 n.º 2 c) do Código de Processo Penal “
 

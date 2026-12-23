@@ -121,7 +121,7 @@ Importa registar o que de relevante se colhe da acção especial de despejo inte
 
 É o que passa a fazer-se:
 
-3.1. O reclamante intentou na comarca de Lisboa uma acção de despejo com processo especial contra Maria Mada­lena Guedes Patrício Simas, com os sinais identificadores dos autos, e, seguindo a acção os seus regulares termos, foi de­signado o julgamento para o dia 10 de Maio de 1993, tendo na respectiva acta de audiência o Mmº Juiz decidido aditar ao questionário novos quesitos, ao abrigo do disposto no artigo 650º nº 2, f) do Código de Processo Civil, e, após os "legais notificações"f ordenado o prosseguimento da audiência.
+3.1. O reclamante intentou na comarca de Lisboa uma acção de despejo com processo especial contra [nome], com os sinais identificadores dos autos, e, seguindo a acção os seus regulares termos, foi de­signado o julgamento para o dia 10 de Maio de 1993, tendo na respectiva acta de audiência o Mmº Juiz decidido aditar ao questionário novos quesitos, ao abrigo do disposto no artigo 650º nº 2, f) do Código de Processo Civil, e, após os "legais notificações"f ordenado o prosseguimento da audiência.
 
 3.2. Desse despacho interpôs o Autor e ora recla­mante "recurso de Agravo para o Venerando Tribunal da Relação de Lisboa", o qual foi admitido, "a subir com o primeiro recur­so que haja de subir imediatamente e com efeito devolutivo".
 
