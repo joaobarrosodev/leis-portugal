@@ -77,8 +77,7 @@ validation:
 Processo n.º 8068/ 2016
 AUTORIZAÇÃO N.º 5439/ 2016
 [nome], com a atividade de armeiro1
-, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço Rua de S. Bento nº 20 7830-071 Vila Nova S.
-Bento
+, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação e endereço [morada]
 O sistema é composto por 1 câmara, colocadas nos seguintes locais:
 Área de vendas/Balcão de atendimento ao público/
 Não há visualização das imagens em tempo real.
@@ -99,8 +98,7 @@ Responsável [nome]
 Finalidade Protecção de pessoas e bens
 Categoria de dados pessoais tratados Imagens captadas pelo sistema.
 Forma de exercício do direito de acesso
-Por solicitação escrita/ ao responsável no seguinte endereço/contacto: Rua de S. Bento nº 20 7830-071 Vila
-Nova S. Bento
+Por solicitação escrita/ ao responsável no seguinte endereço/contacto: [morada]
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detetada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

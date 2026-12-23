@@ -76,8 +76,7 @@ validation:
 
 Processo n.º 18055/ 2017
 AUTORIZAÇÃO N.º 12330/ 2017
-[nome], com a atividade de “restauração e bebidas”, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Brasileiro Pizzaria e endereço Rua Dr. Alfredo
-Silva Sampaio nº 52 São Bento 9700-013 Angra do Heroísmo
+[nome], com a atividade de “restauração e bebidas”, notificou um tratamento de dados pessoais resultante de videovigilância, com a finalidade de proteção de pessoas e bens, a realizar no seu estabelecimento com a designação Brasileiro Pizzaria e endereço [morada]
 O sistema é composto por 8 câmaras, colocadas nos seguintes locais:
 Armazém/ Zonas de exposição de produtos/ Zonas da caixa/ Zonas técnicas e frigoríficas/ Zonas de fornos.
 Há visualização das imagens em tempo real.
