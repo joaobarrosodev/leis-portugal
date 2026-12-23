@@ -31,8 +31,8 @@ São os diplomas em vigor de 1910 a 1959 que o DRE só tinha em PDF digitalizado
     - **2 erros de relação no DRE** (o 3261 está no lugar do 3621, o 3473 no lugar do 3382): ficam;
     - **7 ficam como o DRE os dá, com o motivo no relatório:** 2 parciais (9306, 21702), 1 duvidoso (15798, art. 7.º tratado como vigente até 1996), 2 com a ressalva do art. 6.º do DL 347/81 (19281, 20944) e 2 cuja condição o acervo não confirma (Portaria 10134, Decreto 3026).
 - **Todos os que faltavam lidos a 23/12 por OCR automático, sem correção** (João, 23/12): os 67.800 nacionais só com PDF, incluindo os 3.439 que o filtro saltou. O relatório é `reports/ocr-dre-1910-1959.md`. **Não se volta a fazer.** Em aberto:
-  - **aplicar os 49.219 prontos no `data/`,** já sem dados de particulares (`prontos-limpos.jsonl.gz`), no checkout principal, com `scripts/ocr/aplicar_lidos.py`. O João disse que sim a 23/12, desde que anonimizados;
-  - **os 13.164 retidos por nomes:** cortar só o que é de particulares e mostrar o resto (João, 23/12). Falta medir o `cortar_nomes.py` numa amostra nova e mostrar-lhe os números;
+  - os 49.219 prontos estão no `data/` desde 23/12, sem dados de particulares. Seis tinham escapado com nomes: corrigidos no mesmo dia, mas ficam no histórico do git;
+  - **os 13.164 retidos por nomes:** limpos e medidos, por publicar, à espera do João. Os 9.807 de 1915 a 1959 deram 4 em 100 com um resto (nenhum nome no texto), já corrigido; os 3.357 de 1910 a 1914 ainda deixam passar apelidos em cerca de 1 em cada 9 e não se publicam assim;
   - **os 775 com OCR mau** e os 4.642 sem texto: ficam com a ligação ao PDF;
   - **o índice não leva estes textos** sem uma medição.
 - **O Sonnet não compensa** (João, 1/12): gasta só menos 15 % de tokens e acrescenta texto que não está no diploma.

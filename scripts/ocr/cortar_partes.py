@@ -94,7 +94,7 @@ _SIGNED = re.compile(
     r"|(?:[Bb]oletim|se cont[ée]m|se publique)[^\n]{0,160}$"
 )
 _NAMED_PLACE = re.compile(
-    r"(?i)(?:escolas?|liceus?|hospita(?:l|is)|asilos?|museu|avenida|rua|pra[çc]a|largo|navio|vapor|canhoneira|instituto|sanat[óo]rio|bairro"
+    r"(?i)(?P<lugar>escolas?|liceus?|hospita(?:l|is)|asilos?|museu|avenida|rua|pra[çc]a|largo|navio|vapor|canhoneira|instituto|sanat[óo]rio|bairro"
     r"|dispens[áa]rio|biblioteca|teatro|concelho|freguesia|vila|imprensa|capela|igreja|irmandade|confraria|ordem|convento|mosteiro"
     r"|col[ée]gio|funda[çc][ãa]o|pr[ée]mio|casa|doca|aqu[áa]rio|jardim|creche|companhia|paquete|observat[óo]rio|cruzador|aviso|est[áa]tua"
     r"|busto|monumento|s[ée]rie|chapa|s[êe]los?|est[áa]dio|parque|ponte|barragem|central|forte|farol|lugar|comarca|distrito|cidade"

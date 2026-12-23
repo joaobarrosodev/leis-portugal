@@ -11,7 +11,7 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 - `source.content_url` e `integrity.source_sha256` passam a ser os do PDF.
 - `scripts/ocr/cortar_nomes.py` (novo) corta só o que é de particulares e deixa o resto do diploma. O `aplicar_lidos.py` recusa uma lista que não tenha passado por ele.
 - `cortar_partes.py`: a assinatura deixa de incluir o texto que o OCR lhe colou, onde podia haver nomes.
-- O `data/` só muda quando a lista for aplicada no checkout principal (`reports/ocr-dre-1910-1959.md`).
+- Os 49.219 textos prontos entraram no `data/` a 23/12 (`reports/ocr-dre-1910-1959.md`). Os retidos por nomes continuam só com a ligação ao PDF.
 
 ### Sumários sem dados de particulares
 - `reports/sumarios-sem-particulares.jsonl` (novo) tem o sumário a gravar em 289 registos dos Açores, com `[nome]`, `[morada]` ou `[número]` no lugar do que se cortou. O `summary` destes registos deixa de ser igual ao da fonte, e o texto perde os mesmos dados. `notes` diz que houve cortes.
