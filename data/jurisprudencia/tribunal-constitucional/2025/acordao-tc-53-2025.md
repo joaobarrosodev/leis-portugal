@@ -179,7 +179,7 @@ O que faz nos termos e com os seguintes fundamentos:
 
 5. Pretensões essa que não foi acolhida, mediante acórdão proferido em 21 de maio de 2024.
 
-6. No acórdão proferido em 21 de maio de 2024, entendeu-se que "Como claramente se vê, o tribunal não descredibilizou o depoimento da testemunha Jorge Bento por ser amigo do recorrente, mas sim por ser contrário à versão dos agentes policiais, que se considerou credível.
+6. No acórdão proferido em 21 de maio de 2024, entendeu-se que "Como claramente se vê, o tribunal não descredibilizou o depoimento da testemunha [nome] por ser amigo do recorrente, mas sim por ser contrário à versão dos agentes policiais, que se considerou credível.
 
 Do que trata o presente requerimento é tão só de discordância quanto à convicção do julgador.
 
@@ -195,7 +195,7 @@ Inexistem os invocados vícios de omissão e de falta de fundamentação".
 
 11. Veja-se que é esse articulado que regulamenta o "conteúdo" de uma sentença.
 
-12. No entanto, o recorrente considera que a se mostra insuficiente a fundamentação de que "Como claramente se vê, o tribunal não descredibilizou o depoimento da testemunha Jorge Bento por ser amigo do recorrente, mas sim por ser contrário à versão dos agentes policiais, que se considerou credível''.
+12. No entanto, o recorrente considera que a se mostra insuficiente a fundamentação de que "Como claramente se vê, o tribunal não descredibilizou o depoimento da testemunha [nome] por ser amigo do recorrente, mas sim por ser contrário à versão dos agentes policiais, que se considerou credível''.
 
 13. Cremos que cabia ao Tribunal debruçar-se concretamente acerca da credibilidade dos meios de prova e não apenas afastar um em detrimento de outro por se considerar credível.
 

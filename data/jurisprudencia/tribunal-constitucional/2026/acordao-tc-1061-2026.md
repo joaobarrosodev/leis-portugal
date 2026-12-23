@@ -263,7 +263,7 @@ Contradição Documental e Abandono de Patrocínio
 
 Mais se prova a inutilidade das 20h02m do PEAP pela própria Nota de Honorários do Autor (Facto 2): A Nota de Honorários do Autor (Facto 2), nos lançamentos de 24/11/2022, confessa que a interrupção do serviço se deveu à “indisponibilidade do Administrador” e resultou na indicação de um colega (Dr. Bruno Ribeiro) para prosseguir a causa. Tal prova que o Autor abandonou o patrocínio, tornando indevidas as 20 horas debitadas.
 
-Esta prova documental desmente frontalmente o depoimento da testemunha João Hélder (00:42:22), que afirmou: “Não [apresentámos propostas] porque percebemos logo que o PEAP era inviável face aos valores em dívida”. Se o serviço parou por inviabilidade, a nota não poderia cobrar por propostas inexistentes. Se parou por indisponibilidade do administrador para prossecução por colega, o Autor não concluiu o serviço por quebra de patrocínio.
+Esta prova documental desmente frontalmente o depoimento da testemunha [nome] (00:42:22), que afirmou: “Não [apresentámos propostas] porque percebemos logo que o PEAP era inviável face aos valores em dívida”. Se o serviço parou por inviabilidade, a nota não poderia cobrar por propostas inexistentes. Se parou por indisponibilidade do administrador para prossecução por colega, o Autor não concluiu o serviço por quebra de patrocínio.
 
 Conclusão: Requer-se a reforma com a subtração imediata de € 1.804,18 relativos ao PEAP, face à ilegitimidade passiva e à nulidade da “incumbência” por falta de forma.
 
@@ -291,11 +291,11 @@ III. Erro de Cálculo, Abandono de Patrocínio e IVA
 
 No Facto Provado 2, a soma dos tempos discriminados pelo próprio Autor na nota de honorários totaliza 30h 05m 50s, mas a decisão condena em 32 horas. Requer-se a reforma imediata deste erro aritmético manifesto (Art. 615 e art.º 616.º do CPC) de forma a que ao total passe a contar o valor correto de 30h 05 m e 50 s, aos quais devem ser deduzidas as 20:02 minutos relativos ao Peap por ilegitimidade passiva na demanda ao Réu.
 
-A Nota de Honorários do Autor (Facto2) confessa o abandono do patrocínio em 24/11/2022 por “indisponibilidade do Administrador”, indicando um colega para prosseguir. Tal desmente a “inviabilidade” alegada pela testemunha João Hélder e prova a inutilidade das 20h cobradas pelo PEAP.
+A Nota de Honorários do Autor (Facto2) confessa o abandono do patrocínio em 24/11/2022 por “indisponibilidade do Administrador”, indicando um colega para prosseguir. Tal desmente a “inviabilidade” alegada pela testemunha [nome] e prova a inutilidade das 20h cobradas pelo PEAP.
 
 E ainda:
 
-Quanto à Codeçosa, a remuneração deve ser reduzida a uma mera consulta jurídica (€90,00), face à quebra da prestação pessoal confessada pela testemunha João Hélder (00:22:23), que admitiu ter redigido a peça à revelia do Réu que nenhum trabalho lhe tinha encomendado, tendo minutado o script da contestação a pedido do Autor e que a mesma não estava de acordo com as pretensões do Réu. Está presente nos autos um email que o tribunal resolveu ignorar com a data de 22/10/2022 que o Réu remeteu ao Autor onde expressamente acusa o script recebido e assinado por outro advogado não corresponde ao serviço solicitado nem corresponde ao teor das conversas desenvolvidas entre ambos à bastante tempo, afastando por completo o interesse do Réu em qualquer execução especifica, mas tão e só no reconhecimento do incumprimento definitivo.
+Quanto à Codeçosa, a remuneração deve ser reduzida a uma mera consulta jurídica (€90,00), face à quebra da prestação pessoal confessada pela testemunha [nome] (00:22:23), que admitiu ter redigido a peça à revelia do Réu que nenhum trabalho lhe tinha encomendado, tendo minutado o script da contestação a pedido do Autor e que a mesma não estava de acordo com as pretensões do Réu. Está presente nos autos um email que o tribunal resolveu ignorar com a data de 22/10/2022 que o Réu remeteu ao Autor onde expressamente acusa o script recebido e assinado por outro advogado não corresponde ao serviço solicitado nem corresponde ao teor das conversas desenvolvidas entre ambos à bastante tempo, afastando por completo o interesse do Réu em qualquer execução especifica, mas tão e só no reconhecimento do incumprimento definitivo.
 
 Está presente nos autos um email que o tribunal resolveu ignorar com a data de 28/10/2022 em que o Réu revoga o mandato do Autor por este nem sequer se ter dignado responder a corrigir aquilo que ambos teriam acordado quanto à ação contra a Codeçosa, razão pela qual foram contratados os serviços do Autor. Não deve pois o Tribunal condenar o Réu por um trabalho que foi encomendado mas não foi executado.
 
@@ -331,7 +331,7 @@ Alega a ineficácia do negócio, por falta de poderes, e ainda a nulidade por fa
 
 Alega ainda que a decisão padece de omissão de pronúncia, ao não analisar os factos impeditivos articulados pelo Réu e provados documentalmente, o que também no seu entender viola o referido artigo 20.º.
 
-Por fim, refere que a decisão padece de erro de cálculo, por a decisão condenar em 32 horas, quando a nota de honorários totaliza 30h05m50s, o que faz com que, no seu entender, haja um excesso de condenação no valor que se computa em 180,00€. Além disso, no que concerne à Codeçosa alega que a remuneração deve ser reduzida ao valor de uma consulta jurídica (90,00€) por ter sido a testemunha João Hélder a redigir a peça à revelia do Réu, e, por o serviço não ter sido executado conforme encomendado.
+Por fim, refere que a decisão padece de erro de cálculo, por a decisão condenar em 32 horas, quando a nota de honorários totaliza 30h05m50s, o que faz com que, no seu entender, haja um excesso de condenação no valor que se computa em 180,00€. Além disso, no que concerne à Codeçosa alega que a remuneração deve ser reduzida ao valor de uma consulta jurídica (90,00€) por ter sido a testemunha [nome] a redigir a peça à revelia do Réu, e, por o serviço não ter sido executado conforme encomendado.
 
 Requer ainda que a condenação em IVA fique condicionada à entrega de fatura válida.
 

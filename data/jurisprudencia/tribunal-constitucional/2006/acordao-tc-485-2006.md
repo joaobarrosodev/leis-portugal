@@ -119,7 +119,7 @@ Mas, ainda que fosse possível descortinar um critério normativo susceptível d
 
 - A fls. 68 dos autos foi solicitada informação à denunciante sobre se o denunciado B. é o constituído arguido, A., o qual é irmão e não filho do também arguido C..
 
-- A tal solicitação, a assistente Idalina Dias de Brito veio dizer que o denunciado é A., irmão do já referido, também arguido C.;
+- A tal solicitação, a assistente [nome] veio dizer que o denunciado é A., irmão do já referido, também arguido C.;
 
 - A fls. 92 foi deduzida acusação particular (além de outros), também contra o constituído arguido A..
 

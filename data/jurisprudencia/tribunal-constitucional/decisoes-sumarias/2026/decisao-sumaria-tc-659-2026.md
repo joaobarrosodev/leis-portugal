@@ -746,7 +746,7 @@ Pela interpretação efectuada pelo Tribunal a quo no seu entendimento propugnad
 
 De referir, ainda, que, a nosso ver, existiu, por parte, quer do Tribunal de 1.ª Instância, quer por parte do Tribunal da Relação, uma grosseira violação do princípio do in dubio pro reo e da presunção de inocência, consagrado no art.º 32.º da CRP, por força da interpretação tida do art.º 355.º do Código Penal, porquanto,
 
-Entendemos que o julgador deveria ter tido uma dúvida na atribuição de uma co-autoria aos arguidos dos factos pelos quais foram condenados, atenta a prova produzida (ou falta dela) em Julgamento, tendo, inclusive valorado as declarações do arguido Orlando Pinheiro, sem qualquer outro suporte probatório, em detrimento das declarações de outros arguidos.
+Entendemos que o julgador deveria ter tido uma dúvida na atribuição de uma co-autoria aos arguidos dos factos pelos quais foram condenados, atenta a prova produzida (ou falta dela) em Julgamento, tendo, inclusive valorado as declarações do arguido [nome], sem qualquer outro suporte probatório, em detrimento das declarações de outros arguidos.
 
 A interpretação de que “as declarações de co-arguido podem e devem ser valoradas, ainda que desacompanhadas de outra prova, desde que a sua veracidade seja apreensível” esbarra com os invocados princípios constitucionalmente garantidos do in dubio pro reo e da presunção de inocência, uma vez que não podia o Julgador bastar-se com as declarações prestadas por co-arguido para fundamentar a condenação do recorrentes – mais a mais não tendo sido as mesmas corroboradas por qualquer outro meio de prova, sob pena de ficarem estes reféns da imputação de um crime sem mais.
 
@@ -758,7 +758,7 @@ A questão da inconstitucionalidade da interpretação seguida quer pelo Tribuna
 
 Contudo e sem conceder,
 
-Quanto à segunda inconstitucionalidade invocada pelos Recorrentes após a interposição do seu Recurso ao Tribunal da Relação de Lisboa, na sequência do Requerimento apresentado pelo Arguido Muno Miguel Neves ao qual os recorrentes aderiram de forma integral e sem reservas porquanto, na senda do entendimento daquele arguido, consideram que existe urna clara violação da Lei Fundamental na interpretação tida pelos Tribunais de 1.ª Instância e Relação de Lisboa do art.º 386.º, n.º 1, al a) do Código Penal.
+Quanto à segunda inconstitucionalidade invocada pelos Recorrentes após a interposição do seu Recurso ao Tribunal da Relação de Lisboa, na sequência do Requerimento apresentado pelo Arguido [nome] ao qual os recorrentes aderiram de forma integral e sem reservas porquanto, na senda do entendimento daquele arguido, consideram que existe urna clara violação da Lei Fundamental na interpretação tida pelos Tribunais de 1.ª Instância e Relação de Lisboa do art.º 386.º, n.º 1, al a) do Código Penal.
 
 Fazem aquelas Instâncias, em nosso humilde entendimento, errónea interpretação acerca do conceito de funcionário para efeitos penais e da integração dos militares nesse conceito.
 

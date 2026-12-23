@@ -115,7 +115,7 @@ d) Por todos estes motivos tanto o artigo 49.º do Decreto-Lei n.º 85-C/75 que 
 
 e) Termos em que deve ser declarado inconstitucional aquele artigo, na aplicação que lhe foi dada, e revogado o acórdão recorrido.
 
-De sua parte, o recorrido Bastos Raposo concluiu como segue:
+De sua parte, o recorrido [nome] concluiu como segue:
 
 a) A pretensa inconstitucionalidade decorrente da «revogação» do artigo 49.º da Lei de Imprensa pelo Decreto-Lei n.º 377/88, com ofensa do artigo 207.º da Constituição, não foi invocada, nem de perto, nem de longe, no processo, pelo recorrente;
 

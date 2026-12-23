@@ -137,7 +137,7 @@ O arguido, na sequência desse despacho, apresentou um requerimento de esclareci
 
 1° - O arguido dá aqui por integralmente reproduzidas as conclusões apresentadas nas alegações de recurso.
 
-2° - O Tribunal “a quo” deu como provado que a vitima seguia fora da faixa de rodagem baseando-se no croquis de fls. 9 e no depoimento do agente da G.N.R. supra transcrito, no entanto o arguido afirma que a vitima seguia em cima da linha delimitadora da faixa de rodagem e a testemunha Isabel Cristina Fernandes que passou pelo local do acidente pouco depois, afirma que a vitima jazia a apenas um metro da faixa de rodagem, pelo que deveria ter-se considerado provado que a vitima caminhava em cima da linha delimitadora da faixa de rodagem e não fora dela, não tendo por consequência o veiculo que tripulava o arguido invadido a berma;
+2° - O Tribunal “a quo” deu como provado que a vitima seguia fora da faixa de rodagem baseando-se no croquis de fls. 9 e no depoimento do agente da G.N.R. supra transcrito, no entanto o arguido afirma que a vitima seguia em cima da linha delimitadora da faixa de rodagem e a testemunha [nome] que passou pelo local do acidente pouco depois, afirma que a vitima jazia a apenas um metro da faixa de rodagem, pelo que deveria ter-se considerado provado que a vitima caminhava em cima da linha delimitadora da faixa de rodagem e não fora dela, não tendo por consequência o veiculo que tripulava o arguido invadido a berma;
 
 3° - Não existindo qualquer testemunha presencial do acidente não podia o Tribunal “a quo” dar como provado que o arguido guiava sem a atenção devida e deveria ter dado como provado que a vitima carregava um tronco de cerca de dois metros no seu braço direito como afirma o arguido;
 

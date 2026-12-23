@@ -113,7 +113,7 @@ Ora, na motivação de recurso para a relação, os recorrentes apresentaram as 
 
 8. Os Recorrentes não tiveram direito a uma tutela jurisdicional efectiva e a um processo justo e equitativo, porquanto a Meritíssima Juiz que proferiu o despacho de arquivamento, por via das sucessivas alterações da titularidade do juiz de instrução, não assistiu à produção de prova, não podendo formar e cimentar a sua convicção ao longo da produção da prova e na medida da imediação da mesma;
 
-9. Os Recorrentes não tiverem direito a um processo justo e equitativo, porquanto o Tribunal a quo não aplicou a lei processual e substantiva à testemunha Gonçalves Amaro;
+9. Os Recorrentes não tiverem direito a um processo justo e equitativo, porquanto o Tribunal a quo não aplicou a lei processual e substantiva à testemunha [nome];
 
 10. A prova indiciária recolhida durante o inquérito e instrução, bem como os sucessivos acontecimentos e vicissitudes do presente processo revelam que os arguidos violaram deveres inerentes às suas funções com intenção de prejudicar os Recorrentes e beneficiar o arguido Loureiro no que diz respeito às denúncias que sobre o mesmo recaíam na Inspecção Geral da Administração Interna;
 

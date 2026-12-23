@@ -243,7 +243,7 @@ de prisão não superior a 5 anos, sendo esse o exato critério que fundamentou 
 
 5. Veja-se que nos presentes autos, o Tribunal da Relação de Évora, aquando da não admissão do Recurso interposto para o Supremo Tribunal de Justiça, havia consignado o seguinte:
 
-O arguido/recorrente Rodrigo Lopes Fonseca foi condenado, em primeira instância, na pena de 3 anos e 10 meses de prisão pela prática de um crime de roubo qualificado e na pena de 130 dias de multa, à taxa diária de 8,00 €, pela prática de um crime de falsificação ou contrafação de documento.
+O arguido/recorrente [nome] foi condenado, em primeira instância, na pena de 3 anos e 10 meses de prisão pela prática de um crime de roubo qualificado e na pena de 130 dias de multa, à taxa diária de 8,00 €, pela prática de um crime de falsificação ou contrafação de documento.
 
 Em recurso, neste Tribunal da Relação, foi proferido acórdão que manteve na íntegra tal condenação.
 
@@ -285,7 +285,7 @@ IV. No caso presente, o Acórdão do Tribunal da Relação confirmou uma condena
 
 V. Veja-se que o Tribunal da Relação de Évora, neste processo, aquando da não admissão do Recurso interposto para o Supremo Tribunal de Justiça, havia consignado o seguinte:
 
-O arguido/recorrente Rodrigo Lopes Fonseca fol condenado, em primeira instância, na pena de 3 anos e 10 meses de prisão pela prática de um crime de roubo qualificado e na pena de 130 dias de multa, à taxa diária de 8,00 €, pela prática de um crime de falsificação ou contrafação de documento.
+O arguido/recorrente [nome] fol condenado, em primeira instância, na pena de 3 anos e 10 meses de prisão pela prática de um crime de roubo qualificado e na pena de 130 dias de multa, à taxa diária de 8,00 €, pela prática de um crime de falsificação ou contrafação de documento.
 
 Em recurso, neste Tribunal da Relação, foi proferido acórdão que manteve na íntegra tal condenação.
 
@@ -317,7 +317,7 @@ REQUER-SE A VOSSAS EXCELÊNCIAS QUE ADMITAM A PRESENTE RECLAMAÇÃO, ORDENANDO-S
 
 6. Subidos os autos ao Tribunal Constitucional, o Ministério Público veio emitir parecer pugnando pelo indeferimento da reclamação, com os seguintes fundamentos:
 
-«1. O Juiz Conselheiro do Supremo Tribunal de Justiça (STJ), por decisão de 20 de maio de 2025, não admitiu recurso para o Tribunal Constitucional (TC) interposto ao abrigo do artigo 70º, n.º 1, b) da Lei do Tribunal Constitucional (LTC) por Rodrigo Lopes Fonseca, da decisão do STJ que indeferira a reclamação de não admissão de recurso de Acórdão do Tribunal da Relação para aquele STJ.
+«1. O Juiz Conselheiro do Supremo Tribunal de Justiça (STJ), por decisão de 20 de maio de 2025, não admitiu recurso para o Tribunal Constitucional (TC) interposto ao abrigo do artigo 70º, n.º 1, b) da Lei do Tribunal Constitucional (LTC) por [nome], da decisão do STJ que indeferira a reclamação de não admissão de recurso de Acórdão do Tribunal da Relação para aquele STJ.
 
 2. A. reclamou para este TC da decisão de 20 de maio, ao abrigo do artº 76º n. 4 da LTC.
 

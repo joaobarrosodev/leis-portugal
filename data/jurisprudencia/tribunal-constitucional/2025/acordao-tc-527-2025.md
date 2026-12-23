@@ -465,7 +465,7 @@ Assim, é inquestionável as fotografias realizadas pelo órgão de polícia cri
 
 44. Acontece, porém, que o raciocínio enunciado pelo Tribunal de 1.ª Instância a respeito da captação de imagens dos arguidos por fotografias (meios de prova, como bem entendeu esse Tribunal, inadmissíveis): "O «princípio da legalidade em matéria de métodos de obtenção de prova que conflituem com direitos, liberdades e garantias constitucionais impõem a solução inversa: apenas serão permitidos os métodos conformes à Constituição (CRP) legalmente previstos - prévia permissão legal. A que acresce a necessária ponderação de interesses, em concreto, através do controlo, ex post ou ex ante, por parte de um juiz - respeitando-se assim o princípio da judicalidade.» (página 9 da sentença)”,
 
-45. não teve reflexo no que concerne às próprias vigilâncias levadas a cabo pelo órgão de polícia criminal e respetivos relatórios elaborados por conta daquelas, nem quanto aos depoimentos prestados pelos Srs. Inspetores da PJ, Jorge Queirós e Alexandre Venade, na qualidade de testemunhas em sede de audiência de julgamento.
+45. não teve reflexo no que concerne às próprias vigilâncias levadas a cabo pelo órgão de polícia criminal e respetivos relatórios elaborados por conta daquelas, nem quanto aos depoimentos prestados pelos Srs. Inspetores da PJ, [nome], na qualidade de testemunhas em sede de audiência de julgamento.
 
 46. Tendo tais elementos de prova sido considerados suscetíveis de valoração quer pelo Tribunal de 1.a Instância, quer pelo Tribunal de apelação (de cuja decisão se recorreu para este Colendo Tribunal).
 
@@ -517,7 +517,7 @@ Ora,
 
 67. E portanto, intromissões abusivas na vida privada que, nos termos do artigo 32.º, n.º 8, da Constituição determinam a nulidade das provas através delas obtidas.
 
-68. Repise-se que, ouvidos em sede de audiência de julgamento (sessão de 02/11/2023), foi confirmado pelos Srs. Inspetores da Polícia Judiciária que levaram a cabo as aludidas diligências de obtenção de prova, Jorge Queirós e Alexandre Venade, que o conhecimento que detêm da factualidade em sindicância resultou, em exclusivo, do exercício das suas funções profissionais,
+68. Repise-se que, ouvidos em sede de audiência de julgamento (sessão de 02/11/2023), foi confirmado pelos Srs. Inspetores da Polícia Judiciária que levaram a cabo as aludidas diligências de obtenção de prova, [nome], que o conhecimento que detêm da factualidade em sindicância resultou, em exclusivo, do exercício das suas funções profissionais,
 
 69. designadamente das diligências de vigilância efetuadas nos dias 21/05/2018 (fls. 108 a 120), 24/05/2018 (fls. 121 a 127), 26/05/2018 (fls. 128 a 141), 30/05/2018 (fls. 165 a 168), 31/05/2018 (fls. 169 a 172) e 02/06/2018 (fls. 185 a 190).
 
@@ -525,7 +525,7 @@ Ora,
 
 71. Pelo que, como é bom de ver, não fossem aquelas diligências de obtenção de prova (ilicitamente) autorizadas (e, como tal, nulas) e não teriam as ditas testemunhas qualquer conhecimento sobre os factos em causa no presente pleito - mormente sobre aqueles que têm a virtualidade de perfeccionar o tipo incriminador.
 
-72. Destarte, tendo os depoimentos prestados pelas testemunhas Jorge Queirós e Alexandre Venade resultado de uma ingerência ilegítima na vida privada dos arguidos deve a sua valoração ter-se como proibida (cf. artigos 32.º, n.º 8, e 126.º, n.º 3, do CPP).
+72. Destarte, tendo os depoimentos prestados pelas testemunhas [nome] resultado de uma ingerência ilegítima na vida privada dos arguidos deve a sua valoração ter-se como proibida (cf. artigos 32.º, n.º 8, e 126.º, n.º 3, do CPP).
 
 73. Tendo sido justamente a sua valoração pelo Tribunal a quo, ao arrepio dos normativos constitucionais chamados à colação nesta matéria, que motivou a arguição de inconstitucionalidade que aqui se sindica.
 

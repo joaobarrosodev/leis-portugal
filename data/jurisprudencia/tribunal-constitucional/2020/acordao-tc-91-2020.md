@@ -97,9 +97,9 @@ I – A Causa
 
 “[…]
 
-3. Inconformado com o assim decidido, apresentou o recorrente reclamação dirigida ao Presidente do Supremo Tribunal de Justiça, onde suscita, em síntese, que ocorreu discriminação do recorrente face ao coarguido Carlos Marreiros, na aplicação da pena pelos mesmos factos e pelas mesmas circunstâncias, invocando que a não admissibilidade do recurso por aplicação de uma das normas contidas nas alíneas d), e) e f) do artigo 400.º do CPP fere a respetiva norma de inconstitucionalidade, por violação dos 13.º e 32.º, n.os 1 e 2, da CRP.
+3. Inconformado com o assim decidido, apresentou o recorrente reclamação dirigida ao Presidente do Supremo Tribunal de Justiça, onde suscita, em síntese, que ocorreu discriminação do recorrente face ao coarguido [nome], na aplicação da pena pelos mesmos factos e pelas mesmas circunstâncias, invocando que a não admissibilidade do recurso por aplicação de uma das normas contidas nas alíneas d), e) e f) do artigo 400.º do CPP fere a respetiva norma de inconstitucionalidade, por violação dos 13.º e 32.º, n.os 1 e 2, da CRP.
 
-4. Liminarmente refere-se que no caso dos autos apenas está em causa o recurso interposto pelo reclamante do acórdão da Relação, que quanto a ele confirmou a decisão condenatória da 1.ª instância, irrelevando que o referido acórdão no respeitante ao arguido Carlos Marreiros a não tenha confirmado, mesmo tendo havido comparticipação.
+4. Liminarmente refere-se que no caso dos autos apenas está em causa o recurso interposto pelo reclamante do acórdão da Relação, que quanto a ele confirmou a decisão condenatória da 1.ª instância, irrelevando que o referido acórdão no respeitante ao arguido [nome] a não tenha confirmado, mesmo tendo havido comparticipação.
 
 5. Posto isto, vejamos.
 

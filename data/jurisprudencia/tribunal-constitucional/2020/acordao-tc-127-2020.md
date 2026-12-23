@@ -115,7 +115,7 @@ Por um lado,
 
 Por outro lado,
 
-4. O Arguido foi condenado pela Sentença pela prática de um crime de incêndio florestal, p. e p. pelo artigo 274º, nº 1 e 4 do Código Penal, na pena de 130 dias de multa, à taxa diária de € 6,50 e, ainda, tendo sido julgado o pedido de indemnização civil formulado pela demandante Ana Sofia Calheiros parcialmente procedente por provado e, consequentemente, condenar o arguido/demandado a pagar à demandante a quantia de € 625,00, a que acrescem juros de mora.
+4. O Arguido foi condenado pela Sentença pela prática de um crime de incêndio florestal, p. e p. pelo artigo 274º, nº 1 e 4 do Código Penal, na pena de 130 dias de multa, à taxa diária de € 6,50 e, ainda, tendo sido julgado o pedido de indemnização civil formulado pela demandante [nome] parcialmente procedente por provado e, consequentemente, condenar o arguido/demandado a pagar à demandante a quantia de € 625,00, a que acrescem juros de mora.
 
 5. Não se conformando com a Sentença, considerando a prova documental e testemunhal, veio o Arguido a impugnar e recorrer da matéria de facto, por insuficiência para a decisão da matéria de facto provada, por contradição na fundamentação e na decisão e por erro na apreciação da prova, bem como vem impugnar a incorreta subjunção dos factos ao Direito.
 

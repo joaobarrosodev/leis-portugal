@@ -149,7 +149,7 @@ Não vemos, pois, que assista razão à Excelsa e mui digna Relatora da douta de
 
 5. O Ministério Público emitiu parecer no sentido do indeferimento da reclamação, nos seguintes termos:
 
-«1. O Supremo Tribunal de Justiça, por acórdão de 17 de Junho de 2014, negou a revista, confirmando a decisão então recorrida, o Acórdão da Relação do Porto que, julgando a apelação improcedente, confirmara a sentença proferida em 1.ª instância que, por sua vez, julgara improcedente a ação interposta por A. e mulher Leonilde Cardoso de Sá contra António Augusto Cerca Ribeiro e mulher Maria de Lurdes Laranjeira Cardoso.
+«1. O Supremo Tribunal de Justiça, por acórdão de 17 de Junho de 2014, negou a revista, confirmando a decisão então recorrida, o Acórdão da Relação do Porto que, julgando a apelação improcedente, confirmara a sentença proferida em 1.ª instância que, por sua vez, julgara improcedente a ação interposta por A. e mulher [nome] contra António Augusto Cerca Ribeiro e mulher Maria de Lurdes Laranjeira Cardoso.
 
 2. Após verem indeferida uma arguição de nulidade, os autores interpuseram recurso para o Tribunal Constitucional, ao abrigo da alínea b) do n.º 1 do artigo 70.º da Lei do Tribunal Constitucional (LTC).
 

@@ -357,7 +357,7 @@ Termos em que deve a Decisão Singular proferida ser revogada e substituída por
 
 5o - Em 30/03/2022 o Senhor Desembargador Relator veio proferir despacho nos seguintes termos:
 
-Por nosso despacho de 09/03/2022, cujos fundamentos aqui reafirmamos, convictos da sua validade e consistência, decidimos indeferir o pedido de realização da audiência, formulado pelos arguidos B., Rui Manuel Gonçalves e Célia Maria Gonçalves.
+Por nosso despacho de 09/03/2022, cujos fundamentos aqui reafirmamos, convictos da sua validade e consistência, decidimos indeferir o pedido de realização da audiência, formulado pelos arguidos B., [nome] e [nome].
 
 Desse despacho vieram os referidos arguidos apresentar "reclamação para a conferência", exercendo um direito que lhes assiste, é certo, mas que nós interpretamos como um propósito de retardar, ainda mais, aquela que deveria ter sido a normal e desejada tramitação dos autos, os quais, reafirma-se, se vêm arrastando de forma injustificável e em inequívoco desprestígio para a imagem da justiça, mas para o que, saliente-se, não vai "contribuir" esta instância de recurso.
 
@@ -377,11 +377,11 @@ senhor Desembargador Relator, veio dar o escrito como não escrito, ou seja, com
 
 11o - Decidiu o Tribunal da Relação que:
 
-"Assim sendo, acordam os mesmos juízes em revogar o despacho proferido em 30/03/2022, passando a conhecer-se das "reclamações para a conferência" apresentadas peíos arguidos B., Rui Manuel Rocha Gonçalves e Célia Maria Ferreira Gonçalves."
+"Assim sendo, acordam os mesmos juízes em revogar o despacho proferido em 30/03/2022, passando a conhecer-se das "reclamações para a conferência" apresentadas peíos arguidos B., [nome] e [nome]."
 
 12o - Mais decidiu o Tribunal que:
 
-"Os arguidos B., Rui Manuel Rocha Gonçalves e Célia Maria Ferreira Gaspar Pederneira Gonçalves requereram a realização da audiência, nos termos do art.0 411.°, n.° 5, do C.P.P., alegando como seu fundamento desejar ver debatidos os seguintes pontos: O B.:
+"Os arguidos B., [nome] e [nome] requereram a realização da audiência, nos termos do art.0 411.°, n.° 5, do C.P.P., alegando como seu fundamento desejar ver debatidos os seguintes pontos: O B.:
 
 "A- Violação do art.0 358. ° e 359. ° do CPP e art.0 32. °, n.°s 1 e 5 da C.R.Portuguesa; B- Violação do disposto nos art°s. 61.°, n.° 1, g), 120.°, n.° 2, d) segunda parte, 124.°, 125.°, 358.° do CPP, bem como art.0 32.°, n.° 5 C.R.P. e ainda art.0 6.° C.E.D.H. ao indeferir-se a prova requerida pelo arguido, para efeitos de contra-prova relativamente à alegada alteração não substancial dos factos; C- Nulidade do acórdão por omissão de pronúncia; D- Nu/idade do acórdão por falta de fundamentação da concreta intervenção do recorrente nos crimes imputados; E- Contradição insanável na fundamentação, alínea b) do n.° 2 do art.0 410.° do C.P.P.; F- Impugnação da matéria de facto; G~ Violação do Princípio in dúbio pro reo; H- Do crime continuado; I- Do cúmulo jurídico e da medida da pena; J- Da suspensão da pena de prisão".
 
@@ -425,7 +425,7 @@ Nulidade que, desde já, para os devidos e legais efeitos, se invoca.
 
 14° - Em 07/07/2022, sobre a inconstitucionalidade arguida pronunciou-se o Tribunal da Relação de Lisboa, no seu Acórdão, nos seguintes termos:
 
-Quanto à também invocada inconstitucionalidade do art.° 411.°, n.° 5 do C.P.P., por violação dos art°s. 2.°, 18.°, 20.° e 32.° da C.R.P., no entendimento sufragado no acórdão de que uo recorrente não pode apresentar como pontos a discutir em audiência todos aqueles que invocou no seu recurso" e, bem assim, de que "deve o mesmo especificar os pontos que pretende ver debatidos, apresentando uma exposição dos motivos, acrescidos e excepcionais, que justificam e o levam a requerer a audiência", não se reconhece a existência da mesma. E as razões para assim se entender são as também atrás expostas no conhecimento daarguição feita pela recorrente Célia Maria, as quais aqui se dão por reproduzidas.
+Quanto à também invocada inconstitucionalidade do art.° 411.°, n.° 5 do C.P.P., por violação dos art°s. 2.°, 18.°, 20.° e 32.° da C.R.P., no entendimento sufragado no acórdão de que uo recorrente não pode apresentar como pontos a discutir em audiência todos aqueles que invocou no seu recurso" e, bem assim, de que "deve o mesmo especificar os pontos que pretende ver debatidos, apresentando uma exposição dos motivos, acrescidos e excepcionais, que justificam e o levam a requerer a audiência", não se reconhece a existência da mesma. E as razões para assim se entender são as também atrás expostas no conhecimento daarguição feita pela recorrente [nome], as quais aqui se dão por reproduzidas.
 
 Era só o que faltava serem os recorrentes a decidir e a impor a discussão em audiência de "toda a matéria, designadamente de facto, que foi alegada em sede de recurso", quando não é isso que resulta, de todo, da lei, como já foi demonstrado nos autos, designadamente na parte do acórdão que não admitiu a realização da audiência.
 
@@ -731,7 +731,7 @@ Perante tal reclamação, o relator no Tribunal da Relação de Lisboa, por desp
 
 Não obstante não se afigurar possível que o relator, após decidir uma questão que não seja de mero expediente, possa, sem mais, «dar sem efeito» o que já decidiu e decidir de novo, a verdade é que a questão parecia ter ficado resolvida a contento do arguido e ora recorrente.
 
-Sucede, porém, que, em resposta ao requerimento do co-arguido Rui Manuel Gonçalves, que invocou a ineficácia do despacho de 30 de março de 2022, no acórdão de 5 de maio de 2022, tirado em conferência, o Tribunal da Relação entendeu revogar o referido despacho do relator, de 30 de março de 2022, pelo que passou a apreciar a reclamação para a conferência, indeferindo-a.
+Sucede, porém, que, em resposta ao requerimento do co-arguido [nome], que invocou a ineficácia do despacho de 30 de março de 2022, no acórdão de 5 de maio de 2022, tirado em conferência, o Tribunal da Relação entendeu revogar o referido despacho do relator, de 30 de março de 2022, pelo que passou a apreciar a reclamação para a conferência, indeferindo-a.
 
 Ora, salvo melhor opinião, se até esse momento a questão parecia ter ficado resolvida, o certo é que, independentemente da regularidade processual do caminho seguido, com a revogação do despacho de 30 de março de 2022 – despacho esse que, como então se reconhece, não podia ter «dado sem efeito» o prévio despacho de 11 de março de 2022, por o mesmo ter esgotado o poder jurisdicional do juiz sobre a questão que apreciou – ela retomou plena pertinência. Tanto assim que foi no acórdão de 5 de maio de 2022 que o Tribunal da Relação veio a julgar a reclamação para a conferência apresentada pelo arguido. Ou seja, sendo essa a decisão que, em termos definitivos, apreciou a matéria relativa à realização de audiência e na qual terá sido aplicada a norma do artigo 411.º, n.º 5, do Código de Processo Penal, na dimensão questionada pelo recorrente, o momento em que a suscitação prévia deveria ter ocorrido corresponde à reclamação para a conferência incidente sobre o despacho de 11 de março de 2022. Para esses efeitos, é irrelevante que, entretanto, tenha vindo a ser proferido o despacho de 30 de março de 2022 e que este, afinal, tenha vindo a ser ulteriormente revogado e reposta a regularidade processual. Esse interlúdio processual acabou por não obstar a que a reclamação para a conferência, oportunamente apresentada, viesse a ser apreciada nos termos legais, segundo o n.º 10 do artigo 417.º do Código de Processo Penal.
 

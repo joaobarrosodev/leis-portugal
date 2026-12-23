@@ -111,7 +111,7 @@ Em conformidade com o disposto no art. 76º-A do mesmo diploma, pretende-se ver 
 
 As invocadas declarações de inconstitucionalidade material reconduzem-se à inconstitucionalidade dos art.s. 410º, nº 2, 430º e 434º do CPP, por infringir o duplo grau de jurisdição consagrado no art. 32º, n°1 da CRP.
 
-No contexto da reapreciação da matéria de facto, releva a situação do Tribunal Colectivo de Oliveira do Bairro não ter feito a documentação da totalidade do depoimento da testemunha António Coelho Falcão, afectando, de modo irremediável, as garantias de defesa do recorrente, o que constitui interpretação materialmente inconstitucional da norma contida no art. 327º, nº 2 do CPP, por infringir a regra do art. 32º, n° 1 da CRP.
+No contexto da reapreciação da matéria de facto, releva a situação do Tribunal Colectivo de Oliveira do Bairro não ter feito a documentação da totalidade do depoimento da testemunha [nome], afectando, de modo irremediável, as garantias de defesa do recorrente, o que constitui interpretação materialmente inconstitucional da norma contida no art. 327º, nº 2 do CPP, por infringir a regra do art. 32º, n° 1 da CRP.
 
 De tudo resulta, pois, a importância da matéria de facto que o recorrente não pode submeter à discussão do seu recurso no Tribunal da Relação por se ter visto impedido de examinar tais factos, em sede de produção e valoração da prova.
 

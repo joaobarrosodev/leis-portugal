@@ -125,7 +125,7 @@ Custas pelo recorrente, fixando-se a taxa de justiça em 6 ucs.»
 
 Não indicou, todavia, nenhuma razão que pudesse fundamentar tal revogação.
 
-Notificado para o efeito, o Ministério Público pronunciou-se no sentido da manifesta improcedência da reclamação; o recorrido Joaquim Machado não respondeu.
+Notificado para o efeito, o Ministério Público pronunciou-se no sentido da manifesta improcedência da reclamação; o recorrido [nome] não respondeu.
 
 3. Não apresentando o reclamante nenhuma razão para justificar a reclamação, resta à conferência confirmar a decisão reclamada, nos termos em que foi proferida.
 

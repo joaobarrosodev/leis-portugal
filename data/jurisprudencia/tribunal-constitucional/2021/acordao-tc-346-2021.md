@@ -327,7 +327,7 @@ Os pretensos factos imputados à arguida/Recorrente remontam há muitos e muitos
 
 44º
 
-Esperaram que o seu ex-marido - Fernando Duque Garcia - dono e gerente das empresas falecesse em agosto de 2012 para, depois, lançar contra a mesma a acusação de factos que nunca praticou.
+Esperaram que o seu ex-marido - [nome] - dono e gerente das empresas falecesse em agosto de 2012 para, depois, lançar contra a mesma a acusação de factos que nunca praticou.
 
 45º
 

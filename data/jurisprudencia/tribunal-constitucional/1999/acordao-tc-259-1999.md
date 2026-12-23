@@ -121,7 +121,7 @@ Na sua resposta, o Magistrado do Ministério Público, pugnando pela manutençã
 
 3º-A atenuação especial da pena p. pelo artigo 42 do D.L. 401/82 de 23/9, não opera automaticamente, exigindo-se, para a sua aplicação, que o julgador formule um juízo favorável sobre o carácter evolutivo da personalidade do jovem condenado, bem como da suas capacidade de ressociabilização.
 
-4º-As circunstâncias do caso militam contra o arguido que pelo menos entre Outubro de 1994 e Julho de 1996 vendeu doses consideráveis de estupefacientes, pelo menos ao co-arguido José Nélio, engendrando um sistema de remessas via postal e sistema de depósito bancário para recepção do preço das vendas.
+4º-As circunstâncias do caso militam contra o arguido que pelo menos entre Outubro de 1994 e Julho de 1996 vendeu doses consideráveis de estupefacientes, pelo menos ao co-arguido [nome], engendrando um sistema de remessas via postal e sistema de depósito bancário para recepção do preço das vendas.
 
 5º-Nada se provou quanto à personalidade do arguido que permita realizar um juízo favorável acerca do seu comportamento, nem há sérias razões para crer que da atenuação especial da pena resultem vantagens para a sua ressociabilização.
 

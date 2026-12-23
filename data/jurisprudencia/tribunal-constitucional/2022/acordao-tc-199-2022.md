@@ -165,7 +165,7 @@ Face ao supra exposto vem requerer-se que seja a presente reclamação julgada p
 
 3. Desse acórdão – após esclarecimento, suscitado por despacho da Ex.ma Senhora Juíza Conselheira do STJ relatora (cfr. fls. 1102 e 1104v.º) –, o recorrente A. vem interpor recurso para o Tribunal Constitucional, invocando ter suscitado a questão de inconstitucionalidade “na alegação de recurso para o Tribunal da Relação do Porto e para o Supremo Tribunal de Justiça, dizendo que a interpretação normativa dos artigos 615.º, n.º 1. Alíneas b) e c) e d) do CPC violou o art.º 20.º, n.º 1 e 4 da Constituição e os princípios nela consignados” e o direito a um processo justo e equitativo e art.º 6.º, n.º 1 da CEDH.
 
-4. Pronunciaram-se os recorridos Maria Adelaide Soares Pinheiro C. Leite e Cardo e outros, no sentido de ser indeferido tal recurso, por não ter fundamento sério em virtude de o recorrente ter já anteriormente suscitado a questão de constitucionalidade.
+4. Pronunciaram-se os recorridos [nome] e outros, no sentido de ser indeferido tal recurso, por não ter fundamento sério em virtude de o recorrente ter já anteriormente suscitado a questão de constitucionalidade.
 
 5. Por decisão de 12 de janeiro de 2022, a Ex.ma Senhora Juíza Conselheira do STJ relatora não admitiu o recurso interposto, por o meio não ser idóneo, considerando o disposto no art.º 70.º, n.º 1, al. b) da LTC, fundamentando a decisão pela inobservância do ónus de suscitação prévia, que se traduz no dever de enunciação pela forma processualmente adequada, perante o Tribunal que proferiu a decisão recorrida, inexistindo na decisão recorrida qualquer abordagem da interpretação normativa questionada no recurso.
 

@@ -145,7 +145,7 @@ b) À data transportava vendedoras de peixe para a Doca­pesca, ter filhos menor
 
 c) A que acresce, ao contrário do que consta dos factos pro­vados, a quanti­dade de estupefaciente alegadamente apreen­dida em casa do arguido não é 4,176 gr, mas sim de 3,958 gr, tal como consta da decisão instrutória a fl. 16, portanto trata‑se de uma reduzida quantidade de estupefaciente;
 
-d) Quanto ao estupefaciente alegadamente entregue ao arguido Ricardo Coelho, o mesmo é haxixe, logo uma droga leve, cujos efeitos perniciosos são substancialmente menos gra­ves que os das restantes substâncias.
+d) Quanto ao estupefaciente alegadamente entregue ao arguido [nome], o mesmo é haxixe, logo uma droga leve, cujos efeitos perniciosos são substancialmente menos gra­ves que os das restantes substâncias.
 
 18.ª – Em face de todo o exposto, a correcta e ponderada apreciação de todas as circunstâncias atenuantes que militam a favor do recorrente, à luz e atentos os critérios referidos nos artigos 70.º e 71.º do Código Penal, deverá conduzir à aplicação de pena não superior a 4 anos e 6 meses de prisão.
 

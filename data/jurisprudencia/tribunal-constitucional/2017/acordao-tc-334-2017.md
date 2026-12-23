@@ -97,7 +97,7 @@ Assim sendo, e por força do referido preceito, o impulso deduzido não pode ser
 
 III. Decisão
 
-Nos termos e pelos fundamentos expostos, decide-se não conhecer do requerimento subscrito pelo recorrente Correia de Matos e determinar, por extinta a instância de recurso, a remessa dos autos ao tribunal a quo.
+Nos termos e pelos fundamentos expostos, decide-se não conhecer do requerimento subscrito pelo recorrente [nome] e determinar, por extinta a instância de recurso, a remessa dos autos ao tribunal a quo.
 
 Notifique.
 

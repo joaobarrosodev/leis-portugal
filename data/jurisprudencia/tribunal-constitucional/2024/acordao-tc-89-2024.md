@@ -122,7 +122,7 @@ A reclamação foi indeferida por decisão proferida, em 7 de junho de 2023, pel
 
 10. Apesar dos factos imputados à Recorrente terem tido a sua suposta 1.ª manifestação em 20.11.2007 (Cfr. ponto 101 dos factos provados na decisão da 1.ª instância), à 1.ª vista e à luz do art.º 3.º do CP, a Arguida não poderia beneficiar do regime processual vigente até 14.09.2007 (sem prejuízo da moldura penal abstratamente aplicável pelo ilícito que lhe foi imputado).
 
-11. Porém, a aplicação do regime que concretamente se mostrar mais favorável ao agente é uma regra bem expressa na lei penal (Cfs. n.º 4 do art.º 2.º do CP) havendo pelo menos um Arguido nos autos (Nuno Silva) que foi acusado e condenado por pretensos ilícitos penais praticados antes de 14.09.2007 - Cfr. Quadro 1 do ponto 46.º dos factos provados na decisão da 1.ª instância.
+11. Porém, a aplicação do regime que concretamente se mostrar mais favorável ao agente é uma regra bem expressa na lei penal (Cfs. n.º 4 do art.º 2.º do CP) havendo pelo menos um Arguido nos autos ([nome]) que foi acusado e condenado por pretensos ilícitos penais praticados antes de 14.09.2007 - Cfr. Quadro 1 do ponto 46.º dos factos provados na decisão da 1.ª instância.
 
 […]
 
@@ -130,7 +130,7 @@ A reclamação foi indeferida por decisão proferida, em 7 de junho de 2023, pel
 
 […]
 
-26. Deste modo, importa aferir, mormente à luz do princípio da igualdade (Cfr. artigo 13.º da CRP) da necessidade e da proibição do excesso (Cfr. artigo 18.º, n.º 2 da CRP), do acesso à justiça e da tutela jurisdicional efectiva (Cfr. artigo 20.º da CRP) e das garantias de defesa constitucionalmente consagradas no artigo 32.º da CRP, se, independentemente da actual redacção da f) do n.º 1 do art.º 400.º do CPP, os demais Arguidos podem, ou não, em função do supra referido direito ao recurso do Arguido (Nuno Silva) interpor a mesma reacção processual ao Acórdão do TRLisboa, interpretações em conformidade com a Lei Fundamental então suscitadas de modo oportuno.
+26. Deste modo, importa aferir, mormente à luz do princípio da igualdade (Cfr. artigo 13.º da CRP) da necessidade e da proibição do excesso (Cfr. artigo 18.º, n.º 2 da CRP), do acesso à justiça e da tutela jurisdicional efectiva (Cfr. artigo 20.º da CRP) e das garantias de defesa constitucionalmente consagradas no artigo 32.º da CRP, se, independentemente da actual redacção da f) do n.º 1 do art.º 400.º do CPP, os demais Arguidos podem, ou não, em função do supra referido direito ao recurso do Arguido ([nome]) interpor a mesma reacção processual ao Acórdão do TRLisboa, interpretações em conformidade com a Lei Fundamental então suscitadas de modo oportuno.
 
 […]
 

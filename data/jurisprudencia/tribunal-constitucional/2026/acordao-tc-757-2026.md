@@ -129,7 +129,7 @@ XVI. A decisão arguida substituiu o objecto normativo efectivamente submetido p
 
 XVII. O processo n.º 8/22.5TRCBR não constitui episódio isolado, mas matriz de um complexo processual materialmente comunicante, envolvendo os processos n.os 8/22.5TRCBR, 99/23.1TRCBR e 855/22.8T9PBL.
 
-XVIII. No processo n.º 8/22.5TRCBR, A. apresentou denúncia contra João Miguel Primo dos Santos Cabral, magistrado judicial; do mesmo núcleo factual emergiu o processo n.º 99/23.1TRCBR, proveniente de certidão extraída pelo Ministério Público; e, no processo n.º 855/22.8T9PBL, o denunciante passou a arguido, vindo a ser condenado por denúncia caluniosa.
+XVIII. No processo n.º 8/22.5TRCBR, A. apresentou denúncia contra [nome], magistrado judicial; do mesmo núcleo factual emergiu o processo n.º 99/23.1TRCBR, proveniente de certidão extraída pelo Ministério Público; e, no processo n.º 855/22.8T9PBL, o denunciante passou a arguido, vindo a ser condenado por denúncia caluniosa.
 
 XIX. A inversão de posições processuais constitui dado constitucionalmente qualificado: o cidadão que denunciou passou a arguido; o magistrado denunciado passou a assistente; os autos relativos à actuação do magistrado foram fragmentados, retardados e incompletamente escrutinados; já o processo contra o denunciante avançou até condenação penal.
 
@@ -153,7 +153,7 @@ XXVIII. Foi invocado despacho de 15 de Maio de 2025, referência 12025208, no qu
 
 XXIX. Tal matéria não se reduz a detalhe administrativo: prende-se com a predeterminação legal do julgador, a transparência funcional, a imparcialidade objectiva e a confiança pública na jurisdição, nos termos do artigo 32.º, n.º 9, da Constituição.
 
-XXX. Acresce que João Miguel Primo dos Santos Cabral não era sujeito institucionalmente distante do Tribunal Constitucional, tendo exercido funções de Assessor do Gabinete do Presidente do Tribunal Constitucional, por nomeação publicada em Diário da República, com comissão de serviço posteriormente renovada.
+XXX. Acresce que [nome] não era sujeito institucionalmente distante do Tribunal Constitucional, tendo exercido funções de Assessor do Gabinete do Presidente do Tribunal Constitucional, por nomeação publicada em Diário da República, com comissão de serviço posteriormente renovada.
 
 XXXI. Tal circunstância não é invocada para imputar parcialidade subjectiva a qualquer julgador, mas para demonstrar que o contexto processual objectivamente sensível impunha dever acrescido de fundamentação, transparência e distância institucional.
 

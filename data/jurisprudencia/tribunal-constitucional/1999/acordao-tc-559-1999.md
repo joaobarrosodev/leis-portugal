@@ -129,7 +129,7 @@ Nas suas alegações, concluía assim o recorrente:
 
 9. Ao julgar o arguido e condenar o arguido recorrente, e só este, pela prática dos factos por todos praticados, a sentença tratou de forma desigual o mesmo arguido.
 
-10. Com esse tratamento desigual foi violada a norma do art. 13º, n.º1, da Constituição da Republica, sendo inconstitucionais, por esse motivo, as normas incriminadoras dos arts. 25º, n.ºs 1 e 2 e 26º, a) do D.L. 85-C/75, de 26.02 e 180º e 183º, n.º 1, a) e n.º 2, do C.P. de 1995, dado que para a mesma conduta estas normas apenas serviram para condenar o arguido João Santos.
+10. Com esse tratamento desigual foi violada a norma do art. 13º, n.º1, da Constituição da Republica, sendo inconstitucionais, por esse motivo, as normas incriminadoras dos arts. 25º, n.ºs 1 e 2 e 26º, a) do D.L. 85-C/75, de 26.02 e 180º e 183º, n.º 1, a) e n.º 2, do C.P. de 1995, dado que para a mesma conduta estas normas apenas serviram para condenar o arguido [nome].
 
 11. Deve, consequentemente, declarar-se a inconstitucionalidade material das invocadas normas, com as legais consequências."
 
@@ -153,7 +153,7 @@ Vejamos as normas envolvidas em cada um desses recursos.
 
 A) Recurso relativo ao artigos 25º, n.ºs 1 e 2 e 26º, n.º2, alínea a), do Decreto-Lei n.º 85-C/75, de 26 de Fevereiro e aos artigos 180º e 183º, n. º1, a) e n.º2, do Código Penal de 1995
 
-6. As normas trazidas à apreciação do Tribunal Constitucional a propósito da decisão definitiva são as dos artigos 25º, n.ºs 1 e 2, e 26º, n.º2, alínea a) do Decreto-Lei n.º 85-C/75, e 180º e 183º, n.º1, alínea a), e n.º2, do Código Penal de 1995 "dado que para a mesma conduta estas normas apenas serviram para condenar o arguido João Santos".
+6. As normas trazidas à apreciação do Tribunal Constitucional a propósito da decisão definitiva são as dos artigos 25º, n.ºs 1 e 2, e 26º, n.º2, alínea a) do Decreto-Lei n.º 85-C/75, e 180º e 183º, n.º1, alínea a), e n.º2, do Código Penal de 1995 "dado que para a mesma conduta estas normas apenas serviram para condenar o arguido [nome]".
 
 Essas não foram, porém, aplicadas pela decisão recorrida, porquanto o Tribunal da Relação de Lisboa considerou que o vício de inconstitucionalidade imputado ao diferente tratamento conferido aos iniciais três arguidos era consequência do despacho de arquivamento do processo em relação ao entrevistador e à directora da publicação, despacho, este, de que o arguido remanescente não recorrera e que, portanto, transitara em julgado.
 

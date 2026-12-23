@@ -89,7 +89,7 @@ Acordam, em conferência, na 3ª Secção do Tribunal Constitucional:
 
 Alega, para tanto, em síntese, que a decisão sumária de que reclama, ao não conhecer do objecto do recurso, enferma do vício de omissão de pronúncia, pois que, contrariamente ao sumariamente decidido, «não foi requerida a declaração de inconstitucionalidade da decisão de aplicação da pena [disciplinar de suspensão que lhe aplicada enquanto advogado], mas sim da interpretação de normas constitucionais, para justificar a aplicabilidade de uma sanção que salvaguardasse a [sua] actividade profissional – advocacia – (…) essa sim não compaginável com os preceitos descritos no requerimento de apresentação», tendo ainda observado, com idêntico conteúdo normativo, o ónus de suscitação imposto pelas disposições conjugadas dos artigos 70.º, n.º 1, alínea b), e 72.º, n.º 2, da Lei do Tribunal Constitucional (LTC).
 
-A recorrida Ordem dos Advogados, notificada para o efeito, juntamente com os recorridos António da Silva e mulher, deduziu resposta em que conclui pelo indeferimento da reclamação – que, no seu entender, apenas visa suprir tardiamente as deficiências do requerimento de interposição de recurso sem consubstanciar minimamente a invocada arguição de nulidade –, não tendo os restantes recorridos, por seu lado, deduzido resposta.
+A recorrida Ordem dos Advogados, notificada para o efeito, juntamente com os recorridos [nome] e mulher, deduziu resposta em que conclui pelo indeferimento da reclamação – que, no seu entender, apenas visa suprir tardiamente as deficiências do requerimento de interposição de recurso sem consubstanciar minimamente a invocada arguição de nulidade –, não tendo os restantes recorridos, por seu lado, deduzido resposta.
 
 Cumpre apreciar e decidir.
 
