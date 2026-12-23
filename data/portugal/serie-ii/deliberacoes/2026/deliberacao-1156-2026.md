@@ -97,7 +97,7 @@ Neste sentido, em 24/09/2026 o Conselho Diretivo da Administração Central do S
 
 Síntese curricular
 
-Maria Gabriela Veloso Maia, nascida a 17 de junho de 1972, é licenciada em Gestão e Administração Pública pelo Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa, com especializações em Planeamento e Controlo de Gestão e em Gestão de Recursos Humanos. É detentora do Programa de Formação em Gestão Pública (FORGEP), do Instituto Nacional de Administração.
+Maria Gabriela Veloso Maia, nascida a [data], é licenciada em Gestão e Administração Pública pelo Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa, com especializações em Planeamento e Controlo de Gestão e em Gestão de Recursos Humanos. É detentora do Programa de Formação em Gestão Pública (FORGEP), do Instituto Nacional de Administração.
 
 Possui mais de 25 anos de experiência profissional na Administração Pública, dos quais cerca de duas décadas em funções de direção e coordenação no setor da saúde.
 

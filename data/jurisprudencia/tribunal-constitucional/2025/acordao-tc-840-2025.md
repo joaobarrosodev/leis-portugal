@@ -93,7 +93,7 @@ I. Relatório
 
 «Venerandos Juízes Conselheiros do Tribunal Constitucional
 
-Baltasar Moisés Barroso Lopes , residente na Av. S. Pedro nº36, 6300-025 Aldeia Viçosa na qualidade de Candidato a Presidente de Freguesia de Aldeia Viçosa do Partido Socialista, para as eleições dos titulares dos órgãos das autarquias locais de 12 de outubro de 2025 no concelho da Guarda, tomada a decisão final relativa à apresentação de candidaturas afixadas à porta do edifício do tribunal, as listas de candidaturas, não se conformando com a mesma, vem nos termos do disposto no artigo 31º e seguintes da LEOAL, e nos termos da lei nº28/82 (lei organica do Tribunal Constitucional artigo 77 nº1, artigo 78 A nº3 e 4) vem RECLAMAR do despacho que não admitiu o RECURSO para o Venerando Tribunal Constitucional, apresentando desde já as seguintes
+Baltasar Moisés Barroso Lopes , residente na [morada] na qualidade de Candidato a Presidente de Freguesia de Aldeia Viçosa do Partido Socialista, para as eleições dos titulares dos órgãos das autarquias locais de 12 de outubro de 2025 no concelho da Guarda, tomada a decisão final relativa à apresentação de candidaturas afixadas à porta do edifício do tribunal, as listas de candidaturas, não se conformando com a mesma, vem nos termos do disposto no artigo 31º e seguintes da LEOAL, e nos termos da lei nº28/82 (lei organica do Tribunal Constitucional artigo 77 nº1, artigo 78 A nº3 e 4) vem RECLAMAR do despacho que não admitiu o RECURSO para o Venerando Tribunal Constitucional, apresentando desde já as seguintes
 
 ALEGAÇÕES
 

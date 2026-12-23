@@ -85,7 +85,7 @@ Relator: Conselheiro Bravo Serra.
 
 1. No processo de insolvência instaurado no 2º Juízo do Tribunal de Comércio de Vila Nova de Gaia por A., S.A., e no qual era requerida a declaração de insolvência de B. e mulher, C., o Juiz daquele Juízo, em 14 de Agosto de 2006, proferiu o seguinte despacho: ­ –
 
-“A., S.A., com sede na Rua ... Trofa, veio instaurar a presente acção de insolvência contra B. e mulher, C., residentes na Rua …, .., Vila do Conde.
+“A., S.A., com sede na Rua ... Trofa, veio instaurar a presente acção de insolvência contra B. e mulher, C., residentes na [morada]
 
 *
 

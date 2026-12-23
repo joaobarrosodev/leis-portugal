@@ -136,7 +136,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Vale de Lobos» e «Louzeiros», sitos nas freguesias de Santiago e do Torrão, município de Alcácer do Sal, com uma área de 722,95 ha, conforme planta anexa à presente portaria, que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 20 anos, a José Barahona Núncio, empresário em nome individual com o número de identificação 800739639 e domicílio na Rua do Cardeal Rei, 2, Évora, a zona de caça turística de Vale de Lobos (processo n.º 2288 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 20 anos, a [nome], empresário em nome individual com o número de identificação 800739639 e domicílio na [morada], a zona de caça turística de Vale de Lobos (processo n.º 2288 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu por parte da Direcção-Geral do Turismo parecer favorável condicionado à verificação das condições de funcionamento do pavilhão de caça e à legalização do alojamento proposto.
 

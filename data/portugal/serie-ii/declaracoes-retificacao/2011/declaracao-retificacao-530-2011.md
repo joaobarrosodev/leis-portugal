@@ -87,11 +87,11 @@ Declaração de rectificação n.º 530/2011
 
 Por ter sido publicada com inexactidão a deliberação (extracto) n.º 455/2011 no Diário da República, 2.ª série, n.º 33, de 16 de Fevereiro de 2011, a p. 8250, referente à nomeação, em regime de substituição, da licenciada Maria Luísa Baptista Ribeiro Pereira, especialista de informática, para o cargo de directora do Departamento de Planeamento, Auditoria e Qualidade, rectifica-se que onde se lê:
 
-«Maria Luísa Baptista Ribeiro Pereira, nascida a 6 de Janeiro de 1956, de nacionalidade portuguesa, Licenciada em Economia, pelo Instituto Superior de Economia tendo concluído em Março de 2008»
+«Maria Luísa Baptista Ribeiro Pereira, nascida a [data], de nacionalidade portuguesa, Licenciada em Economia, pelo Instituto Superior de Economia tendo concluído em Março de 2008»
 
 deve ler-se:
 
-«Maria Luísa Baptista Ribeiro Pereira, nascida em 6 de Janeiro de 1956, de nacionalidade portuguesa, licenciada em Economia pelo Instituto Superior de Economia, tendo concluído em Agosto de 1978»
+«Maria Luísa Baptista Ribeiro Pereira, nascida em [data], de nacionalidade portuguesa, licenciada em Economia pelo Instituto Superior de Economia, tendo concluído em Agosto de 1978»
 
 2 de Março de 2011. - O Vogal do Conselho Directivo, Carlos Augusto Clamote.
 

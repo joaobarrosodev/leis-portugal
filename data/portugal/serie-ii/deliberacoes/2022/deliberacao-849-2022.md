@@ -104,7 +104,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota Curricular
 
-Isabel Susana Soares Monteiro Alves nasceu a 18 de abril de 1978, na freguesia de Fornos, concelho de Marco de Canaveses.
+Isabel Susana Soares Monteiro Alves nasceu a [data], na freguesia de Fornos, concelho de Marco de Canaveses.
 
 Licenciada em Medicina desde 5 de agosto de 2003.
 

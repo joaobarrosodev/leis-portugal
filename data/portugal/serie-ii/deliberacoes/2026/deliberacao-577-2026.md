@@ -162,7 +162,7 @@ Dados pessoais:
 
 Paula Cristina Linhares da Costa.
 
-Nascida a 14 de novembro de 1973.
+Nascida a [data].
 
 Habilitações académicas e formação complementar:
 

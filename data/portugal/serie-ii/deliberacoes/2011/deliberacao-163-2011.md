@@ -105,7 +105,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Américo Augusto Silva Paulino, nascido a 12 de Agosto de 1952.
+Américo Augusto Silva Paulino, nascido a [data].
 
 Licenciado em Filosofia pela Universidade de Coimbra.
 

@@ -136,7 +136,7 @@ Notas curriculares
 
 Nome: Nuno Pinho da Cruz Leite de Freitas.
 
-Data de nascimento: 30 de maio de 1970.
+Data de nascimento: [data].
 
 Naturalidade: Castelões, Vale de Cambra.
 
@@ -168,7 +168,7 @@ Entre 1995 e 1996 - Engenheiro de projeto na ARSOPI-TECNOCON.
 
 Nome: Pedro Miguel Sousa Pereira Guedes Moreira.
 
-Data de nascimento: 20 de junho de 1975.
+Data de nascimento: [data].
 
 Naturalidade: Ermesinde.
 
@@ -196,7 +196,7 @@ Entre fevereiro de 1995 e fevereiro de 1996 - Técnico de manutenção nas locom
 
 Nome: Maria Isabel de Magalhães Ribeiro.
 
-Data de nascimento: 23 de abril de 1977.
+Data de nascimento: [data].
 
 Naturalidade: Braga.
 
@@ -220,7 +220,7 @@ Entre 2001 e 2002 - Docente de Gestão dos 10.º, 11.º e 12.º anos de escolari
 
 Nome: Pedro Manuel Franco Ribeiro.
 
-Data de nascimento: 27 de junho de 1970.
+Data de nascimento: [data].
 
 Naturalidade: Porto.
 
@@ -250,7 +250,7 @@ Entre 1995 e 1999 - Chefe do setor e responsável das oficinas de reparação de
 
 Nome: Ana Maria dos Santos Malhó.
 
-Data de nascimento: 16 de fevereiro de 1972.
+Data de nascimento: [data].
 
 Naturalidade: Lisboa.
 

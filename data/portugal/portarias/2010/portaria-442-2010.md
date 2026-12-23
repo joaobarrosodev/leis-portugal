@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:334955:por
 title: Portaria n.º 442/2010
 short_title: null
-summary: Concessiona a zona de caça turística da Chiada, por um período de 12 anos, a Maria João Alves Madeira Valagão Barreira,
-  constituída pelo prédio rústico denominado Herdade da Chiada, sito na freguesia de São Gregório, município de Arraiolos
-  (processo n.º 5482-AFN)
+summary: Concessiona a zona de caça turística da Chiada, por um período de 12 anos, a [nome], constituída pelo prédio rústico
+  denominado Herdade da Chiada, sito na freguesia de São Gregório, município de Arraiolos (processo n.º 5482-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -115,7 +114,7 @@ Cumpridos os preceitos legais e com fundamento no disposto no artigo 31.º e na 
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística da Chiada (processo n.º 5482-AFN), por um período de 12 anos, renovável automaticamente por um único e igual período, a Maria João Alves Madeira Valagão Barreira, com o número de identificação fiscal 123601312 e endereço postal no Largo do Descarregador, 18, 2860-028 Alhos Vedros, constituída pelo prédio rústico denominado Herdade da Chiada, sito na freguesia de São Gregório, município de Arraiolos, com a área de 364 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística da Chiada (processo n.º 5482-AFN), por um período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e endereço postal no Largo do Descarregador, 18, 2860-028 Alhos Vedros, constituída pelo prédio rústico denominado Herdade da Chiada, sito na freguesia de São Gregório, município de Arraiolos, com a área de 364 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Efeitos da sinalização
 

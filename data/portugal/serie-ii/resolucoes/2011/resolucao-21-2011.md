@@ -119,7 +119,7 @@ Nos termos do n.º 2 do artigo 6.º dos Estatutos do TNDM II, E. P. E., aprovado
 
 Carlos Manuel dos Santos Vargas.
 
-Data de nascimento: 29 de Setembro de 1966.
+Data de nascimento: [data].
 
 Formação académica:
 
@@ -159,7 +159,7 @@ Desde 2010, é conferencista convidado do ISCTE/ IUL, no âmbito do programa de 
 
 António Maria Trigoso de Lemos Taborda Pignatelli.
 
-Data de nascimento: 24 de Março de 1960.
+Data de nascimento: [data].
 
 Licenciado em Direito.
 
@@ -199,7 +199,7 @@ Chefe de reportagem do jornal e revista Século de Joanesburgo, em 1993.
 
 Sandra Maria Albuquerque e Castro Simões.
 
-Data de nascimento: 30 de Outubro de 1971.
+Data de nascimento: [data].
 
 Licenciatura em Economia, pela Faculdade de Economia da Universidade de Coimbra, com média final de 14 valores, em 8 de Julho de 1994.
 

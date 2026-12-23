@@ -121,7 +121,7 @@ Termos em que o recurso merece provimento, com as legais consequências, julgand
 
 4. Por mera cautela, dir-se-á alguma coisa sobre o objecto do recurso;
 
-5. A deliberação impugnada - foi aprovada na reunião da Comissão Política Nacional do PSD, em 2 de Julho de 2009 — foi notificada, mediante carta expedida, com registo postal (sem aviso de recepção) e dirigida a José António Sousa e Silva, para a sede do Partido Social Democrata, com morada na Rua Dr. José Jardim, n.º32, 2410- 124 Leiria; — vide fls. 21 do Acórdão recorrido;
+5. A deliberação impugnada - foi aprovada na reunião da Comissão Política Nacional do PSD, em 2 de Julho de 2009 — foi notificada, mediante carta expedida, com registo postal (sem aviso de recepção) e dirigida a José António Sousa e Silva, para a sede do Partido Social Democrata, com morada na [morada]; — vide fls. 21 do Acórdão recorrido;
 
 6. A referida carta foi recebida em 13 de Julho de 2009, pelas 16h41m, conforme se comprova pelo registo postal junto aos autos pelo impugnado. - vide fls. 21 do Acórdão recorrido;
 
@@ -139,7 +139,7 @@ Termos em que o recurso merece provimento, com as legais consequências, julgand
 
 13. De acordo com o previsto no n.°3, do artigo 103.°-C, aplicável ex-vi n.°3 do artigo 103.°-D, da LCT, a presente acção encontra-se sujeita a um prazo de propositura de “cinco dias contados da notificação da deliberação a impugnar”;
 
-14. Em face dos documentos juntos aos presentes autos pelo recorrido, resulta que a deliberação impugnada - aprovada na reunião da Comissão Política Nacional do PSD, em 2 de Julho de 2009 — foi notificada, mediante carta expedida, com registo postal ‘sem aviso de recepção,) e dirigida a José António Sousa e Silva, para a sede do Partido Social Democrata, com morada na Rua Dr. José Jardim, n.º32, 2410-124 Leiria, tendo essa carta sido recebida em 13 de Julho de 2009, pelas 16h41m, conforme se comprova pelo registo postal junto aos autos pelo impugnado - vide fls. 21 do Acórdão recorrido;
+14. Em face dos documentos juntos aos presentes autos pelo recorrido, resulta que a deliberação impugnada - aprovada na reunião da Comissão Política Nacional do PSD, em 2 de Julho de 2009 — foi notificada, mediante carta expedida, com registo postal ‘sem aviso de recepção,) e dirigida a José António Sousa e Silva, para a sede do Partido Social Democrata, com morada na [morada], tendo essa carta sido recebida em 13 de Julho de 2009, pelas 16h41m, conforme se comprova pelo registo postal junto aos autos pelo impugnado - vide fls. 21 do Acórdão recorrido;
 
 15. À luz de toda a prova carreada para os autos resulta que a recorrente, na pessoa do seu Presidente, José António Sousa e Silva, se presume notificada da deliberação impugnada no terceiro dia posterior ao do registo (cfr. n.°3, do artigo 254.°, aplicável “ex-vi” n.°s 1 e 4, do artigo 255.°, ambos do CPC, aplicáveis por analogia), ou seja, em 9 de Julho de 2009. Pode até conceder-se, porém, que a notificação apenas ocorreu efectivamente em 13 de Julho de 2009, conforme decorre do documento comprovativo emitido pelos CTT (fls. 78 e 79).” — vidé fls. 22 do Acórdão recorrido;
 

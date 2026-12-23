@@ -102,7 +102,7 @@ Jorge Manuel Ferreira do Nascimento - 16 de Maio de 2003.
 
 Lúcia Maria Teixeira Pereira - 5 de Maio de 2003.
 
-Luís Filipe de Oliveira Nascimento - 16 de Abril de 2003.
+Luís Filipe de Oliveira Nascimento - [data].
 
 Luzia João Moreno Cortiço Gonçalves - 5 de Junho de 2003.
 

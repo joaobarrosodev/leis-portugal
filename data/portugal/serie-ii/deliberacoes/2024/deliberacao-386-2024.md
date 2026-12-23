@@ -115,7 +115,7 @@ Dados Biográficos:
 
 Nome: Catarina Natércia de Sousa Duarte
 
-Data de Nascimento: 8 de fevereiro de 1982
+Data de Nascimento: [data]
 
 Nacionalidade: portuguesa
 

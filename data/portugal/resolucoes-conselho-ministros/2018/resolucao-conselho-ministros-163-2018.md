@@ -140,7 +140,7 @@ Presidência do Conselho de Ministros, 22 de novembro de 2018. - O Primeiro-Mini
 
 João Manuel Lopes de Oliveira.
 
-Nascido em Lisboa, a 20 de janeiro de 1955.
+Nascido em Lisboa, a [data].
 
 Licenciado pela Faculdade de Medicina de Lisboa (1978).
 

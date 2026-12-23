@@ -120,7 +120,7 @@ Nos termos da alínea g) do artigo 199.º da Constituição, o Conselho de Minis
 
 ## ANEXO — Curriculum vitae
 
-Maria João dos Santos Peliz Ribeiro Donato, nascida em 4 de Fevereiro de 1962, em Leiria, portadora do bilhete de identidade n.º 8206636, de 17 de Outubro de 2000, passado pelo Arquivo de Identificação de Lisboa, casada, residente na Rua de Pedro Álvares Cabral, lote 13, 3.º, C, 2785-395 São Domingos de Rana, concluiu a licenciatura em Psicologia Clínica no Instituto Superior de Psicologia Aplicada, em Julho de 1988, com a classificação de 13 valores.
+Maria João dos Santos Peliz Ribeiro Donato, nascida em [data], em Leiria, portadora do bilhete de identidade n.º [número], de [número], passado pelo Arquivo de Identificação de Lisboa, casada, residente na [morada], concluiu a licenciatura em Psicologia Clínica no Instituto Superior de Psicologia Aplicada, em Julho de 1988, com a classificação de 13 valores.
 
 Carreira profissional - a carreira profissional tem sido desenvolvida, fundamentalmente, primeiro, como estagiária no serviço de psicologia do Hospital de Júlio de Matos, posteriormente, como consultora na empresa Challenge Consultores, Direcção-Geral da Indústria, ENI - Electricidade Naval e Industrial, S. A., e Direcção-Geral da Indústria, segundo a seguinte ordem cronológica:
 

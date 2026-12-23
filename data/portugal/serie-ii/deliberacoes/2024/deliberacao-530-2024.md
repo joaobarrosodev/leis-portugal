@@ -107,7 +107,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota curricular
 
-Susana Mafalda Moreira Oliveira, nascida a 31 de dezembro de 1968, Campo Grande, Lisboa.
+Susana Mafalda Moreira Oliveira, nascida a [data], Campo Grande, Lisboa.
 
 Habilitações Literárias:
 

@@ -117,7 +117,7 @@ Nota curricular
 
 Nome: João Carlos Gomes Belo Farinha.
 
-Data de nascimento: 22 de outubro de 1961.
+Data de nascimento: [data].
 
 Habilitações académicas: Licenciatura em Recursos Faunísticos e Ambiente (Biologia), pela Faculdade de Ciências da Universidade de Lisboa, em 19 de setembro de 1988; Curso de especialização do Mestrado em Gestão de Recursos Biológicos, pela Universidade de Évora, de 1997 a 1998.
 

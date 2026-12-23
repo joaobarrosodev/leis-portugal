@@ -134,7 +134,7 @@ Dados pessoais:
 
 Nome: Diana Rute da Cunha Afonso;
 
-Data de nascimento: 28 de abril de 1985.
+Data de nascimento: [data].
 
 Formação académica:
 

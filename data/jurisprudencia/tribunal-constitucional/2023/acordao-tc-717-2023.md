@@ -101,7 +101,7 @@ Sempre inconformado, o requerente (ora reclamante) veio, ao abrigo do disposto n
 
 3.1. O recorrente (ora reclamante) apresentou, então, recurso para o Tribunal Constitucional, dirigido ao acórdão do TRP de 17 de abril de 2023, através de requerimento formulado nos seguintes termos:
 
-«A., com demais sinais nos autos, morador na rua .., nº …, Gueifães, … MAIA (Portugal),
+«A., com demais sinais nos autos, morador na [morada]),
 
 [...]
 
@@ -137,7 +137,7 @@ Pelo exposto, não admito o recurso interposto».
 
 3.3. Inconformado, o recorrente reclamou para o Tribunal Constitucional do despacho de 30 de maio de 2023, no que releva, nos seguintes termos:
 
-«A., com demais sinais nos autos, morador na rua Ponte de Pedra, nº 679-1º, Gueifães, 4470 MAIA (Portugal),
+«A., com demais sinais nos autos, morador na [morada]),
 
 Reclamo para V.ªs Ex.ªs, em Conferência, daqueles despachos "a quo", de 30.05.2023; nos termos da lei orgânica do Tribunal Constitucional, art.ºs 69º e 76º, 4; e pelos fundamentos ao diante seguintes:
 

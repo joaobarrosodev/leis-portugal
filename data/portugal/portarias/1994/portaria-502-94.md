@@ -157,9 +157,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 > Alterado pelo/a [Portaria n.º 482/95](https://diariodarepublica.pt/dr/detalhe/portaria/482-1995-503672), publicado em 1995-05-20.
 
-2.º Pelo presente diploma é concessionada, pelo período de 15 anos, a Paulo Jorge Ramos de Meireles Pereira, entidade equiparada a pessoa colectiva com o n.º 813294762 e sede na Rua da Vigorosa, 594, 3.º, Porto, a zona de caça turística dos Luzelos (processo n.º 1555 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 15 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística dos Luzelos (processo n.º 1555 do Instituto Florestal).
 
-3.º Paulo Jorge Ramos de Meireles Pereira, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

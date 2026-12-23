@@ -4,9 +4,9 @@ id: pt:dre:455664:por
 title: Portaria n.º 851/2008
 short_title: null
 summary: Extingue a zona de caça turística das Herdades da Machoa, Coutada e outras (processo n.º 247-DGRF) e concessiona,
-  pelo período de 12 anos, a Elmano Lerma Sousa Costa, a zona de caça turística do Monte da Machoa dos Germanos, englobando
-  vários prédios rústicos sitos na freguesia de Monsaraz, município de Reguengos de Monsaraz, e na freguesia de Santiago Maior,
-  município do Alandroal (processo n.º 4997-DGRF)
+  pelo período de 12 anos, a [nome], a zona de caça turística do Monte da Machoa dos Germanos, englobando vários prédios rústicos
+  sitos na freguesia de Monsaraz, município de Reguengos de Monsaraz, e na freguesia de Santiago Maior, município do Alandroal
+  (processo n.º 4997-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -117,7 +117,7 @@ Pela [Portaria n.º 1361/2002](https://diariodarepublica.pt/dr/detalhe/portaria/
 
 Veio agora a entidade gestora solicitar a extinção desta zona de caça.
 
-Ao mesmo tempo, veio Elmano Lerma Sousa Costa requerer a concessão de uma zona de caça turística que englobasse parte daqueles terrenos.
+Ao mesmo tempo, veio [nome] requerer a concessão de uma zona de caça turística que englobasse parte daqueles terrenos.
 
 Assim:
 
@@ -127,7 +127,7 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º É extinta a zona de caça turística das Herdades da Machoa, Coutada e outras (processo n.º 247-DGRF).
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a Elmano Lerma Sousa Costa, com o número de identificação fiscal 150383576 e sede no Campo Grande, 1, D, 9.º, direito, 1000 Lisboa, a zona de caça turística do Monte da Machoa dos Germanos (processo n.º 4997-DGRF), englobando vários prédios rústicos sitos na freguesia de Monsaraz, município de Reguengos de Monsaraz, com a área de 452 ha, e na freguesia de Santiago Maior, município do Alandroal, com a área de 7 ha, perfazendo a área total de 459 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede no [morada], a zona de caça turística do Monte da Machoa dos Germanos (processo n.º 4997-DGRF), englobando vários prédios rústicos sitos na freguesia de Monsaraz, município de Reguengos de Monsaraz, com a área de 452 ha, e na freguesia de Santiago Maior, município do Alandroal, com a área de 7 ha, perfazendo a área total de 459 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 3.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

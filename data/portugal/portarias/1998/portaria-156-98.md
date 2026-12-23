@@ -4,7 +4,7 @@ id: pt:dre:186084:por
 title: Portaria n.º 156/98
 short_title: null
 summary: Transfere a zona de caça turística da Herdade do Monte Barrancos, situada na freguesia de Pedrógão, município da
-  Vidigueira, para Maria do Céu Sotto Maior de Almeida e Castilho
+  Vidigueira, para [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -126,9 +126,9 @@ validation:
 
 de 13 de Março
 
-Pela [Portaria n.º 860/95](https://diariodarepublica.pt/dr/detalhe/portaria/860-1995-460236), de 14 de Julho, foi concessionada a Jorge Fernando Sotto-Mayor d'Almeida a zona de caça turística da Herdade do Monte Barrancos (processo n.º 1839-DGF), englobando o prédio rústico denominado «Herdade do Monte Barrancos», sito na freguesia de Pedrógão, município da Vidigueira, como uma área de 543,2570 ha, válida até 14 de Julho de 2007.
+Pela [Portaria n.º 860/95](https://diariodarepublica.pt/dr/detalhe/portaria/860-1995-460236), de 14 de Julho, foi concessionada a [nome] a zona de caça turística da Herdade do Monte Barrancos (processo n.º 1839-DGF), englobando o prédio rústico denominado «Herdade do Monte Barrancos», sito na freguesia de Pedrógão, município da Vidigueira, como uma área de 543,2570 ha, válida até 14 de Julho de 2007.
 
-Vem agora Maria do Céu Sotto Maior de Almeida e Castilho requerer a transmissão da concessão da zona de caça atrás citada.
+Vem agora [nome] requerer a transmissão da concessão da zona de caça atrás citada.
 
 Assim:
 
@@ -136,7 +136,7 @@ Com fundamento no disposto nos artigos 20.º da [Lei n.º 30/86](https://diariod
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria a zona de caça turística da Herdade do Monte Barrancos (processo n.º 1839-DGF), situada na freguesia de Pedrógão, município da Vidigueira, é transferida para Maria do Céu Sotto Maior de Almeida e Castilho, entidade equiparada a pessoa colectiva com o n.º 809582139, residente na Rua de Jorge Afonso, 31, 5.º, esquerdo, Lisboa.
+1.º Pela presente portaria a zona de caça turística da Herdade do Monte Barrancos (processo n.º 1839-DGF), situada na freguesia de Pedrógão, município da Vidigueira, é transferida para [nome], entidade equiparada a pessoa colectiva com o n.º [número], residente na [morada].
 
 2.º O presente processo mereceu parecer favorável por parte da Direcção-Geral do Turismo.
 

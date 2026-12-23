@@ -119,7 +119,7 @@ Alice Maria Moreira Lima
 
 Técnica Superior
 
-Nascida em 12 de abril de 1972.
+Nascida em [data].
 
 Natural de Leça da Palmeira, distrito do Porto.
 

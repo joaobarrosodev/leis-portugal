@@ -129,7 +129,7 @@ Nota Curricular
 
 António Correia de Magalhães
 
-Data de Nascimento: 15 de março de 1965
+Data de Nascimento: [data]
 
 Currículo Académico
 

@@ -119,7 +119,7 @@ Notas curriculares
 
 José Manuel Bento Vitorino
 
-Nascido a 18 de janeiro de 1968.
+Nascido a [data].
 
 Licenciado em Informática pelo Instituto Superior de Matemáticas e Gestão.
 
@@ -133,7 +133,7 @@ Diretor de Centro do Centro de Emprego e Formação Profissional de Lisboa.
 
 Célia Antunes da Silva Boto
 
-Nascida em 27 de dezembro de 1966.
+Nascida em [data].
 
 Licenciada em Sociologia, pelo I.S.C.T.E.
 
@@ -149,7 +149,7 @@ De março 1986 a abril de 1999, exerceu funções no Centro de Emprego de Loures
 
 Ana Rita Freire Rodrigues Lopes
 
-Nascida em 19 de maio de 1972.
+Nascida em [data].
 
 Habilitações Académicas e Formação Complementar:
 
@@ -181,7 +181,7 @@ Integrou, na carreira de Técnica Superior, os quadros do Instituto do Emprego e
 
 Valdemar Filipe Cara-Nova Martins
 
-Nascido a 2 de junho de 1972.
+Nascido a [data].
 
 Habilitações académicas:
 
@@ -223,7 +223,7 @@ Membro da Ordem dos Contabilistas Certificados.
 
 Ana Luísa Bebiano Ferreira e Silva
 
-Nascida 4 de março de 1973.
+Nascida [data].
 
 Licenciada em Gestão Financeira, pelo Instituto de Estudos Superiores Financeiros e Fiscais em 1997.
 
@@ -269,7 +269,7 @@ Formadora com CCP, Formadora Interna no IEFP, Vogal da Casa de Pessoal do IEFP (
 
 Diana Maria Correia de Almeida Silva
 
-Nascida a 27 de setembro de 1972.
+Nascida a [data].
 
 Licenciada em Psicologia, pela Faculdade de Psicologia e Ciências da Educação, da Universidade de Lisboa (FPCE-UL), em1996.
 

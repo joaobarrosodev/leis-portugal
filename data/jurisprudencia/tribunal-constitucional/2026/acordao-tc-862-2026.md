@@ -581,7 +581,7 @@ B) Consta de convocatória, com a assinatura eletrónica de Nuno Filipe Valente 
 
 . Conselho de Jurisdição Distrital (opcional).
 
-O acto eleitoral tem lugar no próximo dia 28 de junho de 2026, entre as 10:00 e as 19:00 horas, na Sede Distrital do Partido CHEGA, com morada na Avenida Alfredo da Silva, n.º 69 – 2.º, 2830-302 Barreiro.
+O acto eleitoral tem lugar no próximo dia 28 de junho de 2026, entre as 10:00 e as 19:00 horas, na Sede Distrital do Partido CHEGA, com morada na [morada].
 
 Toda a documentação referente às listas concorrentes tem de ser enviada nos prazos regulamentares para mesa.setubal@partidochega.pt.
 

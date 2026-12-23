@@ -117,7 +117,7 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-José António de Oliveira Guerra da Silva, nascido a 06 de março de 1974, natural de Nacala - Moçambique.
+José António de Oliveira Guerra da Silva, nascido a [data], natural de Nacala - Moçambique.
 
 Licenciatura em Contabilidade e Auditoria - Ramo Contabilidade pelo Instituto Politécnico Autónomo concluída em 2002.
 

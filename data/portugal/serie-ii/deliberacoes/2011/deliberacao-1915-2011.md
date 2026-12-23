@@ -111,7 +111,7 @@ Por isso, e nos termos dos n.os 8 e 9 do artigo 21.º da lei invocada, nomeia-se
 
 Nota curricular
 
-Dados biográficos: Fernando José Ramos Lopes de Almeida, nasceu a 11 de Novembro de 1956, em Luso-Angola, Casado com três filhos.
+Dados biográficos: Fernando José Ramos Lopes de Almeida, nasceu a [data], em Luso-Angola, Casado com três filhos.
 
 Formação:
 

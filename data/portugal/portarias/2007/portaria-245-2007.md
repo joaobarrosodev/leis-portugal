@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:519239:por
 title: Portaria n.º 245/2007
 short_title: null
-summary: Concessiona, pelo período de oito anos, a Francisco António Braga de Carvalho a zona de caça turística da Herdade
-  do Pigeiro Grande, englobando vários prédios rústicos sitos na freguesia de Alcáçovas, município de Viana do Alentejo (processo
-  n.º 4543-DGRF)
+summary: Concessiona, pelo período de oito anos, a [nome] a zona de caça turística da Herdade do Pigeiro Grande, englobando
+  vários prédios rústicos sitos na freguesia de Alcáçovas, município de Viana do Alentejo (processo n.º 4543-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -114,7 +113,7 @@ Ouvido o Conselho Cinegético Municipal de Viana do Alentejo:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de oito anos, a Francisco António Braga de Carvalho, com o número de pessoa colectiva 110189051 e sede na Rua de São Sebastião, 12, 7090-042 Alcáçovas, a zona de caça turística da Herdade do Pigeiro Grande (processo n.º 4543-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Alcáçovas, município de Viana do Alentejo, com a área de 513 ha.
+1.º Pela presente portaria é concessionada, pelo período de oito anos, a [nome], com o número de pessoa colectiva [número] e sede na [morada], a zona de caça turística da Herdade do Pigeiro Grande (processo n.º 4543-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Alcáçovas, município de Viana do Alentejo, com a área de 513 ha.
 
 2.º A concessão de alguns terrenos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até um máximo de 10% da área total da zona de caça.
 

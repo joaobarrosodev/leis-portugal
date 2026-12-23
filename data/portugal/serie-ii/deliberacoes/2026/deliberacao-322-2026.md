@@ -107,7 +107,7 @@ I - Dados pessoais
 
 Nome - Osvaldo de Jesus Pires Manso
 
-Data de nascimento - 30/03/1975
+Data de nascimento - [data]
 
 II - Habilitações académicas
 

@@ -124,9 +124,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades do Bombeiro e Caminho do Poço», sitos na freguesia de Espírito Santo, concelho de Mértola, com uma área de 417,95 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 20 anos, a Maria Antónia Coelho Sampaio, entidade equiparada a pessoa colectiva com o n.º 809270986, com sede na Rua dos Cavalos, 6, Serpa, a zona de caça turística do Monte do Bombeiro e Caminho do Poço (processo n.º 796 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 20 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número], com sede na [morada], a zona de caça turística do Monte do Bombeiro e Caminho do Poço (processo n.º 796 da Direcção-Geral das Florestas).
 
-3.º Maria Antónia Coelho Sampaio, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

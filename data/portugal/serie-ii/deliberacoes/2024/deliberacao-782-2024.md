@@ -133,7 +133,7 @@ Nota curricular
 
 Nome: Cristina Isabel d’Alcântara Carvalho Seabra Faria;
 
-Data de Nascimento: 03 de dezembro de 1968.
+Data de Nascimento: [data].
 
 2 - Habilitações literárias:
 

@@ -114,7 +114,7 @@ Assim o conselho diretivo da AIMA, I. P., na sua sessão de 12 outubro de 2026, 
 
 Nota curricular
 
-Clara Cristina Simões Lopes, nascida em 23 de maio de 1975, é licenciada em Comunicação Social (1993-1998).
+Clara Cristina Simões Lopes, nascida em [data], é licenciada em Comunicação Social (1993-1998).
 
 Formação complementar: formação nas áreas de comunicação autárquica, marketing digital, coaching, liderança e gestão de equipas e gestão autárquica.
 

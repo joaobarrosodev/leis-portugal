@@ -105,7 +105,7 @@ Ao abrigo do n.º 3 do artigo 31.º da [Lei n.º 2/2004](https://diariodarepubli
 
 Nota curricular
 
-Helga Patrícia Fino da Silva Beirão Paulo, nascida em 27 de setembro de 1974. Licenciada em Auditoria, bacharelato em Contabilidade e Administração, pelo Instituto Superior de Contabilidade e Administração de Lisboa, curso de estudos superiores especializados em Auditoria e Revisão de Contas, pelo Instituto Politécnico Autónomo, qualificada com pós-graduação pelo Curso de Alta Direção em Administração Pública, pelo Instituto Superior de Ciências do Trabalho e da Empresa, presidente do 11.º Programa de Gestão e Liderança da AESE Business School.
+Helga Patrícia Fino da Silva Beirão Paulo, nascida em [data]. Licenciada em Auditoria, bacharelato em Contabilidade e Administração, pelo Instituto Superior de Contabilidade e Administração de Lisboa, curso de estudos superiores especializados em Auditoria e Revisão de Contas, pelo Instituto Politécnico Autónomo, qualificada com pós-graduação pelo Curso de Alta Direção em Administração Pública, pelo Instituto Superior de Ciências do Trabalho e da Empresa, presidente do 11.º Programa de Gestão e Liderança da AESE Business School.
 
 É técnica superior do mapa de pessoal do Instituto Nacional para a Reabilitação, I. P.
 

@@ -102,7 +102,7 @@ I - Elementos de identificação:
 
 Nome: Hugo Daniel da Costa Arraiolos de Oliveira.
 
-Data de Nascimento: 9 de outubro de 1976.
+Data de Nascimento: [data].
 
 II - Formação académica:
 

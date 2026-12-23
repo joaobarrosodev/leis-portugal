@@ -111,7 +111,7 @@ I - Dados pessoais:
 
 Nome: Ana Maria de Lemos Nunes.
 
-Data de nascimento: 15/01/1968.
+Data de nascimento: [data].
 
 II - Formação académica:
 

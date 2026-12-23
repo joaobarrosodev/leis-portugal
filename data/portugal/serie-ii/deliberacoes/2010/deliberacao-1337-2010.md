@@ -104,7 +104,7 @@ Nome: José Manuel Ribeiro Leal
 
 Nacionalidade: Portuguesa
 
-Data de Nascimento: 18/09/1955
+Data de Nascimento: [data]
 
 2 - Habilitações académicas
 

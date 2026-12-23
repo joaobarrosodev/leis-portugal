@@ -122,7 +122,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade da Torrinha» e «Herdade da Faia de Cima», sitos na freguesia de Bencatel, município de Vila Viçosa, com uma área de 235,17 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 15 anos, a Joaquim Mendes Nobre, entidade equiparada a pessoa colectiva com o n.º 801117372 e sede na Quinta das Mascarenhas, Bencatel, Vila Viçosa, a zona de caça turística da Torrinha (processo n.º 2487 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 15 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Torrinha (processo n.º 2487 da Direcção-Geral das Florestas).
 
 3.º Por despacho do Secretário de Estado do Turismo, foi a presente concessão considerada de relevante interesse, nos termos e para os efeitos previstos na alínea b) do n.º 2 do artigo 66.º e no artigo 71.º, ambos do [Decreto-Lei n.º 136/96](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-1996-405765), de 14 de Agosto, condicionada à aprovação, pela Direcção-Geral do Turismo, do projecto do pavilhão de caça, à execução e conclusão das obras do pavilhão de caça no prazo de 12 meses a contar da data da notificação da aprovação do projecto pela DGT e à verificação, por esta entidade, da conformidade das obras efectuadas com o projecto funcional do pavilhão de caça acima referido.
 

@@ -141,7 +141,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial vários prédios rústicos sitos na freguesia de Cachopo, município de Tavira, com uma área de 300 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Manuel António Teixeira, entidade equiparada a pessoa colectiva com o n.º 804128049 e com sede no sítio da Palmeira, Luz, Tavira, a zona de caça turística de Marrocos (processo n.º 2058 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede no [morada], a zona de caça turística de Marrocos (processo n.º 2058 da Direcção-Geral das Florestas).
 
 3.º O processo mereceu ainda, da Direcção-Geral do Turismo, parecer favorável condicionado à apresentação de um projecto de arquitectura do pavilhão de caça e alojamento, que deverá ser legalizado, logo que disponível, no prazo de 2 meses a partir da data da publicação da presente portaria e ainda à concretização da obra no prazo de 12 meses contados da mesma maneira.
 

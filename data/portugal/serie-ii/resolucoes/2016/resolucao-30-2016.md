@@ -120,7 +120,7 @@ Nos termos do artigo 13.º dos Estatutos da Autoridade Nacional da Aviação Civ
 
 Nome: Tânia Sarmento da Silva Reis Cardoso Simões
 
-Data de Nascimento: 16 de junho de 1972
+Data de Nascimento: [data]
 
 Naturalidade: Lisboa
 

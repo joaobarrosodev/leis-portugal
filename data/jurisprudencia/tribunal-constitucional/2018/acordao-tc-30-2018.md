@@ -95,7 +95,7 @@ B. Seja a presente julgada procedente por provada, e, em consequência, seja rec
 
 2. O requerimento apresentado tem o seguinte teor (cfr. fls. 3-15):
 
-«MÁRCIA FILIPA RORIZ NUNES, solteira, NIF …, residente na Rua …, .., Carreira, 4765-077 Vila Nova de Famalicão, vem ao abrigo do disposto no art. 103º-C da Lei 28/82, de 15 de Novembro, apresentar
+«MÁRCIA FILIPA RORIZ NUNES, solteira, NIF …, residente na [morada], vem ao abrigo do disposto no art. 103º-C da Lei 28/82, de 15 de Novembro, apresentar
 
 ACÇÃO DE IMPUGNAÇÃO DE ELEIÇÃO DE
 

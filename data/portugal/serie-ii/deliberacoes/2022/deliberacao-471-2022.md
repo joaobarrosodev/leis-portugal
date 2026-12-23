@@ -121,7 +121,7 @@ Dados Pessoais:
 
 Nome: Ana Paula Martins Rodrigues.
 
-Data de nascimento: 11 de setembro de 1971.
+Data de nascimento: [data].
 
 Naturalidade: Lisboa.
 

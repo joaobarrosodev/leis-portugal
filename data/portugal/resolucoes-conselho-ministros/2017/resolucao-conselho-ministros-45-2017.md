@@ -123,7 +123,7 @@ Presidência do Conselho de Ministros, 2 de março de 2017. - O Primeiro-Ministr
 
 ## ANEXO — Notas curriculares
 
-Hélder Manuel Matias Roque, nascido a 15 de outubro de 1955, em Portimão.
+Hélder Manuel Matias Roque, nascido a [data], em Portimão.
 
 Registo Académico:
 
@@ -173,7 +173,7 @@ Membro organizador de vários Congressos, Jornadas, Encontros e Seminários nas 
 
 Frequentou diversas ações de formação de natureza técnico-científicas sobre temas de Saúde e de Gestão de Serviços de Saúde.
 
-Elisabete de Oliveira Valente Cavaco, nascida a 01 de março de 1964, Créteil - França
+Elisabete de Oliveira Valente Cavaco, nascida a [data], Créteil - França
 
 Registo Académico:
 
@@ -219,7 +219,7 @@ Publicações:
 
 Foi coautora de diversas publicações em artigos publicados em revistas da especialidade de Anestesiologia.
 
-Maria Emília Silva Fernandes Fael, nascida a 27 de janeiro de 1961, em Pombal
+Maria Emília Silva Fernandes Fael, nascida a [data], em Pombal
 
 Registo Académico:
 
@@ -265,7 +265,7 @@ Frequentou o Programa de Alta Direção da Instituições de Saúde (PADIS), rea
 
 Participou no processo de acreditação do Hospital de Santo André (JCI), concluído com êxito, em julho de 2012 e do CHL em novembro de 2015. Participou no processo de implementação do SONHO V2 e SClinico no CHL integrando implementação dos registos de enfermagem em suporte informático segundo a CIPE.
 
-Maria Alexandra Liz Cardoso Tomás Borges, nasceu no Porto, em 24 de agosto de 1964.
+Maria Alexandra Liz Cardoso Tomás Borges, nasceu no Porto, em [data].
 
 Formação Académica e Profissional:
 
@@ -309,7 +309,7 @@ Frequentou várias ações de formação sobre temas de gestão de serviços de 
 
 Integrou diversas comissões e grupos de trabalho em diferentes áreas da saúde.
 
-Licínio Oliveira de Carvalho, nascido a 25 de dezembro de 1965, na Figueira da Foz
+Licínio Oliveira de Carvalho, nascido a [data], na Figueira da Foz
 
 Registo Académico:
 

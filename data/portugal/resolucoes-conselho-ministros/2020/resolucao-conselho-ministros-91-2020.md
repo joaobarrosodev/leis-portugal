@@ -247,7 +247,7 @@ Grã-Cruz da Ordem da Instrução Pública, 2018.
 
 Isabel Damasceno Vieira de Campos Costa
 
-Data de nascimento - 12.04.1956.
+Data de nascimento - [data].
 
 Formação académica:
 
@@ -333,7 +333,7 @@ Foi presidente da Região de Turismo de São Mamede desde 1995 até 2008, e com 
 
 José Apolinário Nunes Portada
 
-Nasceu em 22 de julho de 1962.
+Nasceu em [data].
 
 Casado, dois filhos.
 
@@ -363,7 +363,7 @@ Entre 1982 e 1983 foi coordenador e presidente da Associação Académica da Fac
 
 Beraldino José Vilarinho Pinto
 
-Nascido a 28 de fevereiro de 1963.
+Nascido a [data].
 
 Licenciatura em Engenharia Civil, pela Faculdade de Engenharia da Universidade do Porto, em julho de 1986. Curso de especialização em Engenharia Municipal, Universidade do Minho 1993/95. Curso de especialização em Energias Renováveis na Universidade Lusófona do Porto, 2010. Frequência do curso de mestrado em Gestão na ULP, 2011/12. Curso intensivo de Geoparques, pela Universidade de Aegean com a colaboração da Rede Global e Europeia de Geoparques de 3 a 14 de setembro de 2012 em Lesbos - Grécia.
 
@@ -409,7 +409,7 @@ Em termos de educação e formação, foi aluno do doutoramento em Território, 
 
 Joaquim Francisco da Silva Sardinha
 
-Data de nascimento: 18 de abril de 1954.
+Data de nascimento: [data].
 
 Naturalidade: Mafra.
 
@@ -489,7 +489,7 @@ Outras atividades:
 
 Aníbal Sousa Reis Coelho da Costa
 
-Nascido a 16 de janeiro de 1973, em Ferreira do Alentejo (Distrito de Beja).
+Nascido a [data], em Ferreira do Alentejo (Distrito de Beja).
 
 Licenciado em Gestão e Administração Pública (ISCSP/UTLisboa) com pós-graduação em Administração Pública e Desenvolvimento Regional (UÉvora).
 
@@ -721,7 +721,7 @@ Grã-Cruz da Ordem da Instrução Pública, 2018.
 
 Isabel Damasceno Vieira de Campos Costa
 
-Data de nascimento - 12.04.1956.
+Data de nascimento - [data].
 
 Formação académica:
 
@@ -807,7 +807,7 @@ Foi presidente da Região de Turismo de São Mamede desde 1995 até 2008, e com 
 
 José Apolinário Nunes Portada
 
-Nasceu em 22 de julho de 1962.
+Nasceu em [data].
 
 Casado, dois filhos.
 
@@ -837,7 +837,7 @@ Entre 1982 e 1983 foi coordenador e presidente da Associação Académica da Fac
 
 Beraldino José Vilarinho Pinto
 
-Nascido a 28 de fevereiro de 1963.
+Nascido a [data].
 
 Licenciatura em Engenharia Civil, pela Faculdade de Engenharia da Universidade do Porto, em julho de 1986. Curso de especialização em Engenharia Municipal, Universidade do Minho 1993/95. Curso de especialização em Energias Renováveis na Universidade Lusófona do Porto, 2010. Frequência do curso de mestrado em Gestão na ULP, 2011/12. Curso intensivo de Geoparques, pela Universidade de Aegean com a colaboração da Rede Global e Europeia de Geoparques de 3 a 14 de setembro de 2012 em Lesbos - Grécia.
 
@@ -883,7 +883,7 @@ Em termos de educação e formação, foi aluno do doutoramento em Território, 
 
 Joaquim Francisco da Silva Sardinha
 
-Data de nascimento: 18 de abril de 1954.
+Data de nascimento: [data].
 
 Naturalidade: Mafra.
 
@@ -963,7 +963,7 @@ Outras atividades:
 
 Aníbal Sousa Reis Coelho da Costa
 
-Nascido a 16 de janeiro de 1973, em Ferreira do Alentejo (Distrito de Beja).
+Nascido a [data], em Ferreira do Alentejo (Distrito de Beja).
 
 Licenciado em Gestão e Administração Pública (ISCSP/UTLisboa) com pós-graduação em Administração Pública e Desenvolvimento Regional (UÉvora).
 

@@ -119,7 +119,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 15 de dezembro de 2
 
 Nota curricular
 
-Isabel Maria Mariano Victor Ribeiro, nascida a 28 de fevereiro de 1972, em Alfândega da Fé.
+Isabel Maria Mariano Victor Ribeiro, nascida a [data], em Alfândega da Fé.
 
 Pós-Graduada em Avaliação e Desenvolvimento Organizacional na Administração Pública, pelo ISCTE - Instituto Universitário de Lisboa e Licenciada em Educação de Infância, pela Escola Superior de Educação de Lisboa.
 

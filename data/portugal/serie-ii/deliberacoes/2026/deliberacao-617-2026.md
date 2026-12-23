@@ -111,7 +111,7 @@ Nota Curricular
 
 Liliana Maria Camacho Geraldo
 
-Data de nascimento: 10 de julho de 1973
+Data de nascimento: [data]
 
 Formação académica:
 

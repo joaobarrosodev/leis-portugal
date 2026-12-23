@@ -134,7 +134,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Grândola, com uma área de 1311,45 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de seis anos, a António Gonçalves Rocha, entidade equiparada a pessoa colectiva com o n.º 803955812 e sede na Rua do Dr. Júlio do Rosário Costa, 33, Grândola, a zona de caça turística da Lagoa Salgada (processo n.º 2270 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de seis anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Lagoa Salgada (processo n.º 2270 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à apresentação do projecto de arquitectura do pavilhão de caça no prazo de 2 meses a contar da data de publicação da presente portaria, à aprovação do mesmo e à conclusão da obra no prazo de 12 meses a contar da data de notificação de aprovação do projecto, bem como à legalização dos quartos do pavilhão de caça, caso sejam afectos ao uso turístico.
 

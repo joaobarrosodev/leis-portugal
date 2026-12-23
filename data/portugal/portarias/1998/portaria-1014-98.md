@@ -126,7 +126,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Sezulfe, município de Macedo de Cavaleiros, com uma área de 439,9802 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de 15 anos, a Maria Antónia Pinto de Azevedo Mascarenhas, entidade equiparada a pessoa colectiva com o n.º 815603150 e com sede na Rua do Campo Alegre, 436, 1.º, frente, Porto, a zona de caça turística de Vale Pradinhos (processo n.º 2100 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 15 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e com sede na [morada], a zona de caça turística de Vale Pradinhos (processo n.º 2100 da Direcção-Geral das Florestas).
 
 3.º Pela Direcção-Geral do Turismo foi emitido parecer favorável à concessão, condicionado à apresentação do projecto de arquitectura do pavilhão de caça no prazo de 2 meses contados a partir da data de publicação da presente portaria e à concretização da obra no prazo de 12 meses contados a partir da data de aprovação do projecto. Deverá ainda ser apresentado na Direcção-Geral do Turismo o pedido de registo de agro-turismo até 2 meses após a concessão da zona de caça turística.
 

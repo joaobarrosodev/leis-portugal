@@ -157,7 +157,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Américo dos Santos Afonso, nascido a 01/12/1959 em Castro Laboreiro, Melgaço.
+Américo dos Santos Afonso, nascido a [data] em Castro Laboreiro, Melgaço.
 
 Habilitações Académicas: Provas de Agregação em Medicina Dentária, Universidade do Porto (2006), Provas de Doutoramento em Medicina Dentária, Universidade do Porto, (1998), Provas de Aptidão Pedagógica e Capacidade Científica, (1992) e Licenciatura em Medicina Dentária (1986). Pós-graduação em Qualidade e Auditoria na Saúde, Instituto Superior de Ciências da Saúde do Norte (2007); Curso de Alta Direção. Instituto Nacional de Administração (2005).
 
@@ -173,7 +173,7 @@ Publicações Científicas e Prémios: Artigos publicados em Revistas Internacio
 
 Vereador em regime de não permanência na Câmara Municipal de Braga (desde 2005) e Deputado na Assembleia Municipal de Braga (1993/2005).
 
-Luís Manuel Pereira de Almeida Costa, nascido em 3 de maio de 1971, natural de Vila Nova de Famalicão, residente na Póvoa de Varzim.
+Luís Manuel Pereira de Almeida Costa, nascido em [data], natural de Vila Nova de Famalicão, residente na Póvoa de Varzim.
 
 Licenciado em Direito na vertente de ciências jurídico económicas e mestrando no curso de Mestrado em Direito em Ciências Jurídicas Empresariais pela Universidade Lusíada do Porto.
 
@@ -187,7 +187,7 @@ No mesmo período desempenhou funções como presidente da Comissão de Avaliaç
 
 De 1998 a 2002 exerceu a advocacia e gestão de empresas.
 
-Maria de Fátima Magalhães Alves Machado, nascida em 14 de março de 1969.
+Maria de Fátima Magalhães Alves Machado, nascida em [data].
 
 Habilitações Académicas: Mestrado em Gestão de Unidades de Saúde pela Universidade do Minho, 2011; Licenciatura em Economia pelo Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa, 1992.
 
@@ -215,9 +215,9 @@ Maria Helena Rodrigues
 
 Nacionalidade - Portuguesa
 
-Data Nascimento - 30 de julho de 1951
+Data Nascimento - [data]
 
-Morada - Rua Manuel Fernandes da Cruz, nº 17, 4760-154, Famalicão
+Morada - [morada]
 
 Experiência Profissional:
 
@@ -257,7 +257,7 @@ Formação Académica e profissional:
 
 Serafim Figueiral Rebelo
 
-Naturalidade: Penso, Sernancelhe; Data de nascimento: 10 de abril, 1956
+Naturalidade: Penso, Sernancelhe; Data de nascimento: [data]
 
 Habilitações Académicas e Profissionais: Diploma de Estudos Superiores Especializados em Enfermagem, Bacharelato em Enfermagem, Curso de Enfermagem Geral pela Escola Superior de Enfermagem de S. João, Curso de Especialização em Enfermagem de Saúde Mental e Psiquiátrica pela Escola Superior de Enfermagem Cidade do Porto.
 

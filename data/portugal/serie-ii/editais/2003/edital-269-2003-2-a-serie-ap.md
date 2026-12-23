@@ -354,7 +354,7 @@ ANEXO (n.º 4 do artigo 5.º)
 
 Prolongamento do horário de funcionamento
 
-(Nome) ... , portador do bilhete de identidade n.º ... , válido até ... / ... / ... , residente na Rua ... , n.º ... , em Castelo de Vide, declara para os efeitos previstos no n.º 4 do artigo 5.º do Regulamento dos Períodos de Abertura e Funcionamento dos Estabelecimentos, publicado no apêndice n.º ... ao Diário da República, 2.ª série, n.º ... , de ... / ... / ... 99, que não se opõe ao prolongamento do horário do estabelecimento ( nome) ... , sito na Rua ... , n.º ... , em Castelo de Vide, até às ... horas de ... (indicar: todos os dias da semana ou os períodos e datas indicados no n.º 1 ou n.º 2 do artigo 5.º).
+(Nome) ... , portador do bilhete de identidade n.º ... , válido até ... / ... / ... , residente na [morada], declara para os efeitos previstos no n.º 4 do artigo 5.º do Regulamento dos Períodos de Abertura e Funcionamento dos Estabelecimentos, publicado no apêndice n.º ... ao Diário da República, 2.ª série, n.º ... , de ... / ... / ... 99, que não se opõe ao prolongamento do horário do estabelecimento ( nome) ... , sito na Rua ... , n.º ... , em Castelo de Vide, até às ... horas de ... (indicar: todos os dias da semana ou os períodos e datas indicados no n.º 1 ou n.º 2 do artigo 5.º).
 
 (Data) ...
 

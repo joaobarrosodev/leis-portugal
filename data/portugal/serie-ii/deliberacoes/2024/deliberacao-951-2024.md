@@ -129,7 +129,7 @@ Nota Curricular
 
 Nome: Rosa Isabel Marques Mendes Guilherme;
 
-Data de nascimento: 15 de junho de 1970;
+Data de nascimento: [data];
 
 Naturalidade: Vila Cova à Coelheira, Seia.
 

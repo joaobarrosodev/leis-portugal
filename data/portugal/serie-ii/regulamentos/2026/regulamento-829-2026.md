@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:1143461304:por
 title: Regulamento n.º 829/2026
 short_title: null
-summary: Procede à publicação do Regulamento Municipal do Selo de Residente no Sítio da Nazaré.
+summary: Procede à publicação do Regulamento Municipal do Selo de Residente no [morada]
 jurisdiction: portugal
 territory: null
 document_type: regulamento
@@ -103,7 +103,7 @@ validation:
 
 # Regulamento n.º 829/2026
 
-Torna-se público que a Assembleia Municipal da Nazaré deliberou, na sua sessão de 26 de junho de 2026, conforme proposta da Câmara Municipal, aprovada em reunião do dia 16 de junho de 2026, aprovar o Regulamento Municipal do Selo de Residente no Sítio da Nazaré, que, em cumprimento do estatuído no artigo 139.º do Novo Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na redação vigente, agora se publica.
+Torna-se público que a Assembleia Municipal da Nazaré deliberou, na sua sessão de 26 de junho de 2026, conforme proposta da Câmara Municipal, aprovada em reunião do dia 16 de junho de 2026, aprovar o Regulamento Municipal do Selo de Residente no [morada], que, em cumprimento do estatuído no artigo 139.º do Novo Código do Procedimento Administrativo, aprovado em anexo ao [Decreto-Lei n.º 4/2015](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2015-66041468), de 7 de janeiro, na redação vigente, agora se publica.
 
 O projeto de Regulamento foi objeto de período de consulta pública, que teve início no dia 29 de abril de 2026 e terminou no dia 11 de junho de 2026.
 
@@ -111,7 +111,7 @@ Torna-se, ainda, público que o presente Regulamento entra em vigor no primeiro 
 
 29 de junho de 2026. - O Presidente da Câmara Municipal da Nazaré, Serafim António Louraço da Silva.
 
-Regulamento Municipal do Selo de Residente no Sítio da Nazaré
+Regulamento Municipal do Selo de Residente no [morada]
 
 Nota Justificativa
 
@@ -165,7 +165,7 @@ d) Utilizadores: Pais/Encarregados de educação (EE) que vão buscar as crianç
 
 e) Cargas e descargas: Local especialmente destinado à paragem e estacionamento de veículos automóveis para a realização de operações de carga e descarga pelo tempo indispensável para o efeito.
 
-###### Artigo 4.º — Selo de Residente Sítio da Nazaré
+###### Artigo 4.º — Selo de Residente [morada]
 
 Os residentes, identificados no artigo 3.º do presente Regulamento, poderão requerer um distintivo especial designado por “Selo de Residente”.
 
@@ -181,7 +181,7 @@ Os residentes, identificados no artigo 3.º do presente Regulamento, poderão re
 
 6 - A emissão do selo de residente é gratuita, podendo a sua substituição por extravio ou dano estar sujeita ao pagamento da taxa prevista no Regulamento de Taxas Municipais.
 
-###### Artigo 5.º — Características do Selo de Residente Sítio da Nazaré
+###### Artigo 5.º — Características do Selo de Residente [morada]
 
 1 - O Selo de Residente pode ser físico ou virtual e não necessita de afixação no vidro do veículo automóvel ou outro meio de transporte.
 

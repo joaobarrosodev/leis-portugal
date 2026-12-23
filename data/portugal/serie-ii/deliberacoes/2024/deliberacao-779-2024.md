@@ -129,7 +129,7 @@ Nota curricular
 
 Nome: Sandra Andreia Dias Madeira Lopes;
 
-Data de nascimento: 28 de abril de 1972, na Freguesia da Sé Nova, concelho e distrito de Coimbra.
+Data de nascimento: [data], na Freguesia da Sé Nova, concelho e distrito de Coimbra.
 
 2 - Habilitações literárias:
 

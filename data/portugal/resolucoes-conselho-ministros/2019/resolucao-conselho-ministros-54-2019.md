@@ -136,7 +136,7 @@ Presidência do Conselho de Ministros, 28 de fevereiro de 2019. - O Primeiro-Min
 
 ## ANEXO — Notas curriculares
 
-Manuel Francisco Roque Santos é natural de Campo Maior, onde nasceu a 15 de agosto de 1953. É licenciado em Economia pelo Instituto Superior de Economia da Universidade Técnica de Lisboa e pós-graduado em Administração Hospitalar pela Escola Nacional de Saúde Pública de Lisboa.
+Manuel Francisco Roque Santos é natural de Campo Maior, onde nasceu a [data]. É licenciado em Economia pelo Instituto Superior de Economia da Universidade Técnica de Lisboa e pós-graduado em Administração Hospitalar pela Escola Nacional de Saúde Pública de Lisboa.
 
 Iniciou a sua vida profissional ligada ao setor da saúde em 1981 na então Comissão Coordenadora dos Hospitais Civis de Lisboa, após o que se seguiu uma colaboração durante seis anos no ex-Departamento de Gestão Financeira dos Serviços de Saúde no qual integrou a equipa que definiu uma metodologia de financiamento dos hospitais do Serviço Nacional da Saúde e acompanhou a sua implementação.
 
@@ -146,7 +146,7 @@ Em 1985 foi nomeado administrador delegado do Hospital de Reynaldo dos Santos em
 
 Nuno José Fernandes Pinto Fachada
 
-Data de nascimento: 22 de julho de 1954
+Data de nascimento: [data]
 
 Naturalidade: Coina.
 
@@ -188,7 +188,7 @@ Diretor Clínico do C.H.S. E. P. E., de 29 fevereiro de 2016 até à atualidade;
 
 Vogal Executivo do Conselho de Administração do CHS, E. P. E., de 29 fevereiro de 2016 até à atualidade.
 
-Maria do Rosário Ferreira Fonseca é natural de Braga, onde nasceu a 18 de novembro de 1960.
+Maria do Rosário Ferreira Fonseca é natural de Braga, onde nasceu a [data].
 
 É licenciada em Sociologia pelo ISCTE - Instituto Universitário de Lisboa e pós-graduada em Administração Hospitalar pela Escola Nacional de Saúde Pública de Lisboa.
 

@@ -148,7 +148,7 @@ Dados Pessoais
 
 Nome: Nuno Serra Sanches Osório.
 
-Data de Nascimento: 21 de fevereiro de 1967
+Data de Nascimento: [data]
 
 Graus Académicos: Licenciatura em Economia, Faculdade de Economia da Universidade Nova de Lisboa
 

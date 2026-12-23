@@ -281,7 +281,7 @@ Cláudia Maria Tampinho Rosa Mendes Anastácio.
 
 Cristina Maria Costa Garrido de Matos Santa.
 
-Cristina Maria Ferreira (bilhete de identidade n.º 7303182).
+[nome] (bilhete de identidade n.º [número]).
 
 Cristina Maria Fidalgo da Cunha.
 
@@ -1007,7 +1007,7 @@ Cristina Maria Carvalho Nunes a).
 
 Cristina Maria Castela Cravo Casegas a).
 
-Cristina Maria Ferreira (bilhete de identidade n.º 10153976) a).
+[nome] (bilhete de identidade n.º [número]) a).
 
 Cristina Maria Jubilado Santos a).
 

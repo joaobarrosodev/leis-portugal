@@ -129,7 +129,7 @@ Nome: Benvindo Martins Maçãs
 
 Nacionalidade: portuguesa
 
-Data de nascimento: 30 de março de 1959
+Data de nascimento: [data]
 
 Habilitações académicas e profissionais
 
@@ -163,7 +163,7 @@ Nome: Amélia Maria Pereira Lopes
 
 Nacionalidade/Naturalidade: Portuguesa/Angola
 
-Data de nascimento: 30 de junho de 1956
+Data de nascimento: [data]
 
 Habilitações académicas
 
@@ -219,7 +219,7 @@ Nome: Jorge Manuel da Silva Barbosa
 
 Nacionalidade: Portuguesa
 
-Data de nascimento: 20 de novembro de 1954
+Data de nascimento: [data]
 
 Habilitações académicas
 
@@ -259,7 +259,7 @@ Nome: Miguel Agostinho Sousa Pinto Torres Fevereiro
 
 Nacionalidade: Portuguesa
 
-Data de nascimento: 5 de setembro de 1953
+Data de nascimento: [data]
 
 Habilitações académicas
 
@@ -345,7 +345,7 @@ Dados pessoais
 
 Nome: Maria Helena Ribeiro de Magalhães Cardoso
 
-Data de nascimento: 17 de maio de 1953
+Data de nascimento: [data]
 
 Habilitações académicas
 
@@ -379,7 +379,7 @@ Nome: Jorge Manuel Firmino Pousadas
 
 Nacionalidade: Portuguesa;
 
-Data de nascimento: 11 de dezembro de 1962
+Data de nascimento: [data]
 
 Habilitações académicas e profissionais
 

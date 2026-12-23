@@ -100,7 +100,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota Curricular
 
-Rui Pedro Carvalho Lopes de Aguiar, nascido a 30 de abril de 1975, filho de António Lopes de Aguiar e de Aura Zulmira Figueiredo Carvalho Lopes de Aguiar, natural do concelho de Bragança.
+Rui Pedro Carvalho Lopes de Aguiar, nascido a [data], filho de António Lopes de Aguiar e de Aura Zulmira Figueiredo Carvalho Lopes de Aguiar, natural do concelho de Bragança.
 
 Cronologia curricular
 

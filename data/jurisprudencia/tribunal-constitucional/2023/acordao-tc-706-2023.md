@@ -225,7 +225,7 @@ Decisão:
 
 5. A reclamação apresentada tem o seguinte teor:
 
-«A., contribuinte nº …., residente na rua .. , … Santa Maria da Feira, arguido melhor identificado no processo em referência, notificado da Decisão datada de 19 De Setembro de 2023, ou seja, do Douto Despacho que indeferiu o requerimento de interposição do recurso, vem nos termos do artigo 76º, nº 4 da Lei do Tribunal Constitucional apresentar
+«A., contribuinte nº …., residente na [morada], arguido melhor identificado no processo em referência, notificado da Decisão datada de 19 De Setembro de 2023, ou seja, do Douto Despacho que indeferiu o requerimento de interposição do recurso, vem nos termos do artigo 76º, nº 4 da Lei do Tribunal Constitucional apresentar
 
 RECLAMAÇÃO PARA O TRIBUNAL CONSTITUCIONAL, do Despacho que indeferiu a reclamação e portanto, não admitiu o Recurso com fundamento em irrecorribilidade do mesmo, e com ele não se conformando, pois veio tempestivamente apresentar RECURSO PARA O TRIBUNAL CONSTITUCIONAL, com fundamento na alínea b), do nº 1 do artigo 70º, da Lei do Tribunal Constitucional, nos termos seguintes:
 

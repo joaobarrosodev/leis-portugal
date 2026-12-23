@@ -109,7 +109,7 @@ Dados pessoais:
 
 Pedro Alexandre Tomás Luís.
 
-Data de nascimento: 4 de dezembro de 1982.
+Data de nascimento: [data].
 
 Habilitações académicas:
 

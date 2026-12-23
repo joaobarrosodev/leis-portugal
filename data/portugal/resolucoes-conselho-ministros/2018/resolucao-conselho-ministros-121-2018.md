@@ -141,7 +141,7 @@ Nos termos do n.º 10 do artigo 28.º da [Lei n.º 4/2004](https://diariodarepub
 
 Nome: Sandra Lopes de Castro Tavares
 
-Data de Nascimento: 11 de setembro de 1970
+Data de Nascimento: [data]
 
 2 - Formação académica e formação específica:
 

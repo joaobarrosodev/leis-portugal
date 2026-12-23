@@ -102,7 +102,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota curricular
 
-Bruna Filipa Gonçalves Tavares, nascida a 1 de fevereiro de 1988, natural de Paranhos, concelho do Porto, distrito do Porto.
+Bruna Filipa Gonçalves Tavares, nascida a [data], natural de Paranhos, concelho do Porto, distrito do Porto.
 
 Habilitações académicas/profissionais:
 

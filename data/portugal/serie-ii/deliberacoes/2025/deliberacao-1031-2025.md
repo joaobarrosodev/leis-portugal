@@ -129,7 +129,7 @@ Dados pessoais:
 
 Nome: Luís Alberto de Carvalho Matias Duarte.
 
-Data de nascimento: 3 de maio de 1963.
+Data de nascimento: [data].
 
 Habilitações académicas:
 

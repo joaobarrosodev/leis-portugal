@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:518463:por
 title: Portaria n.º 276/2007
 short_title: null
-summary: Transfere para Ana Maria Gonçalves Pinto Barreiros de Macedo Coimbra a zona de caça turística de Martingil, que abrange
-  o prédio rústico denominado «Martingil», sito na freguesia de Chouto, município da Chamusca (processo n.º 1504-DGRF)
+summary: Transfere para [nome] a zona de caça turística de Martingil, que abrange o prédio rústico denominado «Martingil»,
+  sito na freguesia de Chouto, município da Chamusca (processo n.º 1504-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -110,14 +110,14 @@ validation:
 
 de 13 de Março
 
-Pela [Portaria n.º 667-T6/93](https://diariodarepublica.pt/dr/detalhe/portaria/667-t6-1993-402286), de 14 de Julho, foi concessionada a Manuel João Coimbra Monteiro Barbosa a zona de caça turística de Martingil (processo n.º 1504-DGRF), situada no município da Chamusca, válida até 14 de Julho de 2013.
+Pela [Portaria n.º 667-T6/93](https://diariodarepublica.pt/dr/detalhe/portaria/667-t6-1993-402286), de 14 de Julho, foi concessionada a [nome] a zona de caça turística de Martingil (processo n.º 1504-DGRF), situada no município da Chamusca, válida até 14 de Julho de 2013.
 
-Vem agora Ana Maria Gonçalves Pinto Barreiros de Macedo Coimbra requerer a transmissão da concessão da zona de caça atrás citada.
+Vem agora [nome] requerer a transmissão da concessão da zona de caça atrás citada.
 
 Assim:
 
 Com fundamento no disposto no artigo 45.º e no n.º 2 do artigo 164.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com as alterações introduzidas pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro:
 
-Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, que pela presente portaria a zona de caça turística de Martingil (processo n.º 1504-DGRF), que abrange o prédio rústico denominado «Martingil», sito na freguesia de Chouto, município da Chamusca, seja transferida para Ana Maria Gonçalves Pinto Barreiros de Macedo Coimbra, com o número de identificação fiscal 189505940 e sede na Rua de D. João IV, 9, 2150-169 Golegã.
+Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, que pela presente portaria a zona de caça turística de Martingil (processo n.º 1504-DGRF), que abrange o prédio rústico denominado «Martingil», sito na freguesia de Chouto, município da Chamusca, seja transferida para [nome], com o número de identificação fiscal [número] e sede na [morada].
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Rui Nobre Gonçalves, Secretário de Estado do Desenvolvimento Rural e das Florestas, em 22 de Fevereiro de 2007.

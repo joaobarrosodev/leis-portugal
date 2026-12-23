@@ -119,7 +119,7 @@ Nos termos do artigo 28.º dos Estatutos da Entidade Reguladora dos Serviços En
 
 Nome: Vítor Manuel da Silva Santos;
 
-Data de nascimento: 7 de junho de 1955;
+Data de nascimento: [data];
 
 Naturalidade: Luanda.
 

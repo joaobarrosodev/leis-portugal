@@ -115,7 +115,7 @@ Dados pessoais
 
 Nome: Maria Joana Ferreira Colaço Sabino
 
-Data de nascimento: 2 de março de 1974
+Data de nascimento: [data]
 
 Habilitações académicas
 

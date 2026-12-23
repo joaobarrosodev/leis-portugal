@@ -143,7 +143,7 @@ O despacho inicial referia (fls. 2255):
 
 Assim, ao abrigo do disposto nos art.°s 1°, n.°1e) e 19 e 3 e 2°, 1,2,4 e 5 da Lei 5/2002 de 11.1. determina-se a quebra do sigilo bancário no sentido de serem solicitadas as seguintes informações:
 
-- ao B., C., D.,E., F., G. e H. solicite que nos informe da existência de contas bancárias em que seja interveniente, a qualquer título, A., NIF 200630849;
+- ao B., C., D.,E., F., G. e H. solicite que nos informe da existência de contas bancárias em que seja interveniente, a qualquer título, A., NIF [número];
 
 Caso localizadas contas deve-nos ser remetida cópia da ficha de cliente e extractos relativos ao ano de 2004.”
 

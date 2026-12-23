@@ -143,7 +143,7 @@ validation:
 
 de 14 de Julho
 
-Pela [Portaria n.º 722-X6/92](https://diariodarepublica.pt/dr/detalhe/portaria/722-x6-1992-617734), de 15 de Julho, foi concedida a António Manuel Baião Lança uma zona de caça turística com uma área de 533,6370 ha, situada no município da Vidigueira.
+Pela [Portaria n.º 722-X6/92](https://diariodarepublica.pt/dr/detalhe/portaria/722-x6-1992-617734), de 15 de Julho, foi concedida a [nome] uma zona de caça turística com uma área de 533,6370 ha, situada no município da Vidigueira.
 
 A concessionária requereu agora a anexação de outra propriedade com uma área de 222,4250 ha.
 
@@ -157,9 +157,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade Grande» e «Herdade de Lisboa», sitos na freguesia de Selmes, município da Vidigueira, com uma área de 765,0620 ha, conforme planta em anexo ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 15 de Julho de 2000, a António Manuel Baião Lança, entidade equiparada a pessoa colectiva com o n.º 806349808 e sede no Monte Novo da Herdade Grande, Vidigueira, a zona de caça turística da Herdade Grande (processo n.º 1208 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 15 de Julho de 2000, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede no [morada], a zona de caça turística da Herdade Grande (processo n.º 1208 do Instituto Florestal).
 
-3.º António Manuel Baião Lança, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

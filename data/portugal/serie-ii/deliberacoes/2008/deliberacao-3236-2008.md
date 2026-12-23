@@ -100,7 +100,7 @@ O Conselho Directivo delibera designar o Licenciado António Carlos de Paiva Ram
 
 ## ANEXO — Sinopse Curricular
 
-António Carlos de Paiva Ramalheira, nascido a 28 de Dezembro de 1957 em Aveiro, nacionalidade Portuguesa. Casado.
+António Carlos de Paiva Ramalheira, nascido a [data] em Aveiro, nacionalidade Portuguesa. Casado.
 
 Graus académicos e de diferenciação profissional: curso de Pós-graduação em Gestão de Unidades de Saúde da Universidade Católica Portuguesa. Assistente Graduado de Psiquiatria das Carreiras Médicas Hospitalares, do quadro dos Hospitais da Universidade de Coimbra (por prova curricular pública, nacional). Especialização em Psiquiatria pela Ordem dos Médicos (OM) em prova pública nacional, com "Unanimidade com distinção" (1991). Especialização em Psiquiatria no Hospital da Universidade de Coimbra (19 valores, 1990). Licenciado em Medicina pela Faculdade de Medicina de Coimbra (1982, 16 valores, Muito Bom).
 

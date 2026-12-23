@@ -159,7 +159,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Manuel Gonçalves Carvalho
 
-Nascido em 13 de julho de 1961
+Nascido em [data]
 
 Habilitações Académicas: Licenciatura em Medicina pela Faculdade de Medicina da Universidade de Lisboa em 1985. Inscrito na Ordem dos Médicos, em 1985, com o nº 29785.
 
@@ -193,7 +193,7 @@ Desempenha atualmente o cargo de Diretor Clínico do HESE-EPE.
 
 José Fernando Pereira Biléu Ventura
 
-Natural de Mora, nascido a 1 de setembro de 1963.
+Natural de Mora, nascido a [data].
 
 Licenciado em Gestão de Empresas pela Universidade de Évora em abril de 1989, obteve o grau de Mestre em Gestão no Instituto Superior de Economia e Gestão da Universidade Técnica de Lisboa em maio de 1993. Doutorou-se em Gestão, pela Universidade de Évora, em dezembro de 2012.
 
@@ -227,7 +227,7 @@ Orador "Como Investir em Moçambique" em 1998.
 
 José Manuel Lúcio Chora
 
-Natural de Évora, nascido 4 de março de 1963.
+Natural de Évora, nascido [data].
 
 Possui o grau de mestre em Intervenção Sócio Organizacional, área de especialização - Políticas de Administração e Gestão de Serviços de Saúde, pela Universidade de Évora (2006) e a licenciatura em Administração dos Serviços de Enfermagem, pela Escola Superior de Enfermagem de Maria Fernanda Resende - Lisboa (1997). Possui o Curso de Alta Direção em Administração Publica (CADAP) e especialização em Gestão Pública (2011).
 

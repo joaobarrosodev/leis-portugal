@@ -140,7 +140,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Fica sujeito ao regime cinegético especial o prédio rústico denominado «Vale de Arquinha», sito na freguesia de Santiago, município de Alcácer do Sal, com uma área de 913,77 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 20 anos, a José Barahona Núncio, entidade equiparada a pessoa colectiva com o n.º 800739639 e sede na Rua do Cardeal-Rei, 2, Évora, a zona de caça turística de Vale de Arquinha (processo n.º 2569-DGF).
+2.º Pela presente portaria é concessionada, pelo período de 20 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística de Vale de Arquinha (processo n.º 2569-DGF).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à apresentação do projecto de arquitectura do pavilhão de caça, no prazo de dois meses contados a partir da data de publicação da presente portaria, à aprovação do projecto de arquitectura do pavilhão de caça, à conclusão da obra, no prazo de 12 meses a contar da data de notificação da aprovação do projecto, à verificação da conformidade da obra com o projecto aprovado e à legalização do alojamento que venha a ser disponibilizado nas instalações da ZCT e caso seja afecto à exploração turística.
 

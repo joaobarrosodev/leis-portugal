@@ -333,15 +333,15 @@ Mais requer a produção de prova testemunhal – para demonstração dos artigo
 
 Tânia Bernardete Fernandes Pereira
 
-Residência: Quinta Fonte Sobral, 3420-143 - 3420-143, Tábua, Coimbra
+Residência: [morada]
 
-Cartão de Cidadão Nº12195766 Válido até 11/09/2028
+Cartão de Cidadão Nº[número] Válido até [número]
 
 Nuno Fernando Tavares Pereira
 
-Residência: Largo do Alto, nº4 3420-145 Tábua
+Residência: [morada]
 
-Cartão de Cidadão Nº11803807 Válido até 17/11/2030
+Cartão de Cidadão Nº[número] Válido até [número]
 
 Por fim requer, nos termos e ao abrigo do disposto no artigo 159.º/1 (in fine) da Lei Orgânica n.º 1/2001, de 14 de Agosto, que este Tribunal se digne a promover a junção aos autos dos cadernos eleitorais da mesa n.º 2 da secção de voto de Tábua de cadernos de recenseamento.»
 

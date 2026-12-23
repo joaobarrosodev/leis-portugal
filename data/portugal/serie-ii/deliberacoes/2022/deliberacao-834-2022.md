@@ -104,7 +104,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota curricular
 
-Ana Isabel da Costa Magalhães nasceu a 27 de março de 1980, filha de José Rogério Moura Magalhães e Maria Cândida Leite Costa Magalhães. Detentora da categoria de Enfermeira Especialista em Enfermagem de Reabilitação, exercendo funções no ACES do Alto Ave.
+Ana Isabel da Costa Magalhães nasceu a [data], filha de José Rogério Moura Magalhães e Maria Cândida Leite Costa Magalhães. Detentora da categoria de Enfermeira Especialista em Enfermagem de Reabilitação, exercendo funções no ACES do Alto Ave.
 
 2001 - Bacharelato em Enfermagem na Escola Superior de Enfermagem Jean Piaget Nordeste (nota final - 15 valores). Iniciou a sua atividade nos cuidados de saúde primários, no Centro de Saúde de Celorico de Basto.
 

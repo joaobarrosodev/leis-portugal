@@ -112,7 +112,7 @@ Notas curriculares
 
 Maria Teresa Tavares Saraiva Paes Lobo
 
-Data de nascimento: 17 de maio de 1966
+Data de nascimento: [data]
 
 Habilitações académicas e profissionais:
 
@@ -140,7 +140,7 @@ De 1989.09.15 a 1991.06.30, desempenhou funções como Psicóloga na Administra�
 
 Ana Margarida Guerreiro dos Santos Gonçalves
 
-Data de nascimento: 26 de julho de 1974.
+Data de nascimento: [data].
 
 Licenciada em Gestão de Empresas pela Universidade do Algarve, em 1996.
 
@@ -168,7 +168,7 @@ De dezembro 1996 a julho 1997, estágio profissional na Unidade de Gestão do Ce
 
 Paula Maria Martins Marujo
 
-Data de nascimento: 27 de março de 1969.
+Data de nascimento: [data].
 
 Habilitações Académicas e formação complementar:
 

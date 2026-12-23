@@ -129,7 +129,7 @@ Nota Curricular
 
 Nome: Maria da Conceição Fernandes Teixeira, natural de São Pedro, Funchal;
 
-Data de nascimento: 23 de dezembro de 1965.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

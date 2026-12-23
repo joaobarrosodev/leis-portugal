@@ -113,7 +113,7 @@ Assim o conselho diretivo da AIMA, I. P., na sua sessão de 15 setembro de 2026,
 
 Nota curricular
 
-Jorge Manuel Afonso de Paulo, nascido em 19 de setembro de 1976, tem experiência na Administração Pública, com destaque para arquivo e gestão documental.
+Jorge Manuel Afonso de Paulo, nascido em [data], tem experiência na Administração Pública, com destaque para arquivo e gestão documental.
 
 Experiência profissional: Desde outubro de 2015, exerce funções de técnico superior na Autoridade Nacional de Segurança Rodoviária (ANSR), onde presta apoio à chefia na área do arquivo e dos circuitos documentais. Elaborou o Relatório de Avaliação de Documentação Acumulada (RADA), geriu contratos de custódia externa, classificação e desmaterialização documental e integrou júris de procedimentos concursais e aquisitivos. Entre 1999 e 2015, foi assistente técnico na Câmara Municipal de Oeiras, nas áreas financeira, de ação social escolar e de arquivo municipal.
 

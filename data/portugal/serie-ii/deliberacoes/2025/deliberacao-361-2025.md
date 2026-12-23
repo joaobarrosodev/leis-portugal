@@ -111,7 +111,7 @@ I - Dados Pessoais
 
 Nome: Luísa Maria Gonçalves Pereira
 
-Data de nascimento: 8 de julho de 1970
+Data de nascimento: [data]
 
 II - Formação Académica e profissional
 

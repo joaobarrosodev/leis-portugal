@@ -130,7 +130,7 @@ Presidência do Conselho de Ministros, 12 de julho de 2018. - Pelo Primeiro-Mini
 
 ## ANEXO — Notas curriculares
 
-Ana Marília Barata Infante, nascida a 13 de março de 1962, em Lisboa, licenciada em Sociologia (1986), ISCTE, e pós-graduada em Administração Hospitalar (1990), ENSP.
+Ana Marília Barata Infante, nascida a [data], em Lisboa, licenciada em Sociologia (1986), ISCTE, e pós-graduada em Administração Hospitalar (1990), ENSP.
 
 Experiência profissional: exerceu, desde 2007 até à data, funções de administradora hospitalar de 2.ª classe, no Centro Hospitalar de Lisboa Ocidental, com responsabilidade no acompanhamento e monitorização dos Serviços de Pneumologia, Reumatologia, Infeciologia, Cirurgia Geral II, Cirurgia Vascular, Urologia, ORL, Radiologia, Neurorradiologia, Medicina Nuclear, Imuno-Hemoterapia, Anatomia Patológica, Bloco Operatório, UCA e UCIP. Desenvolveu, com os diretores de serviço, os processos de acreditação dos Serviços de Anatomia Patológica, Cirurgia Geral II, Radiologia e ORL. Integrou o Grupo de Trabalho nas candidaturas a Centro de Referência para as áreas de Implantes Cocleares e de Neurorradiologia de Intervenção na Doença Cerebrovascular. Participa atualmente na implementação do Projeto de Gestão Integrada da DPOC, em articulação com a ARSLVT, e na Comissão de Criação e Desenvolvimento dos CRI no CHLO.
 
@@ -142,7 +142,7 @@ Vice-presidente do Serviço Nacional de Proteção Civil (2001-2003).
 
 Outras atividades: integrou e coordenou grupos de trabalho; participou em diversos projetos inovadores na área da saúde; foi formadora e apresentou comunicações em seminários e conferências inseridos na problemática da saúde; exerceu funções de assessoria. Tem trabalhos publicados como autora ou coautora.
 
-Paulo José Sintra de Jesus Silva, nascido a 21 de outubro de 1970, em Lisboa. Casado.
+Paulo José Sintra de Jesus Silva, nascido a [data], em Lisboa. Casado.
 
 Formação académica:
 
@@ -156,7 +156,7 @@ Atividade profissional:
 
 Desde setembro de 2007, assistente hospitalar graduado em Cirurgia Geral no HDS. Entre 2010 e 2014, assistente hospital de Cirurgia Geral no Hospital Prisional de Caxias. Entre 2006 e 2007, assistente hospitalar de Cirurgia Geral no Hospital Distrital de Évora, E. P. E. Entre 2000 e 2012, médico do Instituto Nacional de Emergência Médica, I. P. Entre 1999 e 2005, médico interno de Cirurgia Geral no Hospital Distrital de Vila Franca de Xira. Entre 1996 e 1997, médico interno do Internato Geral no Hospital Distrital de Vila Franca de Xira.
 
-Miguel Ângelo Carmo da Silva, nascido a 4 de novembro de 1968.
+Miguel Ângelo Carmo da Silva, nascido a [data].
 
 Formação académica: licenciatura em Economia - Instituto Superior de Economia e Gestão (1987-1992).
 
@@ -180,7 +180,7 @@ Atividade de docência: docente no ISMAG - Marinha Grande (polo da Universidade 
 
 Outras habilitações: contabilista certificado inscrito na Ordem dos Contabilistas Certificados com o n.º 31944.
 
-Sónia Isabel Fernandes Sanfona Cruz Mendes, nascida a 10 de dezembro de 1971, natural e residente em Alpiarça, distrito de Santarém.
+Sónia Isabel Fernandes Sanfona Cruz Mendes, nascida a [data], natural e residente em Alpiarça, distrito de Santarém.
 
 Habilitações literárias: licenciatura em Direito (Faculdade de Direito da Universidade de Coimbra), 1995.
 
@@ -204,7 +204,7 @@ Diretora executiva - Associação de Empresas das Áreas de Telecomunicações, 
 
 Vogal do conselho de administração da Fundação José Relvas, desde 2015.
 
-João Luís da Graça Formiga, nascido a 4 de fevereiro de 1973, natural de Torres Novas.
+João Luís da Graça Formiga, nascido a [data], natural de Torres Novas.
 
 Formação académica e profissional:
 

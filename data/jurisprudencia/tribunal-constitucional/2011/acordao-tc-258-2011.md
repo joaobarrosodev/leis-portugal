@@ -109,7 +109,7 @@ do Tribunal Constitucional
 
 2. Uma vez definitivamente aceite a candidatura do CDS-PP ao círculo eleitoral de Braga junto do Tribunal competente o Mandatário da Lista substabeleceu mandatários concelhios para que conduzissem em seu nome e representação do CDS-PP as operações eleitorais relativas à escolha dos membros das mesas para as assembleias e secções de voto nos respectivos concelhos do Distrito, nos termos dos artigos 46.º e 47.° da LEAR.
 
-3. Nesse sentido, nomeou mandatário para o concelho de Barcelos, José Manuel Araújo Cardoso, com o cartão de cidadão n.º 9800723 (em anexo).
+3. Nesse sentido, nomeou mandatário para o concelho de Barcelos, José Manuel Araújo Cardoso, com o cartão de cidadão n.º [número] (em anexo).
 
 4. Ora diligente no exercício das suas funções José Manuel Araújo Cardoso informou previamente a Câmara, conforme ofício e credenciação passada pelos serviços da mesma (em anexo), dos nomes e dados dos delegados de finta do CDS-PP às reuniões nas Juntas de Freguesia para a escolha dos membros das mesmas.
 

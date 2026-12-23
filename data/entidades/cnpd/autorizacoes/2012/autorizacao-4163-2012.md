@@ -99,7 +99,7 @@ Forma de exercício do direito de acesso
 Por solicitação Presencial/ Porteiro, Nome: Jorge Manuel
 Ferreira Piedade
 Bilhete deIdentidade nº 94 93 516 de04/05/2004
-Contribuinte nº 167 172 271 ao responsável no seguinte endereço/contacto: Rua Agostinho Neto, nº 18 / 20 / 22 1750-006 Lisboa
+Contribuinte nº [número] ao responsável no seguinte endereço/contacto: Rua Agostinho Neto, nº 18 / 20 / 22 1750-006 Lisboa
 Comunicação das imagens
 As imagens só podem ser transmitidas no termos da lei processual penal.
 Detectada a eventual infração penal, o responsável deverá, juntamente com a participação, enviar à autoridade judiciária ou ao órgão de polícia criminal competentes as imagens recolhidas.

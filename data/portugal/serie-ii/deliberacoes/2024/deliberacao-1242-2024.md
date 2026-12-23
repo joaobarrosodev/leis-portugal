@@ -111,7 +111,7 @@ Assim, o Conselho Diretivo da ACSS, I. P., na sua reunião de 5 de setembro de 2
 
 Nome: Filipe Ricardo Oliveira Magalhães.
 
-Local e data de nascimento: Fafe, 16 de janeiro de 1979.
+Local e data de nascimento: Fafe, [data].
 
 Nacionalidade: Portuguesa.
 

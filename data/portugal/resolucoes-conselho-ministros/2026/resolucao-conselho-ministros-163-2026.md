@@ -161,7 +161,7 @@ Notas curriculares
 
 Paulo Jorge Barbosa Carvalho
 
-Nasceu a 30/3/1962, no Porto.
+Nasceu a [data], no Porto.
 
 Licenciado em Medicina pela Faculdade de Medicina da UP), que concluiu em outubro de 1986, com a media final de 13 valores.
 
@@ -279,7 +279,7 @@ Integrou várias comissões organizadoras de simpósios e congressos e como pale
 
 Maria Beatriz da Silva Duarte Vieira Borges
 
-Nacionalidade portuguesa, nascida a 8 de fevereiro de 1981.
+Nacionalidade portuguesa, nascida a [data].
 
 Habilitações literárias: licenciatura em Gestão de Empresas pela Faculdade de Economia e Gestão, da Universidade Católica Portuguesa (UCP), com média final de 17 valores (2004).
 
@@ -343,7 +343,7 @@ Instituto Politécnico de GAYA e outras instituições públicas de saúde.
 
 Maria do Rosário Ramos Caetano Pereira
 
-Data de nascimento: 2 de maio 1963.
+Data de nascimento: [data].
 
 Formação académica: curso de Enfermagem pela Escola de Enfermagem das Franciscanas Missionárias de Nossa Senhora;
 

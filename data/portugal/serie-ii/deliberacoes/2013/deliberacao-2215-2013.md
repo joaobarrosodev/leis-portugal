@@ -115,7 +115,7 @@ Súmula Curricular
 
 Nome: Ana Sofia Branco Madeira
 
-Data de nascimento: 2 de julho de 1972
+Data de nascimento: [data]
 
 Habilitações literárias:
 

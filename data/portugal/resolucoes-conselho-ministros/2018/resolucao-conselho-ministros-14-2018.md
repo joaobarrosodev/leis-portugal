@@ -122,7 +122,7 @@ Presidência do Conselho de Ministros, 8 de fevereiro de 2018. - O Primeiro-Mini
 
 ## ANEXO — (a que se refere o n.º 1)
 
-Nascido a 12 de dezembro de 1954, António Sampaio da Nóvoa é Professor Catedrático do Instituto de Educação da Universidade de Lisboa e Reitor honorário da Universidade de Lisboa.
+Nascido a [data], António Sampaio da Nóvoa é Professor Catedrático do Instituto de Educação da Universidade de Lisboa e Reitor honorário da Universidade de Lisboa.
 
 Foi Reitor (2006-2013) e Vice-reitor (2002-2006) da Universidade de Lisboa, Consultor para a Educação do Presidente da República (1996-1999) e Presidente das Comemorações do Dia de Portugal, de Camões e das Comunidades Portuguesas (2012). É Académico Correspondente da Academia das Ciências de Lisboa e da Academia Internacional de Cultura Portuguesa. Em 2013/2014, esteve em Brasília numa missão da UNESCO junto do Governo brasileiro. Em 2005, recebeu a Grã-Cruz da Ordem da Instrução Pública e, em 2014, o Prémio Universidade de Coimbra.
 

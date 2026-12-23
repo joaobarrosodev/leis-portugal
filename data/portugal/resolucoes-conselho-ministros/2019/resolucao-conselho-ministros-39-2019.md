@@ -148,7 +148,7 @@ Exerceu outras funções de gestão e coordenação na Universidade de Évora, n
 
 Coordenou vários projetos de investigação científica financiados pela FCT, foi orientadora científica de várias teses de doutoramento e de mestrado. É autora e coautora de vários livros e de artigos científicos publicados em revistas indexadas.
 
-Isabel Maria Barata Salgueiro Pita Santos Silva, nacionalidade Portuguesa, nascida em Lisboa a 10/06/1952, licenciada em Medicina pela Faculdade de Medicina de Lisboa em 1976.
+Isabel Maria Barata Salgueiro Pita Santos Silva, nacionalidade Portuguesa, nascida em Lisboa a [data], licenciada em Medicina pela Faculdade de Medicina de Lisboa em 1976.
 
 Atividades Profissionais desenvolvidas:
 
@@ -186,7 +186,7 @@ Desde sempre, frequentou numerosas ações de formação, quer na área de sua E
 
 Por inerência dos cargos de Direção que desempenha desde 1998, possui capacidades de comunicação, relacionamentos interpessoais, gestão de conflitos, organização e liderança, traduzidas nos excelentes resultados obtidos neste período.
 
-Francisco Augusto Batista Chalaça, nascido em Évora a 21 de fevereiro de 1959, é Licenciado em Economia, pela Universidade de Évora.
+Francisco Augusto Batista Chalaça, nascido em Évora a [data], é Licenciado em Economia, pela Universidade de Évora.
 
 Atividades profissionais desenvolvidas:
 
@@ -220,7 +220,7 @@ Foi membro da Assembleia Intermunicipal da CIMAC - Comunidade Intermunicipal do 
 
 Foi membro da Assembleia Municipal de Évora (2005-2017).
 
-Luís Filipe Navarro Canhão Cavaco, nacionalidade portuguesa, nasceu em Macau em 17 de novembro de 1953, é Licenciado em Sociologia pela Escola Superior de Estudos Sociais e Económicos de Évora em 1978.
+Luís Filipe Navarro Canhão Cavaco, nacionalidade portuguesa, nasceu em Macau em [data], é Licenciado em Sociologia pela Escola Superior de Estudos Sociais e Económicos de Évora em 1978.
 
 Atividades Profissionais desenvolvidas:
 
@@ -260,7 +260,7 @@ Foi membro do Conselho Regional da CCDRA, de 2008 a 2015, e do secretariado perm
 
 É Presidente do Conselho Fiscal da Associação Chão dos Meninos desde 2013.
 
-Maria Elisa Elias Bissos, nascida a 31 de outubro de 1961, natural de Beringel-Beja.
+Maria Elisa Elias Bissos, nascida a [data], natural de Beringel-Beja.
 
 Formação académica e profissional: Curso de Enfermagem Geral (1983) - Escola de Enfermagem de Beja; Curso de Estudos Superiores Especializados em Administração dos Serviços de Enfermagem (1998) - Escola Superior de Enfermagem de Maria Fernanda Resende; Mestrado em Intervenção Sócio - Organizacional na Saúde na área Especialização em Políticas de Administração e Gestão de Serviços de Saúde (2006) - Universidade de Évora; Licenciatura em Psicologia (2010) e Mestrado em Psicologia Clínica e da Saúde (2012), ambos pela Universidade de Évora.
 

@@ -110,7 +110,7 @@ Nota curricular
 
 Lídia Preciosa Franco Antunes de Matos Almeida
 
-Nascida a 1 de setembro de 1970
+Nascida a [data]
 
 Formação Académica e Específica:
 

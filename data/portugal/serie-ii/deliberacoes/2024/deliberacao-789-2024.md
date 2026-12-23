@@ -140,7 +140,7 @@ Em anexo, como parte integrante da referida Deliberação, consta a nota curricu
 
 Nome: Paulo Alexandre Domingos Vieira;
 
-Data de nascimento: 5 de janeiro de 1973.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

@@ -113,7 +113,7 @@ I - Dados pessoais
 
 Domingos José Baptista Bicas
 
-Data de nascimento: 02.06.1968
+Data de nascimento: [data]
 
 II - Formação académica e profissional
 

@@ -122,7 +122,7 @@ Curriculum vitae abreviado
 
 1.1 - Maria Hermínia Cabral de Oliveira;
 
-1.2 - Natural de Luanda (Angola), portuguesa, nascida em 16 de Março de 1963.
+1.2 - Natural de Luanda (Angola), portuguesa, nascida em [data].
 
 2 - Formação escolar:
 

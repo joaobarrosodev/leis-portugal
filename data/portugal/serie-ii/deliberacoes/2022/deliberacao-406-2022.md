@@ -117,7 +117,7 @@ I - Dados pessoais:
 
 Tiago Fonte Santa Caló Gonçalves.
 
-Data de nascimento: 30 de agosto de 1990.
+Data de nascimento: [data].
 
 Naturalidade: Setúbal.
 

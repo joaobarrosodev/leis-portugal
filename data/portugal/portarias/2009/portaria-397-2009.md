@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:603967:por
 title: Portaria n.º 397/2009
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Alberto Hagreaves Costa Macedo a zona de caça turística da Herdade do Catapral,
-  englobando o prédio rústico denominado «Herdade do Catapral», sito na freguesia de Campo, município de Reguengos de Monsaraz
-  (processo n.º 5187-AFN)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade do Catapral, englobando o prédio
+  rústico denominado «Herdade do Catapral», sito na freguesia de Campo, município de Reguengos de Monsaraz (processo n.º 5187-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Reguengos de Monsaraz:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a Alberto Hagreaves Costa Macedo, com o número de identificação fiscal 155792776 e sede na Rua de Pedro Álvares Cabral, 5, 7200-315 Reguengos de Monsaraz, a zona de caça turística da Herdade do Catapral (processo n.º 5187-AFN), englobando o prédio rústico denominado «Herdade do Catapral», sito na freguesia de Campo, município de Reguengos de Monsaraz, com a área de 395 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade do Catapral (processo n.º 5187-AFN), englobando o prédio rústico denominado «Herdade do Catapral», sito na freguesia de Campo, município de Reguengos de Monsaraz, com a área de 395 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

@@ -126,7 +126,7 @@ Nota curricular
 
 Nome: Cristina Isabel Cortesão Serém
 
-Data de nascimento: 20 de maio de 1974
+Data de nascimento: [data]
 
 Formação académica
 

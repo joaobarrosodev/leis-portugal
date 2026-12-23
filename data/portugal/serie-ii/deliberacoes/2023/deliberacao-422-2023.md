@@ -143,7 +143,7 @@ Dados Pessoais:
 
 Nome: Nuno Borges Vidal
 
-Data de Nascimento: 02 de maio de 1975
+Data de Nascimento: [data]
 
 Habilitações Académicas:
 

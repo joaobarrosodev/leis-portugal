@@ -97,7 +97,7 @@ Nota Curricular
 
 Cláudia Alexandra Durão Vaz de Sousa Catarina
 
-Data de nascimento: 03 de agosto de 1976
+Data de nascimento: [data]
 
 Formação académica na área, designadamente Licenciatura em Gestão de Recursos Humanos, pelo ISMAG/ISHT;
 

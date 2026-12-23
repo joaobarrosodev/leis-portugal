@@ -116,7 +116,7 @@ Nota curricular
 
 Nome: Sueli Machado de Oliveira Martins Rego.
 
-Data de nascimento: 30 de outubro de 1981.
+Data de nascimento: [data].
 
 Naturalidade: São Vicente, Cabo Verde.
 

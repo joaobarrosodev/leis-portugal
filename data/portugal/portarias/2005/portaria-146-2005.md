@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:618714:por
 title: Portaria n.º 146/2005
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Elvira Filomena da Conceição Dias Fernandes Pratas a zona de caça turística
-  da Herdade do Monte Novo (processo n.º 3939-DGRF), englobando vários prédios rústicos sitos na freguesia de Torrão, município
-  de Alcácer do Sal
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade do Monte Novo (processo n.º 3939-DGRF),
+  englobando vários prédios rústicos sitos na freguesia de Torrão, município de Alcácer do Sal
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -125,7 +124,7 @@ Ouvido o Conselho Cinegético Municipal de Alcácer do Sal:
 
 Manda o Governo, pelos Ministros da Agricultura, Pescas e Florestas e do Turismo, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a Elvira Filomena da Conceição Dias Fernandes Pratas, com o número de identificação fiscal 148974279, com sede na Rua do Padre Manuel Marques Ferreira, bloco D, 21, 4.º, esquerdo, 3800 Aveiro, a zona de caça turística da Herdade do Monte Novo (processo n.º 3939-DGRF), englobando vários prédios rústicos sitos na freguesia de Torrão, município de Alcácer do Sal, com a área de 1002 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], com o número de identificação fiscal [número], com sede na [morada], a zona de caça turística da Herdade do Monte Novo (processo n.º 3939-DGRF), englobando vários prédios rústicos sitos na freguesia de Torrão, município de Alcácer do Sal, com a área de 1002 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A Direcção-Geral do Turismo emitiu parecer favorável, nos termos do artigo 42.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com a redacção que lhe foi conferida pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, condicionado à conclusão da obra do pavilhão de caça num prazo de 12 meses a contar da data de notificação da aprovação do respectivo projecto, da verificação da conformidade da obra com o projecto aprovado e da legalização dos dois quartos previstos caso se destinem à exploração turística.
 

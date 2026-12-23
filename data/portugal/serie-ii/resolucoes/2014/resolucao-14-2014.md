@@ -129,7 +129,7 @@ Nos termos do n.º 2 do artigo 12.º dos Estatutos da Autoridade da Concorrênci
 
 Nome: Maria João Laureano Melícias Duarte
 
-Data de Nascimento: 25 de maio de 1976
+Data de Nascimento: [data]
 
 Naturalidade: Lisboa, Portugal
 

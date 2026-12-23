@@ -126,7 +126,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados por Herdade de Linhares (prédios n.os 2 e 3 da secção A), sitos na freguesia de Albernoa, município de Beja, com uma área de 531,9880 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Ilídio José Vieira de Matos, empresário em nome individual, com o número de identificação 806271957 e domicílio na Rua de Fernando Namora, 11, Beja, a zona de caça turística da Herdade de Linhares (processo n.º 2460 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a Ilídio [nome], empresário em nome individual, com o número de identificação 806271957 e domicílio na [morada], a zona de caça turística da Herdade de Linhares (processo n.º 2460 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu por parte da Direcção-Geral do Turismo parecer favorável condicionado à aprovação do projecto de arquitectura do pavilhão de caça, à execução da obra no prazo de 12 meses a contar da data de notificação de aprovação do referido projecto e à verificação da conformidade da obra com o projecto aprovado.
 

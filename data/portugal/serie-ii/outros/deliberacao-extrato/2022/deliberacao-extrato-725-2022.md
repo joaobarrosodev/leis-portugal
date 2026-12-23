@@ -120,7 +120,7 @@ Notas curriculares
 
 Carlos Alberto Marcelino de Albuquerque
 
-1 - Dados pessoais: Data de nascimento: 17 de julho de 1964.
+1 - Dados pessoais: Data de nascimento: [data].
 
 2 - Habilitações académicas e formação complementar: Licenciado em Biologia, pela Faculdade de Ciências da Universidade de Lisboa. Curso de Gestão Pública na Administração Local, pela Fundação para os Estudos e Formação Autárquica - CEFA.
 
@@ -128,7 +128,7 @@ Carlos Alberto Marcelino de Albuquerque
 
 Teresa Paula Leonardo Limas Serafim
 
-Nasceu em 05-10-1964.
+Nasceu em [data].
 
 Habilitações: Licenciatura em Geografia 1986, Universidade de Lisboa; Profissionalização em serviço 1992, Universidade de Lisboa; Pós-graduação em Ordenamento do Território e Planeamento Ambiental na Perspetiva das Comunidades Europeias 1993, Universidade Nova de Lisboa; Programa de Formação em Gestão Pública - FORGEP 2259/121M01, 2011, INA.
 
@@ -158,7 +158,7 @@ Participou em vários congressos, seminários e workshops, em Portugal e no estr
 
 Gisela Maria Coelho de Sá
 
-Data de Nascimento: 01 de novembro de 1966.
+Data de Nascimento: [data].
 
 Naturalidade: São Cristóvão e São Lourenço, Lisboa.
 

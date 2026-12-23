@@ -131,7 +131,7 @@ validation:
 
 de 24 de Setembro
 
-Pela [Portaria n.º 254-DB/96](https://diariodarepublica.pt/dr/detalhe/portaria/254-db-1996-157273), de 15 de Julho, foi concedida a Fernando Albuquerque Rosa Pinto uma zona de caça turística com uma área de 863,2150 ha, situada no município de Almodôvar.
+Pela [Portaria n.º 254-DB/96](https://diariodarepublica.pt/dr/detalhe/portaria/254-db-1996-157273), de 15 de Julho, foi concedida a [nome] uma zona de caça turística com uma área de 863,2150 ha, situada no município de Almodôvar.
 
 O concessionário requereu agora a anexação de algumas propriedades com uma área de 265,95 ha.
 
@@ -143,11 +143,11 @@ Manda o Governo pelos Ministros da Economia e da Agricultura, do Desenvolvimento
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Monte Guilherme, Herdades do Monte Branco, Ceboleiro, Courela das Malmalhadas» e outros, sitos na freguesia e município de Almodôvar, com uma área de 1129,1650 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada até 15 de Julho de 2006 a Fernando Albuquerque Rosa Pinto, entidade equiparada a pessoa colectiva com o n.º 801076650 e sede no Sítio da Palmeira, Luz, Tavira, a zona de caça turística da Herdade do Ceboleiro (processo n.º 1933 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada até 15 de Julho de 2006 a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede no [morada], a zona de caça turística da Herdade do Ceboleiro (processo n.º 1933 da Direcção-Geral das Florestas).
 
-3.º Fernando Albuquerque Rosa Pinto, como entidade gestora da zona de caça turística concedida pela presente portaria, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pela presente portaria, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-4.º Fernando Albuquerque Rosa Pinto fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a requerer na Direcção-Geral do Turismo uma vistoria para verificação no local das instalações para caçadores.
+4.º [nome] fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a requerer na Direcção-Geral do Turismo uma vistoria para verificação no local das instalações para caçadores.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

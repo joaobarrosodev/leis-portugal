@@ -123,7 +123,7 @@ I - Dados pessoais
 
 Nome: Guiomar Faria da Costa
 
-Data de nascimento: 5 de Fevereiro de 1964
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 

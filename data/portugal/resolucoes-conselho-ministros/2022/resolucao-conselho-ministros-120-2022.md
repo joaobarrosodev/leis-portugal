@@ -155,7 +155,7 @@ Notas curriculares
 
 Fátima Cristina Mira da Fonseca.
 
-Nascida a 5 de março de 1972, em Aveiro.
+Nascida a [data], em Aveiro.
 
 Habilitações académicas:
 
@@ -169,7 +169,7 @@ Formação complementar - Programa de Gestão e Liderança, PGL 30, AESE Porto, 
 
 Francisco Goiana Godinho da Silva.
 
-Nascido a 15 de abril de 1989, natural de Santo Tirso.
+Nascido a [data], natural de Santo Tirso.
 
 Habilitações e atividade académica:
 
@@ -185,7 +185,7 @@ Consultor técnico do NonCommunicable Diseases Office, Moscovo, e do Quality of 
 
 Maria Filomena Passos Teixeira Cardoso.
 
-Nascida a 20 de agosto de 1959, no Porto.
+Nascida a [data], no Porto.
 
 Habilitações e atividade académica:
 
@@ -197,7 +197,7 @@ De 15 de fevereiro de 2016 à presente data exerce funções de enfermeira-diret
 
 Rita Gonçalves Moreira.
 
-Nascida a 11 de março de 1980.
+Nascida a [data].
 
 Habilitações e atividade académica:
 

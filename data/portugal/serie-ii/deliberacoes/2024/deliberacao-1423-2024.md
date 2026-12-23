@@ -115,7 +115,7 @@ Nota Curricular
 
 Nome: Pedro Ivo Cerqueira de Carvalho;
 
-Data de nascimento: 03 de setembro de 1980;
+Data de nascimento: [data];
 
 Naturalidade: Coimbra.
 

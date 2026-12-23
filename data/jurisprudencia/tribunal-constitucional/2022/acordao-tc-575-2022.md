@@ -113,7 +113,7 @@ Justifica-se, assim, a prolação da presente decisão sumária (cf. artigo 78.�
 
 3. Inconformado com tal decisão, o recorrente reclamou para a Conferência, invocando para o efeito os seguintes fundamentos:
 
-«A., casado, comerciante, natural da freguesia de Cardigos, concelho de Mação, residente na Rua do Impasse, nº 1, 3.º Dto., 2300-478 TOMAR, Arguido no processo à margem referenciado, em que é Ofendido: B.,
+«A., casado, comerciante, natural da freguesia de Cardigos, concelho de Mação, residente na [morada], Arguido no processo à margem referenciado, em que é Ofendido: B.,
 
 Não se conformando com a Decisão Sumária de fls., a qual decidiu não conhecer o recurso para apreciação da inconstitucionalidade da norma sindicada,
 

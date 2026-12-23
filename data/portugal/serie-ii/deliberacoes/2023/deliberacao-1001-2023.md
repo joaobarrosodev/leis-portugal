@@ -116,7 +116,7 @@ I - Dados pessoais:
 
 Nome: Eugénia Maria Lucas Ribeiro;
 
-Data de Nascimento: 14 de agosto de 1974.
+Data de Nascimento: [data].
 
 II - Habilitações académicas:
 
@@ -174,7 +174,7 @@ I - Dados pessoais:
 
 Nome: Lourenço Carvalho Pinto Napierala Ovídio;
 
-Data de Nascimento: 26 de setembro de 1986.
+Data de Nascimento: [data].
 
 II - Habilitações académicas:
 

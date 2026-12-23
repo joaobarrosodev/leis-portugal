@@ -102,7 +102,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota curricular
 
-José António da Costa Marques Gomes, nascido a 29 de Janeiro de 1958.
+José António da Costa Marques Gomes, nascido a [data].
 
 Licenciatura em Psicologia, pela Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
 

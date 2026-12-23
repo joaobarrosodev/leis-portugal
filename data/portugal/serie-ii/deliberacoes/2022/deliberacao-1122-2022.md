@@ -109,7 +109,7 @@ Dados pessoais:
 
 Nome: Valter Emanuel Pereira Lopes Cardoso.
 
-Data de Nascimento: 26 de abril de 1977.
+Data de Nascimento: [data].
 
 Habilitações Académicas:
 

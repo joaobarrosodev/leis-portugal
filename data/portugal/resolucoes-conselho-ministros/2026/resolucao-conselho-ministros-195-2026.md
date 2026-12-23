@@ -165,7 +165,7 @@ Nota curricular
 
 Nelson Duarte Valverde Mestrinho.
 
-Nascido em 28 de março de 1984, residente em Montemor-o-Novo, distrito de Évora, é licenciado em Enfermagem pela Universidade de Évora (2006), especialista em Enfermagem de Reabilitação (2011), com pós-graduações em Coordenação de Unidades de Saúde (2013) e Gestão da Saúde (2023), encontrando-se a frequentar o respetivo mestrado. Possui ainda formação avançada em Alta Direção de Instituições de Saúde (PADIS, AESE Business School).
+Nascido em [data], residente em Montemor-o-Novo, distrito de Évora, é licenciado em Enfermagem pela Universidade de Évora (2006), especialista em Enfermagem de Reabilitação (2011), com pós-graduações em Coordenação de Unidades de Saúde (2013) e Gestão da Saúde (2023), encontrando-se a frequentar o respetivo mestrado. Possui ainda formação avançada em Alta Direção de Instituições de Saúde (PADIS, AESE Business School).
 
 Enfermeiro desde 2006, iniciou a sua atividade profissional no Hospital do Espírito Santo de Évora, E. P. E., onde exerceu funções como enfermeiro e enfermeiro especialista em enfermagem de reabilitação. Entre 2020 e 2023 foi responsável pela Unidade de Hospitalização Domiciliária Polivalente, participando na sua criação e desenvolvimento. Ao longo do seu percurso hospitalar integrou comissões, júris técnicos e equipas multidisciplinares, desenvolvendo igualmente atividade de supervisão clínica.
 

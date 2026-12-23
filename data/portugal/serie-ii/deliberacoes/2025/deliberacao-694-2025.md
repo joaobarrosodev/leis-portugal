@@ -111,7 +111,7 @@ I - Dados pessoais:
 
 Nome: José Manuel Almeida Teixeira Palaio.
 
-Data de nascimento: 05.05.1970.
+Data de nascimento: [data].
 
 II - Formação académica e profissional:
 

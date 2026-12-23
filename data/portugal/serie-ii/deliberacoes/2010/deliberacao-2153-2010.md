@@ -113,7 +113,7 @@ I - Dados pessoais
 
 Nome: Carmelita Helena Fernandes Gonçalves de Andrade Papoula
 
-Data de nascimento: 25 de Março de 1947
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

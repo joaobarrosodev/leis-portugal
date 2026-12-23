@@ -117,7 +117,7 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Maria do Rosário Martins Fernandes, nascida a 14 de dezembro de 1975, em Loriga, Seia, é licenciada em Informática de Gestão pela Universidade Autónoma de Lisboa, desde 1997.
+Maria do Rosário Martins Fernandes, nascida a [data], em Loriga, Seia, é licenciada em Informática de Gestão pela Universidade Autónoma de Lisboa, desde 1997.
 
 Possui diversas formações, das quais se destacam “Liderança Autêntica”, “Orientação para Resultados” e “Gestão de Âmbito e Calendário em Projetos”. Possui ainda certificação em “Gestão de Projetos - Nível D” e “Oracle Application Developer”.
 

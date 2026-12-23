@@ -79,7 +79,7 @@ Processo n.° 5310/2016 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇAO DE DADOS
 AUTORIZAÇÃO N.º 14138/2017 1 - Pedido
-Carmen Elsa dos Santos Pacheco, titular do NIF 138213615, notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com as finalidades de gestão de processos clínicos e prescrição medicamentosa eletrónica.
+Carmen Elsa dos Santos Pacheco, titular do NIF [número], notificou à Comissão Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com as finalidades de gestão de processos clínicos e prescrição medicamentosa eletrónica.
 Os dados pessoais objeto de registo são os seguintes: n.º de processo, nome, sexo, data de nascimento, morada, contactos, estado civil, profissão, n.º de filhos, filiação, habilitações literárias, n.° de Bl/passaporte/carta de condução, NIF, n.º de utente, subsistema de saúde, seguro de saúde, regime de comparticipação medicamentosa/isenção, dados clínicos (anamnese, história clínica, exame físico, diagnóstico, prognóstico, MCD, terapêutica, dados sobre os medicamentos prescritos, número da Ordem dos Médicos do prescritor, código do local da prescrição e dados da receita - número da receita, data da prescrição, tipo de receita renovável/não renovável, notas e avaliação de enfermagem, alta, pareceres médicos, processo clínico) e imagem (fotografia). São ainda registados os dados de marcação de atos clínicos e de faturação.
 Há entidade subcontratante: MediceOne, com sede na Rua Pedro Nunes, Quinta da Nora, 3030 - 199 Coimbra.
 Os dados são recolhidos de forma direta, presencialmente e por impresso.

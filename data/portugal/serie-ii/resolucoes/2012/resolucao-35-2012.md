@@ -128,7 +128,7 @@ Nota curricular de José António Figueiredo Almaça
 
 Nome: José António Figueiredo Almaça;
 
-Data de nascimento: 22 de novembro de 1952.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -168,7 +168,7 @@ Nota curricular de Filipe Alexandre Aleman Ferreira Serrano
 
 Nome: Filipe Alexandre Aleman Ferreira Serrano;
 
-Data de nascimento: 27 de agosto de 1968.
+Data de nascimento: [data].
 
 2 - Formação académica:
 
@@ -204,7 +204,7 @@ Nota curricular de Maria de Nazaré Rala Esparteiro
 
 Nome: Maria de Nazaré Rala Esparteiro;
 
-Data de nascimento: 9 de abril de 1958.
+Data de nascimento: [data].
 
 2 - Formação académica:
 

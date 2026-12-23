@@ -119,7 +119,7 @@ Dados pessoais:
 
 Cátia Alexandra Ribeiro Alves
 
-Data de nascimento: 16 de setembro de 1981
+Data de nascimento: [data]
 
 Habilitações Académicas e Profissionais:
 

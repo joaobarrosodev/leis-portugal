@@ -101,7 +101,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota Curricular
 
-David Emanuel do Nascimento Moreira, nascido a 30 de junho de 1985, filho de Domingos Carlos Moreira e de Margarida dos Anjos do Nascimento Moreira, natural da freguesia de Mafra, concelho de Mafra, distrito de Lisboa, inscrito na Secção Regional do Norte da Ordem dos Médicos (SRNOM) desde 18/09/2013, com a Cédula Profissional n.º 56844, com o nome clínico David Nascimento Moreira.
+David Emanuel do Nascimento Moreira, nascido a [data], filho de Domingos Carlos Moreira e de Margarida dos Anjos do Nascimento Moreira, natural da freguesia de Mafra, concelho de Mafra, distrito de Lisboa, inscrito na Secção Regional do Norte da Ordem dos Médicos (SRNOM) desde 18/09/2013, com a Cédula Profissional n.º 56844, com o nome clínico David Nascimento Moreira.
 
 Cronologia curricular
 

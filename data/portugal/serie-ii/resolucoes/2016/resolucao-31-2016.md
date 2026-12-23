@@ -163,7 +163,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-João Manuel Gonçalves Miranda, nascido a 19/09/1967, residente em Pencelo, Guimarães.
+João Manuel Gonçalves Miranda, nascido a [data], residente em Pencelo, Guimarães.
 
 Formação académica:
 

@@ -126,7 +126,7 @@ A presente deliberação produz efeitos no dia 1 de junho de 2026, vigorando at�
 
 Nota Curricular
 
-Dados biográficos: Cláudia Coelho Valente Brandão, nascida a 28 de agosto de 1976, de nacionalidade portuguesa.
+Dados biográficos: Cláudia Coelho Valente Brandão, nascida a [data], de nacionalidade portuguesa.
 
 Habilitações Académicas: Licenciada em Sociologia pela Faculdade de Ciências Sociais e Humanas da Universidade Nova de Lisboa (1999) e detentora de Formação Avançada em Governação Integrada: Perspetivas e Estratégias para a Intervenção em Problemas Sociais Complexos, pela Faculdade de Ciências Humanas da Universidade Católica Portuguesa (2015).
 

@@ -102,7 +102,7 @@ Nota curricular
 
 Dados pessoais
 
-Maria Beatriz Gonçalves Soares Tavares Soares, nascida em 18 de Abril de 1967, no concelho de Lisboa, casada e residente em Lisboa.
+Maria Beatriz Gonçalves Soares Tavares Soares, nascida em [data], no concelho de Lisboa, casada e residente em Lisboa.
 
 Habilitações académicas
 

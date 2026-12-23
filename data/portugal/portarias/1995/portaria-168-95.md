@@ -152,9 +152,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 2.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Monte da Costa» e outros, sitos nas freguesias de São Miguel do Pinheiro e São João dos Caldeireiros, município de Mértola, com uma área de 1722,0250 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-3.º Pelo presente diploma é concessionada, até 31 de Maio de 2002, a Luís Jorge Fiúza Lopes, entidade equiparada a pessoa colectiva com o n.º 814899056 e sede na Casa dos Cedros, Venda do Pinheiro, Malveira, a zona de caça turística do Monte da Costa (processo n.º 490 do Instituto Florestal).
+3.º Pelo presente diploma é concessionada, até 31 de Maio de 2002, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística do Monte da Costa (processo n.º 490 do Instituto Florestal).
 
-4.º Luís Jorge Fiúza Lopes, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+4.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

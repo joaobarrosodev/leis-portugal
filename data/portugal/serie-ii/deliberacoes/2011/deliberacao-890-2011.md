@@ -102,7 +102,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Doroteia Maria Sequeira de Sousa Abraão, nascida a 10 de Agosto de 1961.
+Doroteia Maria Sequeira de Sousa Abraão, nascida a [data].
 
 Licenciada em Direito (ciências jurídicas), pela Universidade de Coimbra.
 

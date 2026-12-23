@@ -85,7 +85,7 @@ Relator: Conselheiro Martins da Fonseca
 
 Acordam no Tribunal Constitucional:
 
-A., capitão de infantaria n.º …, do Batalhão de Caçadores n.º 5, residente na Rua …, n.º .., …, Parede, interpôs recurso contencioso do despacho do Chefe do Estado Maior do Exército, de 3 de Fevereiro de 1984, relativo a contagem de tempo para efeitos de antiguidade.
+A., capitão de infantaria n.º …, do Batalhão de Caçadores n.º 5, residente na [morada], interpôs recurso contencioso do despacho do Chefe do Estado Maior do Exército, de 3 de Fevereiro de 1984, relativo a contagem de tempo para efeitos de antiguidade.
 
 Por ter entendido que o despacho recorrido é um “acto genérico e como tal insusceptível de impugnação contenciosa”, o Supremo Tribunal Militar (STM), por acórdão de 14 de Dezembro de 1984, não tomou conhecimento do recurso.
 

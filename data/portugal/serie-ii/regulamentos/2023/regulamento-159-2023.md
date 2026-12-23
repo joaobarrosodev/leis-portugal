@@ -613,7 +613,7 @@ c) Proceder à verificação da identidade dos premiados.
 
 ## ANEXO E — Declaração para maiores de idade
 
-Nome ___, portador(a) do número de documento de identificação n.º ___, residente na Rua ___ n.º ___ em ___ declaro, para os devidos efeitos, que recebi da Entidade ___ o prémio do concurso denominado ___, que me foi atribuído no sorteio realizado em __/__/__ e que é constituído por (descrição do prémio identificado no regulamento).
+Nome ___, portador(a) do número de documento de identificação n.º ___, residente na [morada] declaro, para os devidos efeitos, que recebi da Entidade ___ o prémio do concurso denominado ___, que me foi atribuído no sorteio realizado em __/__/__ e que é constituído por (descrição do prémio identificado no regulamento).
 
 Esta declaração não substitui, nem dispensa, o recibo que seja exigido pela promotora do concurso.
 
@@ -625,7 +625,7 @@ ___
 
 ## ANEXO F — Declaração para menores de idade
 
-Nome ___, portador(a) do número de documento de identificação n.º ___, residente na Rua ___ n.º ___ em ___ declaro, para os devidos efeitos, que recebi da Entidade ___ para ser entregue ao meu filho menor de idade (nome), o prémio do concurso denominado ___, que lhe foi atribuído no sorteio realizado em ___/___/___ e que é constituído por (descrição do prémio identificado no regulamento).
+Nome ___, portador(a) do número de documento de identificação n.º ___, residente na [morada] declaro, para os devidos efeitos, que recebi da Entidade ___ para ser entregue ao meu filho menor de idade (nome), o prémio do concurso denominado ___, que lhe foi atribuído no sorteio realizado em ___/___/___ e que é constituído por (descrição do prémio identificado no regulamento).
 
 Esta declaração não substitui, nem dispensa, o recibo que seja exigido pela promotora do concurso.
 

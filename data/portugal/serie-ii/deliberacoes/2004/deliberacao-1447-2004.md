@@ -96,7 +96,7 @@ A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 Curriculum vitae
 
-I - Dados pessoais - Maria Adelaide Matos Cruz de Oliveira Canas, nascida a 28 de Fevereiro de 1968, casada.
+I - Dados pessoais - Maria Adelaide Matos Cruz de Oliveira Canas, nascida a [data], casada.
 
 II - Habilitações literárias - licenciatura em Direito pela Faculdade de Direito da Universidade Clássica de Lisboa, estágio de advocacia.
 

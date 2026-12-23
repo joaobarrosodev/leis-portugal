@@ -117,7 +117,7 @@ O Conselho Diretivo designou, em regime de substituição, a Licenciada Edi Viei
 
 Edi Vieira da Luz Gomes
 
-Data de nascimento: 15 de maio de 1965
+Data de nascimento: [data]
 
 Naturalidade: Funchal
 

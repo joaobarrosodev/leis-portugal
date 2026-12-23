@@ -115,7 +115,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 26 de janeiro de 20
 
 Nota curricular
 
-Cecília Maria Sousa Lopes de Pina, nascida a 15 de março de 1972 em Lisboa.
+Cecília Maria Sousa Lopes de Pina, nascida a [data] em Lisboa.
 
 Licenciada em Direito pela Faculdade de Direito da Universidade de Lisboa (1990-1995).
 

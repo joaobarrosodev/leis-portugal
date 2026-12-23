@@ -118,7 +118,7 @@ Notas Curriculares
 
 Vítor Alberto Fernandes Macedo.
 
-Natural de Azurém, concelho de Guimarães, nascido a 4 de novembro de 1966.
+Natural de Azurém, concelho de Guimarães, nascido a [data].
 
 Licenciado em Engenharia Eletrónica e Telecomunicações, pela Universidade de Aveiro (1984-1989) e pós-graduado em Gestão Pública, pela Universidade do Minho (2007-2008). Desenvolveu a sua atividade profissional na área da engenharia eletrónica em diversas empresas, nomeadamente Portugal Telecom, Tecnoparque/Schlumberger Portugal e Advantest Europa.
 
@@ -138,7 +138,7 @@ Entre 1 de novembro de 2024 e 23 de agosto de 2025, exerceu funções como Diret
 
 Manuel Luís Cruz Henriques.
 
-Nascido em 8 de agosto de 1972.
+Nascido em [data].
 
 Habilitações académicas e formação complementar:
 
@@ -174,7 +174,7 @@ Entre 1996 e 1997, exerceu funções de análise e concessão de crédito à hab
 
 Eduarda Cristina da Silva Ferreira Pinto Felício.
 
-Nascida a 17 de julho de 1973.
+Nascida a [data].
 
 Licenciada em Serviço Social, pelo Instituto Superior Miguel Torga de Coimbra, em julho de 1998.
 

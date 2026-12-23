@@ -113,7 +113,7 @@ Nota curricular
 
 Nome: Vanessa Baptista Veloso do Carmo.
 
-Data de nascimento: 7 de fevereiro de 1983.
+Data de nascimento: [data].
 
 Formação académica: Licenciatura em Relações Internacionais pelo Instituto Superior de Ciências Sociais e Políticas (2005), pós-graduada em Relações Internacionais, variante Estudos Europeus (2007) e especialização em Segurança e Informações (2012), ambas pelo ISCSP, e ainda em Gestão de Informações e Segurança (2023), pela Nova IMS.
 

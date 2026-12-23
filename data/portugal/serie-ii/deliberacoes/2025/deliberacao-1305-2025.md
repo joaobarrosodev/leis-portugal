@@ -109,7 +109,7 @@ Nota curricular
 
 Nome: Ana Celeste dos Anjos Galrão Barros Pipio.
 
-Data de Nascimento: 4 de dezembro de 1973.
+Data de Nascimento: [data].
 
 Formação Académica: Licenciada em Engenharia Mecânica, com especialização em Termodinâmica Aplicada, pelo Instituto Superior Técnico (IST), da Universidade Técnica de Lisboa, e Mestrado em Economia e Política da Energia e do Ambiente pelo Instituto Superior de Economia e Gestão (ISEG), na mesma universidade.
 

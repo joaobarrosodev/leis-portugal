@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:602687:por
 title: Portaria n.º 46/2009
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Paulo Jorge Pina Dias a zona de caça turística da Herdade do Arrão de Baixo,
-  englobando o prédio rústico denominado Herdade do Arrão de Baixo, sito na freguesia de Foros do Arrão, município de Ponte
-  de Sor (processo n.º 5145-AFN)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade do Arrão de Baixo, englobando
+  o prédio rústico denominado Herdade do Arrão de Baixo, sito na freguesia de Foros do Arrão, município de Ponte de Sor (processo
+  n.º 5145-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +113,7 @@ Ouvido o Conselho Cinegético Municipal de Ponte de Sor:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a Paulo Jorge Pina Dias, com o número de identificação fiscal 149968710 e sede no Alto da Cabaça, apartado 23, 7425-999 Montargil, a zona de caça turística da Herdade do Arrão de Baixo (processo n.º 5145-AFN), englobando o prédio rústico denominado Herdade do Arrão de Baixo, sito na freguesia de Foros do Arrão, município de Ponte de Sor, com a área de 427 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], com o número de identificação fiscal [número] e sede no [morada], a zona de caça turística da Herdade do Arrão de Baixo (processo n.º 5145-AFN), englobando o prédio rústico denominado Herdade do Arrão de Baixo, sito na freguesia de Foros do Arrão, município de Ponte de Sor, com a área de 427 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

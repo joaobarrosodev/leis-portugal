@@ -115,7 +115,7 @@ Ao abrigo do disposto no n.º 3 do artigo 16.º dos Estatutos da AICEP - Agênci
 
 Nome: Luís Miguel Brites Florindo.
 
-Data de nascimento: 19 de Janeiro de 1970.
+Data de nascimento: [data].
 
 Desde 2007 - entidade: Aicep Portugal Global. Função ou cargo ocupado - responsável pela Equipa de Marketing Estratégico. Principais actividades e responsabilidades - apoio à comissão executiva na preparação do enquadramento da estratégia da organização, segmentação de clientes, organização interna, definição de processos e avaliação da satisfação de clientes. Coordenação de comité de produtos, responsável pela identificação e monitorização da oferta de produtos e serviços da Agência.
 

@@ -115,7 +115,7 @@ Identificação:
 
 Nome: Maria José Leandro da Cruz e Silva
 
-Data de nascimento: 11 de agosto de 1968
+Data de nascimento: [data]
 
 Formação Académica:
 

@@ -165,7 +165,7 @@ Notas curriculares
 
 José Miguel Dias Paiva e Costa
 
-Nasceu em 18 de abril de 1971, é natural e residente em Vila do Conde. Licenciou-se em Economia na Faculdade de Economia da Universidade do Porto em 1995. Concluiu a componente letiva do mestrado de Gestão de Serviços de Saúde no ISCTE em 2007 e a pós-graduação em Gestão e Administração Hospitalar na Universidade Portucalense em 2004. Completou o Curso de Auditores de Defesa Nacional 2018/2019, do Instituto de Defesa Nacional (IDN).
+Nasceu em [data], é natural e residente em [morada]. Licenciou-se em Economia na Faculdade de Economia da Universidade do Porto em 1995. Concluiu a componente letiva do mestrado de Gestão de Serviços de Saúde no ISCTE em 2007 e a pós-graduação em Gestão e Administração Hospitalar na Universidade Portucalense em 2004. Completou o Curso de Auditores de Defesa Nacional 2018/2019, do Instituto de Defesa Nacional (IDN).
 
 Frequentou abundante formação complementar na área da economia e gestão (especialmente na área da saúde), com destaque para PADE - Programa de Alta Direção de Empresas, da AESE, o Programa de Alta Direção de Instituições de Saúde, na AESE, o programa para gestores de saúde intitulado «Your Future in Health Care: Matching Costs and Benefits», na Universidade de Lausanne, Suíça, organizado pela Universidade de Lausanne e pela Harvard Medical International, o Curso de Análise Estratégica, Geoeconomia e Prospetiva, do IDN e entre outros.
 
@@ -187,7 +187,7 @@ Entre janeiro de 1995 e abril de 2002 foi diretor comercial e financeiro de J. C
 
 Luís Manuel Viegas de Campos Pinheiro
 
-Natural de Kansas City nos Estados Unidos da América, nacionalidade portuguesa, nascido em 14.9.1965.
+Natural de Kansas City nos Estados Unidos da América, nacionalidade portuguesa, nascido em [data].
 
 Habilitações académicas e formação profissional complementar:
 
@@ -261,7 +261,7 @@ Associado da Associação Portuguesa de Medicina Geral e Familiar e na Associaç
 
 Eduardo de Brito Alçada Castela
 
-Nascido em 1 de maio de 1983, em Coimbra.
+Nascido em [data], em Coimbra.
 
 Formação académica:
 
@@ -281,7 +281,7 @@ Membro da direção da Associação Portuguesa de Administradores Hospitalares (
 
 Teresa Cristina Vaz Fernandes
 
-Nascida a 6 de abril de 1972, é licenciada em Gestão pela Faculdade de Economia da Universidade do Porto (1996) e pós-graduada em Gestão e Administração Hospitalar pela Universidade Portucalense Infante D. Henrique (2003).
+Nascida a [data], é licenciada em Gestão pela Faculdade de Economia da Universidade do Porto (1996) e pós-graduada em Gestão e Administração Hospitalar pela Universidade Portucalense Infante D. Henrique (2003).
 
 Frequentou diversas formações complementares, destacando-se a formação avançada de Dirigentes Superiores da Administração Pública do INA, o curso de Auditora de Defesa Nacional pelo IDN, o curso de Metodologias de Avaliação de Políticas Públicas da Nova SBE, o Programa de Alta Direção de Instituições de Saúde (PADIS) da AESE Business School, a formação Power Leader - Liderança e Humanização pelo Seal Group, a pós-graduação em Medical Response to Major Incidents pelo Madeira International Disaster Training Center e o curso de Balanced Scorecard pela Escola de Gestão do Porto, entre outras formações relevantes nas áreas da qualidade e auditoria, contabilidade e análise de balanços.
 
@@ -295,7 +295,7 @@ Colaborou em projetos na área das tecnologias de informação e comunicação a
 
 Susana Maria Sardinha Vieira Ramos
 
-Nascida a 22 de fevereiro de 1967.
+Nascida a [data].
 
 Enfermeira gestora na Direção-Geral da Saúde, exerce funções no Departamento da Qualidade da Saúde desde 1 de janeiro de 2026. Ao longo de 25 anos de percurso profissional, desenvolveu a atividade nas áreas da qualidade em saúde, segurança do doente e gestão do risco, assumindo responsabilidades de coordenação, formação, investigação e implementação de projetos de melhoria contínua.
 

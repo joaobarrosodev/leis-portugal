@@ -111,7 +111,7 @@ Notas curriculares
 
 Joaquim Manuel Rocha Fialho
 
-Data de nascimento: 17/01/1973.
+Data de nascimento: [data].
 
 Doutorado em Sociologia, com investigação sobre a rede de cooperação entre entidades formadoras, mestre em Sociologia, com uma tese sobre a integração de públicos desfavorecidos no mercado de trabalho, e licenciado em Serviço Social. O seu percurso académico articula as áreas da cooperação institucional, da formação profissional e da inclusão socioprofissional.
 
@@ -129,7 +129,7 @@ Participa regularmente nos meios de comunicação social, contribuindo para o de
 
 Elsa Maria da Silva Lopes
 
-Data de nascimento 22/06/1970.
+Data de nascimento [data].
 
 Licenciada em Gestão pelo Instituto Superior de Economia e Gestão (ISEG).
 

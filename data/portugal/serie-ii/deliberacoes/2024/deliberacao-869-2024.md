@@ -129,7 +129,7 @@ Nota Curricular
 
 Nome: Maria de Lurdes Marques Carvalho Abrunhosa Coutinho;
 
-Data de Nascimento: 17 de julho de 1956.
+Data de Nascimento: [data].
 
 2 - Habilitações literárias:
 

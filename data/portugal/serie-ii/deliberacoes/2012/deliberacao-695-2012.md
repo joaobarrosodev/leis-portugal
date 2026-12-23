@@ -127,7 +127,7 @@ Nome: Paula Cristina Ferreira Relvas
 
 Nacionalidade: portuguesa.
 
-Data de nascimento: 23 de agosto de 1974
+Data de nascimento: [data]
 
 2 - Habilitações académicas:
 

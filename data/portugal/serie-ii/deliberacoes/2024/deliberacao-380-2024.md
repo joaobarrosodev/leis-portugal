@@ -111,7 +111,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Cristina Maria Paulo do Nascimento Milagre, Portuguesa, nascida a 12 de agosto de 1972.
+Cristina Maria Paulo do Nascimento Milagre, Portuguesa, nascida a [data].
 
 Licenciada em Psicologia Educacional (ISPA, 1997), Mestre em Psicologia Social e das Organizações (Iscte.IUL, 2001) e Doutoranda em Políticas Públicas (Iscte.IUL, início em 2022), tem assumido diferentes funções na Administração Pública em várias áreas do combate às desigualdades, designadamente no desenho e acompanhamento de políticas públicas; integração de populações ciganas e migrantes; prevenção e combate a discriminações, incluindo múltiplas e intersecionais; educação, qualificação e emprego; diálogo intercultural e inter-religioso. Foi Adjunta da Secretária de Estado para a Integração e as Migrações (2019-2022) e da Secretária de Estado para a Cidadania e a Igualdade (2018-2019), Coordenadora do Núcleo para o Diálogo Intercultural no Alto Comissariado para as Migrações (2014-2018), Coordenadora da Equipa de Metodologias para os Centros Novas Oportunidades na Agência Nacional para a Qualificação (2008-2012) e Coordenadora do Núcleo para a Inclusão Social do Instituto Português da Juventude (2001-2003). Participou ainda em vários projetos de investigação nas mesmas áreas e integrou a equipa do Observatório das Comunidades Ciganas no Alto Comissariado para as Migrações (2022-2023).
 

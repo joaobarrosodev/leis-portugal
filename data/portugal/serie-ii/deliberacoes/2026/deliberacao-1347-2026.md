@@ -117,7 +117,7 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Ana Sofia Paulo dos Santos, nascida a 20 de novembro de 1971, licenciada em Informática - Matemáticas Aplicadas, pela Universidade Portucalense, do Porto.
+Ana Sofia Paulo dos Santos, nascida a [data], licenciada em Informática - Matemáticas Aplicadas, pela Universidade Portucalense, do Porto.
 
 Possui formação profissional nas áreas das tecnologias de informação, ciclo de vida de desenvolvimento de sistemas de informação, gestão de projetos e liderança.
 

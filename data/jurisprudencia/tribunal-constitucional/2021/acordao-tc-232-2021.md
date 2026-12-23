@@ -101,7 +101,7 @@ Antes de mais nada, há que desfazer aqui um equívoco material: o PEV recebeu e
 
 6º
 
-Com efeito, tendo a questão sido suscitada desde o início pela ECFP, foi a mesma desmentida documentalmente em 05-11-2016, tendo então o PEV declarado que, a contribuição que tinha sido recebida no ano de 2012 nesse valor de 152,64€ foi proveniente da eleita pelo Partido na Assembleia Municipal do Barreiro, Maria Susana Silva (nif 227731638), e não da autarquia da Moita.
+Com efeito, tendo a questão sido suscitada desde o início pela ECFP, foi a mesma desmentida documentalmente em 05-11-2016, tendo então o PEV declarado que, a contribuição que tinha sido recebida no ano de 2012 nesse valor de 152,64€ foi proveniente da eleita pelo Partido na Assembleia Municipal do Barreiro, Maria Susana Silva (nif [número]), e não da autarquia da Moita.
 
 7º
 
@@ -137,7 +137,7 @@ Mas, como se vê, existem no processo documentos oriundos de instituições banc
 
 15º
 
-De resto, no processo contra-ordenacional, como no processo-crime, deve o tribunal pautar-se pela busca da verdade material, como o MP na sua promoção, razão pela qual se requer que sejam os bancos BPI e Caixa Geral de Depósitos notificados para prestar informação sobre as ditas transferências para a conta do PEV NIB 00350121000008630 a partir das contas bancárias tituladas por Cláudia Madeira, com o nif 224543385, domiciliada na CGD, no valor de 134,30€ em Julho de 2012 e por Maria Susana Silva, com o nif 227731638, domiciliada no BPI, no valor de 152,64€ em Outubro de 2012.
+De resto, no processo contra-ordenacional, como no processo-crime, deve o tribunal pautar-se pela busca da verdade material, como o MP na sua promoção, razão pela qual se requer que sejam os bancos BPI e Caixa Geral de Depósitos notificados para prestar informação sobre as ditas transferências para a conta do PEV NIB 00350121000008630 a partir das contas bancárias tituladas por Cláudia Madeira, com o nif [número], domiciliada na CGD, no valor de 134,30€ em Julho de 2012 e por Maria Susana Silva, com o nif [número], domiciliada no BPI, no valor de 152,64€ em Outubro de 2012.
 
 16º
 

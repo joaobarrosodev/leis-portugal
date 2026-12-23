@@ -101,7 +101,7 @@ Nota curricular
 
 Glória Maria Rodrigues Liberal Ferreira Pinto.
 
-Nascida a 10 de janeiro de 1970.
+Nascida a [data].
 
 Habilitações académicas e formação complementar:
 

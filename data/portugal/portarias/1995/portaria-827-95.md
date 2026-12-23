@@ -130,9 +130,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades de Monte Novo, Monte Miguel Guerreiro, Alvéolos e outros», sitos na freguesia e município de Almodôvar, com uma área de 1065,8125 ha, conforme planta anexa ao presente diploma que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 10 anos, a Ernesto Palma Botinas, entidade equiparada a pessoa colectiva com o número 806349255 e sede na Estrada de São Barnabé, 50, a zona de caça turística do Vale João Rodrigues (processo n.º 1831 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, pelo período de 10 anos, a [nome], entidade equiparada a pessoa colectiva com o número [número] e sede na [morada], a zona de caça turística do [nome] (processo n.º 1831 do Instituto Florestal).
 
-3.º Ernesto Palma Botinas, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

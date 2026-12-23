@@ -93,7 +93,7 @@ Na verdade, este último, apreciando um recurso interposto pelo arguido ora recl
 
 É esta a decisão que constitui objeto do recurso de constitucionalidade, interposto mediante requerimento com o seguinte teor (cfr. fls. 26):
 
-« A., casado, maior, residente na Rua … .. – Lote .., ...º B, 1… – 000 Lisboa, Recorrente nos Autos á margem identificados, não se conformando com o Acórdão proferida pelo douto Tribunal, em que manteve a Decisão proferida pelo Tribunal da Relação de Lisboa, vem assim interpor o presente recurso para o Tribunal Constitucional, o que faz nos seguintes termos:
+« A., casado, maior, residente na [morada], Recorrente nos Autos á margem identificados, não se conformando com o Acórdão proferida pelo douto Tribunal, em que manteve a Decisão proferida pelo Tribunal da Relação de Lisboa, vem assim interpor o presente recurso para o Tribunal Constitucional, o que faz nos seguintes termos:
 
 - O recurso é interposto ao abrigo da alínea b) do n.º 1 do artigo 70.º da Lei n.º 28/82, de 15 de Novembro, na redação dada pela Lei n.º 85/89, de 07 de Setembro;
 

@@ -352,7 +352,7 @@ Dados pessoais
 
 Nome - Abel Artur Cruz Torres Mascarenhas.
 
-Data nascimento - 24 de Abril 1973.
+Data nascimento - [data].
 
 Habilitações académicas:
 
@@ -366,7 +366,7 @@ Dados pessoais
 
 Nome - Vítor Manuel Roque Martins dos Reis.
 
-Data de nascimento - 3 de fevereiro de 1959.
+Data de nascimento - [data].
 
 Habilitações académicas
 
@@ -380,7 +380,7 @@ Dados pessoais
 
 Nome: Dina Fernanda Sereno Ferreira
 
-Data de nascimento: 13 de setembro de 1965
+Data de nascimento: [data]
 
 Habilitações académicas:
 

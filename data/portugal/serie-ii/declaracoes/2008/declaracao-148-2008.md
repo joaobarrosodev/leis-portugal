@@ -113,7 +113,7 @@ Dados Pessoais
 
 Nome: José Luís Pereira Alves Calado
 
-Data de Nascimento: 29 de Janeiro de 1958
+Data de Nascimento: [data]
 
 Habilitações Literárias: Licenciatura em Informática
 

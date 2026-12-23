@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:147620:por
 title: Portaria n.º 881/2005
 short_title: null
-summary: Concessiona, pelo período de 12 anos, à sociedade individual Isabel Maria Cabral Parreira Beja da Costa a zona de
-  caça turística da Herdade do Almarjão (processo n.º 4059-DGRF), englobando vários prédios rústicos sitos na freguesia de
-  Colos, município de Odemira
+summary: Concessiona, pelo período de 12 anos, à sociedade individual [nome] a zona de caça turística da Herdade do Almarjão
+  (processo n.º 4059-DGRF), englobando vários prédios rústicos sitos na freguesia de Colos, município de Odemira
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -117,7 +116,7 @@ Ouvido o Conselho Cinegético Municipal de Odemira:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, à sociedade individual Isabel Maria Cabral Parreira Beja da Costa, com o número de identificação fiscal 135194512 e sede na Herdade do Almarjão, caixa postal n.º 3, 7630-303 Colos, a zona de caça turística da Herdade do Almarjão (processo n.º 4059-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Colos, município de Odemira, com a área de 522 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, à sociedade individual [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade do Almarjão (processo n.º 4059-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Colos, município de Odemira, com a área de 522 ha.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

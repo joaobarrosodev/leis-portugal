@@ -106,7 +106,7 @@ Esta deliberação seja publicada no Diário da República, conforme determina o
 
 Nota curricular
 
-Anabela Soares Cavadas Chau, nascida em Coimbra, a 31 de janeiro de 1959.
+Anabela Soares Cavadas Chau, nascida em Coimbra, a [data].
 
 Licenciada pela Faculdade de Direito da Universidade de Coimbra e pós-graduada em Gestão e Administração em Saúde pela Faculdade de Economia da Universidade do Algarve. Diploma de Especialidade em Contratação Pública (INA). Formação no Centro de Competências Jurídicas do Governo nas áreas de processo disciplinar, contencioso e processo administrativo.
 

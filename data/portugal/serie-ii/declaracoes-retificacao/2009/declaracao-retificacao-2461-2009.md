@@ -113,7 +113,7 @@ Nome - Maria Fernanda Joanaz Silva Martins.
 
 Estado civil - casada.
 
-Data de nascimento - 12 de Setembro de 1959.
+Data de nascimento - [data].
 
 Nacionalidade - portuguesa.
 

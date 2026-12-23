@@ -85,7 +85,7 @@ Relator: Conselheiro Raul Mateus
 
 Acordam no Tribunal Constitucional:
 
-1. Nos autos de expropriação litigiosa por utilidade pública, em que é expropriante o Estado (Junta Autónoma das Estradas) e em que são expropriados A. e mulher, B., residentes no lugar do Faial, freguesia de Vila Boa S. João, comarca de Barcelos, pelo Juiz desta mesma comarca, depois de recusada a aplicação por inconstitucionalidade da norma do artigo 30.º, n.º 1, do Código das Expropriações, constante do Decreto-Lei n.º 845/76, de 11/12, foi fixado o montante da indemnização devida aos expropriados em 2 260 201$60, correspondente “ao valor real e corrente da parceria expropriada”, terreno “situado fora do aglomerado urbano, mas possuindo, todavia capacidade construtiva urbana”.
+1. Nos autos de expropriação litigiosa por utilidade pública, em que é expropriante o Estado (Junta Autónoma das Estradas) e em que são expropriados A. e mulher, B., residentes no [morada], pelo Juiz desta mesma comarca, depois de recusada a aplicação por inconstitucionalidade da norma do artigo 30.º, n.º 1, do Código das Expropriações, constante do Decreto-Lei n.º 845/76, de 11/12, foi fixado o montante da indemnização devida aos expropriados em 2 260 201$60, correspondente “ao valor real e corrente da parceria expropriada”, terreno “situado fora do aglomerado urbano, mas possuindo, todavia capacidade construtiva urbana”.
 
 Desta decisão, e limitadamente à questão de constitucionalidade, recorreu para o Tribunal Constitucional o Ministério Público que, em alegações apresentadas pelo Exmo. Procurador-Geral da República Adjunto aqui sediado, veio a oferecer as seguintes conclusões:
 

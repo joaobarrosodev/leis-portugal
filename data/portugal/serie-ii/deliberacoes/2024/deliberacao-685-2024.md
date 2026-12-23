@@ -117,7 +117,7 @@ Dados Pessoais:
 
 Nome: Maria Adriana Moura Lopes de Sousa Machado
 
-Data Nascimento: 12 de março de 1966
+Data Nascimento: [data]
 
 Formação/Habilitações académicas e profissionais:
 

@@ -95,7 +95,7 @@ O Supremo Tribunal Administrativo proferiu o seguinte acórdão, datado de 23 de
 
 1 - RELATÓRIO
 
-A., residente na Rua X n° ---- e Rua Y, n° --, Águeda e C., com sede na Av. W., n° ---, ---, Águeda, vêm, ao abrigo do n° 1, do artigo 150° do CPTA, interpor recurso de revista para este STA.
+A., residente na [morada]- e Rua Y, n° --, Águeda e C., com sede na Av. W., n° ---, ---, Águeda, vêm, ao abrigo do n° 1, do artigo 150° do CPTA, interpor recurso de revista para este STA.
 
 Como razões para a admissibilidade do recurso apontam, em síntese, as seguintes:
 

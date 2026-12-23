@@ -116,7 +116,7 @@ Acordam em pleno nas secções cíveis e social do Supremo Tribunal de Justiça:
 
 I - Relatório
 
-Clotilde de Jesus Valente da Costa Dias de Oliveira, residente na Rua do Padre João Gomes Rebelo, 94, 3700-499 Arrifana, intentou, no dia 20 de Março de 2006, no 2.º Juízo Cível do Tribunal Judicial da Comarca de Santa Maria da Feira, um procedimento cautelar de arresto contra Joana Amélia Ribeiro Gonçalves, residente em Grúnwalder Weg, 4, 82008 Unterhaching - Alemanha.
+[nome], residente na [morada], intentou, no dia 20 de Março de 2006, no 2.º Juízo Cível do Tribunal Judicial da Comarca de Santa Maria da Feira, um procedimento cautelar de arresto contra Joana Amélia Ribeiro Gonçalves, residente em Grúnwalder Weg, 4, 82008 Unterhaching - Alemanha.
 
 Pediu a apreensão judicial de um imóvel pertencente à requerida.
 

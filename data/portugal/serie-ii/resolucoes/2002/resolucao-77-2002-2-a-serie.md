@@ -134,7 +134,7 @@ I - Dados pessoais:
 
 Nome: Diogo Alves de Sousa de Vasconcelos;
 
-Data de nascimento: 16 de Maio de 1968.
+Data de nascimento: [data].
 
 II - Habilitações académicas:
 
@@ -204,7 +204,7 @@ I - Dados pessoais:
 
 Nome: Carlos Miguel Vallere Pinheiro de Oliveira;
 
-Data de nascimento: 18 de Abril de 1961.
+Data de nascimento: [data].
 
 II - Habilitações académicas:
 
@@ -252,7 +252,7 @@ I - Dados pessoais:
 
 Nome: Maria Alexandra dos Santos Vilela;
 
-Data de nascimento: 9 de Maio de 1967.
+Data de nascimento: [data].
 
 II - Habilitações académicas:
 

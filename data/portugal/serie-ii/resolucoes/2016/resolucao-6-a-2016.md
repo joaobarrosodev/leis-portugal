@@ -170,7 +170,7 @@ Apresentou em seminários, jornadas, Workshop's, congressos realizados no país 
 
 Maria de Lourdes Caixaria Bastos.
 
-Data de nascimento: 29 de julho de 1957, em Angola.
+Data de nascimento: [data], em Angola.
 
 Programa de Alta Direção de Instituições de Saúde, AESE - Escola de Direção e Negócios, em 2006. CAGEP - Curso Avançado de Gestão Pública, INA, em 2006. Pós-graduada em Administração Hospitalar, pela Escola Nacional de Saúde Pública, em 1994. Licenciada em Economia, pela Faculdade de Economia do Porto, Universidade do Porto, em 1987. Licenciada em Relações Económicas Internacionais, pelo Instituto Superior de Economia de Sófia, em 1982.
 
@@ -180,7 +180,7 @@ Vogal do Conselho de Administração do Hospital Garcia de Orta, EPE, de junho d
 
 Pedro de Andrade Pais Pinto dos Reis.
 
-Data de nascimento: 20 de junho de 1971, em Lisboa.
+Data de nascimento: [data], em Lisboa.
 
 Licenciatura em Economia, pela Universidade Lusíada de Lisboa, em 1998. XXIX Curso Administração Hospitalar da Escola Nacional de Saúde Pública (Universidade Nova de Lisboa), em 2001. Mestrado em Gestão da Saúde pela Escola Nacional de Saúde Pública (Universidade Nova de Lisboa), em 2014.
 
@@ -222,7 +222,7 @@ DuQUE - Identificação de Determinantes de Qualidade Hospitalar, em novembro de
 
 Odília Maria Taleigo Neves.
 
-Data de nascimento: 17 de abril de 1960, em Caparica.
+Data de nascimento: [data], em Caparica.
 
 Licenciatura em Enfermagem, pela ESEAR, em 1981.
 

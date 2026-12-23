@@ -144,7 +144,7 @@ Nota curricular
 
 Nome: Ana Cristina Rodrigues Vieira da Mata;
 
-Data de nascimento: 18 de novembro de 1973;
+Data de nascimento: [data];
 
 Naturalidade: Lisboa.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:335435:por
 title: Portaria n.º 320/2010
 short_title: null
-summary: Concessiona, por um período de seis anos, a Moisés Joaquim Pina Lopes a zona de caça turística da Herdade do Paço
-  das Tasquinhas, constituída por prédios rústicos sitos na freguesia e município de Redondo (processo n.º 5469-AFN)
+summary: Concessiona, por um período de seis anos, a [nome] a zona de caça turística da Herdade do Paço das Tasquinhas, constituída
+  por prédios rústicos sitos na freguesia e município de Redondo (processo n.º 5469-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -108,7 +108,7 @@ Manda o Governo, pelo Secretário de Estado das Florestas e Desenvolvimento Rura
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística da Herdade do Paço das Tasquinhas (processo n.º 5469-AFN), por um período de seis anos, renovável automaticamente por um único e igual período, a Moisés Joaquim Pina Lopes, com o número de identificação fiscal 103617639 e sede em Monte dos Gaios-Freixo, 7140-114 Redondo, constituída pelos prédios rústicos, sitos na freguesia e município de Redondo, com a área de 980 ha, conforme a planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística da Herdade do Paço das Tasquinhas (processo n.º 5469-AFN), por um período de seis anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede em [morada], constituída pelos prédios rústicos, sitos na freguesia e município de Redondo, com a área de 980 ha, conforme a planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Efeitos da sinalização
 

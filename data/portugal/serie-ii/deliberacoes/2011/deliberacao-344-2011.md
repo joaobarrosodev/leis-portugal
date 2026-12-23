@@ -125,7 +125,7 @@ Nota Curricular
 
 Nome - Maria Manuela da Silva Oliveira
 
-Data de nascimento - 25 de Outubro de 1953
+Data de nascimento - [data]
 
 Nacionalidade - portuguesa
 

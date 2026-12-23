@@ -129,7 +129,7 @@ Nota Curricular
 
 Nome: Catarina Isabel Malaquias Rodrigues Sanches Fernandes;
 
-Data de nascimento: 31 de julho de 1974.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

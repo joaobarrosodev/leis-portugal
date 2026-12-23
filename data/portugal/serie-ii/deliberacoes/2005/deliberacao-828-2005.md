@@ -104,7 +104,7 @@ Dados biográficos:
 
 Nome - Maria Fernanda Coutinho Rodrigues;
 
-Data de nascimento - 23 de Julho de 1956;
+Data de nascimento - [data];
 
 Naturalidade - Vila Nova de Gaia;
 

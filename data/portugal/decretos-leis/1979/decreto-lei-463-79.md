@@ -188,7 +188,7 @@ Art. 3.º - 1 - No preenchimento da ficha referida no artigo anterior, deverá o
 
 2 - Por domicílio fiscal entende-se o lugar da residência habitual do contribuinte, o qual funcionará como sua sede para efeitos jurídico-fiscais, nomeadamente para qualquer tipo de contacto necessário com a administração fiscal.
 
-3 - Se o contribuinte possuir várias residências no território do continente e arquipélago dos Açores e da Madeira, considera-se domiciliado no lugar da residência onde se repute:
+3 - Se o contribuinte possuir várias residências no território do continente e arquipélago dos Açores e da Madeira, considera-se domiciliado no [morada]
 
 a) Ter a sua estada principal;
 

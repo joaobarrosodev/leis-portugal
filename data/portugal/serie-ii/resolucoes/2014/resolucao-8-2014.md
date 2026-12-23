@@ -148,7 +148,7 @@ Nos termos do artigo 7.º e do n.º 1 do artigo 13.º dos Estatutos da SPMS - Se
 
 ## ANEXO — Notas curriculares
 
-Henrique Manuel Gil Martins nascido a 24 de setembro de 1976.
+Henrique Manuel Gil Martins nascido a [data].
 
 Percurso académico: Licenciatura em Medicina, Faculdade de Ciências Médicas de Lisboa, Universidade Nova de Lisboa (2000); Pós Graduação em Gestão de Unidades de Saúde, Católica Lisbon School of Business and Economics - Universidade Católica Portuguesa (2002);
 
@@ -156,7 +156,7 @@ Internato Geral, Hospital Professor Doutor Fernando Fonseca (2002); Mestrado - M
 
 Percurso profissional: Médico estagiário do Internato geral no Hospital Professor Doutor Fernando Fonseca (HFF) de janeiro de 2001 a setembro de 2002. Médico estagiário do Internado Complementar de Medicina Interna de junho 2005 a março de 2011. Trabalhou como médico no Centro de Bem-Estar Social de Queluz desde 2006 e como médico especialista de Medicina Interna desde abril 2011 no HFF. É Professor Auxiliar Convidado na Faculdade de Ciências da Saúde, Universidade da Beira Interior, onde criou em 2005, e leciona atualmente a primeira formação obrigatória em Liderança e Gestão da Saúde para estudantes de medicina (2005-à data). Trabalha como Professor Convidado na Católica Lisbon School of Business and Economics - Universidade Católica Portuguesa, onde coordena desde 2007 os programas de executivos na área da Saúde (2007 até à data). Foi responsável pela Informatização Clinica do HFF e fundador e dinamizador do Centro de Investigação e Criatividade em Informática do HFF (2009 a abril 2013). Indigitado como coordenador da Comissão para a Informatização Clinica do Ministério da Saúde por despacho do Senhor Secretário de Estado da Saúde (2011 a junho 2013); É coordenador nacional do projeto europeu epSOS, representante Nacional para eHealth Network (2012 até à data), coordenador do projeto europeu EXPAND desde janeiro 2014, e presidente do Conselho de Administração da Serviços Partilhados do Ministério de Saúde, EPE (25 de abril 2013 até à data).
 
-Rogério Pereira Rodrigues, nascido a 8 de fevereiro de 1950
+Rogério Pereira Rodrigues, nascido a [data]
 
 Habilitações Literárias: Licenciatura em Finanças, em 1975, pelo então Instituto Superior de Economia (ISE) da Universidade Técnica de Lisboa.
 
@@ -172,7 +172,7 @@ Outras Atividades: Paralelamente tem desenvolvido, desde 1975, atividade docente
 
 Foi distinguido com vários louvores e condecorações.
 
-Artur Manuel Trindade Mimoso, nascido em 23 de dezembro de 1971.
+Artur Manuel Trindade Mimoso, nascido em [data].
 
 Formação académica: Licenciatura em Direito, Faculdade de Direito, Universidade Moderna de Lisboa (2001); Bacharelato em Ciências Militares - Especialização em Gestão de Empresas e Recursos Humanos, Escola Superior Politécnica do Exército - ESPE, Lisboa (2005); Pós Graduação em Contratação Pública - As Novas Fronteiras da Contratação, Faculdade de Direito de Lisboa, (2013); Pós Graduação sobre Código dos Contratos Públicos em Tempos de Crise, Faculdade de Direito de Lisboa, (2012); Pós Graduação em Direito e Prática da Contratação Pública, Faculdade de Direito da Universidade Católica Portuguesa, Lisboa (2011); Pós Graduação em Responsabilidade Civil Extra Contratual do Estado, Faculdade de Direito de Lisboa, (2009); Pós Graduação sobre o Código dos Contratos Públicos, Faculdade de Direito de Lisboa, (2008); Pós Graduação em Legística e Ciências da Legislação, Faculdade de Direito de Lisboa, (2008).
 

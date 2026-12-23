@@ -161,7 +161,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Manuel Francisco Roque Santos
 
-Data de nascimento: 15 de agosto de 1953
+Data de nascimento: [data]
 
 Naturalidade: Oliveira de Azeméis.
 
@@ -193,7 +193,7 @@ Professor auxiliar convidado na Universidade Lusófona de Humanidades e Tecnolog
 
 Miguel Jorge de Figueiredo Carpinteiro
 
-Data de nascimento: 13 de abril de 1968.
+Data de nascimento: [data].
 
 Bacharelato Gestão Hoteleira, 1995.
 
@@ -235,7 +235,7 @@ Vogal executivo Centro Hospitalar do Oeste com os pelouros Financeiro, Recursos 
 
 Maria do Rosário Ferreira Fonseca
 
-Data de nascimento: 18 de novembro de 1960.
+Data de nascimento: [data].
 
 Licenciatura em Sociologia no ISCT em 1984.
 
@@ -271,7 +271,7 @@ Diretora Executiva do ACES Lisboa Central, de dezembro de 2012 até ao presente.
 
 Nuno José Fernandes Pinto Fachada
 
-Data de nascimento: 22 de julho de 1954
+Data de nascimento: [data]
 
 Naturalidade: Coina.
 

@@ -138,7 +138,7 @@ Vasco Manuel da Silva Pereira:
 
 Natural de Freixianda, concelho de Ourém;
 
-Data de nascimento: 29 de Outubro de 1952;
+Data de nascimento: [data];
 
 Casado, dois filhos;
 
@@ -170,7 +170,7 @@ Curriculum vitae
 
 Nome - António Abel Sancho Pontes Correia.
 
-Idade - 48 anos - nascido em 26 de Fevereiro de 1952.
+Idade - 48 anos - nascido em [data].
 
 Habilitações literárias - licenciatura em Finanças pelo Instituto Superior de Economia (1972-1977) - média final de 16 valores.
 
@@ -208,7 +208,7 @@ Representante do Ministério das Finanças no grupo de trabalho constituído par
 
 Curriculum vitae
 
-Emanuel Augusto dos Santos nasceu a 22 de Junho de 1951, é natural da freguesia de São Sebastião dos Carros, concelho de Mértola, distrito de Beja, casado, duas filhas.
+Emanuel Augusto dos Santos nasceu a [data], é natural da freguesia de São Sebastião dos Carros, concelho de Mértola, distrito de Beja, casado, duas filhas.
 
 Tem como habilitações académicas a licenciatura em Economia, com a classificação de 17 valores, pelo Instituto Superior de Economia da Universidade Técnica de Lisboa e o mestrado em Economia, com a classificação de Muito bom, pela Faculdade de Economia da Universidade Nova de Lisboa.
 

@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:518595:por
 title: Portaria n.º 310/2007
 short_title: null
-summary: Concessiona, até 1 de Março de 2018, a Paulo Jorge Pina Dias a zona de caça turística da Herdade de Monseiro e Herdade
-  da Pedreira, englobando vários prédios rústicos sitos na freguesia de Aldeia Velha, município de Avis (processo n.º 4491-DGRF)
+summary: Concessiona, até 1 de Março de 2018, a [nome] a zona de caça turística da Herdade de Monseiro e Herdade da Pedreira,
+  englobando vários prédios rústicos sitos na freguesia de Aldeia Velha, município de Avis (processo n.º 4491-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +113,7 @@ Ouvido o Conselho Cinegético Municipal de Avis:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, até 1 de Março de 2018, a Paulo Jorge Pina Dias, com o número de pessoa colectiva 149968710 e sede no Alto da Cabaça, apartado 23, 7425-999 Montargil, a zona de caça turística da Herdade de Monseiro e Herdade da Pedreira (processo n.º 4491-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Aldeia Velha, município de Avis, com a área de 709 ha.
+1.º Pela presente portaria é concessionada, até 1 de Março de 2018, a [nome], com o número de pessoa colectiva [número] e sede no [morada], a zona de caça turística da Herdade de Monseiro e Herdade da Pedreira (processo n.º 4491-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Aldeia Velha, município de Avis, com a área de 709 ha.
 
 2.º A concessão de alguns terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até ao máximo de 10% da área total da zona de caça.
 

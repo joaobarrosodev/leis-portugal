@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:333513:por
 title: Portaria n.º 626/2010
 short_title: null
-summary: Concessiona a zona de caça turística de Vale de Malhados, por um período de seis anos, a Julian Rodriguez Mata, constituída
-  por vários prédios rústicos sitos na freguesia de Santana de Cambas, município de Mértola (processo n.º 5480-AFN)
+summary: Concessiona a zona de caça turística de Vale de Malhados, por um período de seis anos, a [nome], constituída por
+  vários prédios rústicos sitos na freguesia de Santana de Cambas, município de Mértola (processo n.º 5480-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +113,7 @@ Cumpridos os preceitos legais, e com fundamento no disposto na alínea a) do art
 
 ###### Artigo 1.º — Concessão
 
-É concessionada a zona de caça turística de Vale de Malhados (processo n.º 5480-AFN), por um período de seis anos, renovável automaticamente por um único e igual período, a Julian Rodriguez Mata, com o número de identificação fiscal 239980700 e sede na Rua de Maria Luísa Sales, lote 16, 7750-359 Mértola, constituída por vários prédios rústicos sitos na freguesia de Santana de Cambas, município de Mértola, com a área de 457 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística de Vale de Malhados (processo n.º 5480-AFN), por um período de seis anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], constituída por vários prédios rústicos sitos na freguesia de Santana de Cambas, município de Mértola, com a área de 457 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 2.º — Terrenos em área classificada
 

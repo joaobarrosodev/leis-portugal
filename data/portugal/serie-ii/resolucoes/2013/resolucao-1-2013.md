@@ -143,7 +143,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Teresa CristinaVaz Fernandes
 
-Nascida em 6 de abril 1972
+Nascida em [data]
 
 Formação académica:
 

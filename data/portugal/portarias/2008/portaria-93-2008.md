@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:248570:por
 title: Portaria n.º 93/2008
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a José Luís de Carvalho Bragança Paulino a zona de caça turística da Herdade
-  do Barroco, englobando o prédio rústico denominado Herdade do Barroco, sito na freguesia do Campo, município de Reguengos
-  de Monsaraz (processo n.º 4716-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade do Barroco, englobando o prédio
+  rústico denominado Herdade do Barroco, sito na freguesia do Campo, município de Reguengos de Monsaraz (processo n.º 4716-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Reguengos de Monsaraz:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renováveis automaticamente por um único e igual período, a José Luís de Carvalho Bragança Paulino, com o número de identificação fiscal 105464244 e sede na Avenida de Columbano Bordalo Pinheiro, 59, 3.º, C, 1070-061 Lisboa, a zona de caça turística da Herdade do Barroco (processo n.º 4716-DGRF), englobando o prédio rústico denominado Herdade do Barroco, sito na freguesia do Campo, município de Reguengos de Monsaraz, com a área de 499 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renováveis automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade do Barroco (processo n.º 4716-DGRF), englobando o prédio rústico denominado Herdade do Barroco, sito na freguesia do Campo, município de Reguengos de Monsaraz, com a área de 499 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

@@ -143,7 +143,7 @@ Presidência do Conselho de Ministros, 13 de junho de 2019. - O Primeiro-Ministr
 
 Notas curriculares
 
-Rui dos Santos Ivo, nascido a 4 de dezembro de 1961.
+Rui dos Santos Ivo, nascido a [data].
 
 Percurso académico: Licenciado em Ciências Farmacêuticas, Universidade de Lisboa (1987). Especialista em Farmácia Hospitalar, Ministério da Saúde (1992), Ordem dos Farmacêuticos (2006) e Regulamentação Farmacêutica, a título emérito, Ordem dos Farmacêuticos (1997). Formação pós-graduada em Direito da Saúde (Faculdade de Direito, Universidade de Lisboa e Escola Nacional de Saúde Pública, 1997), Medicina Farmacêutica (Universidade de Basileia, 1999), Regulação (London School of Economics and Political Science, 1999), Gestão de Unidades de Saúde (Universidade Católica Portuguesa, 2000), PADIS-Programa de Alta Direção de Instituições de Saúde (AESE Business School, Lisboa, 2015).
 
@@ -155,7 +155,7 @@ Desde janeiro de 2016 é vice-presidente do conselho diretivo da Autoridade Naci
 
 Outros elementos: Em abril 2004, Prémio Almofariz «Personalidade do ano 2004» no sector farmacêutico. Em 2014 Membro Correspondente Europeu da Académie de Pharmacie, França. Em 2015 recebeu a Medalha de Serviços Distintos - Grau Ouro, pelo Ministro da Saúde.
 
-António Manuel Núncio Faria Vaz, nascido a 12 de julho de 1955.
+António Manuel Núncio Faria Vaz, nascido a [data].
 
 Percurso Académico: Licenciado em Medicina pela Faculdade de Medicina de Lisboa (1983); Especialista em Medicina Geral e Familiar (1990), pós-graduação em economia do medicamento (ISEG/FFL (1995-1997)); Mestrado em Farmacoepidemiologia (Instituto Catalão de Farmacologia - Universidade Autónoma de Barcelona - 2000-2005); Mestrado em Ensaios Clínicos (Faculdad de Medicina Universidade de Sevilha - 2005-2006); Mestrado em Bioética (UDIMA - Fundácion de Ciencias de La Salud, Madrid - 2014-2018).
 
@@ -163,7 +163,7 @@ Percurso Profissional: Iniciou a sua carreira médica como especialista de Medic
 
 Outras atividades: Professor auxiliar da Universidade de Aveiro (2013-2015); preletor convidado da Universidade Católica Portuguesa, da Faculdade de Farmácia de Lisboa, do Centro de Biodireito da Faculdade de Direito da Universidade de Coimbra, da Faculdade de Medicina da Universidade Nova de Lisboa, Corresponsável pelos módulos pedagógicos de cursos de formação em ética para os internos de Medicina Geral e Familiar e de Saúde Pública da ARSLVT.
 
-Cláudia Susana da Conceição Robalo de Jesus Belo Ferreira, nascida a 22 de agosto de 1973.
+Cláudia Susana da Conceição Robalo de Jesus Belo Ferreira, nascida a [data].
 
 Percurso académico: Licenciada em Contabilidade e Gestão, ramo Contabilidade e Gestão Financeira, Instituto Politécnico de Castelo Branco (2000). Bacharel em Contabilidade e Gestão de Pessoal, Instituto Politécnico de Castelo Branco (1994). Formação pós-graduada em Direito e Prática da Contratação Pública (Universidade Católica Portuguesa, 2010). Curso de Alta Direção em Gestão de Unidades de Saúde para Gestores (Instituto Superior de Ciências Sociais e Políticas da Universidade de Lisboa, 2015), Programa de Direção de Empresas (AESE Business School, Lisboa, 2014), Programa de Formação e Gestão Pública (Direção-Geral da Qualificação dos Trabalhadores em Funções Públicas, 2007).
 

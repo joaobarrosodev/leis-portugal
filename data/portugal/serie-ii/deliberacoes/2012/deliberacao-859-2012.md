@@ -129,7 +129,7 @@ Súmula curricular
 
 Nome: Pedro Miguel da Silva Coelho dos Santos.
 
-Data de nascimento: 9 de julho de 1976.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

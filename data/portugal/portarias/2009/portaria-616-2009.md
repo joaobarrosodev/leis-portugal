@@ -6,9 +6,8 @@ short_title: null
 summary: Exclui da zona de caça municipal de Odemira vários prédios rústicos (processo n.º 4528-AFN), anexa à zona de caça
   associativa da Herdade da Ataboeira e outras vários prédios rústicos (processo n.º 4056-AFN), concessiona, pelo período
   de 12 anos, ao Clube de Caça e Pesca do Castelão a zona de caça associativa das Quintas, englobando vários prédios rústicos
-  (processo n.º 5210-AFN), e concessiona, pelo período de 12 anos, a Pedro Santos Agudo Matos Água a zona de caça turística
-  da Herdade do Sol Posto e outras, englobando vários prédios rústicos (processo n.º 5211-AFN), todos na freguesia de São
-  Luís, município de Odemira
+  (processo n.º 5210-AFN), e concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade do Sol Posto
+  e outras, englobando vários prédios rústicos (processo n.º 5211-AFN), todos na freguesia de São Luís, município de Odemira
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +112,7 @@ de 8 de Junho
 
 Pela Portaria n.º 113/2007, de 25 de Janeiro, alterada pelas Portarias n.os 1170/2007 e 460/2008, respectivamente de 13 de Setembro e de 20 de Junho, foi criada a zona de caça municipal de Odemira (processo n.º 4528-AFN), situada no município de Odemira, e transferida a sua gestão para o Clube de Caça e Pesca de Odemira.
 
-Entretanto, proprietários de terrenos incluídos na zona de caça acima referida vieram requerer a exclusão dos respectivos prédios, tendo em vista a sua anexação à zona de caça associativa da Herdade da Ataboeira, a concessão da zona de caça associativa das Quintas e da zona de caça turística da Herdade do Sol Posto e outras, requeridas respectivamente pela Associação de Caça e Pesca «Os Sanluizenses», pelo Clube de Caça e Pesca do Castelão e por Pedro Santos Agudo Matos Água.
+Entretanto, proprietários de terrenos incluídos na zona de caça acima referida vieram requerer a exclusão dos respectivos prédios, tendo em vista a sua anexação à zona de caça associativa da Herdade da Ataboeira, a concessão da zona de caça associativa das Quintas e da zona de caça turística da Herdade do Sol Posto e outras, requeridas respectivamente pela Associação de Caça e Pesca «Os Sanluizenses», pelo Clube de Caça e Pesca do Castelão e por [nome].
 
 Assim:
 
@@ -125,7 +124,7 @@ Com base no disposto no artigo 46.º do [Decreto-Lei n.º 202/2004](https://diar
 
 3.º É concessionada, pelo período de 12 anos renovável automaticamente por um único e igual período, ao Clube de Caça e Pesca do Castelão, com o número de identificação fiscal 503962953 e sede em Castelão, Apartado 2298, 7630 São Luís, a zona de caça associativa das Quintas (processo n.º 5210-AFN), englobando vários prédios rústicos, sitos na freguesia de São Luís, município de Odemira, com a área de 359 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-4.º É concessionada, pelo período de 12 anos renovável automaticamente por um único e igual período, a Pedro Santos Agudo Matos Água, com o número de identificação fiscal 146675975, residente na Avenida da Ilha da Madeira, 22, 4.º, direito, 1400-204 Lisboa, a zona de caça turística da Herdade do Sol Posto e outras (processo n.º 5211-AFN), englobando vários prédios rústicos, sitos na freguesia de São Luís, município de Odemira, com a área de 710 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+4.º É concessionada, pelo período de 12 anos renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número], residente na [morada], a zona de caça turística da Herdade do Sol Posto e outras (processo n.º 5211-AFN), englobando vários prédios rústicos, sitos na freguesia de São Luís, município de Odemira, com a área de 710 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 5.º No que respeita às zonas de caça associativa das Quintas (processo n.º 5210-AFN) e da Herdade da Ataboeira (processo n.º 4056-AFN) e ainda à zona de caça turística da Herdade do Sol Posto e outras (processo n.º 5211-AFN), a actividade cinegética em terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até um máximo de 10 % da área total de cada uma das referidas zonas de caça.
 

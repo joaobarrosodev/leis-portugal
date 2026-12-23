@@ -85,7 +85,7 @@ Relator: Conselheiro Raul Mateus.
 
 Acordam no Tribunal Constitucional:
 
-1 — Nos autos de expropriação litigiosa por utilidade pública em que é expropriante a A., S. A. R. L., com sede em Lisboa, à Avenida …, .., ..°, e em que são expropriados B. e mulher, C., residentes na Rua …, …, Maia, e depois de recusada a aplicação por inconstitucionalidade do artigo 30°, nos 1 e 2, do Código das Expropriações, constante do Decreto-Lei n.º 845/76, de 11 de Dezembro, concluiu o Juiz do 1° Juízo Cível do Porto que a justa indemnização da parcela expropriada era da ordem dos 12 730 160$, montante correspondente ao valor do terreno em condições normais de mercado.
+1 — Nos autos de expropriação litigiosa por utilidade pública em que é expropriante a A., S. A. R. L., com sede em Lisboa, à Avenida …, .., ..°, e em que são expropriados B. e mulher, C., residentes na [morada], e depois de recusada a aplicação por inconstitucionalidade do artigo 30°, nos 1 e 2, do Código das Expropriações, constante do Decreto-Lei n.º 845/76, de 11 de Dezembro, concluiu o Juiz do 1° Juízo Cível do Porto que a justa indemnização da parcela expropriada era da ordem dos 12 730 160$, montante correspondente ao valor do terreno em condições normais de mercado.
 
 No entanto, considerando ainda que os expropriados, no requerimento de interposição de recurso da arbitragem, haviam limitado o pedido indemnizatório à quantia de 9 072 000$, limite que, de acordo com a jurisprudência do Supremo Tribunal de Justiça, não podia agora, ao nível decisório, ser ultrapassado, acabou por fixar a indemnização devida aos expropriados neste último quantitativo.
 

@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:223388:por
 title: Portaria n.º 361/95
 short_title: null
-summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Herdades do Mourel, Mourel de Baixo, Gouveia
-  de Baixo, Torre e Torre Nova», sitos na freguesia de São Cristóvão, Município de Montemor-o-Novo. Revoga a Portaria n.º
-  722-V12/92, de 15 de Julho
+summary: Sujeita ao regime cinegético especial os prédios rústicos denominados «Herdades do Mourel, Mourel de Baixo, [nome],
+  Torre e Torre Nova», sitos na freguesia de São Cristóvão, Município de Montemor-o-Novo. Revoga a Portaria n.º 722-V12/92,
+  de 15 de Julho
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -140,11 +140,11 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Pelo presente é declarada extinta a concessão do regime cinegético especial atribuída pela [Portaria n.º 722-V12/92](https://diariodarepublica.pt/dr/detalhe/portaria/722-v12-1992-617714), de 15 de Julho, à DESPOCAÇA - Sociedade Turística e Cinegética, Lda.
 
-2.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades do Mourel, Mourel de Baixo, Gouveia de Baixo, Torre e Torre Nova», sitos na freguesia de São Cristóvão, município de Montemor-o-Novo, com uma área de 1100,3575 ha, conforme planta anexa ao presente diploma, que dele faz parte integrante.
+2.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades do Mourel, Mourel de Baixo, [nome], Torre e Torre Nova», sitos na freguesia de São Cristóvão, município de Montemor-o-Novo, com uma área de 1100,3575 ha, conforme planta anexa ao presente diploma, que dele faz parte integrante.
 
-3.º Pelo presente diploma é concessionada, até 15 de Julho de 2004, a João Manuel Gomes Comenda, entidade equiparada a pessoa colectiva com o n.º 804360367 e sede na Rua da Rainha, 11, Montemor-o-Novo, a zona de caça turística da Herdade da Torre (processo n.º 1169 do Instituto Florestal).
+3.º Pelo presente diploma é concessionada, até 15 de Julho de 2004, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade da Torre (processo n.º 1169 do Instituto Florestal).
 
-4.º João Manuel Nunes Comenda, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+4.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

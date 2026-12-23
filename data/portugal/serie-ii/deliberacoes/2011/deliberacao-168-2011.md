@@ -105,7 +105,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-Maria Adelaide dos Santos Crespo, nascida em 22 de Julho de 1960.
+Maria Adelaide dos Santos Crespo, nascida em [data].
 
 Licenciada em Psicologia pela Faculdade de Psicologia e Ciências da Educação da Universidade de Coimbra.
 

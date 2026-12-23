@@ -103,7 +103,7 @@ I - Dados pessoais:
 
 Nome: Virech Lacmane Maugi.
 
-Data de nascimento: 12 de maio de 1975.
+Data de nascimento: [data].
 
 II - Habilitações académicas:
 

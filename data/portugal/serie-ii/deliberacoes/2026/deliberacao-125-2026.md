@@ -112,7 +112,7 @@ Nota curricular
 
 Nome: Lyubov Patravchan.
 
-Data de nascimento: 3 de setembro de 1976 Formação académica:
+Data de nascimento: [data] Formação académica:
 
 Mestrado em Gestão do Potencial Humano, pelo Instituto Superior de Gestão (ISG).
 

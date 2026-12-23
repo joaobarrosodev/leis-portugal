@@ -107,7 +107,7 @@ Dados Pessoais:
 
 Nome: Marlene Rocha Diniz
 
-Data de nascimento: 5 de março de 1965
+Data de nascimento: [data]
 
 Habilitações Académicas:
 

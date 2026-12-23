@@ -147,9 +147,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Corte Ligeira», «Monte Adiante», «Herdade da Zanga» e «Herdade das Arrelias», sitos na freguesia de Cabeça Gorda, município de Beja, com uma área de 644,2875 ha, conforme planta em anexo ao presente diploma, que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 10 anos, a Faustino Ribeiro Rito, entidade equiparada a pessoa colectiva com o n.º 801844851, com sede em Perulheira, Batalha, a zona de caça turística da Corte Ligeira (processo n.º 897 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 10 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número], com sede em [morada], a zona de caça turística da Corte Ligeira (processo n.º 897 da Direcção-Geral das Florestas).
 
-3.º Faustino Ribeiro Rito, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 
