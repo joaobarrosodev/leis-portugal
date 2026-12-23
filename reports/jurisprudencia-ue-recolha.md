@@ -91,12 +91,12 @@ Leram-se amostras ao acaso, cada uma de documentos que não tinham servido para 
 |---|--:|--:|
 | 1.ª (semente 777) | 100 | cerca de 21 |
 | 2.ª (semente 888) | 100 | cerca de 17 |
-| 3.ª (semente 999) | 100 | 13 |
-| 4.ª (semente 1234), a versão final | 100 | 11 |
+| 3.ª (semente 999) | 100 | 12 ou 13 |
+| 4.ª (semente 1234), a versão final | 100 | 9 |
 
-Depois de cada leitura corrigiram-se as regras e limpou-se tudo de novo, por isso cada número vale só para a versão que se leu. Com n=100, os 11 da versão final querem dizer entre cerca de 6 % e 19 % (intervalo de confiança de 95 %), e a diferença entre a 3.ª e a 4.ª amostra pode ser só acaso.
+Depois de cada leitura corrigiram-se as regras e limpou-se tudo de novo, por isso cada número vale só para a versão que se leu. Com n=100, os 9 da versão final querem dizer entre cerca de 5 % e 16 % (intervalo de confiança de 95 %), e a diferença entre a 3.ª e a 4.ª amostra pode ser só acaso.
 
-Na 4.ª amostra, o que escapou foi quase tudo de três tipos: partes de outros processos citadas só pelo apelido, agentes e advogados com o apelido ou a inicial que a regra toma por outra coisa (um deles tem o apelido de um juiz), e nomes declinados noutra língua. As regras não foram mexidas depois desta leitura.
+Na 4.ª amostra, seis dos nove documentos citam outro processo pelo apelido de uma parte, dois trazem o mesmo agente de um Governo, que tem o apelido de um juiz, e um traz um nome declinado em letão. As regras não foram mexidas depois desta leitura.
 
 ## O que falta
 
