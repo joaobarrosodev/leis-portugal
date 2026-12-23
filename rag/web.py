@@ -77,7 +77,7 @@ class Servico:
             "descricao": provedores.descricao(),
             "com_chave": provedores.disponivel(),
             "aviso_medicao": provedores.aviso_medicao(),
-            "medido": {"provedor": provedores.MEDIDO[0], "modelo": provedores.MEDIDO[1]},
+            "medido": {"provedor": provedores.MEDIDO[0], "modelo": provedores.MEDIDO[1], "modelos": sorted(m for _, m in provedores.MEDIDOS)},
             "cofre": definicoes.cofre_disponivel(),
             "reranker": self.tipo_reranker != "nenhum",
             "configurado": bool(definicoes.ler().get("provedor")) or provedores.disponivel(),

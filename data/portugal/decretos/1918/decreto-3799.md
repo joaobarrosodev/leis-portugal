@@ -3,7 +3,7 @@ schema_version: '1.0'
 id: pt:dre:404882:por
 title: Decreto n.º 3799
 short_title: null
-summary: Decreto n.º 3799, concedendo a reforma ao cônsul de 1.ª classe, capitão de mar e guerra honorário, Demétrio Cinatti
+summary: Decreto n.º 3799, concedendo a reforma ao cônsul de 1.ª classe, capitão de mar e guerra honorário, [nome]
 jurisdiction: portugal
 territory: null
 document_type: decreto
@@ -27,8 +27,10 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
-  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
-  ao título seguinte; pode ter erros. Faz fé o PDF.'
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
+- Os dados de particulares foram cortados do sumário e, onde se repetiam, do texto.
 language: por
 version:
   kind: original
@@ -76,11 +78,11 @@ article_structure:
 derived_material:
   machine_generated: true
   notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
-    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
-    pelo URL e SHA-256.
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:47:23Z'
+  checked_at: '2026-12-23T16:39:15Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -88,9 +90,9 @@ validation:
 
 # Decreto n.º 3799
 
-> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02200/00690069.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1918/02/02200/00690069.pdf)
 
-Considerando que o cônsul geral, capitão de mar e guerra honorário, Demétrio Cinatti, por seis anos encarregado de negócios e cônsul de 1.º classe há vinte anos, conta mais de cinquenta e sete anos de serviço ao Es-" tado;
+Considerando que o cônsul geral, capitão de mar e guerra honorário, D... C..., por seis anos encarregado de negócios e cônsul de 1.º classe há vinte anos, conta mais de cinquenta e sete anos de serviço ao Es-" tado;
 
 Considerando que pelo Ministério da Marinha serviu cêrca de trinta e dois anos e pelo dos Negócios Estrangeiros cêrca de vinte e seis;
 
@@ -100,7 +102,7 @@ Considerando que funcionários militares em eireunstâncias semelhantes foram re
 
 Em nome da Nação, o Govêrno da República Portuguesa decreta, é eu promulgo, para valer como lei, o seguinte:
 
-Artigo 1.º Ao cônsul de 1.º classe, capitão de mar é guerra honorário, Demétrio Cinatti é concedida a reforma, aplicando-se-lhe o grau 38 da tabela dos decretos de 14 do Fevereiro e 19 de Maio de 1914.
+Artigo 1.º Ao cônsul de 1.º classe, capitão de mar é guerra honorário, D... C... é concedida a reforma, aplicando-se-lhe o grau 38 da tabela dos decretos de 14 do Fevereiro e 19 de Maio de 1914.
 
 Art. 2.º Os Ministérios da Marinha e dos Negócios Estrangeiros contribuirão com as importâncias para esta reforma, proporcionalmente ao tempo de serviço prestado pelo referido funcionário por cada um dos mesmos Ministérios.
 

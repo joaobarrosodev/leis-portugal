@@ -140,8 +140,16 @@ def test_resposta_do_claude_cortada_e_erro_e_nao_nao_sei(monkeypatch):
     assert provedores.escrever("s", "m", max_tokens=10).texto == "ok"
 
 
-def test_opus_5_6_esta_na_lista_e_avisa_que_nao_foi_medido(monkeypatch):
-    assert "claude-opus-5-6" in provedores.PROVEDORES["claude"]["modelos"]
+def test_opus_5_6_e_o_modelo_por_omissao_e_o_5_5_continua_medido(monkeypatch):
+    assert provedores.PROVEDORES["claude"]["modelo"] == "claude-opus-5-6"
     monkeypatch.setenv("RAG_PROVEDOR", "claude")
-    monkeypatch.setenv("RAG_MODELO", "claude-opus-5-6")
-    assert "não foi medida" in provedores.aviso_medicao()
+    monkeypatch.setenv("RAG_MODELO", "claude-opus-5-5")
+    assert provedores.aviso_medicao() is None
+
+
+def test_conta_sem_retencao_de_30_dias_diz_que_modelo_escolher():
+    class Erro(Exception):
+        status_code = 400
+
+    mensagem = provedores._mensagem_de_erro("claude", Erro("This model requires a data retention period of at least 30 days"))
+    assert "30 dias" in mensagem and "claude-opus-5-5" in mensagem

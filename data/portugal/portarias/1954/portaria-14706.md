@@ -28,8 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Texto obtido por OCR do PDF oficial (1 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
-  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
-  ao título seguinte; pode ter erros. Faz fé o PDF.'
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -77,11 +78,11 @@ article_structure:
 derived_material:
   machine_generated: true
   notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
-    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
-    pelo URL e SHA-256.
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:49:43Z'
+  checked_at: '2026-12-23T16:39:15Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -89,8 +90,8 @@ validation:
 
 # Portaria n.º 14706
 
-> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/01/00700/00130013.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1954/01/00700/00130013.pdf)
 
-Manda o Governo da República Portuguesa, pelo Ministro do Interior, que seja aumentado para dois o número de lugares de enfermeiros-gerais previsto no mapa do pessoal dos Hospitais da Universidade de Coimbra, aprovado pela Portaria n.º 13 052, de 21 de Janeiro | de 1950, lugares estes que serão desempenhados por Fonseca, que por esse serviço pereeberão a gratificação mensal-de 5008, acrescida do suplemento legal.
+Manda o Governo da República Portuguesa, pelo Ministro do Interior, que seja aumentado para dois o número de lugares de enfermeiros-gerais previsto no mapa do pessoal dos Hospitais da Universidade de Coimbra, aprovado pela Portaria n.º 13 052, de 21 de Janeiro | de 1950, lugares estes que serão desempenhados por F..., que por esse serviço pereeberão a gratificação mensal-de 5008, acrescida do suplemento legal.
 
 Ministério do Interior, 12 de Janeiro de 1954. — O Subsecretário de Estado da Assistência Social, Alberto Ribeiro Queirós.
