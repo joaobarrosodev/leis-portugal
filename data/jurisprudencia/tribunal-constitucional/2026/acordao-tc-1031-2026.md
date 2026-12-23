@@ -111,7 +111,7 @@ I. Pressupostos processuais do recurso
 
 1. O presente recurso é interposto ao abrigo da alínea b) do n.º 1 do artigo 70.º da Lei do Tribunal Constitucional e tem por objeto uma questão de constitucionalidade normativa, não constituindo uma impugnação geral do julgamento, uma renovação do recurso sobre a matéria de facto ou uma pretensão de reapreciação, pelo Tribunal Constitucional, da medida concreta das penas.
 
-2. A decisão primariamente recorrida é o acórdão de 2 de julho de 2026, no segmento em que procedeu à alteração da qualificação jurídica dos comportamentos relativos à ofendida Maria Celeste Henriques Marques, autonomizando unidades criminosas, declarando a prescrição quanto ao primeiro período e mantendo a condenação relativamente à infração remanescente, sem prévia comunicação da concreta alteração nos termos do artigo 424.º, n.º 3, do Código de Processo Penal.
+2. A decisão primariamente recorrida é o acórdão de 2 de julho de 2026, no segmento em que procedeu à alteração da qualificação jurídica dos comportamentos relativos à ofendida [nome], autonomizando unidades criminosas, declarando a prescrição quanto ao primeiro período e mantendo a condenação relativamente à infração remanescente, sem prévia comunicação da concreta alteração nos termos do artigo 424.º, n.º 3, do Código de Processo Penal.
 
 3. O acórdão de 8 de setembro de 2026 integra a identificação do objeto recursório enquanto decisão que desatendeu a arguição de nulidades e manteve a decisão antecedente.
 

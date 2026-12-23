@@ -101,7 +101,7 @@ I. Relatório
 
 5) Condenar o demandado (arguido) nas custas cíveis na proporção do decaimento.
 
-6) Determino, após trânsito, a entrega das quantias apreendidas nos seguintes termos: ao ofendido Francisco Gois deverá ser devolvido o montante de 4195 euros (quatro mil cento e noventa e cinco euros); ao ofendido B. o montante de € 1068 euros (mil e sessenta e oito euros) e ao ofendido C. o montante de € 2364, 39 (dois mil trezentos e sessenta e quatro euros e trinta e nove cêntimos);
+6) Determino, após trânsito, a entrega das quantias apreendidas nos seguintes termos: ao ofendido [nome] deverá ser devolvido o montante de 4195 euros (quatro mil cento e noventa e cinco euros); ao ofendido B. o montante de € 1068 euros (mil e sessenta e oito euros) e ao ofendido C. o montante de € 2364, 39 (dois mil trezentos e sessenta e quatro euros e trinta e nove cêntimos);
 
 7) Após trânsito solicite informação ao processo n.º 807/ 13.9TMS a fim de aferir sobre o destino daquela quantia nomeadamente se:- a quantia se mantém apreendida e, em caso negativo, que destino foi dado à mesma.».
 
