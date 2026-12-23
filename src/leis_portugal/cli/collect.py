@@ -1,4 +1,4 @@
-"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores"""
+"""collect dre | eurlex | eurlex-sem-pt | eurlex-traducao | dre-consolidated | dre-ocr | cnpd | tc | parlamento | dgsi | tcontas | joram | joacores | tjue"""
 
 from __future__ import annotations
 
@@ -21,7 +21,7 @@ from leis_portugal.services.eu_versions import collect_eu_versions
 from leis_portugal.services.eurlex import EurLexIngestion
 from leis_portugal.services.referenced import missing_references, referenced_refs
 from leis_portugal.services.versions import collect_versions, entries_for_urls, merge_failures
-from leis_portugal.sources import cnpd, dgsi, joacores, joram, parlamento, tc, tcontas
+from leis_portugal.sources import cnpd, dgsi, joacores, joram, parlamento, tc, tcontas, tjue
 from leis_portugal.sources.dre.client import DreApiError, DreClient, DreEmptyRecord, dre_id_from_ref, split_sitemap_ref
 from leis_portugal.sources.dre.consolidated import parse_sitemap
 from leis_portugal.sources.pdftext import extractor_available
@@ -312,6 +312,26 @@ def register(commands) -> None:
     )
     tcontas_parser.add_argument("--contar", action="store_true", help="Só mostrar quantos documentos tem cada coleção.")
     tcontas_parser.set_defaults(handler=collect_tcontas)
+
+    tjue_parser = sources.add_parser(
+        "tjue",
+        help="Recolher acórdãos, despachos e conclusões dos tribunais da UE para uma pasta local fora do git; não escreve no data/.",
+    )
+    tjue_parser.add_argument(
+        "--tipos", default="CJ,TJ,FJ",
+        help=f"Tipos, separados por vírgulas, ou «todos» (por omissão, os acórdãos; válidos: {','.join(tjue.KINDS)}).",
+    )
+    tjue_parser.add_argument(
+        "--anos", default=None, help=f"Anos do processo, por exemplo 2026 ou 2000-2026 (por omissão, desde {tjue.FIRST_YEAR})."
+    )
+    tjue_parser.add_argument("--limit", type=int, default=None, help="Recolher no máximo N documentos nesta corrida.")
+    tjue_parser.add_argument("--workers", type=int, default=4, help="Sessões CELLAR em paralelo (por omissão, e no máximo: 4).")
+    tjue_parser.add_argument(
+        "--saida", type=Path, default=None,
+        help="Pasta dos ficheiros (por omissão: recolhas/tjue na raiz do repositório, que o git ignora).",
+    )
+    tjue_parser.add_argument("--contar", action="store_true", help="Só mostrar o que já está recolhido, por estado e língua.")
+    tjue_parser.set_defaults(handler=collect_tjue)
 
     joram_parser = sources.add_parser(
         "joram",
@@ -899,6 +919,37 @@ def _years(value: str | None, available: list[int]) -> list[int]:
         elif part:
             wanted.add(int(part))
     return [year for year in available if year in wanted]
+
+
+def collect_tjue(args) -> int:
+    from leis_portugal.sources.recolha_local import JsonlStore
+
+    if args.tipos.strip().lower() in ("todos", "todas"):
+        kinds = list(tjue.KINDS)
+    else:
+        kinds = [item.strip().upper() for item in args.tipos.split(",") if item.strip()]
+    unknown = [item for item in kinds if item not in tjue.KINDS]
+    if unknown:
+        raise ValueError(f"Tipos do Tribunal de Justiça da UE desconhecidos: {', '.join(unknown)} (válidos: {', '.join(tjue.KINDS)})")
+    folder = args.saida or Path(args.root) / "recolhas" / "tjue"
+    store = JsonlStore(folder, key="celex")
+    if args.contar:
+        print(json.dumps(tjue.report(store, kinds), ensure_ascii=False, indent=1))
+        return 0
+    if not extractor_available():
+        progress("Aviso: sem extrator de PDF (pypdf ou LEIS_PORTUGAL_PDFTEXT): o que só existe em PDF fica como sem texto.")
+    _quiet_pdf_warnings()
+    years = _years(args.anos, list(range(tjue.FIRST_YEAR, date.today().year + 1)))
+    summary = tjue.collect(
+        lambda: tjue.TjueClient(raw=folder / "bruto"), store, kinds, years,
+        workers=min(max(args.workers, 1), 4), limit=args.limit, progress=progress,
+    )
+    states = "; ".join(f"{state}: {count}" for state, count in summary.states.most_common())
+    print(
+        f"Tribunal de Justiça da UE: {summary.listed} na listagem; já gravados: {summary.skipped}; gravados: {summary.saved} "
+        f"({states or 'nenhum'}); falhas: {summary.failed} (em {folder})"
+    )
+    return 1 if summary.failed and not summary.saved else 0
 
 
 def collect_joram(args) -> int:

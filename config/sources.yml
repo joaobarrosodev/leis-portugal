@@ -13,7 +13,7 @@ sources:
     status:
       operational: operational
       last_verified_at: "2026-10-26"
-      verified_scope: "Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos."
+      verified_scope: "Descoberta por data de publicação no JO (incluindo a publicação ato a ato desde 2023), recolha por CELEX e dos regulamentos, diretivas e decisões referidos por documentos do acervo; texto do JO ou consolidado, histórico de versões consolidadas, EuroVoc, autores e relações nos dois sentidos. Acórdãos, despachos e conclusões dos tribunais da UE (`collect tjue`), só em local, fora do data/."
     reuse:
       status: permitted_with_conditions
       reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
