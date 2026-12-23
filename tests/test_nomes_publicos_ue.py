@@ -1,0 +1,70 @@
+"""Segunda passagem nas traduções da UE: só fica o nome que se prova público. Todos os nomes de pessoas são inventados."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+import pytest
+
+from leis_portugal.services import anonimizacao_tjue as limpeza
+from leis_portugal.services import nomes_publicos_ue as publicos
+
+
+CONFIG = Path(__file__).resolve().parents[1] / "config"
+WORDS = "processo acórdão demandante professor comissão juiz advogado residente sociedade recorrente segundo relatório tribunal contra".split()
+
+
+@pytest.fixture
+def public() -> publicos.PublicNames:
+    lexicon = limpeza.Lexicon({word: 5000 for word in WORDS}, {"Maria", "Otokar"})
+    lexicon.add_officers({("lenaertsen", "K"): 9, ("kokottin", "J"): 9, ("mengozzo", "P"): 9})
+    lexicon.add_person("61990CJ0010", "Hans Zoetervlam")
+    return publicos.PublicNames(lexicon, {"Euratom", "Jean Monnet"}, {"Vilalonga", "Pontalva", "Ribamar"}, {word: 50 for word in ("campo", "dado", "zoetervlam", *WORDS)})
+
+
+@pytest.mark.parametrize(
+    ("text", "gone"),
+    [
+        ("No processo 12/80, Quintavella, Recueil 1980", "Quintavella"),
+        ("segundo o relatório Vossbergh", "Vossbergh"),
+        ("o professor A... Zoetervlam, assistido", "Zoetervlam"),  # apelido que também é palavra, depois de uma inicial cortada
+        ("a demandante Otokar Campo, e", "Campo"),  # idem, depois de um nome próprio
+        ("entre X... Y..., J. M. Dado, e outros", "Dado"),  # idem, depois de duas iniciais
+        ("(despacho de 22 de junho, Kokottin/Comissão, C-1/03)", "Kokottin"),  # apelido de um juiz a dar nome a um processo
+        ("o recorrente Kokottin, residente", "Kokottin"),
+    ],
+)
+def test_o_que_nao_se_prova_sai(public, text, gone):
+    result, changes = public.clean(text, "61999CJ0001")
+    assert gone not in result
+    assert f"{gone[0]}..." in result
+    assert gone in {change.original for change in changes}
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "o Tratado Euratom",
+        "edifício Jean Monnet",
+        "o juiz Kokottin",
+        "composto por J. Kokottin e K. Lenaertsen",
+        "Kokottin Lenaertsen Mengozzo",  # as assinaturas
+        "a Quintavella GmbH",
+        "a marca «Quintavella»",
+        "o município de Quintavella",
+        "as aglomerações Vilalonga, Pontalva, Quintavella, Ribamar",
+        "a República Francesa e a Comissão",
+    ],
+)
+def test_o_que_e_publico_fica(public, text):
+    assert public.clean(text, "61999CJ0001")[0].strip() == text
+
+
+def test_a_expressao_revista_so_vale_inteira(public):
+    assert "Monnet" not in public.clean("a testemunha Monnet declarou", "61999CJ0001")[0]
+
+
+def test_as_listas_nao_tem_apelidos_de_config():
+    surnames = {limpeza.key(name) for name in publicos.read_list((CONFIG / "apelidos.txt").read_text(encoding="utf-8"))}
+    places = publicos.read_list((CONFIG / "terras-ue.txt").read_text(encoding="utf-8"))
+    assert places and not {limpeza.key(place) for place in places} & surnames

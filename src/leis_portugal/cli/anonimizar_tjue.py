@@ -11,6 +11,7 @@ from pathlib import Path
 
 from leis_portugal.cli.output import progress, warn
 from leis_portugal.services import anonimizacao_tjue as limpeza
+from leis_portugal.services import nomes_publicos_ue as publicos
 
 
 CONFIG = Path(__file__).resolve().parents[3] / "config"
@@ -22,6 +23,7 @@ DROPPED = ("alertas_dados_pessoais",)
 INFLECTED = {"LAV", "LIT", "EST", "FIN", "HUN", "POL", "CES", "SLK", "SLV", "HRV"}
 _WORD = re.compile(r"[^\W\d_]{2,}")
 _lexicon: limpeza.Lexicon | None = None
+_public: publicos.PublicNames | None = None
 
 
 def register(commands) -> None:
@@ -142,16 +144,26 @@ def _clean_translations(job: tuple[Path, int, Path]):
     done = []
     for number, record in records:
         result, changes = limpeza.anonymize_document({"texto_pt": record["texto_pt"]}, _lexicon, celex=record["celex"], known=known[record["celex"]])
-        record["texto_pt"] = result["texto_pt"]
+        # Segunda passagem: do que sobrou, corta-se todo o nome que não se prove ser público.
+        record["texto_pt"], unproven = _public.clean(result["texto_pt"], record["celex"])
+        changes = [*changes, *unproven]
         record["anonimizacao"] = {"substituicoes": len(changes)}
         done.append((number, record, sorted({(change.kind, change.original, change.replacement) for change in changes}), Counter(change.kind for change in changes)))
     return done
 
 
 def _run_translations(args, context) -> int:
+    global _public
     registry = args.saida / "substituicoes"
     if not any(registry.glob("*.jsonl")):
         raise SystemExit(f"Falta a limpeza da recolha em {registry}: corre primeiro o comando sem --traducoes.")
+    lowercase: Counter[str] = Counter()
+    for path in args.traducoes:
+        with gzip.open(path, "rt", encoding="utf-8") as handle:
+            for line in handle:
+                lowercase.update(word for word in _WORD.findall(json.loads(line)["texto_pt"]) if word.islower())
+    reviewed, places = (publicos.read_list((CONFIG / name).read_text(encoding="utf-8")) for name in ("nomes-publicos-ue.txt", "terras-ue.txt"))
+    _public = publicos.PublicNames(_lexicon, reviewed, places, lowercase)
     target, target_log = args.saida / "traducoes", registry / "traducoes"
     target.mkdir(exist_ok=True)
     target_log.mkdir(exist_ok=True)

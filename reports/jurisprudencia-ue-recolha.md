@@ -102,17 +102,24 @@ Na 4.ª amostra, seis dos nove documentos citam outro processo pelo apelido de u
 
 `leis-portugal anonimizar-tjue --traducoes FICHEIRO...` limpa as traduções, depois de a recolha estar limpa, e grava-as em `<saida>/traducoes/`. Além das regras, tira da tradução os nomes que já tinham saído do original do mesmo processo. A 23/12/2026 limparam-se assim os 2.829 acórdãos do Tribunal de Justiça já traduzidos.
 
-Leram-se três amostras ao acaso, sem documentos repetidos nem usados para afinar. Conta-se à parte o documento em que ficou a terra ou a morada de um particular.
+Depois passa uma segunda regra, ao contrário da primeira: corta-se toda a palavra com maiúscula que não se prove ser pública (`services/nomes_publicos_ue.py`). Provam-na ser palavra comum, país, instituição, firma com forma jurídica, juiz ou advogado-geral a aparecer como tal, terra (`config/terras-ue.txt`, da GeoNames) ou nome revisto (`config/nomes-publicos-ue.txt`). Para fazer esta última lista leram-se, com uma frase de contexto, as cerca de 1.800 palavras que ficavam por provar; o que é ou pode ser uma pessoa ficou de fora.
+
+Leram-se quatro amostras ao acaso, sem documentos repetidos nem usados para afinar. Conta-se à parte o documento em que ficou a terra ou a morada de um particular.
 
 | Amostra de traduções | n | Com um apelido que escapou | Com a terra ou a morada |
 |---|--:|--:|--:|
 | 1.ª (semente 4242) | 100 | 12 | não se contou |
 | 2.ª (semente 8181) | 100 | 4 | pelo menos 8 |
-| 3.ª (semente 9393), a versão final | 100 | 5 | 2 |
+| 3.ª (semente 9393), só com a primeira regra | 100 | 5 | 2 |
+| 4.ª (semente 2027), com a segunda regra | 100 | 3 | 4 |
 
-Os 5 da versão final querem dizer entre cerca de 2 % e 11 % (intervalo de confiança de 95 %). A diferença entre a 2.ª e a 3.ª não quer dizer nada, com este n. Entre a 1.ª e a 2.ª leram-se mais 300 traduções só para afinar.
+Os 3 da última querem dizer entre cerca de 1 % e 9 % (intervalo de confiança de 95 %), e os 4 com terra ou morada entre cerca de 1 % e 10 %. As diferenças entre a 2.ª, a 3.ª e a 4.ª amostras podem ser só acaso, com este n. O efeito da segunda regra vê-se melhor nos mesmos 100 documentos da 4.ª: sem ela ficariam 6 com um apelido e 5 com terra ou morada. Entre a 1.ª e a 2.ª leram-se mais 300 traduções só para afinar.
 
-Na 3.ª amostra, os cinco são um professor que assistia uma parte, o representante de uma empresa, um de vários armadores numa lista e dois processos citados pelo apelido de um funcionário. As duas terras são a morada desse professor e a cidade de uma parte. As regras não foram mexidas depois desta leitura.
+Na 3.ª amostra, os cinco são um professor que assistia uma parte, o representante de uma empresa, um de vários armadores numa lista e dois processos citados pelo apelido de um funcionário. As duas terras são a morada desse professor e a cidade de uma parte.
+
+Na 4.ª, os três são os arguidos de uma lista (dois têm apelidos que também são palavras noutra língua), um funcionário que anos depois foi juiz do Tribunal, por isso passa por membro, e uns comerciantes citados só pelo apelido, que podem ser firmas. As terras são a casa de dois funcionários, a cidade de um terceiro e um código postal.
+
+O preço da segunda regra é cortar nomes públicos. Na 4.ª amostra cortou 81 palavras em 34 documentos, e a maior parte (cerca de 54) era claramente pública (localidades, firmas, instituições, palavras estrangeiras). Essas juntaram-se à lista, e passou a cortar-se também o apelido que vem depois de duas iniciais. Estas duas mudanças são posteriores à leitura e não foram medidas.
 
 ## O que falta
 
