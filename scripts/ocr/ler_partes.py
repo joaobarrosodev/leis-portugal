@@ -146,6 +146,15 @@ def _read(job: tuple[Path, list[dict], Path]) -> tuple[str, dict]:
     return pdf.name, result
 
 
+def _safe_read(job: tuple[Path, list[dict], Path]) -> tuple[str, dict]:
+    """Um PDF que falha fica registado com o erro e não pára a parte."""
+    try:
+        return _read(job)
+    except (OSError, ValueError, IndexError, KeyError, subprocess.SubprocessError) as exc:
+        print(f"falha: {job[0].name}: {type(exc).__name__}: {str(exc)[:150]}", flush=True)
+        return job[0].name, {"erro": f"{type(exc).__name__}: {str(exc)[:150]}"}
+
+
 def _prepare() -> None:
     WORK.mkdir(exist_ok=True)
     if not (BEST / "por.traineddata").exists():
@@ -171,7 +180,7 @@ def part(folder: Path, number: str, workers: int) -> None:
     jobs = [(local / name, records, cache) for name, records in by_file.items() if (local / name).exists()]
     start, done = time.time(), {}
     with Pool(workers) as pool:
-        for name, result in pool.imap_unordered(_read, jobs):
+        for name, result in pool.imap_unordered(_safe_read, jobs):
             done[name] = result
             if len(done) % 100 == 0:
                 print(f"parte {number}: {len(done)}/{len(jobs)} em {(time.time() - start) / 60:.0f} min", flush=True)

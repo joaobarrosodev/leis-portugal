@@ -41,6 +41,8 @@ def _rule(ink: np.ndarray, low: float, high: float) -> dict[int, int]:
     slope = np.median([(b - a) / (t - s) for s, a in found.items() for t, b in found.items() if t - s >= 3] or [0.0])
     base = np.median(xs - slope * strips)
     good = [strip for strip, x in found.items() if abs(x - base - slope * strip) < 12]
+    if not good:
+        return {}
     # Falhas curtas (o fio partido) preenchem-se.
     line: dict[int, int] = {}
     for a, b in zip(good, [*good[1:], None], strict=True):
