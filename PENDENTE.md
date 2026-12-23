@@ -195,13 +195,13 @@ O relatório está em `rag/resultados/lexifina-2026-12-01.md` (medido em local, 
 - **2.ª Série de tipos que a atualização diária não pede, por decidir (João):** portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série, e o catálogo dos Açores, só entram com `collect dre --missing`. A 23/12 recolheram-se os que faltavam desde 27/10. Ficaram de fora 104 que o DR publica com nomes de pessoas (`reports/dre-2serie-com-nomes.jsonl`). Pôr estes tipos na atualização diária publicava esses nomes todos os dias. As deliberações, que já lá estão, também os trazem.
 - **Texto mudado por causa de dados pessoais (23/12):** o nome do recorrente no Acórdão n.º 405/2004 passou a iniciais, e saiu o endereço de correio de um trabalhador em avisos de Pombal. Cada registo di-lo em `notes`. Recolher outra vez estes registos repõe o original.
 
-## Atos da UE já fora de vigor: descarregados, por gravar (23/12)
+## Atos da UE já fora de vigor: 64.926 gravados, o resto fora do repositório (23/12)
 
-Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em português, 44.481 em inglês, 15.213 em francês e um em alemão. Os textos estão fora do repositório.
+Descarregaram-se 131.748 atos (`reports/eurlex-fora-de-vigor.md`): 72.053 em português, 44.481 em inglês, 15.213 em francês e um em alemão. Entraram no `data/` 64.926 em português; os outros textos estão fora do repositório.
 
 - **Regra do João (23/12):** português quando existe; senão, a versão inglesa, traduzida depois. Os que nem inglês têm ficaram em francês, à espera da palavra dele.
-- **Nomes:** 4.325 atos têm marcas de pessoas e ficam retidos. Nos outros 127.423, uma amostra de 300 não mostrou dados de particulares.
-- **Decisão do João (23/12):** os 68.513 em português, com texto e sem marcas, entram já no `data/`.
+- **Nomes:** a primeira procura (4.325 atos retidos) deixou passar nomeações e particulares. Uma segunda, mais larga, só nos textos em português, reteve mais 3.579. Estão retidos 7.904 e gravaram-se 64.926. Falta repeti-la nos 59.695 sem português.
+- **Decisão do João (23/12):** publicar os 64.926. Sabe que podem ter escapado alguns nomes, até cerca de 0,6 % dos atos, e que ficam no histórico.
 - **Falta:** tratar os retidos e acabar a tradução, que corre à parte.
 
 ## 2.ª Série do DR: faltam mais atos do que os sitemaps dizem (23/12)

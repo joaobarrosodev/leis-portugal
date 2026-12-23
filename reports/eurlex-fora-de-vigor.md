@@ -1,6 +1,6 @@
 # Atos da UE em falta no acervo (23/12/2026)
 
-Regulamentos, diretivas e decisões (CELEX `3AAAA[RLD]NNNN`) que o CELLAR tem e o acervo não. Lista feita com `leis-portugal collect eurlex-lista`. Os textos já foram descarregados, para fora do repositório. Nada entrou ainda no `data/`.
+Regulamentos, diretivas e decisões (CELEX `3AAAA[RLD]NNNN`) que o CELLAR tem e o acervo não. Lista feita com `leis-portugal collect eurlex-lista`. A lista é anterior à gravação: a 23/12 entraram depois no `data/` 64.926 atos em português (ver «Nomes de pessoas»). Os outros textos estão fora do repositório.
 
 ## Quantos e em que língua
 
@@ -65,7 +65,7 @@ Descarregaram-se os **131.748** atos com ficheiro e já fora de vigor ou sem vig
 
 ## Nomes de pessoas
 
-Os textos ficam fora do repositório até se tratarem os nomes. Procuraram-se em todos os textos:
+Os textos com marcas de pessoas ficam fora do repositório até se tratarem os nomes. Procuraram-se em todos os textos:
 
 | Marca | Atos |
 |---|--:|
@@ -76,5 +76,7 @@ Os textos ficam fora do repositório até se tratarem os nomes. Procuraram-se em
 
 - O caso mais grave são as listas de sanções, com datas de nascimento e números de passaporte (18 atos com documentos). Os mais comuns são contactos de concursos de ajuda alimentar e nomeações para comités.
 - Muitas marcas são falsas: vitelos «born on», a ilha de Jan Mayen, variedades de maçã, vinhas e empresas com nome de pessoa.
-- **Ressalva:** nos 127.423 não se encontrou nada, mas a procura não vê nomes fora da lista, nem os que o reconhecimento estragou.
-- **O que escapa:** numa amostra ao acaso de 300 desses atos, viram-se todas as sequências de duas palavras com maiúscula, fora das assinaturas. Três atos trazem nomes, de pessoas em funções (um conselheiro de embaixada, um diretor-geral e um vereador), e em nenhum se viram dados de um particular. Com 300 atos, a verdadeira proporção pode ir até cerca de 1 % (95 % de confiança), ou seja, até uns 1.300 atos.
+- **Correção (23/12):** esta primeira procura não chega. Deixou passar nomeações em que o nome vem sem «Senhor» antes, e nomes de particulares, como o de um queixoso. Uma amostra de 300 atos não o mostrou.
+- **Segunda procura, só nos 68.513 em português com texto e sem marcas:** iniciais com apelido, nome seguido de apelido em maiúsculas, títulos de nomeação e de sanções, pares de palavras com maiúscula raros no conjunto e processos em tribunal citados. Saíram mais 3.579 atos, muitos por falso alarme (terras, empresas, variedades). Gravaram-se os 64.926 que ficaram, e estão retidos 7.904 no total.
+- **O que escapa agora:** em 1.000 atos ao acaso, antes de tirar os que citam processos, viu-se um particular, num acórdão citado pelo apelido. Os 63 atos desse tipo saíram depois. Com um caso em 1.000, a verdadeira proporção podia ir até cerca de 0,6 % (95 % de confiança). O resto dos nomes vistos era de políticos e de quem assina.
+- **Por fazer:** a segunda procura não se repetiu nos 59.695 atos sem português. Neles, a ausência de marcas não chega para publicar.
