@@ -100,7 +100,7 @@ Nota curricular
 
 Nome: Clara Raquel Teixeira Pereira.
 
-Data de nascimento: 10 de fevereiro de 1965.
+Data de nascimento: [data].
 
 Formação académica:
 

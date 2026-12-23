@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:553666:por
 title: Portaria n.º 906/2000
 short_title: null
-summary: Transmite a Manuel Maria Sá Coutinho de Lencastre a zona de caça turística da Herdade dos Almeidas e outras, situada
-  nas freguesias de Nossa Senhora das Neves, São Matias e Santa Maria da Feira, município de Beja
+summary: Transmite a [nome] a zona de caça turística da Herdade dos Almeidas e outras, situada nas freguesias de Nossa Senhora
+  das Neves, São Matias e Santa Maria da Feira, município de Beja
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -122,7 +122,7 @@ de 29 de Setembro
 
 Pela [Portaria n.º 346-B/97](https://diariodarepublica.pt/dr/detalhe/portaria/346-b-1997-492459), de 22 de Maio, foi renovada até 22 de Maio de 2003, com uma área de 1429,5355 ha, a zona de caça turística da Herdade dos Almeidas e outras (processo n.º 486-DGF), situada nas freguesias de Nossa Senhora das Neves, São Matias e Santa Maria da Feira, município de Beja, concessionada à Casa Agrícola do Monte dos Arramadões, Lda.
 
-Vem agora Manuel Maria Sá Coutinho de Lencastre requerer a transmissão da concessão da zona de caça atrás citada.
+Vem agora [nome] requerer a transmissão da concessão da zona de caça atrás citada.
 
 Assim:
 
@@ -130,7 +130,7 @@ Com fundamento no disposto nos artigos 20.º da [Lei n.º 30/86](https://diariod
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é transmitida a Manuel Maria Sá Coutinho de Lencastre, empresário em nome individual, com o n.º 808816888 e domicílio na Quinta dos Almeidas, apartado 422, Beja, a zona de caça turística da Herdade dos Almeidas e outras, processo n.º 486-DGF, situada nas freguesias de Nossa Senhora das Neves, São Matias e Santa Maria da Feira, município de Beja.
+1.º Pela presente portaria é transmitida a [nome], empresário em nome individual, com o n.º 808816888 e domicílio na [morada], a zona de caça turística da Herdade dos Almeidas e outras, processo n.º 486-DGF, situada nas freguesias de Nossa Senhora das Neves, São Matias e Santa Maria da Feira, município de Beja.
 
 2.º A presente transmissão de concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado ao cumprimento do plano de aproveitamento turístico em vigor e à realização das beneficiações necessárias no pavilhão de caça.
 

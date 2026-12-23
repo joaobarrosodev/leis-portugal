@@ -119,7 +119,7 @@ Dados Pessoais:
 
 Nome: Tiago de Oliveira Lima Monteiro Portugal;
 
-Data de Nascimento: 24 de fevereiro de 1980.
+Data de Nascimento: [data].
 
 Habilitações Literárias:
 

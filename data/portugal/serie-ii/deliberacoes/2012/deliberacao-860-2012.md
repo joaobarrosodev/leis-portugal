@@ -129,7 +129,7 @@ Súmula Curricular
 
 Nome: Teresa Maria Cardoso Pinto
 
-Data de nascimento: 14 de fevereiro de 1960.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

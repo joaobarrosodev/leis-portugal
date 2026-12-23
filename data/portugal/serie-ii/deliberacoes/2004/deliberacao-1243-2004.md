@@ -100,7 +100,7 @@ Determina-se o seguinte, ao abrigo das disposições conjugadas dos artigos 20.�
 
 Nota biográfica
 
-José Manuel Seabra Benzinho da Silva, nascido a 1 de Março de 1956 no concelho do Pombal, casado, residente em Leiria, é licenciado em Economia pela Faculdade de Economia da Universidade de Coimbra e mestre em Finanças pela Universidade Portucalense. Obteve a Suficiencia Investigadora outorgada pelo Departamento de Administración y Economia de Empresa da Universidade de Salamanca, no âmbito do programa de doutoramento em Nuevas Tendencias en Dirección de Empresas.
+José Manuel Seabra Benzinho da Silva, nascido a [data] no concelho do Pombal, casado, residente em Leiria, é licenciado em Economia pela Faculdade de Economia da Universidade de Coimbra e mestre em Finanças pela Universidade Portucalense. Obteve a Suficiencia Investigadora outorgada pelo Departamento de Administración y Economia de Empresa da Universidade de Salamanca, no âmbito do programa de doutoramento em Nuevas Tendencias en Dirección de Empresas.
 
 Iniciou a sua actividade em 1979, tendo exercido várias funções na gestão de diversas empresas, com particular incidência na área financeira e de elaboração de projectos de investimentos.
 

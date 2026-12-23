@@ -123,7 +123,7 @@ Presidência do Conselho de Ministros, 4 de maio de 2017. - O Primeiro-Ministro,
 
 1 - Dados pessoais:
 
-Data de nascimento: 25 de abril de 1965.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 
@@ -161,7 +161,7 @@ II - Nota curricular de Mariana Janelas Rodrigues Pereira Serra de Oliveira
 
 1 - Dados pessoais:
 
-Data de nascimento: 26 de fevereiro de 1982.
+Data de nascimento: [data].
 
 Nacionalidade: portuguesa.
 

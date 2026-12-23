@@ -127,9 +127,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Mata do Duque», sito na freguesia de Santo Estêvão, concelho de Benavente, com uma área de 91,60 ha, e «Herdade do Monte Branco» e «Herdade da Mata do Duque», sitos na freguesia de Canha, concelho do Montijo, com uma área de 957,75 ha, perfazendo uma área de 1049,35 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 20 anos, a Jaime Maria José Caetano Arnaldo António Pedro Paulo Luís Rafael Alvares Pereira de Melo, entidade equiparada a pessoa colectiva com o n.º 810354420, com sede na Rua do 1.º de Dezembro, 101, 2.º, direito, Lisboa, a zona de caça turística da Mata do Duque (processo n.º 691 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 20 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número], com sede na [morada], a zona de caça turística da Mata do Duque (processo n.º 691 da Direcção-Geral das Florestas).
 
-3.º Jaime Maria José Caetano Arnaldo António Pedro Paulo Luís Rafael Alvares Pereira de Melo, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

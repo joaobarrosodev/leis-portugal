@@ -117,7 +117,7 @@ Dados Pessoais:
 
 Nome: Hugo Moreiras Marques Lourenço
 
-Data de nascimento: 07 de junho de 1961
+Data de nascimento: [data]
 
 Naturalidade: Venteira - Amadora
 
@@ -171,7 +171,7 @@ Nota curricular de Victor João de Vasconcelos Raposo Ribeiro Calvete
 
 Nome: Victor João de Vasconcelos Raposo Ribeiro Calvete
 
-Nascimento: 25 de outubro de 1960.
+Nascimento: [data].
 
 Habilitações académicas: Doutorando em Direito (Ciências Jurídico-Económicas), Mestre em Integração Europeia, e Licenciado em Direito (Ciências Jurídicas) - sempre pela Faculdade de Direito da Universidade de Coimbra.
 

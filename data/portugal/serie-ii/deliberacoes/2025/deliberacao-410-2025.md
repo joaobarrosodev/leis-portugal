@@ -94,7 +94,7 @@ A presente deliberação produz efeitos a 01 de dezembro de 2024, inclusive.
 
 Nota Curricular
 
-João Alexandre Lopes de Oliveira, nascido a 24 de dezembro de 1976, em Lisboa, licenciado em Psicologia Social e das organizações pelo ISPA: Instituto Superior de Psicologia Aplicada e pós-graduado em Sistemas e Tecnologias de Informação para as Organizações pelo ISEG - Instituto Superior de Economia e Gestão.
+João Alexandre Lopes de Oliveira, nascido a [data], em Lisboa, licenciado em Psicologia Social e das organizações pelo ISPA: Instituto Superior de Psicologia Aplicada e pós-graduado em Sistemas e Tecnologias de Informação para as Organizações pelo ISEG - Instituto Superior de Economia e Gestão.
 
 Possui formação em gestão de projetos, reengenharia e gestão de processos, análise e conceção de sistemas, metodologia Agile e Scrum Master.
 

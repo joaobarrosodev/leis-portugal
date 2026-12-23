@@ -133,7 +133,7 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 Curriculum vitae
 
-João Manuel da Costa Delgado, nascido a 2 de Março de 1951, na Lourinhã, portador do bilhete de identidade n.º 1270906, emitido pelo Arquivo de Identificação de Lisboa em 17 de Outubro de 1994, casado, residente na Quinta Maria Gil, 2530-249 Lourinhã, professor do quadro de nomeação definitiva da Escola EB 2, 3 Dr. João das Regras, Lourinhã.
+João Manuel da Costa Delgado, nascido a [data], na Lourinhã, portador do bilhete de identidade n.º [número], emitido pelo Arquivo de Identificação de Lisboa em 17 de Outubro de 1994, casado, residente na [morada], professor do quadro de nomeação definitiva da Escola EB 2, 3 Dr. João das Regras, Lourinhã.
 
 Formação académica:
 

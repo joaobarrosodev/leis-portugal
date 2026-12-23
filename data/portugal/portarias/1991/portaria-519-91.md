@@ -139,9 +139,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Alimentação, o seguint
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade das Cortes» e outras, sitos na freguesia e concelho de Alvito, com uma área de 603,1750 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 15 anos, a João Pedro Fernandes Capas e Sousa, entidade equiparada a pessoa colectiva, com o n.º 809730596, residente na Quinta de São José, Vila Alva, Cuba, a zona de caça turística da Herdade das Cortes (processo n.º 583 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 15 anos, a [nome], entidade equiparada a pessoa colectiva, com o n.º [número], residente na [morada], a zona de caça turística da Herdade das Cortes (processo n.º 583 da Direcção-Geral das Florestas).
 
-3.º João Pedro Fernandes Capas e Sousa, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegético e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

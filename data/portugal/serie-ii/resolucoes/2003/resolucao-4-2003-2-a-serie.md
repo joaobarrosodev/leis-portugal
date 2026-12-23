@@ -151,7 +151,7 @@ Nome: José Carlos Guedes de Almeida Rodrigues da Costa.
 
 Nascimento: 9 de Julho de 1947, Lourenço Marques, Moçambique.
 
-Residência: Rua de Luís Manuel de Noronha, 10, 3.º, direito, Miraflores, 1495-140 Algés.
+Residência: [morada].
 
 Licenciado em Engenharia Electrotécnica pelo Instituto Superior Técnico, da UTL.
 

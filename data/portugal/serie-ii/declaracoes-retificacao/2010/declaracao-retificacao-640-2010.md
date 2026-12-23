@@ -88,7 +88,7 @@ Processo n.º 52/10.5TJPRT
 
 Insolvente: António Aurélio Rodrigues dos Santos.
 
-Por ter saído com inexactidão o anúncio n.º 1745/2010, publicado no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, rectifica-se onde se lê «número de identificação fiscal 155870599» deve ler-se «número de identificação fiscal 108587533».
+Por ter saído com inexactidão o anúncio n.º 1745/2010, publicado no Diário da República, 2.ª série, n.º 36, de 22 de Fevereiro de 2010, rectifica-se onde se lê «número de identificação fiscal [número]» deve ler-se «número de identificação fiscal [número]».
 
 19 de Março de 2010. - A Juíza de Direito, Benedita Assunção. - A Escrivã Auxiliar, Paula Almeida.
 

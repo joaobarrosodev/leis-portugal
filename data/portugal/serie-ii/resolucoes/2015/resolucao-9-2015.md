@@ -157,7 +157,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo III ao [De
 
 ## ANEXO — Notas curriculares
 
-Margarida Fernanda Coelho Murta Rebelo da Silveira, casada, nacionalidade Portuguesa, natural de Lisboa, data de nascimento 25.02.1962, residente em Beja, Cartão do Cidadão n.º 120283263.
+Margarida Fernanda Coelho Murta Rebelo da Silveira, casada, nacionalidade Portuguesa, natural de Lisboa, data de nascimento [data], residente em Beja, Cartão do Cidadão n.º [número].
 
 Atividade Profissional - Técnica Superior, Advogada, Administradora Hospitalar.
 
@@ -197,7 +197,7 @@ Experiência Profissional no setor privado
 
 1991/1995 - Advogada.
 
-José Gaspar Monteiro Rodrigues, casado, nacionalidade Portuguesa, natural da Guarda, residente em Beja, Cartão do Cidadão n.º 01464072, Advogado, Gestor de Empresas, Gestor de Serviços de Saúde.
+José Gaspar Monteiro Rodrigues, casado, nacionalidade Portuguesa, natural da Guarda, residente em Beja, Cartão do Cidadão n.º [número], Advogado, Gestor de Empresas, Gestor de Serviços de Saúde.
 
 Habilitações Académicas e Profissionais
 
@@ -235,7 +235,7 @@ Notas relevantes do Mandato
 
 Elaboração do Perfil de Saúde; Projetos de Integração de Cuidados de Saúde (Diabetes e Feridas); Programas para a Saúde e Bem-estar na Comunidade; Informatização de todas as Extensões de Saúde; Certificação de Qualidade de vários Serviços.
 
-Jorge Ângelo Ramos dos Santos nasceu em 20 de dezembro de 1953 na Freguesia de Campanhã, Concelho de Distrito do Porto, Cartão do Cidadão n.º 02988139.
+Jorge Ângelo Ramos dos Santos nasceu em [data] na Freguesia de Campanhã, Concelho de Distrito do Porto, Cartão do Cidadão n.º [número].
 
 Ensino Primário, Secundário e Curso Complementar dos Liceus - Colégio Almeida Garrett, na cidade do Porto.
 
@@ -259,7 +259,7 @@ No âmbito da formação pós-graduada frequentou inúmeras ações de formaçã
 
 Foi Tutor da disciplina de Clínica Geral na Faculdade de Ciências Médicas da Universidade Nova de Lisboa.
 
-Emília de Jesus Antunes Ferreira Duro, nacionalidade Portuguesa, natural de Moçambique, residente em Beja, cartão de cidadão nº 10412210.
+Emília de Jesus Antunes Ferreira Duro, nacionalidade Portuguesa, natural de Moçambique, residente em Beja, cartão de cidadão nº [número].
 
 Licenciatura em Medicina pela Faculdade de Medicina de Lisboa - 1985.
 
@@ -291,7 +291,7 @@ Vogal do Conselho Distrital da Ordem dos Médicos de Beja de 2011 a 2013.
 
 Elaboração do Perfil de Saúde, Projetos de Integração da Doença (Diabetes e Feridas),Certificação da qualidade de serviços; Reforço da Cirurgia do ambulatório.
 
-João Francisco Torrado Guerreiro, casado, nacionalidade Portuguesa, natural de Lisboa, residente em Moura, Cartão do Cidadão n.º 05548218.
+João Francisco Torrado Guerreiro, casado, nacionalidade Portuguesa, natural de Lisboa, residente em Moura, Cartão do Cidadão n.º [número].
 
 Atividade Profissional
 

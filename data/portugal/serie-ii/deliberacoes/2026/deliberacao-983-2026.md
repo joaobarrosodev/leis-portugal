@@ -116,7 +116,7 @@ Nota Curricular
 
 Nome: Neila Amade Karimo
 
-Data de nascimento: 26/01/1976
+Data de nascimento: [data]
 
 Formação académica:
 

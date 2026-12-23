@@ -130,7 +130,7 @@ Nota curricular
 
 Lucina Fernandes Carvalho.
 
-Nascida em 5 de março de 1983, em São Domingos de Benfica, Lisboa.
+Nascida em [data], em São Domingos de Benfica, Lisboa.
 
 Habilitações académicas:
 

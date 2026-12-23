@@ -104,7 +104,7 @@ validation:
 
 Jorge José Lopes Zacarias;
 
-Data de nascimento: 09 de outubro de 1962.
+Data de nascimento: [data].
 
 Licenciatura em Serviço Social (Plano de Estudos de Licenciatura de 5 anos) - Instituto Superior de Serviço Social de Coimbra;
 

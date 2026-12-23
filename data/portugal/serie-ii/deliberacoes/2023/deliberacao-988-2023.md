@@ -275,7 +275,7 @@ Nota curricular de Margarida Alexandra Themudo da Silva Santos Pinto Lopes
 
 I - Dados pessoais
 
-Nome - Margarida Alexandra Themudo da Silva Santos Pinto Lopes; Data de nascimento - 20 de agosto de 1969.
+Nome - Margarida Alexandra Themudo da Silva Santos Pinto Lopes; Data de nascimento - [data].
 
 II - Habilitações académicas
 
@@ -323,7 +323,7 @@ Nota curricular de Ana Isabel dos Santos Correia Alves
 
 I - Dados pessoais
 
-Nome: Ana Isabel dos Santos Correia Alves; Data de nascimento: 14 de junho de 1969.
+Nome: Ana Isabel dos Santos Correia Alves; Data de nascimento: [data].
 
 II - Habilitações académicas
 
@@ -351,7 +351,7 @@ Nota curricular de Maria José de Carvalho Caçador Vivo
 
 I - Dados pessoais
 
-Nome: Maria José de Carvalho Caçador Vivo; Data de nascimento: 11 de março de 1972.
+Nome: Maria José de Carvalho Caçador Vivo; Data de nascimento: [data].
 
 II - Habilitações académicas
 
@@ -383,7 +383,7 @@ I - Dados Pessoais
 
 Nome: Ana Cristina Lucas Prudêncio;
 
-Data de nascimento: 23 de junho de 1973.
+Data de nascimento: [data].
 
 II - Habilitações académicas
 
@@ -411,7 +411,7 @@ I - Dados pessoais
 
 Nome: Teresa Maria Dionísio Tomé;
 
-Data de nascimento: 28 de junho de 1968.
+Data de nascimento: [data].
 
 II - Habilitações académicas
 
@@ -443,7 +443,7 @@ I - Dados pessoais
 
 Nome: Isabel Maria Rufino Gaspar;
 
-Data de nascimento: 18 de abril de 1973.
+Data de nascimento: [data].
 
 II - Habilitações académicas
 
@@ -477,7 +477,7 @@ Nota curricular de Francisco Jorge Samúdio Gomes Ramires
 
 I - Dados pessoais
 
-Nome: Francisco Jorge Samúdio Gomes Ramires; Data de nascimento: 17 de abril de 1968.
+Nome: Francisco Jorge Samúdio Gomes Ramires; Data de nascimento: [data].
 
 II - Habilitações académicas
 
@@ -513,7 +513,7 @@ I - Dados pessoais
 
 Nome: Sílvia Maria dos Santos Beato;
 
-Data de nascimento: 16 de novembro de 1969.
+Data de nascimento: [data].
 
 II - Habilitações académicas
 
@@ -535,7 +535,7 @@ I - Dados pessoais
 
 Nome - José Manuel Agostinho Neves;
 
-Data de nascimento - 2 de janeiro de 1967.
+Data de nascimento - [data].
 
 II - Habilitações académicas
 
@@ -567,7 +567,7 @@ I - Dados pessoais
 
 Nome: Cármen Sofia Vieira Lopes;
 
-Data de nascimento: 1 de junho de 1972.
+Data de nascimento: [data].
 
 II - Habilitações académicas
 
@@ -599,7 +599,7 @@ Nota curricular de Maria do Rosário Gama Martins dos Santos de Sousa Sequeira
 
 I - Dados pessoais
 
-Nome: Maria do Rosário Gama Martins dos Santos de Sousa Sequeira; Data de nascimento: 26 de outubro de 1965.
+Nome: Maria do Rosário Gama Martins dos Santos de Sousa Sequeira; Data de nascimento: [data].
 
 II - Habilitações académicas
 
@@ -629,7 +629,7 @@ Nota curricular de Henrique Alberto Martins Figueiredo
 
 I - Dados pessoais
 
-Nome: Henrique Alberto Martins Figueiredo; Data de nascimento: 10 de abril de 1969.
+Nome: Henrique Alberto Martins Figueiredo; Data de nascimento: [data].
 
 II - Habilitações académicas
 

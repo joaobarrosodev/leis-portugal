@@ -89,7 +89,7 @@ Acordam no Tribunal Constitucional:
 
 I — A questão
 
-I — Ao tribunal judicial da Comarca de Lagos foi remetido pelo Departamento de Taxas da Radiotelevisão Portuguesa, E. P., um auto de notícia, no qual se imputava a A., residente na Rua …, em Lagos, por falta de legalização de um televisor, a prática de uma infracção ao disposto nos artigos 3.° e 12.° do Decreto-Lei n.° 401/79, de 21 de Setembro, e no artigo 4.° da Portaria n.° 26-N1/80, de 9 de Janeiro, punida com a multa de 5000$, nos termos do artigo 21.° daquele diploma, acrescendo ainda a quantia de 19 902$ referente a cinco anos de taxas e sobretaxas em atraso, caso não provasse haver a aquisição ou início da posse do televisor ocorrido há menos tempo.
+I — Ao tribunal judicial da Comarca de Lagos foi remetido pelo Departamento de Taxas da Radiotelevisão Portuguesa, E. P., um auto de notícia, no qual se imputava a A., residente na [morada], por falta de legalização de um televisor, a prática de uma infracção ao disposto nos artigos 3.° e 12.° do Decreto-Lei n.° 401/79, de 21 de Setembro, e no artigo 4.° da Portaria n.° 26-N1/80, de 9 de Janeiro, punida com a multa de 5000$, nos termos do artigo 21.° daquele diploma, acrescendo ainda a quantia de 19 902$ referente a cinco anos de taxas e sobretaxas em atraso, caso não provasse haver a aquisição ou início da posse do televisor ocorrido há menos tempo.
 
 Submetida a julgamento em processo de transgressão, decidiu-se não conhecer de mérito, por ausência de jurisdição, tecendo-se como suporte deste entendimento, além de outras as seguintes considerações:
 

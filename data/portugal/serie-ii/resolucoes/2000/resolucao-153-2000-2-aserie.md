@@ -112,7 +112,7 @@ Dados pessoais
 
 Nome - Alzira da Encarnação das Neves Cabrita.
 
-Data de nascimento - 19 de Fevereiro de 1950.
+Data de nascimento - [data].
 
 Naturalidade - Moçambique.
 

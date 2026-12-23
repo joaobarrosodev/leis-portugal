@@ -107,7 +107,7 @@ I - Elementos de identificação:
 
 Nome: Olga de Almeida Gonçalves.
 
-Data de Nascimento: 28 de setembro de 1967.
+Data de Nascimento: [data].
 
 II - Formação académica:
 

@@ -121,7 +121,7 @@ I - Dados pessoais
 
 Nome: José Vítor Rebelo do Nascimento
 
-Data de nascimento: 21 Dezembro de 1955
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

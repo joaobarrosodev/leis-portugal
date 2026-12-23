@@ -155,7 +155,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Hélder Manuel Matias Roque, nascido a 15 de outubro de 1955, em Portimão.
+Hélder Manuel Matias Roque, nascido a [data], em Portimão.
 
 Registo Académico: Licenciado em Medicina pela Faculdade de Medicina da Universidade de Coimbra, em 1981; Consultor da Carreira Médica de Medicina Geral e Familiar com o grau obtido em 1995; Pós-Graduado em Medicina do Desporto pela Faculdade de Medicina da Universidade de Coimbra, em 2000; Competência em Gestão de Serviços de Saúde concedida pela Ordem dos Médicos, em 2003.
 
@@ -165,7 +165,7 @@ Presidente da Direção do Centro de Saúde de Leiria Dr. Gorjão Henriques, de 
 
 Outras Atividades Relevantes: Membro do Conselho Geral do Instituto Politécnico de Leiria desde 18 de março de 2013; Membro do Conselho Superior da D. Dinis - Business School desde 31 de julho de 2012; Membro do Conselho Científico do ISLA-Leiria desde 2009; Membro do Conselho Consultivo da Escola Superior de Saúde de Leiria desde 2006; Membro Fundador em 1986 e Diretor por diversos anos do Núcleo Coordenador dos Médicos da Carreira de Clínica Geral do Distrito de Leiria; Membro de vários Júris de Concursos da Carreira Médica de Clínica Geral; Frequentou e concluiu o Programa Integrado de Gestão Hospitalar promovido pela Universidade Católica Portuguesa em 2010; Membro organizador de vários Congressos, Jornadas, Encontros e Seminários nas áreas de Clínica Geral e de Medicina Hospitalar, com apresentação de diversos trabalhos; Frequentou diversas ações de formação de natureza técnico-científicas sobre temas de Saúde e de Gestão de Serviços de Saúde.
 
-Maria Alexandra Liz Cardoso Tomás Borges, nascida a 24 de agosto de 1964, no Porto.
+Maria Alexandra Liz Cardoso Tomás Borges, nascida a [data], no Porto.
 
 Formação Académica e Profissional: Curso Segurança do Doente: da Qualidade e Segurança à Excelência Clínica, promovido pela DGS e Associação Portuguesa para o Desenvolvimento Hospitalar, 2012; Formação PADIS - Programa de Alta Direção de Instituições de Saúde na Escola de Direção e Negócios (AESE), 2011; PACES DIRECT - Programa Avançado de Gestão para Diretores Executivos dos ACES, Curso, do Instituto Nacional de Administração, IP, 2009; Ação de Formação promovida pela Joint Commission International, dirigida a membros da Gestão de Topo e do Gabinete de Gestão da Qualidade, 2004; Pós-graduada em Administração Hospitalar, pela Escola Nacional de Saúde Pública, na Universidade Nova de Lisboa, 1996-1998; Licenciatura em Engenharia Química pela Faculdade de Engenharia da Universidade do Porto, 1982-1987.
 
@@ -175,7 +175,7 @@ Outros Elementos: Apresentou diversos trabalhos em jornadas, seminários e works
 
 Integrou diversas comissões e grupos de trabalho em diferentes áreas da saúde.
 
-Licínio Oliveira de Carvalho, nascido a 25 de dezembro de 1965, na Figueira da Foz.
+Licínio Oliveira de Carvalho, nascido a [data], na Figueira da Foz.
 
 Registo Académico: Pós-graduação em Administração Hospitalar pela Escola Nacional de Saúde Pública, em 1989/1991 (quinze valores); Licenciatura em Direito pela Universidade de Coimbra em 1984/1989 (catorze valores); Aprovação na parte escolar do Curso de Mestrado em Ciências Jurídico-Políticas, na Faculdade de Direito da Universidade de Coimbra, nas cadeiras de Direito Administrativo e de Direito Constitucional.
 
@@ -195,7 +195,7 @@ Frequentou e concluiu o Programa Avançado em Gestão Empresarial Hospitalar pro
 
 Membro representante do Centro Hospitalar Leiria, EPE no Conselho Empresarial da Região de Leiria-CERL-NERLEI (2009/...); Membro da Comissão de Vencimentos do SUCH (2010/...); Vogal do Conselho Fiscal e Disciplina da Associação Portuguesa de Administradores Hospitalares (2013/...); Membro da Equipa Regional Multidisciplinar para Apoio ao Grupo Técnico do Planeamento Estratégico da Região Centro (2013/...).
 
-Maria do Carmo Pereira Marques Constante da Rocha, nascida a 2 de abril de 1951, na freguesia de Arrabal, Leiria.
+Maria do Carmo Pereira Marques Constante da Rocha, nascida a [data], na freguesia de Arrabal, Leiria.
 
 Registo Académico: Licenciatura em Medicina na Faculdade de Medicina da Universidade de Coimbra, em 1978 com a classificação final de 14 valores.
 
@@ -225,7 +225,7 @@ Frequentou formação na área da Gestão Hospitalar pela Ordem dos Médicos e C
 
 Outros Cargos e Funções: De 1971 a 1973 exerceu funções administrativas como 3.º Oficial do Quadro dos Serviços de Saúde e Assistência de Angola (Hospital de S. Paulo) onde foi Chefe do Serviço de Pessoal.
 
-Maria Emília Silva Fernandes Fael, nascida a 27 de janeiro de 1961, em Pombal.
+Maria Emília Silva Fernandes Fael, nascida a [data], em Pombal.
 
 Registo Académico: Curso Geral de Enfermagem em 1986, na Escola de Enfermagem de Leiria; Curso de Especialização em Enfermagem Médico-Cirúrgica em 1995, pela Escola Superior de Enfermagem Dr. Ângelo da Fonseca, em Coimbra.
 

@@ -111,7 +111,7 @@ I - Dados pessoais
 
 Nome: Pedro Maria Guerreiro Nuno de Abreu Peixoto
 
-Data de nascimento: 19.02.1963
+Data de nascimento: [data]
 
 II - Habilitações académicas
 

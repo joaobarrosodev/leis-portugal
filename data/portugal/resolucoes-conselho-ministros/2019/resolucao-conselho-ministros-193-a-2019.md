@@ -126,7 +126,7 @@ Dados pessoais:
 
 Nome: Maria da Conceição Alves Amaral.
 
-Data de nascimento: 20 de agosto de 1966.
+Data de nascimento: [data].
 
 Habilitações académicas:
 

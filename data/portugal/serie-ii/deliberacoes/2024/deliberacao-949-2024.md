@@ -127,7 +127,7 @@ Nota curricular
 
 1 - Dados biográficos:
 
-Nome: Ana Maria Duarte Serejo; Data de nascimento: 16 de abril de 1967;
+Nome: Ana Maria Duarte Serejo; Data de nascimento: [data];
 
 2 - Habilitações literárias:
 

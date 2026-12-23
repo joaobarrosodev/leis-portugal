@@ -127,7 +127,7 @@ Nota Curricular
 
 1 - Dados biográficos:
 
-Nome: Ana Sofia Rodrigues Vaz; Data de nascimento: 16/06/1986; Naturalidade: Coimbra.
+Nome: Ana Sofia Rodrigues Vaz; Data de nascimento: [data]; Naturalidade: Coimbra.
 
 2 - Habilitações literárias:
 

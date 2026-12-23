@@ -126,7 +126,7 @@ Nota curricular
 
 1 - Dados biográficos:
 
-Nome: Carla Maria Velado dos Santos, natural de Ílhavo (S. Salvador); Data de nascimento: 04-09-1971.
+Nome: Carla Maria Velado dos Santos, natural de Ílhavo (S. Salvador); Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

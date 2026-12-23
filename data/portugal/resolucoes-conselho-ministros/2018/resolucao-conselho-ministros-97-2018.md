@@ -142,7 +142,7 @@ Presidência do Conselho de Ministros, 12 de julho de 2018. - Pelo Primeiro-Mini
 
 ## ANEXO — Notas curriculares
 
-Margarida Sizenando Pais Ribeiro da Cunha, nascida a 16.06.1954.
+Margarida Sizenando Pais Ribeiro da Cunha, nascida a [data].
 
 Licenciatura em Medicina pela Faculdade de Medicina da Universidade do Porto.
 
@@ -178,7 +178,7 @@ Curso de Mestrado em Gestão e Avaliação de Tecnologias em Saúde da Escola Su
 
 Curso de Mestrado em Arquitectura Hospitalaria - CEU - Universidade San Pablo Madrid.
 
-António João Teixeira Paredes, Data de Nascimento: 4 de junho de 1964, Naturalidade: Buarcos, Figueira da Foz, Estado Civil: Casado.
+António João Teixeira Paredes, Data de Nascimento: [data], Naturalidade: Buarcos, Figueira da Foz, Estado Civil: Casado.
 
 Habilitações Académicas e Profissionais:
 
@@ -220,7 +220,7 @@ Formador e palestrante, com várias comunicações em congressos, seminários, e
 
 Membro de diversos grupos de trabalho na área das ciências sociais; desenvolvimento de estudos epidemiológicos; execução de projetos no âmbito dos programas do Fundo Social Europeu; responsável pela criação de centros comunitários para grupos sociais de risco.
 
-Luis Filipe Picoa Pratas, Data de nascimento: 23-07-1965, Nacionalidade: Portuguesa, Estado Civil: casado.
+Luis Filipe Picoa Pratas, Data de nascimento: [data], Nacionalidade: Portuguesa, Estado Civil: casado.
 
 Habilitações Académicas e Profissionais:
 

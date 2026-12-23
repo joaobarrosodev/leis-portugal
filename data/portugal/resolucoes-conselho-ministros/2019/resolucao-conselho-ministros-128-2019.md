@@ -138,7 +138,7 @@ Presidência do Conselho de Ministros, 25 de julho de 2019. - Pelo Primeiro-Mini
 
 Ana Rita Ribeiro de Almeida Castanheira
 
-Nascida a 31 de dezembro de 1975
+Nascida a [data]
 
 Natural de Coimbra
 
@@ -176,7 +176,7 @@ Curso de Gestão da Qualidade ISO 9001 e Acreditação OECI, Centro de Formaçã
 
 Participação/coordenação Projetos e Grupos de Trabalho (Acreditação OECI, Gestão do Risco Clínico, Implementação dos Sistemas de Informação Sonho v2 e SClinico)
 
-Paula Cristina Gonçalves Vaz Marques Ribeiro, nascida a 1 de maio de 1972, natural de Malange, Angola
+Paula Cristina Gonçalves Vaz Marques Ribeiro, nascida a [data], natural de Malange, Angola
 
 Formação Académica:
 
@@ -220,7 +220,7 @@ Publicação de artigos científicos, realização de palestras, moderação de 
 
 Fernando Alberto Alves
 
-Local e data de nascimento - Edral - Vinhais - Bragança, em 27/11/1956
+Local e data de nascimento - Edral - Vinhais - Bragança, em [data]
 
 Habilitações académicas:
 
@@ -250,7 +250,7 @@ Professor do Ensino Secundário, da disciplina de Matemática, entre 1981 e 1987
 
 Elsa Rocha de Sousa Justino, natural de Cascais, é doutorada em Serviço Social pela Universidade Católica Portuguesa, sendo Mestre e Licenciada na mesma área. Da experiência profissional destacam-se os cargos exercidos em comissão de serviço como Vice-Presidente do Fundo de Apoio ao Estudante (Ministério da Educação), Subdiretora-Geral da Direção-Geral do Ensino Superior (Ministério da Ciência, Tecnologia e Ensino Superior) e Chefe do Gabinete do Secretário de Estado do Emprego e Formação Profissional (Ministério do Trabalho e da Solidariedade Social). De 2008 a 2019 foi Administradora da Universidade de Trás-os-Montes e Alto Douro e dos Serviços de Ação Social. É Professora Auxiliar Convidada do Departamento de Economia, Sociologia e Gestão da Universidade de Trás-os-Montes e Alto Douro (UTAD). No âmbito da atividade científica é Investigadora Integrada do Centro de Avaliação e Políticas Públicas (CAPP) da Universidade de Lisboa, participando regularmente na elaboração de estudos, comunicações e artigos científicos.
 
-Júlio Manuel Pires de Azevedo, natural de Vilarinho de Samardã, Vila Real, nascido em 26 de dezembro de 1966, casado, residente em Vilarinho de Samardã.
+Júlio Manuel Pires de Azevedo, natural de Vilarinho de Samardã, Vila Real, nascido em [data], casado, residente em Vilarinho de Samardã.
 
 Habilitações académicas: Licenciado em Enfermagem, com o Curso de Estudos Superiores Especializados em Enfermagem de Saúde Mental e Psiquiátrica, em julho de 1999, pela Escola Superior de Enfermagem D. Ana Guedes, Porto.
 

@@ -111,7 +111,7 @@ Dados pessoais:
 
 Nome: Patrícia Carla Marques Gomes da Silva
 
-Data de nascimento: 11 de fevereiro de 1972
+Data de nascimento: [data]
 
 Formação académica:
 

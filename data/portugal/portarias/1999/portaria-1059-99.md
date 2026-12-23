@@ -126,7 +126,7 @@ validation:
 
 de 6 de Dezembro
 
-Pela [Portaria n.º 351/97](https://diariodarepublica.pt/dr/detalhe/portaria/351-1997-347504), de 26 de Maio, foi concessionada a Jacinto Manuel de Brito, entidade equiparada a pessoa colectiva com o n.º 803941846, a zona de caça turística de Monte Novo e anexas (processo n.º 1229-DGF), situada na freguesia e município de Ourique, com uma área de 1513,5875 ha, válida até 15 de Julho de 2000.
+Pela [Portaria n.º 351/97](https://diariodarepublica.pt/dr/detalhe/portaria/351-1997-347504), de 26 de Maio, foi concessionada a [nome], entidade equiparada a pessoa colectiva com o n.º [número], a zona de caça turística de Monte Novo e anexas (processo n.º 1229-DGF), situada na freguesia e município de Ourique, com uma área de 1513,5875 ha, válida até 15 de Julho de 2000.
 
 A concessionária requereu agora a anexação de quatro prédios rústicos à referida zona de caça, com a área de 327,0750 ha.
 

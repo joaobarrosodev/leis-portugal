@@ -129,7 +129,7 @@ Dados pessoais:
 
 Nome: Sara Regina Fernandes Costa.
 
-Data de nascimento: 4 de novembro de 1983.
+Data de nascimento: [data].
 
 Habilitações académicas e profissionais:
 

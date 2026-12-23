@@ -125,7 +125,7 @@ Presidência do Conselho de Ministros, 19 de abril de 2018. - O Primeiro-Ministr
 
 ## ANEXO — Notas curriculares
 
-Francisco Ventura Ramos, nascido em Lisboa, a 3 de dezembro de 1956.
+Francisco Ventura Ramos, nascido em Lisboa, a [data].
 
 Licenciado em Economia, Instituto Superior de Ciências do Trabalho e da Empresa, em 1978. Diplomado em Administração Hospitalar, Escola Nacional de Saúde Pública, em 1981.
 
@@ -155,7 +155,7 @@ Entre 1981 e 1997, consultor de organizações internacionais como a Organizaç�
 
 Grande Oficial da Ordem do Infante D. Henrique em janeiro de 2006.
 
-João Manuel Lopes de Oliveira, nascido em Lisboa, a 20 de janeiro de 1955.
+João Manuel Lopes de Oliveira, nascido em Lisboa, a [data].
 
 Licenciado pela Faculdade de Medicina de Lisboa (1978). Curso de Alta Direção em Gestão de Unidades de Saúde, ISCSP (2014).
 
@@ -175,7 +175,7 @@ Membro: Comissão de Avaliação de Medicamentos, INFARMED (1996-presente); Comi
 
 Medalha de Serviços Distintos, Ministério da Saúde, Grau Ouro (2014).
 
-Sandra Cristina Gomes Gaspar, nascida a 2 de setembro de 1972, casada, dois filhos.
+Sandra Cristina Gomes Gaspar, nascida a [data], casada, dois filhos.
 
 Formação académica e profissional - licenciada em Organização e Gestão de Empresas, Universidade Moderna de Lisboa, em 2001. Especialização em Administração Hospitalar, ENSP-UNL, em 2003. Pós-graduada em Gestão da Saúde, ENSP-UNL, em 2008. Bacharelato em Enfermagem, Escola Superior de Enfermagem de Artur Ravara, em 1993.
 
@@ -193,7 +193,7 @@ Participação em grupos de trabalho - auditoria conjunta aos fatores de desvio 
 
 Louvores - louvor do Secretário de Estado Adjunto e da Saúde, Francisco Ventura Ramos (louvor n.º 1128/2009, de 2 de novembro). Louvor do Secretário de Estado Adjunto e da Saúde, Manuel Francisco Pizarro Sampaio e Castro (louvor n.º 1130/2011, de 4 de julho).
 
-Júlio Paulo Candeias Pedro, nascido em 7 de julho de 1969.
+Júlio Paulo Candeias Pedro, nascido em [data].
 
 Formação académica e profissional:
 
@@ -239,7 +239,7 @@ Integrou e coordenou o grupo de trabalho criado pelo despacho conjunto n.º 1105
 
 Colaborou com a Comissão para a Reavaliação da Rede Nacional de Emergência e Urgência, criada pelo despacho n.º 13377/2011, de 23 de setembro.
 
-Maria Teresa Fernandes de Jesus de Sousa Carneiro, natural de Lisboa, nascida a 13 de julho de 1960, filha de José Gonçalves de Jesus e de Albertina de Barros Fernandes.
+Maria Teresa Fernandes de Jesus de Sousa Carneiro, natural de Lisboa, nascida a [data], filha de José Gonçalves de Jesus e de Albertina de Barros Fernandes.
 
 Licenciada em Enfermagem. Licenciada em Direito pela Faculdade de Direito da Universidade de Lisboa (2003-2009). Pós-graduada em Direito do Trabalho (2015) e em Bioética (2017), ambas pela Faculdade de Direito da Universidade de Lisboa. Habilitada com o Curso de Especialização em Enfermagem de Reabilitação e Curso de Estudos Superiores Especializados em Administração dos Serviços de Enfermagem.
 

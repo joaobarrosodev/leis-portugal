@@ -110,7 +110,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 Nota Curricular
 
-Tiago Filipe da Silva Marques, nascido a 11 de março de 1992, em Vila Nova de Gaia.
+Tiago Filipe da Silva Marques, nascido a [data], em Vila Nova de Gaia.
 
 Habilitações Literárias:
 

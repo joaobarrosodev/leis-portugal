@@ -243,7 +243,7 @@ V – Sobre a decisão proferida pelo Tribunal da Relação de Lisboa
 
 4. Os recorridos A., B., C. e D., pronunciaram-se pelo indeferimento da reclamação apresentada, sustentando o seguinte:
 
-«A., viúva, B., C., D., solteiras, e maiores, todas residente na Travessa Silvestre Quintino Freitas, 44 B, Santa Luzia, 9050-096, Funchal, notificados da reclamação para a conferência da decisão sumária proferida pelo Exmo Senhor Juiz Cons. Relator, vem responder dizendo o seguinte:
+«A., viúva, B., C., D., solteiras, e maiores, todas residente na [morada], notificados da reclamação para a conferência da decisão sumária proferida pelo Exmo Senhor Juiz Cons. Relator, vem responder dizendo o seguinte:
 
 1.º A Douta decisão sumária encontra-se superiormente fundamentada e assenta de forma clara e precisa, nos factos provados e relevantes para a decisão de mérito da causa, não merecendo qualquer reparo e muito menos das críticas vertidas nas Alegações da Recorrente.
 

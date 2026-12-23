@@ -121,7 +121,7 @@ I - Dados Biográficos:
 
 Nome: Rui Miguel Inácio Pereira
 
-Data de nascimento: 15 de janeiro de 1985
+Data de nascimento: [data]
 
 II - Habilitações Académicas e Profissionais:
 

@@ -129,7 +129,7 @@ Súmula curricular
 
 Nome: João Paulo Ferreira Branco Canhão.
 
-Data de nascimento: 24 de outubro de 1967.
+Data de nascimento: [data].
 
 Habilitações literárias:
 

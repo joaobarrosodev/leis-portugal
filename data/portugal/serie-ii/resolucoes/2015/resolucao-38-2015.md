@@ -132,7 +132,7 @@ Dados pessoais:
 
 Nome - Georgete Marques Félix;
 
-Data de nascimento - 6 de abril de 1976;
+Data de nascimento - [data];
 
 Habilitações Académicas:
 

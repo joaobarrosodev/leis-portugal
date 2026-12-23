@@ -119,7 +119,7 @@ Dados pessoais:
 
 Nome: Ana Isabel Brás da Silva Cristão
 
-Data de nascimento: 14 de maio de 1974
+Data de nascimento: [data]
 
 Natural de: Lisboa
 

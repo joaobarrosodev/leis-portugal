@@ -3,9 +3,8 @@ schema_version: '1.0'
 id: pt:dre:537433:por
 title: Portaria n.º 710/2006
 short_title: null
-summary: Concessiona, pelo período de 10 anos, a António Manuel Pinho Silva a zona de caça turística da Herdade da Capelinha
-  e outras, englobando os prédios rústicos sitos na freguesia de Nossa Senhora da Vila, município de Montemor-o-Novo (processo
-  n.º 4378-DGRF)
+summary: Concessiona, pelo período de 10 anos, a [nome] a zona de caça turística da Herdade da Capelinha e outras, englobando
+  os prédios rústicos sitos na freguesia de Nossa Senhora da Vila, município de Montemor-o-Novo (processo n.º 4378-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Montemor-o-Novo:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 10 anos, a António Manuel Pinho Silva, com o número de identificação fiscal 218983913 e sede na Avenida do Dr. José Henriques Varela, 78, 2430 Marinha Grande, a zona de caça turística da Herdade da Capelinha e outras (processo n.º 4378-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Nossa Senhora da Vila, município de Montemor-o-Novo, com a área de 428 ha.
+1.º Pela presente portaria é concessionada, pelo período de 10 anos, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística da Herdade da Capelinha e outras (processo n.º 4378-DGRF), englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Nossa Senhora da Vila, município de Montemor-o-Novo, com a área de 428 ha.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

@@ -119,7 +119,7 @@ I - Dados pessoais:
 
 Nome: Maurício Loureiro Alexandre;
 
-Data de nascimento: 13 de outubro de 1975
+Data de nascimento: [data]
 
 II - Habilitações literárias:
 

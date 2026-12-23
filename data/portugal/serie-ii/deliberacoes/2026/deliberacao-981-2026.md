@@ -116,7 +116,7 @@ Nota curricular
 
 Nome: Vânia Daniela Mendes Freitas.
 
-Data de nascimento: 7 de maio de 1985.
+Data de nascimento: [data].
 
 Formação académica:
 

@@ -106,7 +106,7 @@ Nota curricular
 
 João Carlos Gomes Belo Farinha.
 
-Data de nascimento: 22 de outubro de 1961.
+Data de nascimento: [data].
 
 Habilitações académicas:
 

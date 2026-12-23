@@ -123,7 +123,7 @@ Nota curricular
 
 Cristina Maria Nunes da Veiga Casalinho
 
-Data de nascimento: 3 de agosto de 1968
+Data de nascimento: [data]
 
 Formação académica: licenciatura em Economia pela Faculdade de Ciências Económicas e Empresariais da Universidade Católica Portuguesa e mestrado em Gestão pelo Departamento de Gestão da Universidade Nova de Lisboa
 
@@ -139,7 +139,7 @@ Trader analista no Banco BPI
 
 António Abel Sancho Pontes Correia
 
-Data de nascimento: 26 de fevereiro de 1952
+Data de nascimento: [data]
 
 Formação académica: licenciatura em Finanças pelo Instituto Superior de Economia
 
@@ -155,7 +155,7 @@ Subdiretor-geral da Junta do Crédito Público
 
 Maria Rita Gomes Granger
 
-Data de nascimento: 8 de maio de 1961
+Data de nascimento: [data]
 
 Formação académica: licenciatura em Economia pela Universidade Nova de Lisboa
 

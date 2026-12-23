@@ -121,7 +121,7 @@ Nota curricular
 
 Nome: Dyana Raquel Pereira Reto Borges.
 
-Data de nascimento: 16 de julho de 1985.
+Data de nascimento: [data].
 
 Nacionalidade: Portuguesa.
 

@@ -126,7 +126,7 @@ Nota curricular
 
 Nome: Marta Susana Cancela Carvalho.
 
-Data de nascimento: 3 de dezembro de 1982.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

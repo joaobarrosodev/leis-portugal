@@ -146,7 +146,7 @@ Nota curricular de Joaquim José de Pina Antunes Bernardo
 
 Nome: Joaquim José de Pina Antunes Bernardo
 
-Data de nascimento: 16 de março de 1969
+Data de nascimento: [data]
 
 2 - Habilitações académicas:
 
@@ -200,7 +200,7 @@ Nota curricular de Ana Isabel do Vale Lima das Neves
 
 Nome: Ana Isabel do Vale Lima das Neves
 
-Data de nascimento: 23 de dezembro de 1978
+Data de nascimento: [data]
 
 2 - Habilitações académicas:
 
@@ -280,7 +280,7 @@ Nota curricular de Ana Cristina Jacinto da Silva
 
 Nome: Ana Cristina Jacinto da Silva
 
-Data de nascimento: 22 de outubro de 1966
+Data de nascimento: [data]
 
 2 - Habilitações académicas:
 

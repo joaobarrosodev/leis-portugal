@@ -217,7 +217,7 @@ Pierpaolo Cusati
 
 Identificação:
 
-Data de nascimento - 4 de julho de 1970;
+Data de nascimento - [data];
 
 Nacionalidade - italiana;
 
@@ -253,9 +253,9 @@ De novembro 2010 ao presente - contrato de prestação de serviço como médico 
 
 Mário Paulino Pires Moreira
 
-Local e data de nascimento - Santa Catarina (Lisboa), 12 de agosto de 1956;
+Local e data de nascimento - Santa Catarina (Lisboa), [data];
 
-Morada - Calçada da Consolação, 17-19, 7580-192 Alcácer do Sal;
+Morada - [morada];
 
 Número da Ordem dos Médicos - 24899;
 
@@ -379,7 +379,7 @@ Alguns agradecimentos:
 
 1999 - Prof. Doutor Martins e Silva, diretor da Faculdade de Medicina de Lisboa - agradecimento da sua participação nos trabalhos de campo do grupo de alunos da cadeira de Antropologia Médica; Agradecimento nominal dos alunos.
 
-Maria Cristina Soares Fiúza Branco, nascida a 18 de Fevereiro de 1971, em Ponte de Lima.
+Maria Cristina Soares Fiúza Branco, nascida a [data], em Ponte de Lima.
 
 Licenciada em Direito pela Faculdade de Direito da Universidade de Coimbra, 1989-1994.
 

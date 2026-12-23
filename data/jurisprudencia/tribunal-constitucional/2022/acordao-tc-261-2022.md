@@ -611,9 +611,9 @@ C.1. Factos provados
 
 7. Nas contas apresentadas foram registadas as seguintes receitas e despesas de campanha, correspondentes a cedências de bens a título de empréstimo, não tendo sido juntos elementos complementares respeitantes aos valores atribuídos a tais cedências:
 
-7.1. “Doador: Pedro Pinto, NIF: 203076400, designação do bem cedido: Cedência de viatura xx-xx-xx, cedência entre xx/xx e xx/xx: 29/08 a 16/10, Valor da cedência (€): 1 800,00 €”;
+7.1. “Doador: Pedro Pinto, NIF: [número], designação do bem cedido: Cedência de viatura xx-xx-xx, cedência entre xx/xx e xx/xx: 29/08 a 16/10, Valor da cedência (€): 1 800,00 €”;
 
-7.2. “Doador: Pedro Ferreira, NIF 231584407, designação do bem cedido: Cedência de viatura xx-xx-xx, cedência entre xx/xx e xx/xx: 29/08 a 16/10, Valor da cedência (€): 1800,00 €”;
+7.2. “Doador: Pedro Ferreira, NIF [número], designação do bem cedido: Cedência de viatura xx-xx-xx, cedência entre xx/xx e xx/xx: 29/08 a 16/10, Valor da cedência (€): 1800,00 €”;
 
 7.3. “Doador: Daniel, designação do bem cedido: Cedência de viatura xx-xx-xx, cedência entre xx/xx e xx/xx: 1/10 a 16/10, Valor da cedência (€): 600,00 €”;
 

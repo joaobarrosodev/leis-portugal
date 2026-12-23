@@ -118,7 +118,7 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nome: José Manuel Ribeiro Sequeira Salgueiro;
 
-Data de nascimento: 03/04/1971;
+Data de nascimento: [data];
 
 Naturalidade: Moçambique.
 
@@ -160,7 +160,7 @@ Nota curricular
 
 Nome: Nuno José de Campos Nogueira Cortez;
 
-Data de nascimento: 08/12/1968.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

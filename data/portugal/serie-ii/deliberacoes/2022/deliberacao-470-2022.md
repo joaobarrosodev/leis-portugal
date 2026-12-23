@@ -121,7 +121,7 @@ Dados Pessoais:
 
 Nome: Marisa Isabel Lameiras da Silva.
 
-Data de Nascimento: 12 de abril de 1977.
+Data de Nascimento: [data].
 
 Naturalidade: Lisboa.
 

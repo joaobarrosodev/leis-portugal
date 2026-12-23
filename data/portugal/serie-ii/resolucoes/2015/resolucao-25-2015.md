@@ -148,7 +148,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Nota curricular
 
-Luis Filipe Ferreira da Cruz Matos, nascido a 10 de maio de 1973.
+Luis Filipe Ferreira da Cruz Matos, nascido a [data].
 
 Habilitações Académicas
 

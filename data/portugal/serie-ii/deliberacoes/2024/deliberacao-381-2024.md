@@ -111,7 +111,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Maria Isabel Dias Gomes Cunha, nascida a 29 de junho de 1981, natural de S. Jorge de Arroios, Lisboa.
+Maria Isabel Dias Gomes Cunha, nascida a [data], natural de S. Jorge de Arroios, Lisboa.
 
 Habilitações Literárias:
 

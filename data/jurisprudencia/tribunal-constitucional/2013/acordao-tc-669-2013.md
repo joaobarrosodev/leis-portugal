@@ -93,7 +93,7 @@ I. Relatório
 
 «(...)
 
-O Movimento de Cidadãos - INDEPENDENTES POR FAFE - IPF, candidato às Eleições para os Órgãos das Autarquias Locais - 29 SETEMBRO 2013, representado pelo seu mandatário Parcídio Matos Summavielle Soares, portador do Bilhete de Identidade nº 1752235, passado pelos Serviços de Identificação Civil de Braga, em 11/05/2007, não se conformando com as decisões tomadas pela Assembleia de Apuramento Geral, no concelho de Fafe, das Eleições Autárquicas de 29 de setembro de 2013, vem interpor o competente Recurso Contencioso Eleitoral, bem como impugnar o teor das deliberações da Assembleia.de Apuramento Geral, juntando para o efeito as respetivas ALEGAÇÕES.
+O Movimento de Cidadãos - INDEPENDENTES POR FAFE - IPF, candidato às Eleições para os Órgãos das Autarquias Locais - 29 SETEMBRO 2013, representado pelo seu mandatário Parcídio Matos Summavielle Soares, portador do Bilhete de Identidade nº [número], passado pelos Serviços de Identificação Civil de Braga, em 11/05/2007, não se conformando com as decisões tomadas pela Assembleia de Apuramento Geral, no concelho de Fafe, das Eleições Autárquicas de 29 de setembro de 2013, vem interpor o competente Recurso Contencioso Eleitoral, bem como impugnar o teor das deliberações da Assembleia.de Apuramento Geral, juntando para o efeito as respetivas ALEGAÇÕES.
 
 VENERANDOS CONSELHEIROS:
 

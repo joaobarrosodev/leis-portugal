@@ -151,7 +151,7 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 Nome - Pedro António Martins Mendes.
 
-Data de nascimento - 6 de Maio de 1962.
+Data de nascimento - [data].
 
 Situação familiar - casado, com dois filhos.
 

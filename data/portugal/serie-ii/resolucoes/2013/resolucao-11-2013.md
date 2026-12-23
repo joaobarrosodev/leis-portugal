@@ -163,7 +163,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Fernando Manuel Marques
 
-Data de nascimento 8 de dezembro de 1955.
+Data de nascimento [data].
 
 Licenciado em Economia pelo Instituto Superior de Economia em 10 de agosto de 1978. Curso pós-graduação em Administração Hospitalar pela Escola Nacional de Saúde Pública a 28 de julho de 1981.
 
@@ -177,7 +177,7 @@ Entre 2005 e 2006, desempenhou o cargo de Diretor do Serviço de Atendimento de 
 
 Desde 2006 até esta data, tem ocupado alguns cargos dirigentes no setor associativo, exercendo, nesta altura, o cargo de Presidente da Direção da Associação Humanitária de Bombeiros Voluntários de Viana do Castelo e de Vice-Presidente da Direção do GEICE - Grupo de Estudos e Investigação das Ciências Experimentais.
 
-Augusta Maria Pires Fernandes Morgado, natural de Lisboa, nascida a 16 de Novembro de 1979
+Augusta Maria Pires Fernandes Morgado, natural de Lisboa, nascida a [data]
 
 Licenciada em Economia pela Universidade Autónoma de Lisboa
 
@@ -197,7 +197,7 @@ Membro da Ordem dos Economistas.
 
 Membro fundador e Secretária de Direção da Associação Portuguesa de Hotelaria Hospitalar, criada em 2009.
 
-Mário Fernando Soares Filipe, nascido em 27.09.1953 e de nacionalidade Portuguesa.
+Mário Fernando Soares Filipe, nascido em [data] e de nacionalidade Portuguesa.
 
 Licenciatura em Medicina pela Faculdade de Medicina da Universidade do Porto, com nota final de 12 valores, concluída em 1986.
 
@@ -225,7 +225,7 @@ Sócio da Sociedade Portuguesa de Cirurgia da Mão
 
 Sócio fundador da Sociedade Luso-Brasileira para Aplicação do Método de Ilizarov
 
-Celeste Maria Garcia de Magalhães Meireles Pinto, natural de Lamego, nascida a 23 de janeiro de 1963
+Celeste Maria Garcia de Magalhães Meireles Pinto, natural de Lamego, nascida a [data]
 
 Formação Académica
 

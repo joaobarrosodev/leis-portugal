@@ -143,11 +143,11 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdades das Soberanas de Baixo e Soberanas do Meio», sitos na freguesia do Torrão, município do Alcácer do Sal, com uma área de 682,45 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a Eduardo José Salgado Nunes de Oliveira, entidade equiparada a pessoa colectiva com o n.º 806072474 e sede na Rua dos Mercadores, 31, Beja, a zona de caça turística das Soberanas (processo n.º 1985 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística das Soberanas (processo n.º 1985 da Direcção-Geral das Florestas).
 
-3.º Eduardo José Salgado Nunes de Oliveira, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-4.º Eduardo José Salgado Nunes de Oliveira fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a apresentar na Direcção-Geral do Turismo, no prazo de 2 meses, o projecto do pavilhão de caça, cuja execução deverá estar concluída no prazo de 12 meses, e ainda a legalizar os quartos no estudo prévio.
+4.º [nome] fica ainda obrigado a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, designadamente a apresentar na Direcção-Geral do Turismo, no prazo de 2 meses, o projecto do pavilhão de caça, cuja execução deverá estar concluída no prazo de 12 meses, e ainda a legalizar os quartos no estudo prévio.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

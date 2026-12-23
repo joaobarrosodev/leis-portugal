@@ -97,7 +97,7 @@ Neste sentido, em 03/06/2026 o Conselho Diretivo da Administração Central do S
 
 Nota curricular
 
-Sónia Maria Alves Bastos, nascida a 10 de novembro de 1972, é licenciada em Gestão e Administração Pública pelo Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa, possui uma pós-graduação em Gestão de Unidades de Saúde pela Universidade Católica Portuguesa e um mestrado em Intervenção Sócio-Organizacional na Saúde pela Universidade de Évora. Frequentou ainda o Programa de Formação Avançada para a Administração Pública do Instituto Nacional de Administração (INA) e diversas formações em gestão de unidades de saúde.
+Sónia Maria Alves Bastos, nascida a [data], é licenciada em Gestão e Administração Pública pelo Instituto Superior de Ciências Sociais e Políticas da Universidade Técnica de Lisboa, possui uma pós-graduação em Gestão de Unidades de Saúde pela Universidade Católica Portuguesa e um mestrado em Intervenção Sócio-Organizacional na Saúde pela Universidade de Évora. Frequentou ainda o Programa de Formação Avançada para a Administração Pública do Instituto Nacional de Administração (INA) e diversas formações em gestão de unidades de saúde.
 
 Iniciou a sua atividade profissional no setor público do serviço nacional de saúde em 1998, tendo desempenhado funções na área da contratualização e avaliação de serviços de saúde na Administração Regional de Saúde de Lisboa e Vale do Tejo. Entre 2007 e 2016 exerceu o cargo de Diretora do Departamento de Contratualização daquela Administração Regional, onde coordenou processos de negociação, acompanhamento e avaliação de contratos-programa no âmbito hospitalar, cuidados de saúde primários e setor convencionado.
 

@@ -93,7 +93,7 @@ I. Relatório
 
 2.1. O pedido apresentado ao abrigo do artigo 103.º-E da LTC tem o seguinte teor (cf. fls. 2-11):
 
-«Ricardo Bastos Sousa, casado, militante do PSD n.º 63787, residente na rua 64, n.º 307, 4500-367 Espinho, vem, nos termos do artigo … 103-E da Lei Orgânica do Tribunal Constitucional (aprovada pela Lei n.º 28/82, de 15 de novembro) e demais legislação aplicável, requerer incidente de medida cautelar contra Partido Social Democrata, com sede na rua S. Caetano, n.º 9, 1249-087 Lisboa, o que faz nos termos e com os seguintes fundamentos:
+«Ricardo Bastos Sousa, casado, militante do PSD n.º 63787, residente na [morada], vem, nos termos do artigo … 103-E da Lei Orgânica do Tribunal Constitucional (aprovada pela Lei n.º 28/82, de 15 de novembro) e demais legislação aplicável, requerer incidente de medida cautelar contra Partido Social Democrata, com sede na rua S. Caetano, n.º 9, 1249-087 Lisboa, o que faz nos termos e com os seguintes fundamentos:
 
 I - OS FACTOS RELEVANTES DA SITUAÇÃO EM CAUSA NESTES AUTOS
 
@@ -227,7 +227,7 @@ Nestes termos, e nos demais que V. Exas. tenham por aplicáveis, deve o presente
 
 2.2. O pedido apresentado ao abrigo do artigo 103.º-D da LTC tem o seguinte teor (cf. fls. 51-58):
 
-«Ricardo Bastos Sousa, casado, militante do PSD n.º 63787, residente na rua 64, n.º 307, 4500-367 Espinho, vem, nos termos dos números 1, 2 e 3 do artigo 103.º-D da Lei Orgânica do Tribunal Constitucional (aprovada pela Lei n.º 28/82, de 15 de novembro) e demais legislação aplicável, propor ação contra Partido Social Democrata, com sede na rua S. Caetano, n.º 9, 1249-087 Lisboa, o que faz nos termos e com os seguintes fundamentos:
+«Ricardo Bastos Sousa, casado, militante do PSD n.º 63787, residente na [morada], vem, nos termos dos números 1, 2 e 3 do artigo 103.º-D da Lei Orgânica do Tribunal Constitucional (aprovada pela Lei n.º 28/82, de 15 de novembro) e demais legislação aplicável, propor ação contra Partido Social Democrata, com sede na rua S. Caetano, n.º 9, 1249-087 Lisboa, o que faz nos termos e com os seguintes fundamentos:
 
 I - A Decisão Impugnada e Admissibilidade/Oportunidade Temporal da Presente Ação
 

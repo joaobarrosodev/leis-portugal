@@ -249,7 +249,7 @@ Nota curricular de João Rui de Sousa Simões Fernandes Marrana
 
 Nome: João Rui de Sousa Simões Fernandes Marrana;
 
-Data de nascimento: 12 de agosto de 1962.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -285,7 +285,7 @@ Nota curricular de Carlos Manuel Duarte Oliveira
 
 Nome: Carlos Manuel Duarte Oliveira;
 
-Data de nascimento: 18 de fevereiro de 1957.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -327,7 +327,7 @@ Nota curricular de Ana Maria Pereira Abrunhosa
 
 Nome: Ana Maria Pereira Abrunhosa;
 
-Data de nascimento: 4 de julho de 1970.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -359,7 +359,7 @@ Nota curricular de Isabel Damasceno Vieira de Campos Costa
 
 Nome - Isabel Damasceno Vieira de Campos Costa;
 
-Data de nascimento - 12 de abril 1956.
+Data de nascimento - [data].
 
 2 - Habilitações académicas:
 
@@ -397,7 +397,7 @@ Nota curricular de Fernando Sousa Ferreira
 
 Nome: Fernando Sousa Ferreira;
 
-Data de nascimento: 8 de outubro de 1963.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -489,7 +489,7 @@ Nota curricular de António Francisco Costa da Silva
 
 Nome: António Francisco Costa da Silva;
 
-Data de nascimento: 23 de novembro de 1968.
+Data de nascimento: [data].
 
 2 - Habilitações académicas.
 
@@ -527,7 +527,7 @@ Nota curricular de Filipe José Guerreiro Palma
 
 Nome: Filipe José Guerreiro Palma;
 
-Data de nascimento: 9 de setembro de 1950.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 
@@ -597,7 +597,7 @@ Nota curricular de José Macário Correia
 
 José Macário Correia;
 
-Data de nascimento: 1 de maio de 1957.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

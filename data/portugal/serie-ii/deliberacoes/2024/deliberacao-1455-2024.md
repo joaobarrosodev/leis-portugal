@@ -136,7 +136,7 @@ Esteve também envolvida no Grupo de Trabalho da Empregabilidade desenvolvido no
 
 Nota Curricular
 
-Sónia Maria Gomes de Almada Pereira, nascida a 1 de setembro de 1979, em Cabo Verde.
+Sónia Maria Gomes de Almada Pereira, nascida a [data], em Cabo Verde.
 
 Habilitações académicas e formação complementar mais relevante:
 
@@ -166,7 +166,7 @@ Experiência profissional mais relevante:
 
 Nota Curricular
 
-Ana Cristina Teixeira Baltazar Casas, nascida a 13 de março 1970, em Lisboa.
+Ana Cristina Teixeira Baltazar Casas, nascida a [data], em Lisboa.
 
 Habilitações Literárias:
 

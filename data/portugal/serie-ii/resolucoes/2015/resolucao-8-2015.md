@@ -156,7 +156,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-António Alfredo de Sá Leuschner Fernandes, nascido no Porto, em 6.8.1949;
+António Alfredo de Sá Leuschner Fernandes, nascido no Porto, em [data];
 
 Licenciado em Medicina pela Faculdade de Medicina da Universidade do Porto (1974); Especialista em Psiquiatria pela Ordem dos Médicos (1982); Consultor de Psiquiatria da Carreira Médica Hospitalar (1989); M.B.A. pelo Instituto Superior de Estudos Empresariais da Universidade do Porto (atual Porto Business School (1992); Assistente Graduado Sénior do Hospital de Magalhães Lemos (1994); Competência em Gestão dos Serviços de Saúde pela Ordem dos Médicos (2003); PADIS - Programa de Alta Direção de Instituições de Saúde, Escola de Direção e Negócios (AESE, 2006);
 
@@ -174,7 +174,7 @@ Participação em diversas reuniões internacionais, no âmbito da OCDE, da OMS-
 
 Participação num grande número de reuniões científicas, nacionais e internacionais, sobre os temas do seu interesse (Psiquiatria e Saúde Mental, Geriatria e Gerontologia, Gestão de Serviços de Saúde, Ensino Médico), integrando as comissões científicas de algumas delas.
 
-José Alberto Oliveira Castro Peixoto, nascido a 18 de setembro de 1952.
+José Alberto Oliveira Castro Peixoto, nascido a [data].
 
 Habilitações académicas: Pós-graduado em Administração Hospitalar pela Escola Nacional de Saúde Pública em julho de 1983 e Licenciado em Direito pela Faculdade de Direito da Universidade de Coimbra em julho de 1976; Conclusão com aproveitamento do curso Mastering in Health Care Finance, em setembro de 2008.
 
@@ -182,7 +182,7 @@ Experiência Profissional: Vogal do Conselho de Administração do Hospital de M
 
 Outras atividades: Participação em diversas Comissões no âmbito da atividade hospitalar, membro de vários Júris de concursos, membro da Direção da Associação Portuguesa de Administradores Hospitalares no biénio 1988/1989, Presidente da Assembleia Geral do Instituto Nacional de Engenharia Biomédica (INEB) e membro do Conselho Fiscal do Instituto de Biologia Molecular Celular (IBMC), do Porto, em representação do CHP, de julho de 2009 a novembro de 2011.
 
-Joaquim da Silva Ramos, nascido a 13 de fevereiro de 1958, em Vila Nova da Telha, Concelho da Maia, distrito do Porto;
+Joaquim da Silva Ramos, nascido a [data], em Vila Nova da Telha, Concelho da Maia, distrito do Porto;
 
 Habilitações académicas: terminou a licenciatura em Medicina, no Instituto de Ciências Biomédicas de "Abel Salazar" (ICBAS), da Universidade do Porto, em 1982 e concluiu o Internato Complementar de Psiquiatria, no Hospital de Magalhães Lemos (HML) no ano de 1990.
 
@@ -206,7 +206,7 @@ PADIS - Programa de Alta Direção de Instituições de Saúde, pela Escola de D
 
 "Desenvolvimento dos Sistemas de Informação em Saúde Mental", no âmbito da Direção de Serviços de Psiquiatria e Saúde Mental da Direção-Geral da Saúde de 1997 a 2001.
 
-João Ernesto Teles Pires, casado, nascido em Cisterna, Vinhais, em 20 de janeiro de 1958.
+João Ernesto Teles Pires, casado, nascido em Cisterna, Vinhais, em [data].
 
 Educação/Formação: PADIS - Programa de Alta Direção de Instituições de Saúde (2007);
 

@@ -129,7 +129,7 @@ Nota Curricular
 
 Nome: Orlindo Balcão Vicente, natural de Vilar Formoso;
 
-Data de Nascimento: 28-01-1966.
+Data de Nascimento: [data].
 
 2 - Habilitações literárias:
 

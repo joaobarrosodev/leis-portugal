@@ -126,7 +126,7 @@ Assim, ao abrigo das disposições conjugadas do n.º 4 do artigo 18.º do [Decr
 
 António Luís Valadas da Silva.
 
-Data de nascimento: 9 de abril de 1954.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e específicas:
 

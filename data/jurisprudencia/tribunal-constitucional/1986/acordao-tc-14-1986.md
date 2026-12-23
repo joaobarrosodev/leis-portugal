@@ -85,7 +85,7 @@ Relator: Conselheiro Raul Mateus.
 
 Acordam no Tribunal Constitucional:
 
-1 - Em processo de expropriação, em que é expropriante o concelho da Amadora, representado pela respectiva Câmara Municipal, e expropria­dos A. e B., residentes na Rua …, …, Parede, interpuseram estes últimos recurso para o Supremo Tribunal de Justiça do acórdão da Relação de Lisboa que fixara o quantum da indemnização de certo prédio rústico de que eram comproprietários, e, do mesmo passo, justificando tal pretensão, invoca­ram a inconstitucionalidade da norma que, in casu, lhes proibia o recurso para o Supremo Tribunal de Justiça.
+1 - Em processo de expropriação, em que é expropriante o concelho da Amadora, representado pela respectiva Câmara Municipal, e expropria­dos A. e B., residentes na [morada] para o Supremo Tribunal de Justiça do acórdão da Relação de Lisboa que fixara o quantum da indemnização de certo prédio rústico de que eram comproprietários, e, do mesmo passo, justificando tal pretensão, invoca­ram a inconstitucionalidade da norma que, in casu, lhes proibia o recurso para o Supremo Tribunal de Justiça.
 
 O recurso por eles interposto não foi então recebido por duas ordens de razões: por um lado, por os artigos 49°, nº 1, 59°, nº 1, e 83°, nº 4, do Decreto-Lei nº 845/76, de 11 de Dezembro, com as actualizações decor­rentes do Decreto-Lei nº 323/77, de 8 de Agosto, só admitirem recurso até à Relação das decisões que fixam o valor indemnizatório em processo de expropriação; e, por outro lado, por a fundamentação do Assento do Supremo Tribunal de Justiça de 27 de Julho de 1979 implicitamente des­truir a pretendida inconstitucionalidade do citado artigo 83°, nº 4.
 

@@ -4,9 +4,9 @@ id: pt:dre:636940:por
 title: Portaria n.º 925/2007
 short_title: null
 summary: Extingue a zona de caça turística de Águas Belinhas (processo n.º 1709-DGRF) e concessiona, pelo período de 12 anos,
-  a Maria Teresa de Jesus da Silva Ribeiro de Conde Belo a zona de caça turística de Águas Belinhas, englobando vários prédios
-  rústicos sitos na freguesia do Couço, município de Coruche (processo n.º 4688-DGRF). Revoga a Portaria n.º 600/95, de 23
-  de Junho, alterada pela Portaria n.º 566/2001, de 5 de Junho
+  a [nome] a zona de caça turística de Águas Belinhas, englobando vários prédios rústicos sitos na freguesia do Couço, município
+  de Coruche (processo n.º 4688-DGRF). Revoga a Portaria n.º 600/95, de 23 de Junho, alterada pela Portaria n.º 566/2001,
+  de 5 de Junho
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -120,7 +120,7 @@ Pela [Portaria n.º 600/95](https://diariodarepublica.pt/dr/detalhe/portaria/600
 
 Considerando que a zona de caça não foi renovada no termo do prazo da concessão e que, nos termos da alínea d) do n.º 1 do artigo 50.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com as alterações introduzidas pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro, tal facto acarreta a sua caducidade;
 
-Considerando que para os terrenos abrangidos pela mencionada zona de caça foi requerida a concessão de uma zona de caça turística a favor de Maria Teresa de Jesus da Silva Ribeiro de Conde Belo;
+Considerando que para os terrenos abrangidos pela mencionada zona de caça foi requerida a concessão de uma zona de caça turística a favor de [nome];
 
 Considerando que, nos termos do n.º 2 do citado artigo 50.º, a extinção da zona de caça só produz efeitos com a publicação da respectiva portaria:
 
@@ -132,7 +132,7 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º É extinta a zona de caça turística de Águas Belinhas (processo n.º 1709-DGRF).
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, renováveis automaticamente por um período igual, a Maria Teresa de Jesus da Silva Ribeiro de Conde Belo, com o número de identificação fiscal 151032351 e sede na Avenida do Brasil, 126, 5.º, esquerdo, 1700-075 Lisboa, a zona de caça turística de Águas Belinhas (processo n.º 4688-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia do Couço, município de Coruche, com a área de 662 ha.
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, renováveis automaticamente por um período igual, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística de Águas Belinhas (processo n.º 4688-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia do Couço, município de Coruche, com a área de 662 ha.
 
 3.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 

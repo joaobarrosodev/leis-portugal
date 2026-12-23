@@ -125,7 +125,7 @@ Nota curricular
 
 Tatiana Raquel Pereira Saldanha
 
-Data nascimento: 03 de junho de 1978
+Data nascimento: [data]
 
 Formação Académica:
 

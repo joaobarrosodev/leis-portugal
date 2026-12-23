@@ -121,7 +121,7 @@ Paula Cristina Ferreira Pinto
 
 Nome: Paula Cristina Ferreira Pinto
 
-Data de Nascimento: 1967-10-02
+Data de Nascimento: [data]
 
 1 - Habilitações Académicas e Formação Complementar:
 

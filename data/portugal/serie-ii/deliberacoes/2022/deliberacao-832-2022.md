@@ -102,7 +102,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota curricular
 
-Rui Manuel Campos Macedo Gonçalves, nascido em Braga a 18 de junho de 1977. Licenciado, pela Faculdade de Medicina da Universidade de Coimbra em 2003. Inscrito na Ordem dos Médicos, com o n.º 43345 e também no Colégio da Especialidade de Medicina Geral e Familiar, desde a graduação como Assistente de Medicina Geral e Familiar em 2010. Adquiriu o grau de Consultor, em Medicina Geral e Familiar, desde junho de 2021.
+Rui Manuel Campos Macedo Gonçalves, nascido em Braga a [data]. Licenciado, pela Faculdade de Medicina da Universidade de Coimbra em 2003. Inscrito na Ordem dos Médicos, com o n.º 43345 e também no Colégio da Especialidade de Medicina Geral e Familiar, desde a graduação como Assistente de Medicina Geral e Familiar em 2010. Adquiriu o grau de Consultor, em Medicina Geral e Familiar, desde junho de 2021.
 
 Integra equipa da USF MaxiSaúde (USFMS) no ACES Cávado I, em Braga, desde o seu início em fevereiro de 2011, onde, para além da atividade clínica, participou na elaboração e discussão dos planos e atividades que regem o exercício da USFMS.
 

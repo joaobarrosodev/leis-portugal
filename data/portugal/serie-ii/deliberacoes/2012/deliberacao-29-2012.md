@@ -103,7 +103,7 @@ A presente deliberação produz efeitos a 2 de janeiro de 2012
 
 Dados biográficos:
 
-António Manuel Duarte Branco, nasceu a 9 de outubro de 1949, em Coimbra. Casado, com dois filhos.
+António Manuel Duarte Branco, nasceu a [data], em Coimbra. Casado, com dois filhos.
 
 Principais habilitações académicas e profissionais:
 

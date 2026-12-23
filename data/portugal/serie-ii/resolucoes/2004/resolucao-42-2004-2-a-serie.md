@@ -150,11 +150,11 @@ Curriculum vitae
 
 Nome - Filomena do Rosário Amaral Pereira.
 
-Data de nascimento - 18 de Outubro de 1960.
+Data de nascimento - [data].
 
-Telemóvel - 964244690.
+Telemóvel - [número].
 
-E-mail: filomena.pereiragiestradas.pt
+E-mail: [número]
 
 1 - Habilitações académicas
 

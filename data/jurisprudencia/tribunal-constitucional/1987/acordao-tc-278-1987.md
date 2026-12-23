@@ -85,7 +85,7 @@ Relator: Conselheiro Martins da Fonseca
 
 Acordam no Tribunal Constitucional:
 
-Nestes autos de recurso de constitucionalidade em que é recorrente o Ministério Público e recorrido A., residente na Rua …, n.º …, .., em Creixomil – Guimarães, julga-se válida, em conformidade com o disposto no artigo 681.º do Código de Processo Civil, analogicamente aplicável, a desistência do recurso constante do documento de folhas 16.
+Nestes autos de recurso de constitucionalidade em que é recorrente o Ministério Público e recorrido A., residente na [morada] com o disposto no artigo 681.º do Código de Processo Civil, analogicamente aplicável, a desistência do recurso constante do documento de folhas 16.
 
 Lisboa, 10 de Julho de 1987
 

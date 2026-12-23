@@ -251,7 +251,7 @@ Programa de Formação em Gestão Publica - FORGEP - realizado em 2010 pelo INA.
 
 Curso de Alta Direção em Gestão de Unidades de Saúde para Gestores realizado em 2013/2014 pelo ISCSP/UTL (Instituto Superior de Ciências Sociais e Politicas).
 
-Jorge Fernandes Ferreira Gomes, nascido a 11 de outubro de 1960, residente em Portalegre. Assistente Graduado de Cirurgia Geral do mapa de pessoal da Unidade Local de Saúde do Norte Alentejano no Hospital Dr. José Maria Grande de Portalegre
+Jorge Fernandes Ferreira Gomes, nascido a [data], residente em Portalegre. Assistente Graduado de Cirurgia Geral do mapa de pessoal da Unidade Local de Saúde do Norte Alentejano no Hospital Dr. José Maria Grande de Portalegre
 
 Portador da Cédula Profissional n.º 29767 da Ordem dos Médicos, inscrito na Seção Regional do Centro da Ordem dos Médicos.
 

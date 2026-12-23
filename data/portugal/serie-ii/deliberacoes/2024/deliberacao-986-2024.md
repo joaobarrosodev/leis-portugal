@@ -126,7 +126,7 @@ Como parte integrante da referida deliberação consta a nota curricular da desi
 
 Nome: Rosa Maria Bento de Matos Sécio Raposeiro;
 
-Data de nascimento: 09 de outubro de 1965, em Abrantes.
+Data de nascimento: [data], em Abrantes.
 
 2 - Habilitações académicas:
 

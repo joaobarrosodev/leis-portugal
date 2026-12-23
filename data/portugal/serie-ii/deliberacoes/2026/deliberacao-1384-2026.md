@@ -103,7 +103,7 @@ A presente deliberação produz efeitos a 1 de junho de 2026, inclusive.
 
 Nota curricular
 
-Helga Patrícia Fino da Silva Beirão Paulo, nascida a 27 de setembro de 1974, é licenciada em Auditoria e bacharel em Contabilidade e Administração pelo Instituto Superior de Contabilidade e Administração de Lisboa. Possui um Curso de Estudos Superiores Especializados em Auditoria e Revisão de Contas pelo Instituto Politécnico Autónomo e uma pós-graduação em Alta Direção em Administração Pública pelo ISCTE - Instituto Universitário de Lisboa. Frequentou ainda o 11.º Programa de Gestão e Liderança da AESE Business School.
+Helga Patrícia Fino da Silva Beirão Paulo, nascida a [data], é licenciada em Auditoria e bacharel em Contabilidade e Administração pelo Instituto Superior de Contabilidade e Administração de Lisboa. Possui um Curso de Estudos Superiores Especializados em Auditoria e Revisão de Contas pelo Instituto Politécnico Autónomo e uma pós-graduação em Alta Direção em Administração Pública pelo ISCTE - Instituto Universitário de Lisboa. Frequentou ainda o 11.º Programa de Gestão e Liderança da AESE Business School.
 
 É técnica superior do mapa de pessoal do Instituto para os Direitos das Pessoas com Deficiência, I. P., e membro da Ordem dos Contabilistas Certificados.
 

@@ -133,7 +133,7 @@ Com os vistos, cabe decidir.
 
 Estão provados os seguintes factos:
 
-1. No dia 5 de Julho de 2004 faleceu B., com última residência habitual na Rua …, Odivelas, no estado de divorciado (A)); o qual estava divorciado desde 18 de Maio de 2004 (docu­mento autêntico de fls. 8);
+1. No dia 5 de Julho de 2004 faleceu B., com última residência habitual na [morada] divorciado (A)); o qual estava divorciado desde 18 de Maio de 2004 (docu­mento autêntico de fls. 8);
 
 2. A autora, nascida em 25 de Abril de 1947, é divorciada (B));
 

@@ -129,7 +129,7 @@ Súmula curricular:
 
 Nome: Ana Maria Ludovina de Brito Fernandes Gomes;
 
-Data de Nascimento: 18 de março de 1961.
+Data de Nascimento: [data].
 
 Formação Académica:
 

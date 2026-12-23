@@ -129,7 +129,7 @@ Curriculum vitae
 
 (síntese de nota biográfica)
 
-Maria do Céu Domingues Lopes, nascida em 8 de Setembro de 1959, em Reguengos de Monsaraz, licenciada em Economia pela Faculdade de Economia da Universidade de Évora.
+Maria do Céu Domingues Lopes, nascida em [data], em Reguengos de Monsaraz, licenciada em Economia pela Faculdade de Economia da Universidade de Évora.
 
 Actividades exercidas/experiência profissional:
 

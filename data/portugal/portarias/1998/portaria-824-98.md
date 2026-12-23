@@ -128,7 +128,7 @@ de 26 de Setembro
 
 Pela [Portaria n.º 722-G9/92](https://diariodarepublica.pt/dr/detalhe/portaria/722-g9-1992-617552), de 15 de Julho, foi concessionada à UNITRATO - Unidades Turístico-Hoteleiras, Lda., a zona de caça turística de Vale do Freixo, processo n.º 1089-DGF, englobando os prédios rústicos denominados «Vale do Freixo» e outros, sitos na freguesia e município de Penamacor, com uma área de 622,60 ha, válida até 30 de Setembro de 2021.
 
-Vem agora Frederico José Oliveira Gaspar requerer a transmissão da concessão da zona de caça atrás citada.
+Vem agora [nome] requerer a transmissão da concessão da zona de caça atrás citada.
 
 Assim:
 
@@ -136,7 +136,7 @@ Com fundamento no disposto nos artigos 20.º da [Lei n.º 30/86](https://diariod
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria a zona de caça turística de Vale do Freixo, processo n.º 1089-DGF, situada na freguesia e município de Penamacor, é transferida para Francisco José Oliveira Gaspar, entidade equiparada a pessoa colectiva, com o n.º 807712680, residente em Penha Garcia, Idanha-a-Nova.
+1.º Pela presente portaria a zona de caça turística de Vale do Freixo, processo n.º 1089-DGF, situada na freguesia e município de Penamacor, é transferida para [nome], entidade equiparada a pessoa colectiva, com o n.º [número], residente em Penha Garcia, Idanha-a-Nova.
 
 2.º O presente processo mereceu parecer favorável por parte da Direcção-Geral do Turismo, condicionado à aprovação do projecto de arquitectura das instalações para caçadores e ainda à execução da obra, no prazo de 12 meses contados da data da aprovação do referido projecto.
 

@@ -133,7 +133,7 @@ validation:
 
 de 24 de Junho
 
-Pela [Portaria n.º 526/90](https://diariodarepublica.pt/dr/detalhe/portaria/526-1990-575683), de 9 de Julho, foi concedida a Maria Guiomar Cortes Romão de Moura uma zona de caça turística, com uma área de 2198,1950 ha, situada nos municípios de Estremoz e Borba.
+Pela [Portaria n.º 526/90](https://diariodarepublica.pt/dr/detalhe/portaria/526-1990-575683), de 9 de Julho, foi concedida a [nome] uma zona de caça turística, com uma área de 2198,1950 ha, situada nos municípios de Estremoz e Borba.
 
 A concessionária requereu agora a anexação de outras propriedades, com uma área de 554,4825 ha, situadas no concelho de Estremoz.
 
@@ -145,9 +145,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos englobados pela poligonal constante da planta anexa ao presente diploma, que dele faz parte integrante, sitos nas freguesias de São Bento de Ana Loura, São Domingos de Ana Loura, São Bento do Cortiço, São Lourenço de Momporcão e Veiros, município de Estremoz, com uma área de 2279,1025 ha, e na freguesia de Orada, município de Borba, com uma área de 473,5750 ha, perfazendo uma área de 2752,6775 ha.
 
-2.º Pelo presente diploma é concessionada, até 31 de Maio de 2002, a Maria Guiomar Cortes Romão de Moura, entidade equiparada a pessoa colectiva com o n.º 804249830 e sede em Monforte, a zona de caça turística da Herdade do Freixial e outras (processo n.º 264 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, até 31 de Maio de 2002, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede em [morada], a zona de caça turística da Herdade do Freixial e outras (processo n.º 264 da Direcção-Geral das Florestas).
 
-3.º Maria Guiomar Cortes Romão de Moura, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

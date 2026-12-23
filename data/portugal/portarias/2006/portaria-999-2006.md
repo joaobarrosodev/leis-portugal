@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:541644:por
 title: Portaria n.º 999/2006
 short_title: null
-summary: Concessiona, pelo período de seis anos, a Francisca Rosa Leitão Saramago Couto a zona de caça turística dos Calvários,
-  englobando vários prédios rústicos sitos na freguesia de Vila Nova de São Bento, município de Serpa (processo n.º 4436-DGRF)
+summary: Concessiona, pelo período de seis anos, a [nome] a zona de caça turística dos Calvários, englobando vários prédios
+  rústicos sitos na freguesia de Vila Nova de São Bento, município de Serpa (processo n.º 4436-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -112,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Serpa:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um período igual, a Francisca Rosa Leitão Saramago Couto, com o número de pessoa colectiva 116040998, com sede no Monte dos Calvários, apartado 42, 7830 Vila Nova de São Bento, a zona de caça turística dos Calvários (processo n.º 4436-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Vila Nova de São Bento, município de Serpa, com a área de 489 ha.
+1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um período igual, a [nome], com o número de pessoa colectiva [número], com sede no [morada], a zona de caça turística dos Calvários (processo n.º 4436-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Vila Nova de São Bento, município de Serpa, com a área de 489 ha.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

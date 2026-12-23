@@ -115,7 +115,7 @@ Nota curricular
 
 Nome: Flávia Tourinho da Silva
 
-Data de nascimento: 16 de agosto de 1979
+Data de nascimento: [data]
 
 Naturalidade: Pedro Leopoldo - Brasil
 

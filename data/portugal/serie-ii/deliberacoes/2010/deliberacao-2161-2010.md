@@ -121,7 +121,7 @@ Nota curricular
 
 Nome: Maria Isabel de Albuquerque Carvalho Seabra
 
-Data de Nascimento: 24 de Fevereiro de 1951
+Data de Nascimento: [data]
 
 Nacionalidade: Portuguesa
 

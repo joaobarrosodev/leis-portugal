@@ -142,11 +142,11 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Torre Vã», «Boizana» e outros, sitos na freguesia de Panoias, município de Ourique, com uma área de 1417,7988 ha, conforme planta anexa ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, pelo período de 15 anos, a Maria Madalena de Brito Nobre Lança Durão, entidade equiparada a pessoa colectiva com o n.º 806844248 e sede na Rua de Tomás da Fonseca, 6, 5.º, Lisboa, a zona de caça turística da Torre Vã - Sul (processo n.º 1947 da Direcção-Geral das Florestas).
+2.º Pelo presente diploma é concessionada, pelo período de 15 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Torre Vã - Sul (processo n.º 1947 da Direcção-Geral das Florestas).
 
-3.º Maria Madalena de Brito Nobre Lança Durão, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigada a cumprir e a fazer cumprir o plano de ordenamento e exploração cinegético aprovado e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
-4.º Maria Madalena de Brito Nobre Lança Durão fica ainda obrigada a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, nomeadamente a entregar na Direcção-Geral do Turismo o projecto do pavilhão de caça no prazo de dois meses após a publicação da presente portaria e a executar a obra até 31 de Maio de 1997.
+4.º [nome] fica ainda obrigada a cumprir e a fazer cumprir o plano de aproveitamento turístico aprovado, nomeadamente a entregar na Direcção-Geral do Turismo o projecto do pavilhão de caça no prazo de dois meses após a publicação da presente portaria e a executar a obra até 31 de Maio de 1997.
 
 5.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

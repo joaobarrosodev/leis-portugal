@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:552860:por
 title: Portaria n.º 250/2004
 short_title: null
-summary: Transfere para João Eduardo Nunes de Oliveira Santos a zona de caça turística da Herdade das Soberanas (processo
-  n.º 1985-DGF), sito na freguesia do Torrão, município de Alcácer do Sal
+summary: Transfere para [nome] a zona de caça turística da Herdade das Soberanas (processo n.º 1985-DGF), sito na freguesia
+  do Torrão, município de Alcácer do Sal
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -121,14 +121,14 @@ validation:
 
 de 8 de Março
 
-Pela [Portaria n.º 38-E/97](https://diariodarepublica.pt/dr/detalhe/portaria/38-e-1997-586641), de 13 de Janeiro, foi concessionada a Eduardo José Salgado Nunes de Oliveira a zona de caça turística da Herdade das Soberanas (processo n.º 1985-DGF), situada no município de Alcácer do Sal, com a área de 682,45 ha, válida até 13 de Janeiro de 2009.
+Pela [Portaria n.º 38-E/97](https://diariodarepublica.pt/dr/detalhe/portaria/38-e-1997-586641), de 13 de Janeiro, foi concessionada a [nome] a zona de caça turística da Herdade das Soberanas (processo n.º 1985-DGF), situada no município de Alcácer do Sal, com a área de 682,45 ha, válida até 13 de Janeiro de 2009.
 
-Vem agora João Eduardo Nunes de Oliveira Santos requerer a transmissão da concessão da zona de caça atrás citada.
+Vem agora [nome] requerer a transmissão da concessão da zona de caça atrás citada.
 
 Assim:
 
 Com fundamento no disposto no artigo 42.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro:
 
-Manda o Governo, pelos Ministros da Economia e da Agricultura, Desenvolvimento Rural e Pescas, que pela presente portaria a zona de caça turística da Herdade das Soberanas (processo n.º 1985-DGF), situada na freguesia do Torrão, município de Alcácer do Sal, seja transferida para João Eduardo Nunes de Oliveira Santos, com o número de identificação fiscal 180151754 e sede na Urbanização da Praia Verde, lote 145-B, 8950 Castro Marim.
+Manda o Governo, pelos Ministros da Economia e da Agricultura, Desenvolvimento Rural e Pescas, que pela presente portaria a zona de caça turística da Herdade das Soberanas (processo n.º 1985-DGF), situada na freguesia do Torrão, município de Alcácer do Sal, seja transferida para [nome], com o número de identificação fiscal [número] e sede na [morada].
 
 Pelo Ministro da Economia, Luís Manuel Miguel Correia da Silva, Secretário de Estado do Turismo, em 11 de Fevereiro de 2004. - Pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, João Manuel Alves Soares, Secretário de Estado das Florestas, em 3 de Fevereiro de 2004.

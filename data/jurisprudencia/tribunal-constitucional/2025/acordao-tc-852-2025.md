@@ -313,7 +313,7 @@ Face ao exposto, decide-se rejeitar o requerimento de apresentação de candidat
 
 «(…)
 
-Recorrente: Partido da Terra - MPT, representado pela sua Mandatária Local pela Autarquia de Lisboa, Sofia Afonso Caroline Ferreira, Contribuinte: 201 246 180, com o cartão de Cidadão n.º 11094141 1 ZX6, válido até 01/04/2029, Residente: Rua de São Mamede, 5, 1º esq. 1100-532 Lisboa e com o endereço eletrónico autarquicas2025@mpt.pt.
+Recorrente: Partido da Terra - MPT, representado pela sua Mandatária Local pela Autarquia de Lisboa, Sofia Afonso Caroline Ferreira, Contribuinte: [número], com o cartão de Cidadão n.º [número], válido até [número], Residente: [morada] e com o endereço eletrónico autarquicas2025@mpt.pt.
 
 Recorrido: Estado Português (representado pelo Tribunal Judicial da Comarca de Lisboa - Juízo Local Cível de Lisboa - J2)
 
@@ -513,7 +513,7 @@ Assim, por se manterem os seus fundamentos, indefiro a reclamação apresentada 
 
 «(…)
 
-Recorrente: Partido da Terra - MPT, representado pela sua Mandatária Local pela Autarquia de Lisboa, Sofia Afonso Caroline Ferreira, Contribuinte: 201 246 180, com o cartão de Cidadão n.º 11094141 1 ZX6, válido até 01/04/2029, Residente: Rua de São Mamede, 5, 1º esq. 1100-532 Lisboa e com o endereço eletrónico autarquicas2025@mpt.pt.
+Recorrente: Partido da Terra - MPT, representado pela sua Mandatária Local pela Autarquia de Lisboa, Sofia Afonso Caroline Ferreira, Contribuinte: [número], com o cartão de Cidadão n.º [número], válido até [número], Residente: [morada] e com o endereço eletrónico autarquicas2025@mpt.pt.
 
 Recorrido: Estado Português (representado pelo Tribunal Judicial da Comarca de Lisboa - Juízo Local Cível de Lisboa – J18)
 

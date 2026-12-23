@@ -105,7 +105,7 @@ A nota curricular da designada consta em anexo à presente deliberação, dela f
 
 Nome: Filipa Maria Correia Ramos Figueiredo
 
-Data de nascimento: 16 de agosto de 1974.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e formação complementar:
 

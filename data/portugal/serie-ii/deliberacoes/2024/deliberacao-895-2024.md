@@ -127,7 +127,7 @@ Nota curricular
 
 1 - Dados biográficos:
 
-Maria Adelaide Machado da Silva Loio, natural de Coimbra, nascida a 2 de dezembro de 1963.
+Maria Adelaide Machado da Silva Loio, natural de Coimbra, nascida a [data].
 
 2 - Habilitações literárias:
 

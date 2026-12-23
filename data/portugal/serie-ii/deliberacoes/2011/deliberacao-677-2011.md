@@ -123,7 +123,7 @@ I - Dados pessoais
 
 Nome: António José Cardoso de Caldas
 
-Data de nascimento: 07 de Maio de 1966
+Data de nascimento: [data]
 
 II - Habilitações Literárias
 

@@ -117,7 +117,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 Nota Curricular:
 
-Rute Susana Guerreiro Gomes de Carvalho, nascida a 17 de julho de 1976, em Lisboa.
+Rute Susana Guerreiro Gomes de Carvalho, nascida a [data], em Lisboa.
 
 Habilitações Literárias:
 

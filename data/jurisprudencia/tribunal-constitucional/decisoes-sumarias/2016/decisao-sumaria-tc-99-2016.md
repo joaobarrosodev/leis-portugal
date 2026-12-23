@@ -90,9 +90,9 @@ I – Relatório
 
 2. No recurso interposto pretende-se que seja apreciada a constitucionalidade da norma indicada no trecho que em seguida se transcreve:
 
-“A. , divorciado, supervisor da indústria farmacêutica, residente na Rua …, n° .., Labruge, Vila do Conde; e
+“A. , divorciado, supervisor da indústria farmacêutica, residente na [morada]; e
 
-B., viúvo, farmacêutico, residente na Av. do …, n° …, Casa …, 4470-111 Maia/ Gueifães,
+B., viúvo, farmacêutico, residente na [morada]
 
 porque não se conformam com o, aliás douto, despacho proferido a final da reclamação identificada em epígrafe, dele interpõem recurso para o Tribunal Constitucional, ao abrigo do disposto no art.º70°, n.ºs l, b) e 3 da LTC, com subida imediata, nos próprios autos e efeito suspensivo (18°, 3, LTC),
 

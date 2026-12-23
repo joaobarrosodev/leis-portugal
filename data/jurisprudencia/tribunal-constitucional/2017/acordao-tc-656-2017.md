@@ -91,7 +91,7 @@ I – Relatório
 
 2. Para tanto, e em síntese, a recorrente alega que, tais votos, embora considerados nulos, consubstanciam votos validamente expressos a favor da força política aqui Recorrente (fls. 2):
 
-«Eu, André Filipe Escoval Duarte, portador do Cartão do Cidadão n.º 13354878, na qualidade de representante da CDU - Coligação Democrática e Unitária, na Assembleia Geral de Apuramento do ato eleitoral autárquico de 1 de Outubro de 2017, no concelho de Vila Franca de Xira, reunida em 3 e 4 de Outubro de 2017, apresento protesto/reclamação sobre os seguintes votos considerados nulos, por entender que os mesmos são votos explícitos na força política assinalada, embora esta Assembleia tenha entendido manter os mesmos como nulos:
+«Eu, André Filipe Escoval Duarte, portador do Cartão do Cidadão n.º [número], na qualidade de representante da CDU - Coligação Democrática e Unitária, na Assembleia Geral de Apuramento do ato eleitoral autárquico de 1 de Outubro de 2017, no concelho de Vila Franca de Xira, reunida em 3 e 4 de Outubro de 2017, apresento protesto/reclamação sobre os seguintes votos considerados nulos, por entender que os mesmos são votos explícitos na força política assinalada, embora esta Assembleia tenha entendido manter os mesmos como nulos:
 
 Mesa 2 da Freguesia de Vialonga, voto para a eleição da Assembleia de Freguesia - um voto;
 
@@ -127,7 +127,7 @@ Exmo.
 
 Tribunal Constitucional
 
-Eu, André Filipe Escoval Duarte, portador do Cartão do Cidadão n.º 13354878, na qualidade de representante da candidatura da CDU - Coligação Democrática e Unitária, na Assembleia Geral de Apuramento do ata eleitoral autárquico de 1 de Outubro de 2017, no concelho de Vila Franca de Xira, reunida em 3 e 4 de Outubro de 2017, apresento protesto sobre os seguintes votos considerados nulos, por entender que os mesmos são votos explícitos na força política assinalada, embora esta Assembleia tenha entendido manter os mesmos como nulos:
+Eu, André Filipe Escoval Duarte, portador do Cartão do Cidadão n.º [número], na qualidade de representante da candidatura da CDU - Coligação Democrática e Unitária, na Assembleia Geral de Apuramento do ata eleitoral autárquico de 1 de Outubro de 2017, no concelho de Vila Franca de Xira, reunida em 3 e 4 de Outubro de 2017, apresento protesto sobre os seguintes votos considerados nulos, por entender que os mesmos são votos explícitos na força política assinalada, embora esta Assembleia tenha entendido manter os mesmos como nulos:
 
 Mesa 12 da Freguesia de Vialonga, voto para a eleição da Assembleia de Freguesia - um voto;
 

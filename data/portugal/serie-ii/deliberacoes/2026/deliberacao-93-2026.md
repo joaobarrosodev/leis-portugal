@@ -119,7 +119,7 @@ Nota curricular
 
 Marco Santos Nunes.
 
-Data de nascimento: 26 de outubro de 1974.
+Data de nascimento: [data].
 
 Formação Académica:
 

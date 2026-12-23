@@ -95,7 +95,7 @@ I – Relatório
 
 DECISÃO DE HABEAS CORPUS
 
-A., com o cartão de cidadão nº 09505264, com o nº de identificação fiscal: 210695544, residente em ...., .. 2725-385 Mem-Martins, veio requerer a providência de HABEAS CORPUS. Alegou para tanto que a sua filha, B. com o cartão de cidadão nº: ...., de 15 anos de idade frequenta o 10º ano na Escola Básica e Secundaria ... em Algueirão-Mem-Martins.
+A., com o cartão de cidadão nº [número], com o nº de identificação fiscal: [número], residente em ...., .. 2725-385 Mem-Martins, veio requerer a providência de HABEAS CORPUS. Alegou para tanto que a sua filha, B. com o cartão de cidadão nº: ...., de 15 anos de idade frequenta o 10º ano na Escola Básica e Secundaria ... em Algueirão-Mem-Martins.
 
 No dia 14 de junho de 2021, a requerente recebeu a informação via e-mail do diretor de turma, que a partir de dia 15 de junho de 2021 a turma estaria em isolamento profilático.
 

@@ -111,7 +111,7 @@ I - Dados pessoais
 
 Nome: Joana Sofia da Cunha Ferreira Coelho
 
-Data de nascimento: 17 de agosto de 1984
+Data de nascimento: [data]
 
 II - Habilitações académicas
 

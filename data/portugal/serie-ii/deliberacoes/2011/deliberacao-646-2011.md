@@ -109,7 +109,7 @@ b) A presente nomeação é feita em regime de substituição, nos termos e para
 
 Nota Biográfica
 
-Fernanda de Jesus Infante Fialho, nascida em 28 de Abril de 1951, no concelho de Moura, assessora principal da carreira técnica superior do quadro da Direcção-Geral dos Serviços Prisionais.
+Fernanda de Jesus Infante Fialho, nascida em [data], no concelho de Moura, assessora principal da carreira técnica superior do quadro da Direcção-Geral dos Serviços Prisionais.
 
 1 - Habilitações académicas e profissionais:
 

@@ -138,7 +138,7 @@ Nos termos da alínea d) do artigo 199.º da Constituição, o Conselho de Minis
 
 Curriculum vitae
 
-Maria João Baeta Condessa, natural de Lisboa, nascida a 16 de Maio de 1967, casada, dois filhos.
+Maria João Baeta Condessa, natural de Lisboa, nascida a [data], casada, dois filhos.
 
 A) Habilitações literárias - licenciatura em Gestão de Empresas (1986-1991), pelo Instituto Superior de Gestão e pós-graduação em Gestão e Avaliação da Formação (1996-1997).
 
@@ -164,7 +164,7 @@ Técnica de formação profissional no INETI (1991-1995).
 
 Curriculum vitae
 
-Hugo Manuel Mesquita da Silva, nascido em Portimão a 27 de Abril de 1954, residente em Lisboa.
+Hugo Manuel Mesquita da Silva, nascido em Portimão a [data], residente em Lisboa.
 
 Habilitações literárias - licenciatura em Sociologia pelo Instituto Superior de Ciências do Trabalho e da Empresa com informação final de Bom (1981).
 

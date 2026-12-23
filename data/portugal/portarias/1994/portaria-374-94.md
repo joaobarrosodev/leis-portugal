@@ -137,7 +137,7 @@ validation:
 
 de 14 de Junho
 
-Pela [Portaria n.º 615-E1/91](https://diariodarepublica.pt/dr/detalhe/portaria/615-e1-1991-206022), de 8 de Julho, foi concedida a José Rodrigues Vaz Monteiro uma zona de caça turística com uma área de 1120,30 ha, situada no município de Avis.
+Pela [Portaria n.º 615-E1/91](https://diariodarepublica.pt/dr/detalhe/portaria/615-e1-1991-206022), de 8 de Julho, foi concedida a [nome] uma zona de caça turística com uma área de 1120,30 ha, situada no município de Avis.
 
 A concessionária requereu agora a anexação de outro prédio rústico com uma área de 144,8250 ha.
 
@@ -149,9 +149,9 @@ Manda o Governo, pelo Ministro da Agricultura, o seguinte:
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados «Herdade da Coutada Velha», «Herdade de São Martinho» e outros, sitos na freguesia de Maranhão, município de Avis, com uma área de 1265,1250 ha, conforme planta em anexo ao presente diploma e que dele faz parte integrante.
 
-2.º Pelo presente diploma é concessionada, até 8 de Julho de 2003, a José Rodrigues Vaz Monteiro, entidade equiparada a pessoa colectiva com o n.º 803931565 e sede na Alameda de António Sérgio, 1, 2.º, direito, Lisboa, a zona de caça turística da Herdade de São Martinho (processo n.º 724 do Instituto Florestal).
+2.º Pelo presente diploma é concessionada, até 8 de Julho de 2003, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística da Herdade de São Martinho (processo n.º 724 do Instituto Florestal).
 
-3.º José Rodrigues Vaz Monteiro, como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
+3.º [nome], como entidade gestora da zona de caça turística concedida pelo presente diploma, fica obrigado a cumprir e a fazer cumprir os respectivos planos de ordenamento e exploração cinegética e de aproveitamento turístico aprovados e demais disposições legais e regulamentares do exercício da caça que lhe forem aplicáveis, sem prejuízo da responsabilidade pessoal dos infractores.
 
 4.º Nesta zona de caça turística é facultado o exercício venatório a todos os caçadores em igualdade de circunstâncias, quando devidamente licenciados pela entidade gestora.
 

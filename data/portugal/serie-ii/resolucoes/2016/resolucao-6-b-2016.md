@@ -176,7 +176,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Joaquim Grave Ramalho
 
-Data de nascimento: 29 de abril de 1952
+Data de nascimento: [data]
 
 Naturalidade: Santiago Maior, Alandroal, Évora.
 
@@ -220,7 +220,7 @@ Membro da Comissão de Avaliação de Propostas do concurso para a contratação
 
 Helena Cristina Gil Cardeira dos Santos Leitão
 
-Data de nascimento: 26 de novembro de 1974.
+Data de nascimento: [data].
 
 Doutorada em 2013 em Biociências, especialização em Biotecnologia, pela Faculdade de Ciências e Tecnologia, Universidade de Coimbra. Tese: Novel Noninvasive Imaging Biomarkers for Liver Steatosis, Inflammation and Fibrosis. Grau de Especialista e Assistente em Radiologia em 2009.
 
@@ -248,7 +248,7 @@ Medical Advisor para a área de anti-infeciosos e VIH da Pfizer-Portugal, de 200
 
 Maria Teresa da Silveira Bretão Machado Luciano
 
-Data de nascimento: 10 de outubro de 1966, em Lisboa.
+Data de nascimento: [data], em Lisboa.
 
 Licenciada em Ciências Farmacêuticas pela Universidade de Coimbra. Pós-Graduada em Marketing e Negócios Internacionais pelo INDEG/ISCTE.
 
@@ -272,7 +272,7 @@ Product Manager e Coordenadora de Informação Estratégica - Market Intelligenc
 
 Carlos Alberto Rosário dos Santos
 
-Data de nascimento: 24 de agosto de 1953, em Lisboa.
+Data de nascimento: [data], em Lisboa.
 
 Licenciado em Medicina em 1978, Faculdade de Medicina da Universidade de Lisboa. Assistente de Medicina de Medicina Interna, em 1989; Assistente graduado em Medicina Interna, em 1995; Assistente Graduado Sénior, em 2008.
 
@@ -284,7 +284,7 @@ Formador de internos do internato geral e complementar de medicina.
 
 Nuno Álvaro Caneca Murcho
 
-Data de nascimento: 17 de abril de 1974, em Lisboa.
+Data de nascimento: [data], em Lisboa.
 
 Doutorado e mestre em Psicologia, na especialização em Psicologia da Saúde.
 

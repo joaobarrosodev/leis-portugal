@@ -105,7 +105,7 @@ A presente nomeação é fundamentada no facto de, em sede de procedimento concu
 
 Nota Curricular
 
-José Afonso Queiró Abrantes de Lima, nascido a 10 de Setembro de 1953.
+José Afonso Queiró Abrantes de Lima, nascido a [data].
 
 Licenciado em Direito, pela Faculdade de Direito da Universidade de Coimbra.
 

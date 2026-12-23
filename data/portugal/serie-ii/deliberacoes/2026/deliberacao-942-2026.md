@@ -103,7 +103,7 @@ Em anexo, publica-se a nota curricular da designada.
 
 ## ANEXO — Nota curricular
 
-Carla Alexandre Récio Correia Duque, nascida em 6 de outubro de 1971, é mestre em Serviço Social pelo Instituto Superior Miguel Torga (2017), pós-graduada em Serviço Social pela Universidade Católica Portuguesa (2006) e licenciada em Serviço Social pelo Instituto Superior de Serviço Social de Lisboa (1995). É membro da Ordem dos Assistentes Sociais, com a cédula profissional n.º 00656.
+Carla Alexandre Récio Correia Duque, nascida em [data], é mestre em Serviço Social pelo Instituto Superior Miguel Torga (2017), pós-graduada em Serviço Social pela Universidade Católica Portuguesa (2006) e licenciada em Serviço Social pelo Instituto Superior de Serviço Social de Lisboa (1995). É membro da Ordem dos Assistentes Sociais, com a cédula profissional n.º 00656.
 
 Desde 2026, coordena projetos transversais nas áreas da ação social e do acolhimento, nos serviços centrais da Casa Pia de Lisboa, I. P. Entre 2014 e 2025, exerceu funções de assistente social no Centro de Educação e Desenvolvimento de Nossa Senhora da Conceição, tendo coordenado a respetiva equipa técnica multidisciplinar nos últimos cinco anos.
 

@@ -133,7 +133,7 @@ Nota curricular
 
 Nome: Paulo Faustino Canelas Brás;
 
-Data de nascimento: 25 de novembro de 1966;
+Data de nascimento: [data];
 
 Naturalidade: Vidago, Chaves.
 

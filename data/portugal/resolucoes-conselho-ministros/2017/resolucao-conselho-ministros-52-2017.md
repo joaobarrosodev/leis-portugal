@@ -179,7 +179,7 @@ Presidência do Conselho de Ministros, 30 de março de 2017. - O Primeiro-Minist
 
 Bernardo Luís Amador Trindade
 
-Data de nascimento: 4 de maio de 1970
+Data de nascimento: [data]
 
 Nacionalidade: Portuguesa
 
@@ -227,7 +227,7 @@ Nota Curricular
 
 Chitra Stern
 
-Data de Nascimento: 6 de agosto de 1970
+Data de Nascimento: [data]
 
 Local de nascimento: Singapura
 
@@ -267,7 +267,7 @@ Nota Curricular
 
 Gonçalo Cristóvão Aranha da Gama Lobo Xavier
 
-Data de Nascimento: 4 de abril de 1972
+Data de Nascimento: [data]
 
 Local de nascimento: Coimbra
 

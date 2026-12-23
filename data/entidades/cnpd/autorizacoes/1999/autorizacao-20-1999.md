@@ -82,7 +82,7 @@ AUTORIZAÇÃO Nº20/99
 Na sequência de um pedido feito por "Francisco Duarte & Associados,
 Sociedade de Solicitadores", à Junta de Freguesia de Canidelo, no sentido de, "para fins judiciais", "informar se os Senhores FERNANDO MANUEL
 FERREIRA DE ALMEIDA e MARIA AUGUSTA FERREIRA DOS
-SANTOS SILVA ALMEIDA, residentes na Travessa Nova de Salgueiros, n° 116, Canidelo, se encontram recenseados e. em caso afirmativo. qual a naturalidade e data de nascimento destes cidadãos", solicita aquela entidade a esta CNPD informação sobre a possibilidade de fornecer tais dados pessoais.
+SANTOS SILVA ALMEIDA, residentes na [morada], se encontram recenseados e. em caso afirmativo. qual a naturalidade e data de nascimento destes cidadãos", solicita aquela entidade a esta CNPD informação sobre a possibilidade de fornecer tais dados pessoais.
 No âmbito do pedido formulado, a Junta de Freguesia de Canidelo veio a regularizar o seu tratamento informático destinado à "elaboração de cadernos eleitorais", de onde constam as informações solicitadas, informando no mesmo que comunica tal informação "em suporte de papel" ao STAPE.
 ***
 A matéria, mais uma vez em apreciação por esta CNPD, insere-se no âmbito da informação relativa ao recenseamento eleitoral, cujo regime jurídico se mostra agora objecto da recente Lei 13/99, de 22/03, subsequente à criação, pela Lei 130-A/97, de 31/12, quando do "processo extraordinário de actualização das inscrições no recenseamento eleitoral", da agora denominada

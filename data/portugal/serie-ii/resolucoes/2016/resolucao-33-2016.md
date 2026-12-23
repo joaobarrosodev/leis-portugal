@@ -169,7 +169,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 ## ANEXO — Notas curriculares
 
-Pedro Nuno Miguel Baptista Lopes, nascido a 26 de setembro de 1970, natural da cidade da Guarda.
+Pedro Nuno Miguel Baptista Lopes, nascido a [data], natural da cidade da Guarda.
 
 Habilitações Académicas: [2015] Curso de Alta Direção em Gestão de Unidades de Saúde, Instituto de Formação e Consultoria, Instituto Superior de Ciências Sociais e Politicas, Universidade de Lisboa; [2002] Curso de Formação Profissional de Formação Pedagógica Inicial, SOPROFOR - Sociedade Promotora de Formação, Lda.; [1999] Especialização em Administração Hospitalar, Escola Nacional de Saúde Pública, Universidade Nova de Lisboa; [1997] Curso de Informática, CIDEC - Centro Interdisciplinar de Estudos Económicos; [1995] Licenciatura em Direito, Universidade Autónoma de Lisboa.
 
@@ -179,7 +179,7 @@ Experiência Profissional: [2014-2016] Diretor Executivo do Agrupamento de Centr
 
 Outros: Coautor de publicações na área da saúde; Arguente de trabalhos de campo elaborados por alunos do Curso de Especialização em Administração Hospitalar, Escola Nacional de Saúde Pública, Universidade Nova de Lisboa; Orientador local de trabalhos finais da licenciatura de Gestão em Saúde, Universidade Atlântica; Orientador local de trabalho final da licenciatura de Estatística e Gestão de Informação, Universidade Nova de Lisboa; Membro Fundador da Portuguese Association for Integrated Care(PAFIC).
 
-Luís Filipe Pereira dos Santos Pinheiro, nascido a 20 de julho de 1972.
+Luís Filipe Pereira dos Santos Pinheiro, nascido a [data].
 
 Educação, Formação e Carreira:
 
@@ -215,7 +215,7 @@ Membro de júris de avaliação final de Internato Complementar.
 
 Consultor Médico para a área da Epidemiologia do Centro Estudos Medicina Baseada na Evidência da Faculdade de Medicina da Universidade de Lisboa (2007-2015).
 
-Sónia Maria Alves Bastos, nascida a 10 de novembro de 1972.
+Sónia Maria Alves Bastos, nascida a [data].
 
 Educação e formação académica:
 
@@ -239,7 +239,7 @@ Atividades Complementares:
 
 Preletor em várias ações de formação no âmbito de funções exercidas na área de recursos humanos e parametrização de programas informáticos relacionais; Membro de júris de concursos de pessoal; Participação em conferências nacionais e internacionais, no âmbito do empreendedorismo social; Participação no Road Show For Entrepreneurship no Centro de Empresas e Inovação da Madeira; Participação em grupos de trabalho de análise de projetos de construção civil.
 
-António Manuel Silva Viegas, nascido a 02 de fevereiro de 1957.
+António Manuel Silva Viegas, nascido a [data].
 
 Educação, Formação e Carreira:
 

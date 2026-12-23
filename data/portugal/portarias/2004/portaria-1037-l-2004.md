@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:528424:por
 title: Portaria n.º 1037-L/2004
 short_title: null
-summary: Transfere para Nuno Maria de Villas Boas Potes a zona de caça turística do Vale Melhorado (processo n.º 800-DGRF),
-  sita nas freguesias de Nossa Senhora de Machede e Nossa Senhora da Saúde, município de Évora
+summary: Transfere para [nome] a zona de caça turística do Vale Melhorado (processo n.º 800-DGRF), sita nas freguesias de
+  Nossa Senhora de Machede e Nossa Senhora da Saúde, município de Évora
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -112,7 +112,7 @@ de 12 de Agosto
 
 Pela [Portaria n.º 99/2004](https://diariodarepublica.pt/dr/detalhe/portaria/99-2004-608923), de 23 de Janeiro, foi renovada até 29 de Novembro de 2015 a zona de caça turística do Vale Melhorado (processo n.º 800-DGRF), englobando vários prédios rústicos sitos nas freguesias de Nossa Senhora de Machede e Nossa Senhora da Saúde, município de Évora, com a área de 1340 ha, concessionada à SALTUS - Sociedade Alentejana de Caça e Turismo Rural, S. A.
 
-Vem agora Nuno Maria de Villas Boas Potes requerer a transmissão da concessão da zona de caça atrás citada.
+Vem agora [nome] requerer a transmissão da concessão da zona de caça atrás citada.
 
 Assim:
 
@@ -120,7 +120,7 @@ Com fundamento no disposto no artigo 42.º do [Decreto-Lei n.º 227-B/2000](http
 
 Manda o Governo, pelos Ministros da Agricultura, Pescas e Florestas e do Turismo, o seguinte:
 
-1.º Pela presente portaria a zona de caça turística do Vale Melhorado (processo n.º 800-DGRF), situada nas freguesias de Nossa Senhora de Machede e Nossa Senhora da Saúde, município de Évora, é transferida para Nuno Maria de Villas Boas Potes, com o número de identificação fiscal 111667500 e sede na Quinta do Saragoça, 4, 7000 Évora.
+1.º Pela presente portaria a zona de caça turística do Vale Melhorado (processo n.º 800-DGRF), situada nas freguesias de Nossa Senhora de Machede e Nossa Senhora da Saúde, município de Évora, é transferida para [nome], com o número de identificação fiscal [número] e sede na [morada].
 
 2.º O presente processo mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado ao cumprimento das beneficiações indicadas por aquela Direcção-Geral de modo a melhorar a qualidade de funcionamento do pavilhão de caça.
 

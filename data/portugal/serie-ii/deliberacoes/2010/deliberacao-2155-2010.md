@@ -121,7 +121,7 @@ I - Dados pessoais
 
 Nome: Maria Luísa Mamede e Silva Leitão de Castro Nunes
 
-Data de Nascimento: 07 de Novembro de 1949
+Data de Nascimento: [data]
 
 II - Habilitações Literárias
 

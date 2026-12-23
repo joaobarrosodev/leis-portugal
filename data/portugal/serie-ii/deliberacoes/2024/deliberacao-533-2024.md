@@ -113,7 +113,7 @@ Nome: Rui Sérgio Lopes Fernandes.
 
 Nacionalidade: Portuguesa.
 
-Data de Nascimento: 09/03/1978.
+Data de Nascimento: [data].
 
 II - Habilitações Académicas:
 

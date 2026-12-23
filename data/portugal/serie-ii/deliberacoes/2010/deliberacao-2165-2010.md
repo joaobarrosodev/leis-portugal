@@ -121,7 +121,7 @@ I - Dados pessoais:
 
 Nome - António José Henriques Filipe
 
-Data de Nascimento - 24 de Agosto de 1947.
+Data de Nascimento - [data].
 
 II - Habilitações Literárias:
 

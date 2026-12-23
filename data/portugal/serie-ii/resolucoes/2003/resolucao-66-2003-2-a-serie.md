@@ -143,11 +143,11 @@ Nome - Ana Cristina Carvalho Paulo.
 
 Naturalidade - Lisboa.
 
-Data de nascimento - 11 de Fevereiro de 1963.
+Data de nascimento - [data].
 
 Estado civil - casada.
 
-Bilhete de identidade n.º 6206337.
+Bilhete de identidade n.º [número].
 
 Formação académica:
 

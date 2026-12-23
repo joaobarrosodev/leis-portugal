@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:532434:por
 title: Portaria n.º 382/2003
 short_title: null
-summary: Requisita oficiosamente o equipamento desportivo denominado «Campo de Futebol de Chã das Padeiras», sito no campo
-  Emílio Infante da Câmara, em Santarém
+summary: Requisita oficiosamente o equipamento desportivo denominado «Campo de Futebol de Chã das Padeiras», sito no [nome]
+  da Câmara, em Santarém
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -135,7 +135,7 @@ Paralelamente, conforme estipula a [Lei n.º 159/99](https://diariodarepublica.p
 
 O município de Santarém é uma pessoa colectiva pública territorial, dotada de órgãos representativos que visam a prossecução de interesses próprios das populações respectivas.
 
-O Campo de Futebol de Chã das Padeiras, propriedade de Berta de Jesus dos Santos Vinagre e marido, Francisco Nunes Galinha, é o único recinto desportivo permanente existente na cidade e capital do distrito de Santarém em condições legais e regulamentares adequadas à prática de futebol, nele se disputando o Campeonato Distrital de Futebol da 1.ª Divisão e os Campeonatos Distritais de Futebol de Escolas, de Iniciados, de Juvenis e de Juniores, bem como uma série de acções de formação, torneios e outros campeonatos de natureza distrital, nacional e, mesmo, internacional, todos na modalidade de futebol.
+O Campo de Futebol de Chã das Padeiras, propriedade de [nome] e marido, [nome], é o único recinto desportivo permanente existente na cidade e capital do distrito de Santarém em condições legais e regulamentares adequadas à prática de futebol, nele se disputando o Campeonato Distrital de Futebol da 1.ª Divisão e os Campeonatos Distritais de Futebol de Escolas, de Iniciados, de Juvenis e de Juniores, bem como uma série de acções de formação, torneios e outros campeonatos de natureza distrital, nacional e, mesmo, internacional, todos na modalidade de futebol.
 
 O Plano Director Municipal de Santarém, ratificado pela [Resolução do Conselho de Ministros n.º 111/95](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/111-1995-668164), de 14 de Setembro, com as alterações previstas na [Resolução do Conselho de Ministros n.º 123/97](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/123-1997-144635), de 10 de Julho, prevê e destina o espaço em causa a equipamento desportivo.
 
@@ -177,13 +177,13 @@ Nos termos do n.º 1 do artigo 1.º, do n.º 1 do artigo 2.º e dos n.os 2 e 3 d
 
 Manda o Governo, pelo Secretário de Estado da Juventude e Desportos, o seguinte:
 
-1.º - 1 - É requisitado oficiosamente, nos termos e para os efeitos do n.º 8 do artigo 36.º da [Lei n.º 1/90](https://diariodarepublica.pt/dr/detalhe/lei/1-1990-333524), de 13 de Janeiro, e do [Decreto-Lei n.º 153-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-a-1990-566830), de 16 de Maio, o equipamento desportivo denominado «Campo de Futebol de Chã das Padeiras», sito no Campo Emílio Infante da Câmara, em Santarém, propriedade de Berta de Jesus dos Santos Vinagre e marido, Francisco Nunes Galinha, residentes na Quinta de Santa Cruz, Fontainhas, 2000 Santarém, nele se incluindo o campo relvado e terrenos imediatamente adjacentes, bancadas e respectivas cadeiras, balneários, arrecadações e torres de iluminação, assim como todas as suas restantes áreas desportivas e os edifícios que lhes são inerentes, e ainda os bens móveis que nele se encontrem e que a este pertençam de modo indispensável ao respectivo funcionamento.
+1.º - 1 - É requisitado oficiosamente, nos termos e para os efeitos do n.º 8 do artigo 36.º da [Lei n.º 1/90](https://diariodarepublica.pt/dr/detalhe/lei/1-1990-333524), de 13 de Janeiro, e do [Decreto-Lei n.º 153-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-a-1990-566830), de 16 de Maio, o equipamento desportivo denominado «Campo de Futebol de Chã das Padeiras», sito no [nome] da Câmara, em Santarém, propriedade de [nome] e marido, [nome], residentes na [morada] e terrenos imediatamente adjacentes, bancadas e respectivas cadeiras, balneários, arrecadações e torres de iluminação, assim como todas as suas restantes áreas desportivas e os edifícios que lhes são inerentes, e ainda os bens móveis que nele se encontrem e que a este pertençam de modo indispensável ao respectivo funcionamento.
 
 2 - A parcela de terreno sob que incide a requisição tem a área total de 26705,56 m2 e pertence ao prédio rústico sito no Pingo, em Santarém, inscrito na matriz cadastral rústica da freguesia de Marvila sob o n.º 5, secção R, com a área total de 79480 m2.
 
 2.º A requisição dura pelo período de 12 meses, contados a partir da data de publicação da presente portaria.
 
-3.º Nos termos dos n.os 2, 3 e 4 do artigo 5.º do [Decreto-Lei n.º 153-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-a-1990-566830), de 16 de Maio, a indemnização é fixada em (euro) 3780, sendo paga em 12 prestações mensais e sucessivas de (euro) 315 cada, através de depósito bancário na Caixa Geral de Depósitos à ordem de Berta de Jesus dos Santos Vinagre e marido, Francisco Nunes Galinha, a cargo da Câmara Municipal de Santarém, conforme o disposto na alínea a) do n.º 1 do artigo 6.º do [Decreto-Lei n.º 153-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-a-1990-566830), de 16 de Maio.
+3.º Nos termos dos n.os 2, 3 e 4 do artigo 5.º do [Decreto-Lei n.º 153-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-a-1990-566830), de 16 de Maio, a indemnização é fixada em (euro) 3780, sendo paga em 12 prestações mensais e sucessivas de (euro) 315 cada, através de depósito bancário na Caixa Geral de Depósitos à ordem de [nome] e marido, [nome], a cargo da Câmara Municipal de Santarém, conforme o disposto na alínea a) do n.º 1 do artigo 6.º do [Decreto-Lei n.º 153-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-a-1990-566830), de 16 de Maio.
 
 4.º - 1 - Durante a vigência da requisição, o uso e a inerente administração do Campo de Futebol de Chã das Padeiras são integralmente remetidos, nos termos e para os efeitos do n.º 1 do artigo 2.º e do artigo 6.º do [Decreto-Lei n.º 153-A/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-a-1990-566830), de 16 de Maio, à Câmara Municipal de Santarém.
 

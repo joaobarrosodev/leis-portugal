@@ -158,9 +158,9 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 Helena Isabel de Seabra Nunes de Almeida
 
-Data de Nascimento: 20 abril 1960
+Data de Nascimento: [data]
 
-BI: 5327331
+BI: [número]
 
 Cédula Profissional: 28454
 

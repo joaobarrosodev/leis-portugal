@@ -96,7 +96,7 @@ Onde se lê:
 
 1 - Identificação:
 
-Jorge Guilherme Soares Pereira, nascido a 15 de outubro de 1985, natural de Louriçal
+Jorge Guilherme Soares Pereira, nascido a [data], natural de Louriçal
 
 2 - Habilitações académicas:
 
@@ -144,7 +144,7 @@ deve ler-se:
 
 Nome: Nuno Fernando Mendo Alonso de Carvalho.
 
-Data de nascimento: 19 de junho de 1971.
+Data de nascimento: [data].
 
 Naturalidade: Angola.
 

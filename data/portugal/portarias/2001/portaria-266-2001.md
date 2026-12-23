@@ -133,7 +133,7 @@ Manda o Governo, pelos Ministros da Economia e da Agricultura, do Desenvolviment
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município do Alvito, com uma área de 108,0750 ha, e na freguesia de Vila Ruiva, município de Cuba, com uma área de 282,1535 ha, perfazendo uma área total de 390,2285 ha.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, a António Silvério Limão Oliveira, entidade equiparada a pessoa colectiva com o n.º 810306263 e sede na Rua do Dr. José Joaquim de Almeida, 11, Santo Amaro de Oeiras, a zona de caça turística das Herdades da Ponte, das Estacas e outras (processo n.º 2489 da Direcção-Geral das Florestas).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada], a zona de caça turística das Herdades da Ponte, das Estacas e outras (processo n.º 2489 da Direcção-Geral das Florestas).
 
 3.º A presente concessão mereceu, por parte da Direcção-Geral do Turismo, parecer favorável condicionado à apresentação do projecto de arquitectura do pavilhão de caça, no prazo de 2 meses a contar da data de publicação da presente portaria, à aprovação do mesmo projecto de arquitectura, à conclusão das obras, no prazo de 12 meses a contar da data da notificação da aprovação do citado projecto, à verificação da conformidade da obra com o projecto aprovado e à legalização do alojamento proposto.
 

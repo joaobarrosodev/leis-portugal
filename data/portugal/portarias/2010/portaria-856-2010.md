@@ -5,9 +5,8 @@ title: Portaria n.º 856/2010
 short_title: null
 summary: Renova a concessão da zona de caça turística da Herdade da Cata, por um período de 12 anos, constituída por vários
   prédios rústicos sitos nas freguesias de Santa Clara do Louredo e Cabeça Gorda, município de Beja (processo n.º 347-AFN),
-  e concessiona a zona de caça turística da Herdade dos Falcões, por um período de 12 anos, a Francisco Calheiros Lopes de
-  Seixas Palma, constituída pelo prédio rústico denominado «Herdade dos Falcões» sito na freguesia de Santa Clara do Louredo,
-  município de Beja (processo n.º 5569-AFN)
+  e concessiona a zona de caça turística da Herdade dos Falcões, por um período de 12 anos, a [nome], constituída pelo prédio
+  rústico denominado «Herdade dos Falcões» sito na freguesia de Santa Clara do Louredo, município de Beja (processo n.º 5569-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -123,7 +122,7 @@ de 7 de Setembro
 
 As Portarias n.os [794/90](https://diariodarepublica.pt/dr/detalhe/portaria/794-1990-556621), de 5 de Setembro, e [434/2001](https://diariodarepublica.pt/dr/detalhe/portaria/434-2001-165184), de 28 de Abril, procederam, respectivamente, à concessão e anexação de terrenos da zona de caça turística da Herdade da Cata (processo n.º 347-AFN), situada no município de Beja, com a área de 1146 ha, válida até 31 de Maio de 2010, e concessionada à Sociedade Agro-Pecuária da Herdade da Cata, que entretanto requereu a renovação para uma área inferior à anteriormente concessionada.
 
-Em simultâneo, Francisco Calheiros Lopes de Seixas Palma veio requerer a concessão de uma zona de caça turística que engloba a maioria da área remanescente da renovação acima referida.
+Em simultâneo, [nome] veio requerer a concessão de uma zona de caça turística que engloba a maioria da área remanescente da renovação acima referida.
 
 Cumpridos os preceitos legais, e com fundamento no disposto no n.º 2 do artigo 31.º, no artigo 48.º, na alínea a) do artigo 40.º e no artigo 46.º, todos do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com a redacção que lhe foi conferida pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro, e com a alteração do [Decreto-Lei n.º 9/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2009-396926), de 9 de Janeiro, consultado o Conselho Cinegético Municipal de Beja de acordo com a alínea d) do artigo 158.º do mesmo diploma, e ainda no uso das competências delegadas pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas pelo despacho 78/2010, de 5 de Janeiro, manda o Governo, pelo Secretário de Estado das Florestas e do Desenvolvimento Rural, o seguinte:
 
@@ -133,7 +132,7 @@ Cumpridos os preceitos legais, e com fundamento no disposto no n.º 2 do artigo 
 
 ###### Artigo 2.º — Concessão
 
-É concessionada a zona de caça turística da Herdade dos Falcões (processo n.º 5569-AFN), por um período de 12 anos, renovável automaticamente por igual período, a Francisco Calheiros Lopes de Seixas Palma, com o número de identificação fiscal 141965185 e sede na Rua do Dr. Aresta Branco, 5, 7880-310 Beja, constituída pelo prédio rústico denominado «Herdade dos Falcões», sito na freguesia de Santa Clara do Louredo, município de Beja, com a área de 257 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+É concessionada a zona de caça turística da Herdade dos Falcões (processo n.º 5569-AFN), por um período de 12 anos, renovável automaticamente por igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], constituída pelo prédio rústico denominado «Herdade dos Falcões», sito na freguesia de Santa Clara do Louredo, município de Beja, com a área de 257 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 ###### Artigo 3.º — Efeitos da sinalização
 

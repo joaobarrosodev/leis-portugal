@@ -133,7 +133,7 @@ Presidente
 
 Nome: Orlando José Manuel de Castro e Borges
 
-Data de nascimento: 5 de abril de 1960
+Data de nascimento: [data]
 
 Habilitações Académicas e Formação Complementar mais relevante:
 
@@ -147,7 +147,7 @@ Vogal
 
 Nome: Ana Teresa Peralta Barreto de Carvalho Albuquerque
 
-Data de nascimento: 10 de maio de 1969
+Data de nascimento: [data]
 
 Habilitações Académicas e Formação Complementar mais relevante:
 
@@ -161,7 +161,7 @@ Vogal
 
 Nome: Paulo José Martins Raposo Lopes Marcelo
 
-Data de nascimento: 4 de outubro de 1973
+Data de nascimento: [data]
 
 Habilitações Académicas e Formação Complementar mais relevante:
 

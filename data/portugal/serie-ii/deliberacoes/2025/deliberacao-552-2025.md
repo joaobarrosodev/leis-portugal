@@ -107,7 +107,7 @@ Por delegação de competências ao abrigo da [Deliberação n.º 445/2024](http
 
 Nome: Ana Sofia Antunes Moreira;
 
-Data de nascimento: 11 de março de 1977.
+Data de nascimento: [data].
 
 2 - Habilitações literárias:
 

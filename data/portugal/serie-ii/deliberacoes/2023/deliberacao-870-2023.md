@@ -109,7 +109,7 @@ Nota Curricular
 
 Nome: Rui Manuel Barros Galhardo
 
-Data de Nascimento: 14 de maio de 1977
+Data de Nascimento: [data]
 
 Naturalidade: São Pedro e Santiago - Torres Vedras
 

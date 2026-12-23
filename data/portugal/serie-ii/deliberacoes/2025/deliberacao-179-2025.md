@@ -130,7 +130,7 @@ Dados Pessoais:
 
 Nome: Álvaro José Chicau Charrua Leal da Piedade
 
-Data de nascimento: 8 de abril de 1973
+Data de nascimento: [data]
 
 Habilitações Académicas:
 

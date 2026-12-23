@@ -3,9 +3,9 @@ schema_version: '1.0'
 id: pt:dre:539845:por
 title: Portaria n.º 966/2006
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Luís Fernando de Almeida Velho Bairrão a zona de caça turística de Caldelas,
-  englobando o prédio rústico denominado «Herdade de Caldelas», sito na freguesia de Santa Margarida da Coutada, município
-  de Constância (processo n.º 4424-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística de Caldelas, englobando o prédio rústico
+  denominado «Herdade de Caldelas», sito na freguesia de Santa Margarida da Coutada, município de Constância (processo n.º
+  4424-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +113,7 @@ Ouvido o Conselho Cinegético Municipal de Constância:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, a Luís Fernando de Almeida Velho Bairrão, com o número de identificação fiscal 118664760 e sede no Largo de Luís Ferreira Bairrão, 32, 2205 Tramagal, a zona de caça turística de Caldelas (processo n.º 4424-DGRF), englobando o prédio rústico denominado «Herdade de Caldelas», sito na freguesia de Santa Margarida da Coutada, município de Constância, com a área de 480 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, a [nome], com o número de identificação fiscal [número] e sede no [morada], a zona de caça turística de Caldelas (processo n.º 4424-DGRF), englobando o prédio rústico denominado «Herdade de Caldelas», sito na freguesia de Santa Margarida da Coutada, município de Constância, com a área de 480 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

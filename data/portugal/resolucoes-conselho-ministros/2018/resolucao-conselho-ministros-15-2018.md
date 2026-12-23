@@ -124,7 +124,7 @@ Presidência do Conselho de Ministros, 8 de fevereiro de 2018. - O Primeiro-Mini
 
 António Pedro Pinto Machado de Eça Pinheiro
 
-Data de Nascimento: 13.06.1960
+Data de Nascimento: [data]
 
 Graus Académicos:
 

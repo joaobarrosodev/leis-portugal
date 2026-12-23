@@ -291,7 +291,7 @@ O presente Regulamento entrará em vigor no dia seguinte à sua publicitação n
 
 ## ANEXO — Contrato-Programa
 
-Entre o Município de Vila do Porto, com sede no Largo Nossa Senhora da Conceição, 9580-539 vila do Porto, e com o NIPC 512 063 770, representado no ato por, na qualidade de Presidente da Câmara Municipal de Vila do Porto, adiante designado como primeiro outorgante, e o Sr. (ª)..., NIF, ...residente na Rua ..., 9580-Vila do Porto, na qualidade de estudante beneficiário/a e adiante designado como segundo/a outorgante, é celebrado, ao abrigo do artigo 10.º do Regulamento Municipal de Apoio Financeiro a Jovens, publicado na 2.ª série do Diário da República, n.º ..., um contrato-programa de apoio financeiro à formação superior de jovens, que se regerá pelas seguintes cláusulas:
+Entre o Município de Vila do Porto, com sede no Largo Nossa Senhora da Conceição, 9580-539 vila do Porto, e com o NIPC 512 063 770, representado no ato por, na qualidade de Presidente da Câmara Municipal de Vila do Porto, adiante designado como primeiro outorgante, e o Sr. (ª)..., NIF, ...residente na [morada], na qualidade de estudante beneficiário/a e adiante designado como segundo/a outorgante, é celebrado, ao abrigo do artigo 10.º do Regulamento Municipal de Apoio Financeiro a Jovens, publicado na 2.ª série do Diário da República, n.º ..., um contrato-programa de apoio financeiro à formação superior de jovens, que se regerá pelas seguintes cláusulas:
 
 Cláusula 1.ª
 

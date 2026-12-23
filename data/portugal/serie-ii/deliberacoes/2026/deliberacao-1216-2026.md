@@ -124,7 +124,7 @@ Desde 2022 exerceu as funções de Coordenador de Estabelecimento da Escola Bás
 
 Susana Cristina Vicente Gabriel
 
-Nascida a 11 de julho de 1973.
+Nascida a [data].
 
 Licenciada em Gestão, pela Universidade Autónoma de Lisboa, desde 1996.
 

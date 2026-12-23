@@ -121,7 +121,7 @@ Nota Curricular
 
 Nome: Fernanda Maria de Matos Marques
 
-Data de Nascimento: 20.03.1965
+Data de Nascimento: [data]
 
 Licenciada em Sociologia pelo Instituto Superior de Ciências do Trabalho e da Empresa (ISCTE)
 

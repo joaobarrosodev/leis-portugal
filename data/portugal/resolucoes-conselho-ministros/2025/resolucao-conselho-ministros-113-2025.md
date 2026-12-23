@@ -151,7 +151,7 @@ Dados biográficos:
 
 Isabel Maria Moreira Barroso de Sousa.
 
-Nascida no Porto, freguesia de Nevogilde, a 13.06.1964.
+Nascida no Porto, freguesia de Nevogilde, a [data].
 
 I - Habilitações académicas:
 

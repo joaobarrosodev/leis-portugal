@@ -122,7 +122,7 @@ Nos termos do n.º 1 do artigo 5.º e do artigo 9.º do [Decreto-Lei n.º 35/201
 
 ## ANEXO — Nota curricular
 
-Luís Rafael Leite Inácio Margalhau Nunes, nascido a 2 de setembro de 1966 em Lisboa, casado e com 2 filhos. Residência atual em Oeiras.
+Luís Rafael Leite Inácio Margalhau Nunes, nascido a [data] em Lisboa, casado e com 2 filhos. Residência atual em Oeiras.
 
 Licenciatura em Engenharia de Sistemas Decisionais pela COCITE - Cooperativa de Técnicas Avançadas de Gestão e Informática - em 1996, com conclusão da componente curricular em 1990. Formação profissional e participação em seminários em domínios como a reengenharia de processos, os sistemas e tecnologias de informação, gestão de programas e projetos, temas relacionados com a gestão de recursos humanos e financeira para administração pública e em áreas comportamentais diversas. Domínio do Inglês, conhecimentos de Francês e Espanhol.
 

@@ -129,7 +129,7 @@ Súmula curricular
 
 Nome: Esmeralda da Luz Rocha Silvestre
 
-Data de nascimento: 18 de novembro de 1967
+Data de nascimento: [data]
 
 Habilitações literárias:
 

@@ -97,7 +97,7 @@ Nota curricular
 
 Nome: Rui José Fernandes da Silva.
 
-Data de nascimento: 24 de novembro de 1967.
+Data de nascimento: [data].
 
 Formação Académica: Licenciatura em Ciências Históricas.
 

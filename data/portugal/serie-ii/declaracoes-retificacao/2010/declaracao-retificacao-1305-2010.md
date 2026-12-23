@@ -98,7 +98,7 @@ Nota curricular
 
 Nome - Maria da Luz Carvalho dos Santos Pereira.
 
-Data de nascimento - 22 de Outubro de 1958.
+Data de nascimento - [data].
 
 Licenciatura em Medicina pela Faculdade de Medicina de Lisboa em 1982.
 

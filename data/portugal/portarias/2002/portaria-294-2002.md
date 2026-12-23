@@ -4,7 +4,7 @@ id: pt:dre:263769:por
 title: Portaria n.º 294/2002
 short_title: null
 summary: Transfere a zona de caça turística da Herdade de Arapouco e anexas, situada na freguesia de Santiago, município de
-  Alcácer do Sal, para Joaquim António Ferreira Alves
+  Alcácer do Sal, para [nome]
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -150,7 +150,7 @@ Pela [Portaria n.º 188/99](https://diariodarepublica.pt/dr/detalhe/portaria/188
 
 Pela [Portaria n.º 58/2001](https://diariodarepublica.pt/dr/detalhe/portaria/58-2001-315144), de 30 de Janeiro, foi repristinada a [Portaria n.º 615-B5/91](https://diariodarepublica.pt/dr/detalhe/portaria/615-b5-1991-205820), de 8 de Julho, alterada pela [Portaria n.º 961/91](https://diariodarepublica.pt/dr/detalhe/portaria/961-1991-301606), de 20 de Setembro.
 
-Vem agora Joaquim António Ferreira Alves requerer a transmissão da concessão da zona de caça atrás citada.
+Vem agora [nome] requerer a transmissão da concessão da zona de caça atrás citada.
 
 Assim:
 
@@ -158,7 +158,7 @@ Com fundamento no disposto no artigo 42.º e na alínea a) do n.º 1 do artigo 3
 
 Manda o Governo, pelos Ministros da Economia e da Agricultura do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria, a zona de caça turística da Herdade de Arapouco e anexas (processo n.º 808-DGF), situada na freguesia de Santiago, município de Alcácer do Sal, é transferida para Joaquim António Ferreira Alves, entidade equiparada a pessoa colectiva com o n.º 815732163 e sede na Rua de David de Sousa, 18-A, em Lisboa.
+1.º Pela presente portaria, a zona de caça turística da Herdade de Arapouco e anexas (processo n.º 808-DGF), situada na freguesia de Santiago, município de Alcácer do Sal, é transferida para [nome], entidade equiparada a pessoa colectiva com o n.º [número] e sede na [morada].
 
 2.º O presente processo mereceu, por parte da Direcção-Geral do Turismo, parecer favorável, condicionado à apresentação do projecto de arquitectura das instalações destinadas à utilização por caçadores, no prazo de dois meses contados a partir da data da publicação da presente portaria, à aprovação do mesmo projecto, à conclusão da obra, no prazo de 12 meses a contar da data de notificação da aprovação do projecto, à verificação da conformidade da obra com o projecto aprovado e ao enquadramento legal do alojamento, caso seja afecto à exploração turística.
 

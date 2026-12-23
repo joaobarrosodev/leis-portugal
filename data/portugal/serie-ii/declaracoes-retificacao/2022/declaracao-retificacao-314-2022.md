@@ -98,7 +98,7 @@ Onde se lê:
 
 Gabinete da vereadora Marta Moura Laranja Pontes
 
-Adjunto: Fernando Miguel Caetano Biscaia Fraga, nascido a 20/5/1992, licenciado em Ciências da Engenharia Química e Bioquímica pelo Instituto Superior Técnico da Universidade de Lisboa em 2015 e mestrado em Informação e Sistemas Empresariais pela Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa em 2021.
+Adjunto: Fernando Miguel Caetano Biscaia Fraga, nascido a [data], licenciado em Ciências da Engenharia Química e Bioquímica pelo Instituto Superior Técnico da Universidade de Lisboa em 2015 e mestrado em Informação e Sistemas Empresariais pela Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa em 2021.
 
 2018 - Professional Certificate of Business Administration
 
@@ -114,7 +114,7 @@ deve ler-se:
 
 Gabinete da vereadora Marta Moura Laranja Pontes
 
-Adjunto: Fernando Miguel Caetano Biscaia Fraga, nascido a 20/5/1992, licenciado em Ciências da Engenharia Química e Bioquímica pela Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa em 2015 e mestrado em Informação e Sistemas Empresariais pelo Instituto Superior Técnico da Universidade de Lisboa em 2021.
+Adjunto: Fernando Miguel Caetano Biscaia Fraga, nascido a [data], licenciado em Ciências da Engenharia Química e Bioquímica pela Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa em 2015 e mestrado em Informação e Sistemas Empresariais pelo Instituto Superior Técnico da Universidade de Lisboa em 2021.
 
 2018 - Professional Certificate of Business Administration
 

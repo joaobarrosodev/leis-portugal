@@ -114,7 +114,7 @@ Assim e considerando a reorganização operada pela deliberação, de 28 de julh
 
 Nota curricular
 
-Ana Rita Figueiredo Gonçalves, nascida a 12 de agosto de 1977, em Lisboa.
+Ana Rita Figueiredo Gonçalves, nascida a [data], em Lisboa.
 
 Formação académica:
 

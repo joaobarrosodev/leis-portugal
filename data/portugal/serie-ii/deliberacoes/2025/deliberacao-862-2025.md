@@ -142,7 +142,7 @@ Teresa Maria da Silva Fernandes
 
 Nome: Teresa Maria da Silva Fernandes
 
-Data de nascimento: a 25 de agosto de 1966.
+Data de nascimento: a [data].
 
 2 - Habilitações académicas:
 
@@ -190,7 +190,7 @@ Bruno Filipe Oliveira Esteves
 
 Nome: Bruno Filipe Oliveira Esteves.
 
-Data de nascimento: 20 julho de 1977.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

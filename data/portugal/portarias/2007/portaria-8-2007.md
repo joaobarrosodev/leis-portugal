@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:262304:por
 title: Portaria n.º 8/2007
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Manuela José Morgado Ferreira a zona de caça turística da Herdade do Barrocal
-  de Baixo, englobando vários prédios rústicos sitos na freguesia de Lavre, município de Montemor-o-Novo (processo n.º 4500-DGRF)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística da Herdade do Barrocal de Baixo, englobando
+  vários prédios rústicos sitos na freguesia de Lavre, município de Montemor-o-Novo (processo n.º 4500-DGRF)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -112,7 +112,7 @@ Ouvido o Conselho Cinegético Municipal de Montemor-o-Novo:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um período igual, a Manuela José Morgado Ferreira, com o número de pessoa colectiva 175966605 e com sede na Estrada da Carreira de Tiro, Marrazes, 2401-970 Leiria, a zona de caça turística da Herdade do Barrocal de Baixo (processo n.º 4500-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Lavre, município de Montemor-o-Novo, com a área de 588 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um período igual, a [nome], com o número de pessoa colectiva [número] e com sede na [morada], a zona de caça turística da Herdade do Barrocal de Baixo (processo n.º 4500-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Lavre, município de Montemor-o-Novo, com a área de 588 ha.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 

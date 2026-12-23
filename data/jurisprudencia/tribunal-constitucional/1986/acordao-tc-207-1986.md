@@ -85,7 +85,7 @@ Relator: Conselheiro Cardoso da Costa
 
 Acordam na 2ª Secção do Tribunal Constitucional:
 
-I. A., oficial do Exército, com o posto de capitão, residente na Av. …, ..-.., Mina, Amadora, interpôs, perante o Supremo Tribunal Militar, recurso contencioso de anulação do despacho proferido pelo General Ajudante do Exército, por delegação do Chefe de Estado Maior do Exército, de 18 de Junho de 1985, que lhe não reconheceu o direito a beneficiar dos efeitos do regime legal do Decreto-Lei n.º 239/77, de 8 de Junho, com a promoção ao posto de major na véspera da data da sua passagem à situação de adido ao quadro nos termos da condição 16.º, do art.º 44.º, alínea b), do Estatuto do Oficial do Exército.
+I. A., oficial do Exército, com o posto de capitão, residente na [morada], interpôs, perante o Supremo Tribunal Militar, recurso contencioso de anulação do despacho proferido pelo General Ajudante do Exército, por delegação do Chefe de Estado Maior do Exército, de 18 de Junho de 1985, que lhe não reconheceu o direito a beneficiar dos efeitos do regime legal do Decreto-Lei n.º 239/77, de 8 de Junho, com a promoção ao posto de major na véspera da data da sua passagem à situação de adido ao quadro nos termos da condição 16.º, do art.º 44.º, alínea b), do Estatuto do Oficial do Exército.
 
 O Supremo Tribunal Militar, por acórdão de 24 de Fevereiro do corrente ano, julgou-se competente para o recurso, não tendo chegado, todavia, a tomar dele conhecimento por haver considerado que o acto impugnado era simples acto confirmativo de acto anterior.
 

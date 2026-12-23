@@ -121,7 +121,7 @@ Nota Curricular
 
 Nome: Francisco António da Silveira Chichorro Marcão;
 
-Data de Nascimento: 23 de agosto de 1957.
+Data de Nascimento: [data].
 
 2 - Habilitações Literárias:
 

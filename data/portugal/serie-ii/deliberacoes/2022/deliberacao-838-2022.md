@@ -105,7 +105,7 @@ Nos termos do previsto nos artigos 25.º e 29.º do [Decreto-Lei n.º 28/2008](h
 
 Nota curricular
 
-João Miguel Marques Baptista da Silva, nascido a 10 de agosto de 1982, na freguesia de S. Martinho do Bougado, concelho de Santo Tirso. É portador do cartão de cidadão n.º 12183910.
+João Miguel Marques Baptista da Silva, nascido a [data], na freguesia de S. Martinho do Bougado, concelho de Santo Tirso. É portador do cartão de cidadão n.º [número].
 
 Licenciado em Medicina, pelo Instituto de Ciências Biomédicas Abel Salazar a 30 de julho de 2007.
 

@@ -98,7 +98,7 @@ Nota curricular
 
 Nome: Henrique Alberto Martins Figueiredo
 
-Data de Nascimento: 10 de Abril de 1969
+Data de Nascimento: [data]
 
 Estado Civil: casado
 

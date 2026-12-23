@@ -136,7 +136,7 @@ O presente despacho produz efeitos a 7 de dezembro de 2020.
 
 Nome: Pedro Francisco Rodrigues Ministro.
 
-Data de nascimento: 23 de janeiro de 1969.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e formação complementar:
 

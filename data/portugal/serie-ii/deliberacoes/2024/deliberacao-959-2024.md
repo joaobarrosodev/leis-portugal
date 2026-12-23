@@ -129,7 +129,7 @@ Nota Curricular
 
 Rufina Lucília Marques Vilão;
 
-Data de nascimento: 23 de abril de 1966, no Porto.
+Data de nascimento: [data], no Porto.
 
 2 - Habilitações literárias:
 

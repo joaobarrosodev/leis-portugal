@@ -117,7 +117,7 @@ Nota curricular
 
 Paula Alexandra Costa Serrano.
 
-Nascida a 27 de janeiro de 1978, em Lisboa.
+Nascida a [data], em Lisboa.
 
 Licenciada em Gestão de Recursos Humanos e Organização Estratégica, pelo Instituto Superior de Línguas e Administração (2004).
 

@@ -1318,7 +1318,7 @@ A presente secção estabelece o regime de circulação e estacionamento condici
 
 É proibida a paragem e o estacionamento a qualquer tipo de veículo, salvo:
 
-a) A paragem e estacionamento de veículos de residentes autorizados, na zona sujeita a circulação condicionada, devendo para o efeito os veículos apresentarem cartão de residente em lugar visível;
+a) A paragem e estacionamento de veículos de residentes autorizados, na zona sujeita a circulação condicionada, devendo para o efeito os veículos apresentarem cartão de residente em [morada];
 
 b) O estacionamento referido na alínea anterior só é permitido desde que não impeça a circulação automóvel e mantenha um canal mínimo de 1,20 m para a circulação pedonal.
 

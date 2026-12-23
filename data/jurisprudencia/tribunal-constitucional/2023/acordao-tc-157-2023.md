@@ -141,7 +141,7 @@ Também deste ponto de vista se justifica, por isso, a prolação da presente de
 
 4. Inconformado com tal decisão, o reclamante apresentou requerimento nos seguintes termos:
 
-«A., divorciado, reformado por invalidez, de nacionalidade Portuguesa, contribuinte fiscal nº 199619808, devidamente identificado nos autos, na qualidade de Arguido, face a notificação datada de 04-012023, pela qual foi notificado da Decisão Sumária nº 806/2022, vem por este meio nos termos previstos no nº 3 do artigo 78º-A da Lei n.º 28/82, de 15 de Novembro (LTC) apresentar
+«A., divorciado, reformado por invalidez, de nacionalidade Portuguesa, contribuinte fiscal nº [número], devidamente identificado nos autos, na qualidade de Arguido, face a notificação datada de 04-012023, pela qual foi notificado da Decisão Sumária nº 806/2022, vem por este meio nos termos previstos no nº 3 do artigo 78º-A da Lei n.º 28/82, de 15 de Novembro (LTC) apresentar
 
 RECLAMAÇÃO PARA A CONFERÊNCIA
 

@@ -112,7 +112,7 @@ Nota curricular
 
 João Carlos Batista Torres.
 
-Data de nascimento: 5 de abril de 1985.
+Data de nascimento: [data].
 
 Formação académica:
 

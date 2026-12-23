@@ -98,7 +98,7 @@ A nomeada tem o perfil pretendido para prosseguir as atribuições e os objectiv
 
 ## ANEXO — Curriculum vitae
 
-I - Dados pessoais - Maria do Carmo Soares Ferreira, nascida em 4 de Junho de 1958, solteira.
+I - Dados pessoais - Maria do Carmo Soares Ferreira, nascida em [data], solteira.
 
 II - Habilitações literárias:
 

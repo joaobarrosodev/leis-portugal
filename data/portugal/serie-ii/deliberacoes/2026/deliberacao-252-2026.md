@@ -128,7 +128,7 @@ Nota curricular de Maria Joaquina Loupa Sim Sim
 
 Nome: Maria Joaquina Loupa Sim Sim;
 
-Data de nascimento: 4 de maio de 1965.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

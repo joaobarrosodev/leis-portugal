@@ -116,7 +116,7 @@ Nos termos da alínea g) do artigo 199.º da Constituição, ao abrigo do artigo
 
 ## ANEXO
 
-Manuel Corrêa de Barros de Lancastre, nascido em Lisboa em 13 de Junho de 1965, casado, pai de três filhos.
+Manuel Corrêa de Barros de Lancastre, nascido em Lisboa em [data], casado, pai de três filhos.
 
 Habilitações académicas:
 

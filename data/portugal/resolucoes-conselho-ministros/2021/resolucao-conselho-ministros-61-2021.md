@@ -124,7 +124,7 @@ Nota curricular
 
 Nome: Duarte Nuno Lopes da Silva.
 
-Data de nascimento: 29 de dezembro de 1972.
+Data de nascimento: [data].
 
 Naturalidade: Tomar.
 

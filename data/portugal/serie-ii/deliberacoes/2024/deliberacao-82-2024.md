@@ -110,7 +110,7 @@ Dados Pessoais:
 
 Nome: Pedro Ricardo Pires Coelho
 
-Naturalidade e data de nascimento: Albufeira, 26 de setembro de 1979
+Naturalidade e data de nascimento: Albufeira, [data]
 
 Habilitações Académicas:
 

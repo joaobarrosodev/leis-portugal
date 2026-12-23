@@ -172,7 +172,7 @@ Nota curricular de José Mariano dos Santos Soeiro (síntese)
 
 Nome: José Mariano dos Santos Soeiro;
 
-Data de nascimento: 26 de dezembro de 1951.
+Data de nascimento: [data].
 
 2 - Habilitações académicas:
 

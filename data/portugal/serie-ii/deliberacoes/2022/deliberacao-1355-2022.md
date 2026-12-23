@@ -104,7 +104,7 @@ Mais foi determinado que a designação das profissionais retroagem à data de 0
 
 Nota curricular
 
-Daniela Neves da Costa nasceu a 21 de janeiro de 1987 e está inscrita na Secção Regional do Norte da Ordem dos Médicos e no Colégio de Especialidade em Saúde Pública, com a Cédula Profissional n.º 57220, e com o nome clínico Daniela Neves da Costa.
+Daniela Neves da Costa nasceu a [data] e está inscrita na Secção Regional do Norte da Ordem dos Médicos e no Colégio de Especialidade em Saúde Pública, com a Cédula Profissional n.º 57220, e com o nome clínico Daniela Neves da Costa.
 
 Concluiu a licenciatura em Medicina, pela Faculdade de Medicina da Universidade de Santiago de Compostela, com a nota de 13 valores, em 2013, e obteve o Grau de Especialista em Saúde Pública, com a classificação de 15,59 valores, em 2021. Desde 01/09/2021 exerce funções de Assistente de Saúde Pública na Unidade de Saúde Pública do Agrupamento de Centros de Saúde Tâmega II - Vale do Sousa Sul. Foi nomeada Autoridade de Saúde em 04/03/2022.
 
@@ -118,7 +118,7 @@ Participou em várias formações nas áreas da Saúde Pública, Epidemiologia, 
 
 Nota curricular
 
-Iolanda Maria André de Sousa Couto, nascida a 3 março 1975, é licenciada em Enfermagem pela Escola Superior de Enfermagem Santa Maria (1996), mestre em enfermagem comunitária pelo Instituto Politécnico da Saúde do Norte (2012) e detentora do título de especialista em enfermagem comunitária. Reconhecimento da competência acrescida na área da gestão e supervisão clínica avançada, pela Ordem dos Enfermeiros. Concluiu o Programa de Alta Direção de Instituições de Saúde em 2015.
+Iolanda Maria André de Sousa Couto, nascida a [data], é licenciada em Enfermagem pela Escola Superior de Enfermagem Santa Maria (1996), mestre em enfermagem comunitária pelo Instituto Politécnico da Saúde do Norte (2012) e detentora do título de especialista em enfermagem comunitária. Reconhecimento da competência acrescida na área da gestão e supervisão clínica avançada, pela Ordem dos Enfermeiros. Concluiu o Programa de Alta Direção de Instituições de Saúde em 2015.
 
 Exerceu funções como enfermeira, no serviço de pediatria e neonatologia do Centro Hospitalar Tâmega e Sousa de 1996 a 2003, ano em que iniciou funções na ARS Norte no ACES Tâmega II - Vale do Sousa Sul. De 2011 a abril 2022, exerceu funções como Coordenadora do Grupo Coordenador Local do Programa de Prevenção e Controlo de Infeção e Resistência Antimicrobiana do ACES Tâmega II - Vale do Sousa Sul. Em 2012, iniciou funções como Vogal de Enfermagem do Conselho Clínico e de Saúde do ACES Tâmega II - Vale do Sousa Sul e, desde 2013, é Presidente da Direção de Enfermagem.
 
@@ -150,7 +150,7 @@ Atividade de Investigação:
 
 Nota curricular
 
-Alice Ribeiro Gonçalves, nasceu a 1 de julho de 1969, licenciada em Serviço Social pelo Instituto Superior de Serviço Social do Porto (1993), com Mestrado em Estudos Económicos e Sociais pela Universidade do Minho, na área da toxicodependência (1998). Frequenta o Programa Doutoral em Segurança e Saúde Ocupacionais, na Universidade do Porto.
+Alice Ribeiro Gonçalves, nasceu a [data], licenciada em Serviço Social pelo Instituto Superior de Serviço Social do Porto (1993), com Mestrado em Estudos Económicos e Sociais pela Universidade do Minho, na área da toxicodependência (1998). Frequenta o Programa Doutoral em Segurança e Saúde Ocupacionais, na Universidade do Porto.
 
 Iniciou funções como Técnica Superior de Serviço Social, na ARS Norte em 1999, no Centro de Saúde de Felgueiras. Em 6 de junho de 2002, foi admitida no Centro de Saúde de Penafiel, onde se encontra atualmente, no ACES Tâmega II - Vale do Sousa Sul. Integra a Unidade de Recursos Assistenciais Partilhados (URAP). Desde 2012 que é Vogal do Conselho Clínico e de Saúde do ACES Tâmega II - Vale do Sousa.
 

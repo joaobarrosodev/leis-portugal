@@ -87,7 +87,7 @@ Acordam no Tribunal Constitucional:
 
 I – A questão.
 
-1- "A., Lda.", com sede em …., Olhão, instaurou no tribunal judicial da comarca de Faro, contra "B., Lda.", com sede no Largo …, …, em Faro e C. e mulher D., ambos residentes no Largo …, …, em Faro, execução para pagamento de quantia certa, com processo ordinário, titulada por três letras de câmbio emitidas e pagáveis em território português, no montante global de 675.723$30, em ordem a ser-lhe paga esta quantia, acrescida de juros moratórios já vencidos às taxas anuais de 6%, até 21 de Junho de 1983, de 23%, desde esta data, até 8 de Agosto de 1983 e 32,5%, a partir de então, bem como dos juros vencidos a calcular com base nesta última taxa.
+1- "A., Lda.", com sede em …., Olhão, instaurou no tribunal judicial da comarca de Faro, contra "B., Lda.", com sede no Largo …, …, em Faro e C. e mulher D., ambos residentes no [morada] para pagamento de quantia certa, com processo ordinário, titulada por três letras de câmbio emitidas e pagáveis em território português, no montante global de 675.723$30, em ordem a ser-lhe paga esta quantia, acrescida de juros moratórios já vencidos às taxas anuais de 6%, até 21 de Junho de 1983, de 23%, desde esta data, até 8 de Agosto de 1983 e 32,5%, a partir de então, bem como dos juros vencidos a calcular com base nesta última taxa.
 
 2- A executada "B., Lda.", opôs-se à execução por meio de embargos, suscitando, além do mais, a questão da inconstitucionalidade da norma do artigo 4.º; do Decreto-Lei n.º 262/83, de 16 de Junho, na parte em que consente a fixação de juros moratórios com taxa superior à estabelecida na Lei Uniforme sobre Letras e Livranças, aprovada pela Convenção de Genebra.
 

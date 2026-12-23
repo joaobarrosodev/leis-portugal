@@ -22,9 +22,6 @@ from leis_portugal.infrastructure.particulares import limpar_registo, tipo_de_at
 from leis_portugal.infrastructure.repository import Acervo  # noqa: E402
 
 
-_HINT = re.compile(r"(?i)indult|comut|c[ée]dula|suspens|inscri[çc]|disciplin")
-
-
 def _clean_history(path: Path, cuts: list[tuple[str, str]], write: bool) -> bool:
     """Tira do histórico de versões do ato o mesmo que saiu do texto."""
     text = path.read_text(encoding="utf-8")
@@ -38,18 +35,16 @@ def _clean_history(path: Path, cuts: list[tuple[str, str]], write: bool) -> bool
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("pastas", type=Path, nargs="+")
+    parser.add_argument("pastas", type=Path, nargs="+", help="Pastas de dados, ou ficheiros de registos.")
     parser.add_argument("--root", type=Path, default=ROOT)
     parser.add_argument("--simular", action="store_true", help="Conta, sem gravar.")
     args = parser.parse_args()
     repository = Acervo(args.root)
     outcome: Counter[str] = Counter()
     for folder in args.pastas:
-        for path in sorted((args.root / folder).rglob("*.md")):
-            if not _HINT.search(path.read_text(encoding="utf-8")):
-                continue
+        for path in [args.root / folder] if folder.suffix == ".md" else sorted((args.root / folder).rglob("*.md")):
             record, body = repository.read(path)
-            kind = tipo_de_ato(record, body)
+            kind = tipo_de_ato(record, body) or "identificadores"
             clean, result = limpar_registo(record, body, repository.first_names())
             if result is None:
                 continue

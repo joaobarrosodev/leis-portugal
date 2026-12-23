@@ -107,7 +107,7 @@ Nota curricular
 
 Nome: Manuel Domingos Areal e Sousa;
 
-Data de nascimento: 11 de dezembro de 1967.
+Data de nascimento: [data].
 
 2 - Habilitações académicas e formação complementar:
 
@@ -177,7 +177,7 @@ Nota curricular
 
 Manuel Roboredo Sousa Pinto Duarte da Silva
 
-Data de nascimento: 1 de dezembro de 1974
+Data de nascimento: [data]
 
 Habilitações Literárias/Académicas - Licenciatura em Direito pela Universidade Lusíada.
 

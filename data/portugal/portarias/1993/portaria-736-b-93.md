@@ -131,7 +131,7 @@ validation:
 
 de 13 de Agosto
 
-Pela [Portaria n.º 698/91](https://diariodarepublica.pt/dr/detalhe/portaria/698-1991-663562), de 15 de Julho, foi concessionada, pelo período de 15 anos, a Orlando Ferreira Reis, pessoa equiparada a pessoa colectiva com o n.º 804756619, com sede na Rua do Dr. Francisco Gião, 7, 7200 Reguengos de Monsaraz, a zona de caça turística Monte Negro e outras (processo n.º 694-DGF).
+Pela [Portaria n.º 698/91](https://diariodarepublica.pt/dr/detalhe/portaria/698-1991-663562), de 15 de Julho, foi concessionada, pelo período de 15 anos, a [nome], pessoa equiparada a pessoa colectiva com o n.º [número], com sede na [morada], a zona de caça turística Monte Negro e outras (processo n.º 694-DGF).
 
 Posteriormente à publicação do mencionado diploma verificou-se não terem sido obtidos todos os acordos prévios, em conformidade com o estabelecido no artigo 21.º da [Lei n.º 30/86](https://diariodarepublica.pt/dr/detalhe/lei/30-1986-219134), de 27 de Agosto.
 

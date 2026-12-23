@@ -125,7 +125,7 @@ Dados Pessoais:
 
 Nome: António Filipe Matos Afonso
 
-Data de nascimento: 13/06/1981
+Data de nascimento: [data]
 
 Habilitações Académicas:
 

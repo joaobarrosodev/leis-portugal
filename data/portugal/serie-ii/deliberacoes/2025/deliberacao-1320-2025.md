@@ -126,7 +126,7 @@ Nota curricular de Milton Manuel Silva Barbosa
 
 Nome: Milton Manuel Silva Barbosa;
 
-Data de nascimento: 3 de outubro de 1979.
+Data de nascimento: [data].
 
 2 - Habilitações académicas
 
@@ -156,7 +156,7 @@ Nota de curricular de Maria Conceição Rodrigues de Sá
 
 Nome: Maria Conceição Rodrigues de Sá;
 
-Data de nascimento: 6 de dezembro de 1976.
+Data de nascimento: [data].
 
 2 - Habilitações académicas
 
@@ -180,7 +180,7 @@ Nota Curricular de Maria Ondina dos Santos Ferreira
 
 Nome: Maria Ondina dos Santos Ferreira
 
-Data de Nascimento: 17 de outubro de 1969
+Data de Nascimento: [data]
 
 2 - Habilitações académicas e profissionais
 

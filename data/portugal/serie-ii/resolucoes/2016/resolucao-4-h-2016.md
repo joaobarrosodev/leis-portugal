@@ -167,7 +167,7 @@ Nos termos dos artigos 6.º e 13.º dos Estatutos constantes do anexo II ao [Dec
 
 António Joaquim Freitas de Oliveira e Silva.
 
-Data de nascimento: 5 de março de 1960.
+Data de nascimento: [data].
 
 Naturalidade: Oliveira de Azeméis.
 
@@ -239,7 +239,7 @@ Diretor do Serviço de Gestão de Recursos Humanos no Centro Hospitalar de São 
 
 José Artur Osório de Carvalho Paiva
 
-Nascido no Porto, em 18 de setembro de 1960. Licenciado em Medicina pela Faculdade de Medicina da Universidade do Porto em 1984. Especialista de Medicina Interna desde 1992. Docente da Faculdade de Medicina da Universidade do Porto desde 1995. Competência em Emergência Médica desde 2003. Competência em Gestão de Sistemas de Saúde desde 2004. Subespecialista de Medicina Intensiva desde 2004. Chefe de Serviço de Medicina Interna do Centro Hospitalar de São João desde 2005. Doutorado em Medicina pela Faculdade de Medicina da Universidade do Porto desde 2005. Professor Associado Convidado da Faculdade de Medicina do Porto desde 2006.
+Nascido no Porto, em [data]. Licenciado em Medicina pela Faculdade de Medicina da Universidade do Porto em 1984. Especialista de Medicina Interna desde 1992. Docente da Faculdade de Medicina da Universidade do Porto desde 1995. Competência em Emergência Médica desde 2003. Competência em Gestão de Sistemas de Saúde desde 2004. Subespecialista de Medicina Intensiva desde 2004. Chefe de Serviço de Medicina Interna do Centro Hospitalar de São João desde 2005. Doutorado em Medicina pela Faculdade de Medicina da Universidade do Porto desde 2005. Professor Associado Convidado da Faculdade de Medicina do Porto desde 2006.
 
 Em termos de cargos exercidos: Presidente da Comissão de Ressuscitação Intra-Hospitalar do Hospital de São João entre 1997 e 2003; Secretário-Geral (1997-2000) e Presidente da Assembleia Geral (2000-2003) do Conselho Português de Ressuscitação; Secretário-geral do Grupo de Infeção e Sépsis, entre 2000 e 2006; Gestor da empresa RAR-Serviços de Assistência Clínica entre 1998 e 2001; Coordenador da Unidade de Cuidados Intensivos Polivalente da Urgência do Hospital de São João entre 2000 e 2006; Presidente da Comissão de Antibióticos do Hospital de São entre 2003 e 2005; Diretor de Serviço de Urgência do Hospital de São entre 2005 e 2008; Presidente da Comissão Regional do Doente Crítico da ARS-Norte entre 2009 e 2011; desde 2006, Diretor da Unidade Autónoma de Gestão de Urgência e Medicina Intensiva do Centro Hospitalar de São João; desde 2009, Coordenador Nacional da Via Verde de Sépsis, na Direção-Geral da Saúde; desde 2009, Diretor do Serviço de Medicina Intensiva do Centro Hospitalar de São João; Coordenador do Programa Nacional de Prevenção de Resistência a Antirnicrobianos, na Direção-Geral da Saúde, entre 2010 e 2013; Diretor do Programa de Prevenção e Controlo de Infeções e de Resistência a Antimicrobianos, programa de saúde prioritário, na Direção-Geral da Saúde, entre 2013 e 2016; em 2011-2012, Presidente da Comissão de Reavaliação da Rede Nacional de Emergência/Urgência do Ministério da Saúde; desde março de 2015, Presidente do Colégio de Medicina Intensiva da Ordem dos Médicos; desde abril de 2015, elemento do Programa STOP Infeção Hospitalar, da Fundação Calouste Gulbenkian. Revisor de revistas internacionais e autor de mais de 100 artigos publicados em revistas indexadas, vários capítulos de livros e múltiplas palestras.
 

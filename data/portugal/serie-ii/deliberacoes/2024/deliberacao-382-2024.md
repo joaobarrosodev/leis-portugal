@@ -107,7 +107,7 @@ Assim, o conselho diretivo da AIMA, I. P., na sua sessão de 4 de dezembro de 20
 
 ## ANEXO — Nota curricular
 
-Ana Isabel Couteiro Alexandre, nascida a 25 de novembro de 1979, em Nisa.
+Ana Isabel Couteiro Alexandre, nascida a [data], em Nisa.
 
 Habilitações Literárias:
 

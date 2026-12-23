@@ -196,7 +196,7 @@ k) O membro do Governo responsável pela área do mar.
 
 (a que se refere o n.º 10)
 
-Data de nascimento: 29 de novembro de 1958.
+Data de nascimento: [data].
 
 Funções atuais: presidente da Câmara Municipal de Sabrosa (2005-2009/2009-2013/2013- até à atualidade); presidente da Comissão Distrital de Proteção Civil de Vila Real; vice-presidente da Comunidade Intermunicipal do Douro; impulsionador da criação da Rede Mundial das Cidades de Magalhães e vice-presidente da Rede Mundial das Cidades de Magalhães; impulsionador da criação da Rede de Universidades de Magalhães e responsável pela inscrição do bem «Route of Magellan. First around the world» na lista indicativa (de Portugal) UNESCO; vice-presidente da Associação de Desenvolvimento da Rede de Aldeias Vinhateiras do Douro; vogal do conselho diretivo da Associação de Municípios do Vale do Douro Norte; membro fundador do Centro de Estudos e Investigação de Segurança e Defesa de Trás-os-Montes e Alto Douro.
 

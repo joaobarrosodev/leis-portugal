@@ -114,7 +114,7 @@ Nota curricular
 
 Marta de Jesus Rosado Santos.
 
-Data de nascimento: 20/12/1979.
+Data de nascimento: [data].
 
 Licenciatura e formação complementar relevante:
 

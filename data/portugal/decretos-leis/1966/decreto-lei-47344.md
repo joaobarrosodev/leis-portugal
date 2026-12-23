@@ -1870,7 +1870,7 @@ O destinatário de carta não confidencial só pode usar dela em termos que não
 
 1. A pessoa tem domicílio no lugar da sua residência habitual; se residir alternadamente, em diversos lugares, tem-se por domiciliada em qualquer deles.
 
-2. Na falta de residência habitual, considera-se domiciliada no lugar da sua residência ocasional ou, se esta não puder ser determinada, no lugar onde se encontrar.
+2. Na falta de residência habitual, considera-se domiciliada no [morada] se encontrar.
 
 ###### Artigo 83.º — (Domicílio profissional)
 

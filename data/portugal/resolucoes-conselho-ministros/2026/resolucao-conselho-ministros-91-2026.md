@@ -299,7 +299,7 @@ Doutorada em Neurociências, obtenção do prémio CUM LAUDE.
 
 Lara Sofia Sutil Saraiva
 
-Data de nascimento: 6/5/1978.
+Data de nascimento: [data].
 
 Naturalidade: Santa Cruz - Coimbra.
 

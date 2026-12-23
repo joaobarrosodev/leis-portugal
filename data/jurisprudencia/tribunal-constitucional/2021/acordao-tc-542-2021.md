@@ -91,11 +91,11 @@ I. Relatório
 
 2. O teor do requerimento apresentado a este Tribunal é o seguinte:
 
-«Adelino António Moreira Granja, solteiro, portador do cartão de cidadão número 08211850 7 ZX9, válido até 08.12.2030, com o NIF 127 242 031, com domicílio profissional na Praça João de Deus Ramos, Lote G— 1o. Dtº. — 2460-055 Alcobaça;
+«Adelino António Moreira Granja, solteiro, portador do cartão de cidadão número [número], válido até [número], com o NIF [número], com domicílio profissional na Praça João de Deus Ramos, Lote G— 1o. Dtº. — 2460-055 Alcobaça;
 
-António Rebelo Delgado Tomás, solteiro, portador do cartão de cidadão número 04253294 9 ZX5, válido até 21,10,2029, com o NIF 119 097 729, residente na Rua da Bela Vista, Lote 9 — Columbeira — Roliça — 2540-672 Bombarral;
+António Rebelo Delgado Tomás, solteiro, portador do cartão de cidadão número [número], válido até [número], com o NIF [número], residente na [morada];
 
-Manuel Joaquim Agostinho Canelas, casado, portador do cartão de cidadão número 05108133 4 ZX6, válido até 09.01.2030, com o NIF 125 288 867, residente na Praça João de Deus Ramos, Lote G — 4o. Dtº— 2460-055 Alcobaça.
+Manuel Joaquim Agostinho Canelas, casado, portador do cartão de cidadão número [número], válido até [número], com o NIF [número], residente na [morada].
 
 Vêm, ao abrigo do disposto no artigo 103°.-D, aplicável ex-vi com os n°s. 2 a 8, do artigo 103°.- C, ambos da Lei n°. 28/82, de 15 de novembro, com as alterações posteriores (Lei do Tribunal Constitucional, doravante LCT), interpor
 

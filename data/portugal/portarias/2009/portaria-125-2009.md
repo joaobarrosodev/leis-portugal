@@ -3,8 +3,8 @@ schema_version: '1.0'
 id: pt:dre:601746:por
 title: Portaria n.º 125/2009
 short_title: null
-summary: Concessiona, pelo período de 12 anos, a Rafael Francisco de Jesus Vilhais a zona de caça turística do Paul da Vala,
-  englobando vários prédios rústicos sitos na freguesia de Samora Correia, município de Benavente (processo n.º 5116-AFN)
+summary: Concessiona, pelo período de 12 anos, a [nome] a zona de caça turística do Paul da Vala, englobando vários prédios
+  rústicos sitos na freguesia de Samora Correia, município de Benavente (processo n.º 5116-AFN)
 jurisdiction: portugal
 territory: null
 document_type: portaria
@@ -113,7 +113,7 @@ Ouvido o Conselho Cinegético Municipal de Benavente:
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a Rafael Francisco de Jesus Vilhais, com o número de identificação fiscal 133078442 e sede na Rua de António José Almeida, lote 7-A, 1.º, esquerdo, 2135-206 Samora Correia, a zona de caça turística do Paul da Vala (processo n.º 5116-AFN), englobando vários prédios rústicos, sitos na freguesia de Samora Correia, município de Benavente, com a área de 569 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, a [nome], com o número de identificação fiscal [número] e sede na [morada], a zona de caça turística do Paul da Vala (processo n.º 5116-AFN), englobando vários prédios rústicos, sitos na freguesia de Samora Correia, município de Benavente, com a área de 569 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
 2.º A concessão de terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza, até ao máximo de 10 % da área total da zona de caça.
 

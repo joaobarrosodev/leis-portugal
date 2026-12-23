@@ -79,7 +79,7 @@ Processo n.º 15355/2016 | 1 /
 COMISSÃO NACIONAL
 DE PROTECÇÃO DE DADOS
 AUTORIZAÇÃO N.° 7262 12017
-Jorge Paulo Barroso dos Santos Lourenço com o NIF 114078440, notificou à Comissão
+Jorge Paulo Barroso dos Santos Lourenço com o NIF [número], notificou à Comissão
 Nacional de Protecção de Dados (CNPD) um tratamento de dados pessoais com a finalidade de gestão de prescrição eletrónica de medicamentos.
 O n.° 4 do artigo 7.° da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015 de 24 de agosto (LPDP), admite o tratamento de dados de saúde quando for necessário para efeitos de medicina preventiva, diagnóstico médico, prestação de cuidados ou tratamentos médicos ou para gestão dos serviços de saúde, desde que o tratamento desses dados seja efetuado por profissional de saúde sujeito a sigilo médico ou por outra pessoa obrigada a segredo profissional de saúde e desde que estejam garantidas medidas de segurança da informação.
 Deste modo, quando os dados pessoais são processados para estas finalidades e naquelas condições há legitimidade para efetuar o seu tratamento.

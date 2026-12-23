@@ -101,7 +101,7 @@ Nos termos dos números 9, 10 e 11 do artigo 21.º da [Lei n.º 2/2004](https://
 
 Nota Curricular
 
-Bruno José de Lemos Freitas, nascido a 15 de julho de 1983.
+Bruno José de Lemos Freitas, nascido a [data].
 
 Licenciatura em Gestão e Administração Pública. Pós-graduado em Administração Pública.
 

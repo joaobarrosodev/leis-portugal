@@ -325,7 +325,7 @@ b) Nesse âmbito, o «IPC» apresentou, no processo de candidatura à Assembleia
 
 Candidatura à Eleição da Assembleia de Freguesia da Faia
 
-O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia de Freguesia da Faia sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista António de Sousa da Cunha, portador do Cartão de Cidadão n.º 08632681 3 ZY8, eleitor n.º 1306, na freguesia da Faia, do concelho de Cabeceiras de Basto e residente no Lugar Novo, Quinta da Faia 4860-207.
+O/A abaixo assinado/a declara, por sua honra, ser proponente e manifestar vontade inequívoca de apresentar a lista de candidatos/as à eleição da Assembleia de Freguesia da Faia sob a designação de Grupo de Cidadãos Eleitores: Independentes por Cabeceiras — IPC, constituída pelos cidadãos que constam da lista anexa à presente declaração e da qual é cabeça de lista António de Sousa da Cunha, portador do Cartão de Cidadão n.º [número], eleitor n.º 1306, na freguesia da Faia, do concelho de Cabeceiras de Basto e residente no [morada].
 
 Nome: [consta nome completo]
 
