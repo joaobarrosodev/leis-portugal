@@ -64,6 +64,28 @@ Ressalvas:
 - «Não temos» não quer dizer «só existe no site»: falta-nos a maior parte dos avisos da 2.ª Série, e há câmaras que publicaram os regulamentos por aviso. Em Mirandela e Vila do Conde quase nada do que está no site coincide com o que temos.
 - Um documento no site pode estar revogado. O site nem sempre o diz.
 
-## Dados pessoais
+## Digitalizações e dados pessoais
 
-1.032 dos 4.678 documentos têm pelo menos um alerta automático de contacto ou identificador, muitos deles provavelmente dos próprios serviços (não se leram). Os textos recolhidos não estão no repositório. Nada se publica sem a limpeza comum e sem medir o que escapa.
+A 23/12/2026 passaram-se a texto as digitalizações e cortaram-se os dados de particulares nos 4.678 documentos. Nada disto está no repositório nem foi publicado.
+
+**Digitalizações.** Dos 815 documentos com menos de 86 palavras, leram-se 756 por OCR (Tesseract, português; 8.042 páginas) e 49 eram ficheiros Office. Ficaram 10 por ler: 5 PDF estragados na origem e 5 desenhos, vídeos ou arquivos. Releram-se também 150 em que o PDF trazia o texto estragado. A medida da qualidade é só a parte das palavras que também aparecem noutras câmaras: mediana de 93 % (n = 701). Não se comparou o OCR com o original, e os números podem ter erros.
+
+**Corte.** Usaram-se as regras da 2.ª Série (`services/atos_com_pessoas.py`), com três acrescentos: juntar as linhas partidas do PDF, não cortar terras nem contactos de serviços que se provem públicos, e assinalar no fim tudo o que tenha maiúscula e não se prove público. Ficam os nomes de presidentes, vereadores e dirigentes que assinam, e os das ruas e dos equipamentos.
+
+| Grupo | Documentos |
+|---|--:|
+| Limpos, sem nada para cortar | 1.885 |
+| Limpos, com cortes | 1.815 |
+| Retidos: cinco ou mais pessoas ou identificadores cortados | 618 |
+| Retidos: mal lidos | 200 |
+| Retidos: atos sobre pessoas (candidaturas, medalhas, participações) | 79 |
+| Sem texto útil (plantas, formulários em branco) | 81 |
+
+Muitos dos retidos são páginas inteiras do DR, que trazem ao lado do regulamento avisos de pessoal de outras entidades.
+
+**O que escapa.** Nos 3.700 limpos listaram-se todos os nomes completos com um nome próprio conhecido que não fossem de ruas, e os que não estavam junto de um cargo público leram-se um a um: nenhum era de um particular. Em 30 excertos tirados à sorte também não apareceu nenhum. Nos retidos apareceu pelo menos um, e por isso ficam retidos.
+
+Ressalvas:
+- Isto não prova que a taxa seja zero. A lista só vê nomes próprios conhecidos: um nome raro, um apelido sozinho ou um nome mal lido pelo OCR pode ter ficado, e os apelidos isolados só se procuraram por regras.
+- Ficaram alguns nomes próprios sozinhos.
+- Corta-se a mais: algumas terras, plantas e programas com nome de pessoa saíram como `[nome]`. Não se mediu quanto.
