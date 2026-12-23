@@ -83,7 +83,7 @@ derived_material:
     do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:49:43Z'
+  checked_at: '2026-12-23T16:39:15Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -113,7 +113,7 @@ Nos termos do § 2.º do artigo 9.º do Decreto n.º 35 TTO, de 29 de Julho de 1
 
 «) Abrir um crédito especial de 300.000$, destinado a reforçar a verba do capitulo 10.º, artigo 1 045.º, n.º 4), alinea c) «Encargos gerais — Deslocações do pessoal — Passagens de ou para o exterior — Por quaisquer outros motivos — A pagar na metrópole», da tabela de despesa ordinária do orçamento geral de 1953.
 
-Nos termos do artigo 17.º do Decreto n.º 35 770, de 29 de Julho de 1946, com contrapartida nos saldos das contas de exercícios findos: ' b) Abrir um crédito especial de ang. 30.600,00 para pagamento da gratificação devida, nos termos do artigo 3.º do Decreto n.º 37 693, de 28 de Dezembro de 1949, ao engenheiro agrónomo, contratado, H... S... D...: Vilar, relativamente ao período de 13 de Junho de 1952 a 31 de Dezembro de 1954. .
+Nos termos do artigo 17.º do Decreto n.º 35 770, de 29 de Julho de 1946, com contrapartida nos saldos das contas de exercícios findos: ' b) Abrir um crédito especial de ang. 30.600,00 para pagamento da gratificação devida, nos termos do artigo 3.º do Decreto n.º 37 693, de 28 de Dezembro de 1949, ao engenheiro agrónomo, contratado, H... S... D...: V..., relativamente ao período de 13 de Junho de 1952 a 31 de Dezembro de 1954. .
 
 Nos termos do artigo 4.º do Decreto n.º 37 879, de 8 de Julho de 1950:
 

@@ -28,8 +28,9 @@ end_of_validity_date: null
 legal_status: unknown
 notes:
 - 'Texto obtido por OCR do PDF oficial (2 página(s) do Diário, 2026-12-23): OCR automático (Tesseract) das páginas do PDF
-  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; cortado do título do diploma
-  ao título seguinte; pode ter erros. Faz fé o PDF.'
+  oficial, sem revisão humana nem de um modelo de linguagem; medido em avaliacao/ocr-dre/README.md; os nomes e outros dados
+  de particulares foram cortados (nomes em iniciais); cortado do título do diploma ao título seguinte; pode ter erros. Faz
+  fé o PDF.'
 language: por
 version:
   kind: original
@@ -77,11 +78,11 @@ article_structure:
 derived_material:
   machine_generated: true
   notes: Texto obtido por OCR automático (Tesseract) das páginas do PDF oficial, sem revisão humana nem de um modelo de linguagem;
-    medido em avaliacao/ocr-dre/README.md, cortado do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado
-    pelo URL e SHA-256.
+    medido em avaliacao/ocr-dre/README.md; os nomes e outros dados de particulares foram cortados (nomes em iniciais), cortado
+    do título do diploma ao título seguinte; o conteúdo-fonte é o PDF, identificado pelo URL e SHA-256.
 validation:
   status: validated
-  checked_at: '2026-12-23T14:49:00Z'
+  checked_at: '2026-12-23T16:49:57Z'
   warnings:
   - Texto obtido por OCR do PDF oficial; pode ter erros de reconhecimento.
   errors: []
@@ -89,9 +90,9 @@ validation:
 
 # Decreto n.º 38511
 
-> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/23800/09850986.pdf)
+> Texto obtido por OCR automático do PDF oficial, sem revisão: tem erros de reconhecimento, também em números. Faz fé o PDF. Os nomes de particulares estão em iniciais, e as moradas e os números de identificação foram cortados. [Ver documento original](https://files.diariodarepublica.pt/1s/1951/11/23800/09850986.pdf)
 
-- Considerando que foi adjudicada a À. Blauwol a empreitada de fornecimento e assentamento das máquinas e acessórios destinados à lavadaria do Centro de Aviacão Naval de Lisboa, no Montijo ;
+- Considerando que foi adjudicada a A... B... a empreitada de fornecimento e assentamento das máquinas e acessórios destinados à lavadaria do Centro de Aviacão Naval de Lisboa, no Montijo ;
 
 Considerando que para execução de tal empreitada, como se verifica do respectivo caderno de encargos, está fixado o prazo de cento e vinte dias, que abrange parte do ano económico de 1951 e do de 1952;
 
@@ -99,7 +100,7 @@ Tendo em vista o disposto no § único do artigo 4.º do Decreto-Lei n.º 27:563
 
 Usando da faculdade conferida pelo n.º 3.º do artigo 109.º dai Constituição, o Governo decreta e eu promulgo o seguinte :
 
-Artigo 1.º É autorizada a Comissão Administrativa das Novas Instalações para a Marinha a celebrar contrato com A. Blauwol para execução da empreitada de fornecimento e assentamento das máquinas e acessórios destinados à lJavadaria do Centro de Aviação Naval de Lisboa, no Montijo, pela importância de 378.968$.
+Artigo 1.º É autorizada a Comissão Administrativa das Novas Instalações para a Marinha a celebrar contrato com A... B... para execução da empreitada de fornecimento e assentamento das máquinas e acessórios destinados à lJavadaria do Centro de Aviação Naval de Lisboa, no Montijo, pela importância de 378.968$.
 
 Art. 2.º Seja qual for o valor das obras a realizar, não poderá a Comissão Administrativa das Novas Instalações para a Marinha despender com pagamentos re-Jativos às obras executadas, por virtude de contrato, mais de 263.821$ no corrente ano e 115.147$, ou o que se apurar como saldo, no ano de 1952.
 

@@ -1,0 +1,235 @@
+---
+schema_version: '1.0'
+id: eu:celex:31988R1269:por
+title: Regulamento (CEE) nº 1269/88 da Comissão, de 6 de Maio de 1988
+short_title: null
+summary: Regulamento (CEE) nº 1269/88 da Comissão, de 6 de Maio de 1988, que altera o Regulamento (CEE) nº 997/88, relativo
+  à entrega de farinha de trigo mole à Guiana a título de ajuda alimentar
+jurisdiction: european_union
+territory: null
+document_type: regulation
+document_type_label: Regulamento
+issuing_authority:
+- Comissão Europeia
+proposing_entity: null
+official_number: 1988/1269
+official_date: null
+publication_date: '1988-05-11'
+publication:
+  gazette: Jornal Oficial da União Europeia
+  reference: JO L 121 de 11.5.1988
+  number: '121'
+  series: L
+  supplement: null
+  pages: null
+  pdf_url: http://publications.europa.eu/resource/cellar/b16d3fd9-b929-4a53-9fa2-74444880ce40.0009.01/DOC_1
+entry_into_force_dates:
+- '1988-05-11'
+end_of_validity_date: '1988-07-15'
+legal_status: not_in_force
+notes:
+- Os dados de particulares foram cortados do texto e trocados por marcas, como [nome].
+language: por
+version:
+  kind: original
+  label: Texto original publicado no Jornal Oficial
+  language: por
+  consolidation_date: null
+identifiers:
+  celex: 31988R1269
+  eli: http://data.europa.eu/eli/reg/1988/1269/oj
+  oj: oj:JOL_1988_121_R_0031_034
+  dre: null
+  dre_path: null
+  internal: eu:celex:31988R1269:por
+source:
+  id: eurlex-cellar
+  name: EUR-Lex / CELLAR
+  official_url: https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A31988R1269
+  metadata_url: http://publications.europa.eu/resource/cellar/b16d3fd9-b929-4a53-9fa2-74444880ce40.0009
+  content_url: http://publications.europa.eu/resource/cellar/b16d3fd9-b929-4a53-9fa2-74444880ce40.0009.01/DOC_1
+  consolidated_url: null
+  retrieved_at: '2026-12-23T15:24:50Z'
+  retrieval_method: CELLAR RDF + SPARQL + negociação de conteúdo XHTML
+  source_modified_at: '2014-04-22T21:40:05.661+02:00'
+integrity:
+  source_sha256: 942e25dc75dba61782fb34530c7ded5a35dc8f30f43b262b74a9f1ae5f8a84cb
+  source_sha256_scope: official_source_content_bytes
+provenance:
+  collector: leis-portugal EUR-Lex/CELLAR
+  collector_version: 0.1.0
+  generated_by: leis-portugal collect eurlex
+  generated_at: '2026-12-23T15:24:50Z'
+  notes: null
+reuse:
+  status: permitted_with_conditions
+  attribution: União Europeia, EUR-Lex / Publicações da União Europeia
+  reference: https://eur-lex.europa.eu/content/legal-notice/legal-notice.html
+  notes: Verificar o aviso jurídico aplicável; só o texto publicado no Jornal Oficial faz fé (as consolidações são instrumentos
+    de documentação).
+subjects: []
+relationships:
+- type: amends
+  target: celex:31988R0997
+  label: null
+  source: http://publications.europa.eu/resource/cellar/f1fb87a0-58bc-49d9-ae41-f18d327eb676
+  date: '1988-04-16'
+- type: based_on
+  target: celex:31986R3972
+  label: null
+  source: http://publications.europa.eu/resource/cellar/15774793-8af9-4a18-a99b-d18767871a31
+  date: '1986-12-30'
+article_structure:
+  article_count: 2
+  section_count: 0
+  extraction_method: Linhas do PDF do Jornal Oficial, com o reconhecimento de texto da fonte
+derived_material:
+  machine_generated: true
+  notes: O Markdown é uma conversão derivada do XHTML do CELLAR; o conteúdo-fonte é identificado pelo URL e SHA-256.
+validation:
+  status: validated
+  checked_at: '2026-12-23T15:24:50Z'
+  warnings:
+  - Texto tirado do PDF oficial, com o reconhecimento feito pela fonte; pode ter erros de leitura.
+  errors: []
+---
+
+# Regulamento (CEE) nº 1269/88 da Comissão, de 6 de Maio de 1988
+
+> Texto tirado do PDF oficial, que faz fé e pode ter diferenças: [ver documento original](http://publications.europa.eu/resource/cellar/b16d3fd9-b929-4a53-9fa2-74444880ce40.0009.01/DOC_1).
+
+REGULAMENTO (CEE) N.º 1269/88 DA COMISSÃO de 6 de Maio de 1988 que altera o Regulamento (CEE) n.º 997/88, relativo à entrega de farinha de trigo mole a Guiana a titulo dê ajuda alimentar
+
+A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+
+Tendo em conta o Regulamento (CEE) n.º 3972/86 do Conselho, de 22 de Dezembro de 1986, relativo à política e à gestão da ajuda alimentar ('), alterado pelo Regulamento (CEE) n.º 3785/87 (2), e, nomeadamente, o n.º 1 , alínea c) do seu artigo 6°,
+
+Considerando que o Regulamento (CEE) n.º 997/88 da Comissão (3) abriu um concurso para a entrega, a título de ajuda alimentar, de 1 000 toneladas de cereais a favor da Guiana ; que, a pedido do beneficiário, é conveniente alterar determinadas condições no anexo do referido regulamento,
+
+ADOPTOU O PRESENTE REGULAMENTO •
+
+###### Artigo 1.º
+
+O anexo do Regulamento (CEE) n.º 997/88 é substituído
+
+pelo anexo do presente regulamento.
+
+###### Artigo 2.º
+
+O presente regulamento entra em vigor na data da sua publicação no Jornal Oftcial das Comunidades Europeias.
+
+O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
+
+Feito em Bruxelas, em 6 de Maio de 1988.
+
+(') JO n.º L 370 de 30. 12. 1986, p. 1 .
+
+(2) JO n.º L 356 de 18. 12. 1987, p. 8.
+
+(3) JO n.º L 99 de 16. 4. 1988, p. 20.
+
+Pela Comissão Frans ANDRIESSEN Vice-Presidente
+
+ANEXO
+
+« ANEXO
+
+1 . Acção n? (') : 139/88
+
+2. Programa : 1987
+
+3. Beneficiário : República Cooperativa da Guiana
+
+4. Representante do beneficiário (2) : Ruys & Co. Antwerpen. Att. : [nome] (tel. 03/233 87 90 , telex .
+
+72255 RUYS)
+
+5. Local ou país de destino : Guiana (Ministry of Finance, Main & Urquhart Streets, Georgetown, Guyana)
+
+6. Produto a mobilizar : farinha de trigo mole
+
+7. Características e qualidade da mercadoria (3) :
+
+Ver a lista publicada no Jornal Oficial das Comunidades Europeias n? C 216 de 14 de Agosto de 1987, página 3 (ponto II. A. 6) Características específicas : índice de queda d'Hagberg superior ou igual a 1 60
+
+8 . Quantidade total : 365 toneladas (500 toneladas de cereais)
+
+9 . Número de lotes : 1
+
+10 . Acondicionamento e marcação (4) :
+
+Ver a lista publicada no Jornal Oficial das Comunidades Europeias n? C 216 de 14 de Agosto de 1987, página 3 [ponto , II. B. 2. a)] « ACTION No 139/88 / WHEAT FLOUR / GIFT OF THE EUROPEAN ECONOMIC COMMUNITY
+
+TO GUYANA » 1 1 . Modo de mobilização do produto : mercado da Comunidade
+
+12. Estádio de entrega : entregue no porto de desembarque — desembarcado
+
+13. Porto de embarque : — ^
+
+14. Porto de desembarque indicado pelo beneficiário : —
+
+15. Porto de desembarque : Georgetown
+
+16. Endereço do armazém, e, se for caso disso, porto de desembarque : —
+
+17. Período de colocação à disposição no porto de embarque em caso de atribuição de fornecimento no estádio porto de embarque : de 8 a 18 de Junho de 1988
+
+18. Data limite para o fornecimento : 10 de Julho de 1988
+
+19. Processo para determinar as despesas de fornecimento : concurso
+
+20. Data do final do prazo para apresentação das propostas : 24 de Maio de 1988, às 12 horas .
+
+21 . Em caso de segundo concurso :
+
+a) Data do final do prazo para a apresentação das propostas : 31 de Maio de 1988, às 12 horas
+
+b) Período de colocação à disposição no porto de embarque em caso de atribuição do fornecimento no
+
+estádio porto de embarque : de 15 a 25 de Junho de 1988 | ,
+
+c) Data limite para o fornecimento : 15 de Julho de 1988
+
+22. Montante da garantia do concurso : 5 ECUs/tonelada
+
+23. Montante da garantia de entrega : 10% do montante da proposta expressa em ECUs
+
+24. Endereço para o envio das propostas (*) :
+
+Bureau de l'aide alimentaire, à l'attention de monsieur [nome], bâtiment Berlaymont, bureau 6/73, rue de la Loi 200, B- 1 049 Bruxelles (telex AGREC 22037 B)
+
+25. Restituição aplicável a pedido do adjudicatário (6) :
+
+Restituição aplicável em 5 de Maio de 1988, fixada pelo Regulamento (CEE) n.º 1179/88 (JO n . L 111 de
+
+30. 4. 1988, p. 44) Notas :
+
+(') O número da acção deve ser incluído em toda a correspondência.
+
+(2) Delegado da Comissão a contactar pelo adjudicatário :
+
+Mr. [nome] (telex : 2258 DELEG GY). Endereço para a correspondência : Diplomatic Pouch, Berlaymont 1 /123, rue de la Loi 200, B-1049 Bruxelles.
+
+(3) O adjudicatário apresentará ao beneficiário um certificado passado por uma instância oficial e que comprove que, para o produto a entregar, não foram ultrapassadas, no Estado-membro em causa, as normas em vigor relativas à radiação nuclear.
+
+O certificado de radioactividade deve indicar o teor de césio 134 e 137.
+
+(4) Com vista a uma eventual reensacagem, o adjudicatário deverá fornecer 2 % de sacos vazios, da mesma qualidade dos que contêm a mercadoria, com a inscrição seguida de um « R » maiúsculo.
+
+0 A fim de não sobrecarregar o telex, solicita-se aos proponentes que forneçam, antes da data e da hora fixada no ponto 20 do presente anexo, a prova da constituição da garantia de concurso referida no n.º 4, alínea a), do artigo 7? do Regulamento (CEE) n.º 2200/87, de preferência :
+
+— por portador ao serviço referido no ponto 24 do presente anexo,
+
+— por telecopiador para um dos números seguintes em Bruxelas :
+
+— 235 01 32,
+
+— 236 10 97,
+
+— 235 01 30,
+
+— 236 20 05 .
+
+( ) O Regulamento (CEE) n.º 2330/87 (JO n.º L 210 de 1.8. 1987) é aplicável no que diz respeito à restituição à exportação e, se for caso disso, aos montantes compensatórios monetários e de adesão, à taxa representativa e ao coeficiente monetário. A data referida no artigo 2? do regulamento atrás citado é a referida no ponto 25 do presente anexo. »

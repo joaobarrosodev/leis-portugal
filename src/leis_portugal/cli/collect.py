@@ -12,7 +12,7 @@ from leis_portugal.domain.identifiers import pt_record_id
 from leis_portugal.errors import NoSourceText
 from leis_portugal.infrastructure.repository import ENTITIES_SCOPE, PARLIAMENT_SCOPE
 from leis_portugal.infrastructure.sitemap_cache import CachedSitemapClient
-from leis_portugal.services import dre_ocr, dre_serie2_diaria, eu_translation, eurlex_lote, joacores_registos
+from leis_portugal.services import dre_ocr, dre_serie2_diaria, eu_translation, eurlex_lote, joacores_registos, limpeza_serie2
 from leis_portugal.services.common import carry_failures, confirmed_gap, failures_to_treat, within_access_grace, within_source_grace
 from leis_portugal.services.coverage import TypeCoverage, sitemap_coverage, write_coverage
 from leis_portugal.services.decisions import CnpdIngestion, DecisionRunSummary, ParlamentoIngestion, TcIngestion, ids_without_text
@@ -559,7 +559,7 @@ def collect_missing(args, repository, service: DreIngestion) -> int:
     )
     _coverage_table(coverage)
     refs = [ref for entry in coverage if args.all or types is not None or not entry.optional for ref in entry.missing]
-    refs = dre_serie2_diaria.without_held(repository.root, refs)
+    refs = limpeza_serie2.without_held(repository.root, refs)
     if args.limit:
         refs = refs[: args.limit]
     alternatives = {ref: others for entry in coverage for ref, others in entry.alternatives.items()}
@@ -620,7 +620,7 @@ def collect_referenced(args, repository, service: DreIngestion) -> int:
     sitemaps = _sitemaps(repository, service)
     found = referenced_refs(repository, sitemaps, missing, progress=progress)
     progress(f"Sitemaps: {sitemaps.downloaded} descarregado(s), {sitemaps.reused} da cópia local")
-    refs = dre_serie2_diaria.without_held(repository.root, found.refs)
+    refs = limpeza_serie2.without_held(repository.root, found.refs)
     refs = refs[: args.limit] if args.limit else refs
     print(
         f"Nos sitemaps do DRE: {found.found_ids} de {len(missing.dre_ids)} pelo id e {found.found_diplomas} de "

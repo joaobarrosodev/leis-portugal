@@ -49,6 +49,10 @@ class InvalidRecord(LeisPortugalError):
     """Um registo não cumpre o esquema e não pode ser gravado."""
 
 
+class PrivateDataLeft(LeisPortugalError):
+    """Um ato em que a limpeza ainda encontra dados de particulares: não se grava."""
+
+
 def failure_reason(exc: BaseException) -> str:
     """Motivo legível de uma falha, para as listas em `reports/`."""
     if isinstance(exc, NoSourceText):
@@ -61,4 +65,6 @@ def failure_reason(exc: BaseException) -> str:
         return "registo_invalido"
     if isinstance(exc, StorageError):
         return "armazenamento"
+    if isinstance(exc, PrivateDataLeft):
+        return "dados_de_particulares"
     return "resposta_inesperada"
