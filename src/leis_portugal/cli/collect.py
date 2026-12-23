@@ -372,7 +372,7 @@ def register(commands) -> None:
     daily_parser = sources.add_parser(
         "dre-serie2-diaria",
         help="Juntar ao acervo as portarias, resoluções, despachos normativos e retificações da 2.ª Série de um intervalo de datas; "
-        f"os atos com nomes, moradas ou contactos ficam retidos em {dre_serie2_diaria.HELD_REPORT}.",
+        "os nomes, moradas, contactos e identificadores de particulares são cortados do texto antes de gravar.",
     )
     daily_parser.add_argument("--from", dest="date_from", type=date.fromisoformat, required=True, help="Primeiro dia (AAAA-MM-DD).")
     daily_parser.add_argument("--to", dest="date_to", type=date.fromisoformat, help="Último dia (inclusive; por omissão: hoje).")
@@ -1066,8 +1066,8 @@ def collect_dre_serie2_daily(args) -> int:
     open_failures = [item for item in entries if not confirmed_gap(item)]
     to_treat = [item for item in open_failures if not within_source_grace(item, days=args.source_grace, today=today)]
     print(
-        f"2.ª Série: {summary.listed} ato(s) listados; já tratados: {summary.present}; gravados: {len(summary.saved)}; "
-        f"retidos pelo filtro: {len(summary.held)}; falhas: {len(entries)}"
+        f"2.ª Série: {summary.listed} ato(s) listados; já tratados: {summary.present}; gravados: {len(summary.saved)} "
+        f"({summary.cut} com dados de particulares cortados); retidos por não se conseguirem limpar: {len(summary.held)}; falhas: {len(entries)}"
     )
     if open_failures and not to_treat:
         warn(f"2.ª Série: {len(open_failures)} falha(s), em {dre_serie2_diaria.FAILURES_REPORT}; a próxima recolha tenta de novo.")

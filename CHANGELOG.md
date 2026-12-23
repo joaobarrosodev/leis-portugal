@@ -7,9 +7,10 @@ O esquema dos registos é [`schemas/legal_document.schema.json`](schemas/legal_d
 ## 2026-12-23
 
 ### Atualização diária: mais quatro tipos da 2.ª Série
-- `collect dre-serie2-diaria --from --to` (novo, também na atualização diária) junta ao `data/` as portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série em que um filtro não encontra nomes, moradas ou contactos de particulares. Lê o sumário de cada número do Diário, e não os sitemaps.
-- Os atos retidos ficam em `reports/dre-2serie-com-nomes.jsonl`, sem os nomes, e o `collect dre --missing` e o `--referenced` deixam de os trazer. As falhas ficam em `reports/dre_serie2_diaria_failures.jsonl` (novo).
-- O filtro retém cerca de metade destes atos (medição e ressalvas em `reports/filtro-serie-ii-diaria.md`): a ausência de um ato da 2.ª Série no acervo não quer dizer que não exista.
+- `collect dre-serie2-diaria --from --to` (novo, também na atualização diária) junta ao `data/` as portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série. Lê o sumário de cada número do Diário, e não os sitemaps.
+- O ato aparece sempre. Os nomes de particulares passam a iniciais e os outros dados pessoais a «...», e o registo di-lo em `notes`. Medição e ressalvas em `reports/filtro-serie-ii-diaria.md`.
+- Um ato em que ainda sobre algum dado depois do corte fica em `reports/dre-2serie-com-nomes.jsonl`, sem os nomes, e o `collect dre --missing` e o `--referenced` não o trazem. As falhas ficam em `reports/dre_serie2_diaria_failures.jsonl` (novo).
+- `config/palavras-institucionais.txt` (novo) e `config/palavras-comuns.txt`: palavras do Diário que a limpeza usa, feitas por `scripts/vocabulario_dre.py`.
 
 ### Portarias da 2.ª Série de 2015 a 2021
 - 3.882 portarias que faltavam, porque os sitemaps do DRE não as listam. Em 7, os nomes de particulares passaram a iniciais e o registo di-lo em `notes`. Ficam de fora 1.546 (`reports/serie-ii-por-recolher.md`).

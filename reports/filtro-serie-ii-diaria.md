@@ -1,43 +1,42 @@
-# Filtro da recolha diária da 2.ª Série
+# Dados de particulares na recolha diária da 2.ª Série
 
-Medido a 23/12/2026. A atualização diária passa a trazer portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série (e os extratos). Muitos destes atos têm nomes de pessoas, por isso cada um passa por um filtro antes de entrar no `data/`.
+Medido a 23/12/2026. A atualização diária passa a trazer portarias, resoluções, despachos normativos e declarações de retificação da 2.ª Série (e os extratos). Muitos destes atos têm nomes de pessoas. O ato aparece sempre, e sai só a parte que não pode ser pública.
 
-## O que o filtro faz
+## O que sai e o que fica
 
-- O ato entra inteiro ou fica retido inteiro. Nada é cortado.
-- Na dúvida, retém: nomes, palavras com maiúscula que não estão no vocabulário do DRE (`config/palavras-comuns.txt`), moradas com número de porta, telefones, e-mails que não sejam de um serviço, NIF e outros identificadores, júris, listas de nomes, currículos e atos sobre uma pessoa (louvor, nomeação, condecoração).
-- O único nome aceite é o de quem assina no exercício de um cargo público, na linha da assinatura.
-- Um ato só com PDF também fica retido, porque não há texto para verificar.
-- Os retidos ficam em `reports/dre-2serie-com-nomes.jsonl` com o caminho no DRE, a data e o tipo do que se encontrou, sem nomes. O `collect dre --missing` e o `--referenced` deixam de os trazer.
+- **Sai:** os nomes de particulares passam a iniciais («A... C...»). Números de identificação, de militar, de funcionário e de inscrição profissional, moradas, telefones, e-mails pessoais, datas de nascimento e dados do prédio passam a «...». O texto de uma nota curricular passa a «[…]».
+- **Fica:** as entidades públicas, os lugares, os contactos e as moradas dos serviços, e o nome de quem assina com o cargo indicado na linha da assinatura. As iniciais de uma pessoa ficam no lugar do nome, com o cargo ou o posto.
+- O registo de um ato com cortes di-lo em `notes`.
+- Um ato que o DRE só tem em PDF entra com os metadados, sem texto.
+- Depois de cortar, o texto é lido outra vez. Se ainda houver alguma coisa por tirar, o ato fica por publicar e vai para `reports/dre-2serie-com-nomes.jsonl`, sem os nomes. Nos 1.568 atos de 2022 que estão no acervo não aconteceu.
+
+O código está em `src/leis_portugal/services/atos_com_pessoas.py`. Usa as listas de nomes e apelidos do projeto e duas listas de palavras do Diário (`config/palavras-comuns.txt` e `config/palavras-institucionais.txt`), feitas por `scripts/vocabulario_dre.py`.
 
 ## O que se mediu
 
-O filtro foi afinado com atos de 2023 a 2025. As medições são noutros anos, em atos que já estavam no acervo.
+As regras foram afinadas em 4.500 atos de 2023 a 2025. Cada ronda foi feita em atos que ainda não tinham servido para nada. Quando aparecia uma falha, as regras eram corrigidas e a ronda seguinte usava outros atos.
 
-| Conjunto | Versão do filtro | Atos | Passam | Retidos | Particulares encontrados nos que passam |
-|---|---|--:|--:|--:|--:|
-| 2026, amostra aleatória | congelada antes da medição | 300 | 141 | 159 | 0 nomes, moradas ou contactos |
-| 2026, os restantes | a mesma | 1.111 | 544 | 567 | 0 |
-| 2022, todos | final | 1.568 | 848 | 720 | 0 |
+| Ronda | Atos | Como se leram | Atos em que ficavam dados |
+|---|--:|---|--:|
+| 1.ª, 2026 | 97 | todos os que tinham cortes | houve falhas, corrigidas (não ficaram contadas) |
+| 2.ª, 2022 | 115 | todos os que tinham cortes e cerca de 35 inteiros | 0 |
+| 3.ª, 2022 | 60 | inteiros | 3 |
+| 4.ª, 2022 | 140 | inteiros | 2 |
+| 5.ª, 2022 | 129 | inteiros | 2 |
+| **Final, 2022** | **225** | inteiros, menos 2 muito longos (só o início) | **1** |
 
-Como se verificou:
-- **Amostra de 300:** li os 141 que passaram numa vista reduzida (todas as frases com maiúsculas, números longos ou @). Num ato muito longo sobre provas de exame só vi o início.
-- **Restantes de 2026 e 2022:** não li os textos. Revi a lista das expressões com maiúscula que incluem um nome conhecido ou uma palavra rara (555 e 655 expressões), mais as moradas e os e-mails.
-
-O que a medição de 2026 mostrou, e que mudou o filtro:
-- Um ato que passou tinha um perfil profissional sem nome. O filtro passou a reter currículos.
-- Um nome com «da» no meio não foi reconhecido. Era o de um titular de cargo a assinar, mas podia ter sido outro. Está corrigido.
-
-A versão final, com estas correções, foi medida em 2022, que não serviu para nada disto. Nos 1.411 atos de 2026 retém 718 (51 %).
+- **Ronda final:** 170 dos 225 atos tinham cortes. Num deles ficava parte do apelido do presidente de um júri, um reitor que também assina o ato. A regra foi corrigida depois, e a correção não mudou nenhum outro dos 1.568 atos de 2022 e mudou 1 dos 4.500 de afinação.
+- **Falhas das rondas 3 a 5:** números de militar, de funcionário e de inscrição profissional, um apelido isolado que também é uma palavra comum, um nome escrito sem espaço e um apelido que é nome de terra. A 5.ª levou a procurar o mesmo tipo de falha nos atos de afinação, onde apareceram listas de promoções com o número de cada funcionário.
+- **Quanto se corta:** nos 1.568 atos de 2022, 645 (41 %) têm algum corte: 2.544 nomes, 458 números pessoais e 43 outros dados. Os outros 923 ficam iguais.
 
 ## Ressalvas
 
-- 0 em 848 é compatível com uma taxa real até cerca de 0,35 % (limite de 95 %), e só se a revisão da lista não tiver falhado nada.
-- Um nome feito só de palavras comuns, que o filtro também não visse, não apareceria na lista revista.
-- O vocabulário foi tirado de atos de 2015 a 2025, que incluem 2022, por isso a medição de 2022 pode ser um pouco otimista: uma palavra rara de 2022 pode já lá estar. A de 2026 não tem esse problema.
-- Os atos medidos estavam no acervo, e o DRE tem mais do que os que lá estão.
-- O filtro retém de mais: cerca de 25 dos 159 retidos da amostra não tinham nenhuma pessoa viva (contagem aproximada, minha). Os retidos podem ser revistos e pedidos um a um.
-
-## Ensaio com o DRE
-
-A 23/12, numa pasta à parte, com os números de 21 e 22 de dezembro: 12 atos listados, 7 gravados, 5 retidos, 0 falhas, em 72 segundos. Vi os 7 gravados: só têm os nomes de quem assina. Reler a semana anterior acrescenta um pedido por dia e outro por número do Diário.
+- 1 em 225 é compatível com uma taxa real até cerca de 2,5 % dos atos (limite de 95 %). Espera-se por isso que, de vez em quando, passe um apelido ou um número.
+- Foi um só leitor, e as frases repetidas entre atos foram lidas uma vez.
+- Nesta amostra pesam mais os atos com cortes: 127 dos 225 foram escolhidos por os terem.
+- 3 atos com mais de 9.000 caracteres ficaram fora da leitura.
+- As listas de palavras vêm de atos de 2015 a 2025, que incluem 2022. Em atos novos o resultado pode ser um pouco pior.
+- Quem tiver as iniciais e o número do ato encontra o nome no próprio Diário, que é público.
+- Um texto que conta o percurso ou a situação de alguém fica, sem o nome, quando não vem como nota curricular.
+- **Corta de mais:** algumas escolas, hospitais e prémios com nome de pessoa, expressões em inglês, marcas, arquitetos de edifícios classificados e, às vezes, quem assina quando a linha da assinatura vem fora do formato habitual.
+- `collect dre --ref` traz o texto original e repõe os nomes.

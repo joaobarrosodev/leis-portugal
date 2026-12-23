@@ -1,4 +1,4 @@
-"""Recolha diária da 2.ª Série: o que grava, o que retém e o que volta a tentar."""
+"""Recolha diária da 2.ª Série: o que grava, o que corta e o que volta a tentar."""
 
 from __future__ import annotations
 
@@ -30,6 +30,7 @@ def _listas(monkeypatch):
     monkeypatch.setattr(anonimizacao, "EXTRA_FIRST_NAMES", set())
     monkeypatch.setattr(anonimizacao, "SURNAMES", set())
     monkeypatch.setattr(atos_com_pessoas, "COMMON_WORDS", set())
+    monkeypatch.setattr(atos_com_pessoas, "INSTITUTIONAL_WORDS", set())
 
 
 class FakeSource:
@@ -48,7 +49,7 @@ class FakeSource:
             raise FetchError("sem resposta")
         number = ref.rsplit("-", 1)[-1]
         data = record_dict(
-            f"pt:dre:{number}:por", document_type=ref.split("/")[3], title=f"Ato n.º {number}", summary=None, publication_date="2026-12-22",
+            f"pt:dre:{number}:por", document_type=ref.split("/")[3], title=f"Ato n.º {number}", summary="Contrato de Ana Costa." if ref == SCAN else None, publication_date="2026-12-22",
             official_number=f"{number}/2026", publication={"gazette": "Diário da República", "series": "II"},
         )
         document = SourceDocument(LegalRecord.from_dict(data), f"\n# Ato n.º {number}\n\n{TEXTS.get(ref, '')}\n")
@@ -62,19 +63,33 @@ def _held(root):
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()] if path.exists() else []
 
 
-def test_grava_o_limpo_e_retem_o_que_tem_nomes(repo_root):
+def _published(root):
+    return {path.name: path.read_text(encoding="utf-8") for path in root.glob("data/**/*.md")}
+
+
+def test_grava_todos_os_atos_sem_os_dados_de_particulares(repo_root):
     source = FakeSource({"2026-12-22": [CLEAN, NAMED, NOTICE, SCAN]})
     messages: list[str] = []
     summary = dre_serie2_diaria.DailySeries2(Acervo(repo_root), source).run(date(2026, 12, 22), date(2026, 12, 22), progress=messages.append)
-    assert (summary.listed, len(summary.saved), len(summary.held), summary.failures) == (3, 1, 2, [])
+    assert (summary.listed, len(summary.saved), summary.cut, summary.held, summary.failures) == (3, 3, 2, [], [])
     assert NOTICE not in source.asked  # os avisos não entram por aqui
-    assert [(item["dre_path"], item["motivo"]) for item in _held(repo_root)] == [
-        (NAMED, "filtro: nome"),
-        (SCAN, "filtro: sem texto para verificar"),
-    ]
-    published = "".join(path.read_text(encoding="utf-8") for path in repo_root.glob("data/**/*.md"))
-    assert "Ato n.º 101" in published
-    assert "Costa" not in published + "".join(messages) + json.dumps(_held(repo_root))
+    published = _published(repo_root)
+    assert len(published) == 3
+    plain = next(text for text in published.values() if "Ato n.º 101" in text)
+    named = next(text for text in published.values() if "Ato n.º 102" in text)
+    scan = next(text for text in published.values() if "Ato n.º 104" in text)
+    assert TEXTS[CLEAN] in plain and dre_serie2_diaria.CUT_NOTE[:40] not in plain
+    assert "Onde se lê «A... C...» deve ler-se «A... P... C...»." in named and dre_serie2_diaria.CUT_NOTE[:40] in named
+    assert "Contrato de A... C..." in scan  # só com o PDF, o sumário também se limpa
+    assert "Costa" not in "".join(published.values()) + "".join(messages)
+    assert _held(repo_root) == []
+
+
+def test_o_que_nao_se_consegue_limpar_fica_retido(repo_root, monkeypatch):
+    monkeypatch.setattr(atos_com_pessoas, "leftovers", lambda text: ["nome"] if "Onde se lê" in text else [])
+    summary = dre_serie2_diaria.DailySeries2(Acervo(repo_root), FakeSource({"2026-12-22": [CLEAN, NAMED]})).run(date(2026, 12, 22), date(2026, 12, 22))
+    assert (len(summary.saved), len(summary.held)) == (1, 1)
+    assert [(item["dre_path"], item["motivo"]) for item in _held(repo_root)] == [(NAMED, "por limpar: nome")]
 
 
 def test_nao_volta_a_pedir_o_que_ja_tratou(repo_root):
@@ -83,7 +98,6 @@ def test_nao_volta_a_pedir_o_que_ja_tratou(repo_root):
     again = FakeSource(days)
     summary = dre_serie2_diaria.DailySeries2(Acervo(repo_root), again).run(date(2026, 12, 23), date(2026, 12, 23), reread_days=7)
     assert (again.asked, summary.present) == ([], 2)
-    assert len(_held(repo_root)) == 1
 
 
 def test_o_que_falha_volta_a_ser_tentado(repo_root, monkeypatch):

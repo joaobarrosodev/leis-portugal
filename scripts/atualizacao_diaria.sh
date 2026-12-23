@@ -77,8 +77,8 @@ run leis-portugal collect dre --from "$FROM" --to "$TO" || por_datas_ok=0
 # houver um atraso grande acumulado.
 run leis-portugal collect dre --missing --types regulamento,deliberacao,acordo-coletivo-trabalho,edital,declaracao --limit 300
 # Portarias, resoluções, despachos normativos e retificações da 2.ª Série: muitos trazem nomes de
-# pessoas (louvores, nomeações, júris), por isso passam por um filtro que, na dúvida, retém o ato
-# (reports/dre-2serie-com-nomes.jsonl). Lê-se o sumário de cada número do Diário, porque os sitemaps
+# pessoas (louvores, nomeações, júris), por isso cortam-se os dados de particulares antes de gravar, e
+# o ato aparece sempre (services/atos_com_pessoas.py). Lê-se o sumário de cada número do Diário, porque os sitemaps
 # não listam tudo, e relê-se a última semana para apanhar o que falhou.
 run leis-portugal collect dre-serie2-diaria --from "$FROM" --to "$TO" --reread-days 7 --source-grace 7
 # O CELLAR lista atos ainda sem texto português ou sem metadados, e às vezes responde com a

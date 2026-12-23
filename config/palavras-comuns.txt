@@ -1,4 +1,4 @@
-# Palavras escritas com minúscula em pelo menos 20 de 45814 atos da 2.ª Série (2015-2025).
+# Palavras escritas com minúscula em pelo menos 20 de 49822 atos da 2.ª Série (2015-2025).
 # Geradas por scripts/vocabulario_dre.py; não editar à mão.
 aaa
 aaaa
@@ -124,6 +124,7 @@ abstratamente
 abstratas
 abstrato
 abstratos
+abstração
 abstêm
 abstêm-se
 abundante
@@ -162,6 +163,7 @@ acarreta
 acarretam
 acarretando
 acarretar
+acarretarem
 acarretará
 acarrete
 acarretem
@@ -193,6 +195,7 @@ acederam
 acederem
 acedeu
 acedida
+acedidas
 acedido
 acedidos
 aceiros
@@ -298,6 +301,7 @@ acolhimento
 acometida
 acometidas
 acometidos
+acomodado
 acomodados
 acomodar
 acomodação
@@ -361,6 +365,7 @@ acordar
 acordarem
 acordem
 acordo
+acordo-quadro
 acordos
 acorrer
 acostadas
@@ -371,6 +376,7 @@ acreditada
 acreditadas
 acreditado
 acreditados
+acreditamos
 acreditação
 acreditações
 acresce
@@ -387,6 +393,8 @@ acrescentem
 acrescer
 acrescerá
 acrescerão
+acresceu
+acrescia
 acrescida
 acrescidas
 acrescido
@@ -735,6 +743,7 @@ aferido
 aferidos
 aferindo
 aferir
+aferir-se
 aferição
 aferições
 afeta
@@ -767,6 +776,7 @@ afigurando-se
 afigurar
 afigure
 afigurem
+afiliado
 afiliados
 afiliação
 afim
@@ -880,6 +890,7 @@ agregam
 agregando
 agregar
 agregação
+agregações
 agregue
 agressivas
 agressividade
@@ -906,6 +917,7 @@ agropecuárias
 agropecuário
 agropecuários
 agroquímicos
+agrossilvopastoril
 agrossilvopastoris
 agroturismo
 agrupada
@@ -959,6 +971,7 @@ ajustados
 ajustamento
 ajustamentos
 ajustando
+ajustando-se
 ajustar
 ajustar-se
 ajuste
@@ -984,6 +997,7 @@ alargamentos
 alargando
 alargando-se
 alargar
+alargou
 alaridos
 alarme
 alarmes
@@ -1122,6 +1136,7 @@ aliás
 all
 almeja
 almejar
+almirante
 almofada
 almoçar
 almoço
@@ -1404,6 +1419,7 @@ antecedeu
 antecedida
 antecedidas
 antecedido
+antecedidos
 antecedência
 antecipada
 antecipadamente
@@ -1602,6 +1618,7 @@ apoie
 apoiem
 apoio
 apoios
+apoiou
 aponta
 apontada
 apontadas
@@ -1802,6 +1819,7 @@ aquicultura
 aquiculturas
 aquifolium
 aquilo
+aquisitivas
 aquisitivo
 aquisitivos
 aquisição
@@ -2260,6 +2278,7 @@ ateliers
 ateliês
 atempada
 atempadamente
+atempadas
 atempado
 atenda
 atendam
@@ -2564,6 +2583,7 @@ autoestrada
 autoestradas
 autofinanciamento
 autoformação
+autoliquidadas
 autoliquidação
 automaticamente
 automatizada
@@ -2598,6 +2618,7 @@ autoria
 autoridade
 autoridades
 autoriza
+autoriza-se
 autorizada
 autorizadas
 autorizado
@@ -2754,6 +2775,7 @@ azo
 azoto
 azuis
 azul
+azulejar
 azulejo
 azulejos
 açaimados
@@ -2774,8 +2796,11 @@ bacharel
 bacharelato
 bacia
 bacias
+back
+backoffice
 backup
 backups
+bacteriológica
 bacteriológicas
 bactérias
 bag
@@ -2858,6 +2883,7 @@ barras
 barreira
 barreiras
 barro
+barroca
 barulho
 barulhos
 basalto
@@ -2926,6 +2952,7 @@ bem
 bem-estar
 bem-servir
 bem-sucedida
+benchmarking
 beneficia
 beneficiada
 beneficiadas
@@ -3041,6 +3068,7 @@ biomateriais
 biomecânica
 biomecânicas
 biomecânico
+biometria
 biomédica
 biomédicas
 biométrica
@@ -3060,6 +3088,7 @@ blimps
 blind
 bloco
 blocos
+blogues
 bloqueado
 bloqueados
 bloqueamento
@@ -3234,6 +3263,7 @@ cachos
 cacifo
 cacifos
 cada
+cadastrados
 cadastrais
 cadastral
 cadastro
@@ -3443,6 +3473,7 @@ capas
 capaz
 capazes
 capela
+capela-mor
 capelas
 capita
 capitais
@@ -3498,6 +3529,7 @@ característico
 característicos
 carater
 carateres
+carateriza
 caraterizado
 caraterizados
 caraterizam
@@ -3514,6 +3546,7 @@ cardiofitness
 cardiovascular
 cardiovasculares
 cardíaca
+care
 carece
 carecem
 carecendo
@@ -3545,6 +3578,7 @@ carne
 carnes
 carpetes
 carpintaria
+carpintarias
 carregada
 carregado
 carregadores
@@ -3767,6 +3801,7 @@ centralizado
 centralizados
 centralizar
 centralização
+centralmente
 centram
 centram-se
 centrando
@@ -3880,6 +3915,7 @@ chefes
 chefia
 chefiada
 chefiadas
+chefiado
 chefiam
 chefiar
 chefias
@@ -3978,6 +4014,7 @@ cinematográfica
 cinematográficas
 cinematográfico
 cinematográficos
+cinerárias
 cingir
 cingir-se
 cinquenta
@@ -3998,6 +4035,7 @@ circulam
 circulante
 circular
 circulares
+circularidade
 circularização
 circulação
 circulações
@@ -4095,6 +4133,7 @@ classificações
 classificou
 classificá
 classificá-los
+claustro
 clausula
 clausulado
 clausus
@@ -4349,6 +4388,7 @@ colocá-los
 colonização
 coloque
 coloquem
+colorido
 columbário
 columbários
 coluna
@@ -4630,6 +4670,7 @@ compotas
 compra
 comprado
 comprador
+compradoras
 compradores
 comprados
 comprar
@@ -5464,6 +5505,7 @@ consumíveis
 consórcio
 consórcios
 conta
+conta-corrente
 conta-se
 contabilidade
 contabilista
@@ -5484,6 +5526,7 @@ contabilística
 contabilísticas
 contabilístico
 contabilísticos
+contact
 contacta
 contactada
 contactadas
@@ -5655,6 +5698,7 @@ contrarie
 contrariedade
 contrariem
 contrario
+contrastante
 contraste
 contrata
 contratada
@@ -5694,6 +5738,7 @@ contribuam
 contribuem
 contribui
 contribuindo
+contribuindo-se
 contribuinte
 contribuintes
 contribuir
@@ -5887,6 +5932,7 @@ coreográficas
 cores
 cornija
 cornijas
+coro
 coroa
 coroamento
 coroas
@@ -5958,6 +6004,7 @@ correção
 correções
 corrida
 corridas
+corrido
 corridos
 corrige
 corrigi
@@ -6325,6 +6372,7 @@ cômoros
 cômputo
 cônjuge
 cônjuges
+cônsules
 cúbico
 cúbicos
 dada
@@ -6551,6 +6599,7 @@ defendida
 defendidas
 defendido
 defendidos
+defensivo
 defere
 defere-se
 deferida
@@ -6755,6 +6804,7 @@ demonstrou
 demonstráveis
 demonstrável
 demora
+demoras
 demorem
 dendrométricos
 denomina
@@ -6926,6 +6976,7 @@ desanexação
 desaparecido
 desaparecidos
 desaparecimento
+desarmamento
 desarrumados
 desassoreamento
 desastre
@@ -6936,6 +6987,7 @@ desativado
 desativar
 desativação
 desatualizada
+desatualizadas
 desatualizado
 desatualizados
 desatualização
@@ -7265,6 +7317,7 @@ desmarcação
 desmatação
 desmatações
 desmaterializada
+desmaterializado
 desmaterializados
 desmaterializam
 desmaterializar
@@ -7352,6 +7405,7 @@ despropositados
 desprotegidas
 desprotegidos
 desproteção
+desprovida
 desprovidas
 desprovidos
 desqualificadora
@@ -7529,6 +7583,7 @@ detida
 detidas
 detido
 detidos
+detinha
 detinham
 detiver
 detonantes
@@ -7579,6 +7634,7 @@ devoluto
 devolutos
 devolução
 devoluções
+devolva
 devolve
 devolvem
 devolvendo
@@ -7722,6 +7778,7 @@ dimensionada
 dimensionadas
 dimensionado
 dimensionados
+dimensionais
 dimensional
 dimensionamento
 dimensionamentos
@@ -7982,6 +8039,7 @@ dissolvido
 dissolvidos
 dissonante
 dissonantes
+dissonância
 dissonâncias
 dissuasores
 dissuasão
@@ -8133,6 +8191,7 @@ dizendo
 dizer
 dizerem
 dizeres
+diálise
 diálogo
 diálogos
 diária
@@ -8162,6 +8221,7 @@ dobrar
 dobro
 doc
 doca
+docagem
 docas
 doce
 docente
@@ -8178,6 +8238,7 @@ documentalmente
 documentando
 documentar
 documentação
+documentem
 documento
 documentos
 documentário
@@ -8587,6 +8648,7 @@ eletrodomésticos
 eletromagnéticas
 eletromagnético
 eletromagnéticos
+eletromecânica
 eletromecânicas
 eletromecânico
 eletromecânicos
@@ -8969,6 +9031,7 @@ engenho
 engenhos
 engloba
 englobadas
+englobado
 englobados
 englobam
 englobando
@@ -8977,6 +9040,7 @@ englobe
 englobem
 englobável
 engrandecimento
+enhanced
 enlatadas
 enlatados
 eno
@@ -9016,6 +9080,7 @@ enriquecimento
 enrocamento
 ensacadas
 ensacados
+ensaiada
 ensaiadas
 ensaio
 ensaios
@@ -9026,6 +9091,7 @@ ensino
 ensino-aprendizagem
 ensinos
 ensombramento
+entalhe
 entanto
 entardecer
 ente
@@ -9215,6 +9281,7 @@ equilibrando
 equilibrar
 equilíbrio
 equinociais
+equinos
 equipa
 equipada
 equipadas
@@ -9254,6 +9321,7 @@ era
 eram
 ergonomia
 ergonomicamente
+erguida
 erigida
 erigidas
 erigidos
@@ -9298,6 +9366,7 @@ escassa
 escassez
 escasso
 escassos
+escavados
 escavar
 escavação
 escavações
@@ -9318,6 +9387,7 @@ esclarecimentos
 esclareça
 esclareçam
 escoamento
+escoamentos
 escoar
 escola
 escolar
@@ -9366,6 +9436,7 @@ escrupulosamente
 escrupuloso
 escrutínio
 escudo
+escudos
 escultura
 esculturas
 escultóricos
@@ -9398,6 +9469,7 @@ esgotar
 esgote
 esgoto
 esgotos
+esmalte
 espaciais
 espacial
 espalhada
@@ -9506,6 +9578,7 @@ espécimes
 espírito
 espólio
 espólios
+espúrias
 esquadra
 esquadras
 esquartelada
@@ -9671,6 +9744,7 @@ estimadas
 estimado
 estimados
 estimam
+estimam-se
 estimando
 estimando-se
 estimar
@@ -10672,6 +10746,7 @@ ficheiros
 ficou
 ficção
 fidedigna
+fidedignidade
 fidelidade
 fidelizar
 fidelização
@@ -10772,6 +10847,7 @@ firme
 firmemente
 firmes
 firmeza
+firmware
 fiscais
 fiscal
 fiscalidade
@@ -10844,11 +10920,13 @@ fizesse
 fiáveis
 fiável
 flagrante
+flanco
 flancos
 flanqueada
 flash
 flecha
 flexibilidade
+flexibilizar
 flexibilização
 flexíveis
 flexível
@@ -11279,6 +11357,7 @@ funções
 furações
 furo
 furos
+furtadas
 furtados
 furtar
 furto
@@ -11408,6 +11487,7 @@ geminadas
 geminados
 geminação
 geminações
+generais
 general
 generalidade
 generalista
@@ -11445,6 +11525,8 @@ geometria
 geomorfológicos
 geométrica
 geométricas
+geométrico
+geopolítico
 georreferenciada
 georreferenciadas
 georreferenciado
@@ -11512,6 +11594,7 @@ globalização
 globalmente
 globulus
 glutinosa
+gola
 golfe
 golpear
 gomos
@@ -11609,6 +11692,7 @@ gravosa
 gravosas
 gravosos
 gravura
+gravuras
 graxas
 graças
 grelha
@@ -11671,6 +11755,7 @@ gâmetas
 género
 géneros
 génese
+génio
 hab
 habilidades
 habilita
@@ -11749,9 +11834,11 @@ havido
 health
 hectare
 hectares
+helicóptero
 helicópteros
 heliporto
 helpdesk
+hematologia
 hepatite
 herança
 heranças
@@ -12102,6 +12189,7 @@ imagens
 imaginação
 imaginária
 imaginário
+imagiologia
 imanentes
 imateriais
 imaterial
@@ -12193,6 +12281,7 @@ implantar-se
 implantação
 implantações
 implante
+implantes
 implementa
 implementada
 implementadas
@@ -12201,6 +12290,7 @@ implementados
 implementam
 implementando
 implementar
+implementarem
 implementará
 implementarão
 implementação
@@ -12261,6 +12351,7 @@ impossibilitados
 impossibilitam
 impossibilitando
 impossibilitar
+impossibilitaram
 impossibilitará
 impossibilite
 impossibilitem
@@ -12324,6 +12415,7 @@ impulso
 impunha
 impunha-se
 impuser
+impuseram
 impuserem
 imputada
 imputadas
@@ -12382,6 +12474,7 @@ inaptidão
 inaptos
 inatividade
 inativo
+inaugurada
 inaugurado
 inauguração
 incandescente
@@ -12454,6 +12547,7 @@ inclusivo
 inclusivos
 inclusão
 incluí
+incluía
 incluída
 incluídas
 incluído
@@ -12698,6 +12792,7 @@ indivíduos
 indo
 indolor
 indubitavelmente
+indubitável
 industria
 industriais
 industrial
@@ -13027,6 +13122,7 @@ inspetiva
 inspetivas
 inspetivo
 inspetor
+inspetor-geral
 inspetora
 inspetoras
 inspetores
@@ -13146,6 +13242,7 @@ integra-se
 integrada
 integradas
 integrado
+integrador
 integradora
 integradoras
 integradores
@@ -13270,6 +13367,7 @@ interessadas
 interessado
 interessados
 interessam
+interessante
 interessantes
 interessar
 interesse
@@ -13281,6 +13379,7 @@ interfere
 interferem
 interferindo
 interferir
+interferirem
 interferência
 interferências
 interfira
@@ -13296,6 +13395,7 @@ interior
 interiores
 interioridade
 interiorização
+interiormente
 interliga
 interligada
 interligadas
@@ -13369,6 +13469,7 @@ interrompe
 interrompe-se
 interrompem
 interrompendo
+interrompendo-se
 interromper
 interromperem
 interrompida
@@ -13574,6 +13675,7 @@ inédito
 inéditos
 inércia
 início
+inícios
 inócuos
 inúmeras
 inúmeros
@@ -13662,6 +13764,7 @@ jazigo
 jazigos
 jet
 jjj
+joalharia
 job
 joelho
 jogador
@@ -13782,6 +13885,7 @@ júris
 keynote
 kit
 kitesurf
+kits
 kkk
 kms
 know
@@ -13819,15 +13923,18 @@ lagoa
 lagoas
 lagos
 lagunar
+lagunares
 laje
 lajes
 lajetas
 lamas
 lameiro
+laminado
 lampreia
 lance
 lancem
 lances
+lancha
 lanchas
 lanche
 lanches
@@ -14117,6 +14224,7 @@ ligeiras
 ligeiro
 ligeiros
 ligue
+liguem
 limiar
 limiares
 liminar
@@ -14184,6 +14292,7 @@ liso
 lisos
 list
 lista
+listada
 listadas
 listados
 listagem
@@ -14282,6 +14391,7 @@ lona
 lonas
 longa
 longas
+longas-metragens
 longe
 longevidade
 longitudinais
@@ -14417,6 +14527,7 @@ malhas
 maltratar
 mamíferos
 management
+manager
 mancha
 manchas
 manda
@@ -14513,6 +14624,7 @@ mantimentos
 mantiver
 mantiveram
 mantiverem
+mantivesse
 mantém
 mantém-se
 mantê
@@ -14630,6 +14742,7 @@ materializado
 materializados
 materializam
 materializando
+materializando-se
 materializar
 materializar-se
 materialização
@@ -14723,6 +14836,7 @@ medidores
 medidos
 medievais
 medieval
+mediou
 medir
 mediterrânica
 mediterrânico
@@ -14864,6 +14978,7 @@ metodológicas
 metodológico
 metodológicos
 metragem
+metragens
 metro
 metrologia
 metrológica
@@ -14887,6 +15002,7 @@ micro-ondas
 microbiologia
 microbiológica
 microbiológicas
+microbiológicos
 microchip
 microcredenciais
 microempresa
@@ -15171,6 +15287,7 @@ mostrem
 mostrou
 mostrou-se
 motas
+mote
 motiva
 motivada
 motivadas
@@ -15253,6 +15370,7 @@ multiformes
 multifuncionais
 multifuncional
 multifuncionalidade
+multifunções
 multilaterais
 multilateral
 multimaterial
@@ -16041,6 +16159,7 @@ ondada
 ondadas
 ondas
 onde
+ondulado
 ondulação
 onera
 oneradas
@@ -16164,6 +16283,7 @@ ordenação
 ordenações
 ordene
 ordenha
+ordenou
 ordens
 ordená
 ordená-la-á
@@ -16220,6 +16340,7 @@ orientadora
 orientadoras
 orientadores
 orientados
+oriental
 orientam
 orientam-se
 orientando
@@ -16268,6 +16389,8 @@ ornamental
 ornamentação
 ornamentos
 orografia
+orquestra
+orquestras
 ortofotomapa
 ortofotomapas
 ortografia
@@ -16298,6 +16421,7 @@ ostentando
 ostentar
 ostentação
 ostentem
+osteossíntese
 otimizada
 otimizado
 otimizados
@@ -16355,6 +16479,7 @@ pacote
 pacotes
 pacto
 pacífica
+pacífico
 padaria
 padarias
 paddle
@@ -16672,6 +16797,7 @@ patrocínios
 patronais
 patronal
 patrono
+patrulha
 patrulhamento
 paus
 pausa
@@ -16836,6 +16962,7 @@ percetível
 perceção
 perceções
 percolação
+percorrendo
 percorrer
 percorrida
 percorridas
@@ -16912,6 +17039,7 @@ perigosos
 periocidade
 periodicamente
 periodicidade
+periodicidades
 peritagem
 peritagens
 perito
@@ -16949,6 +17077,7 @@ permitam
 permite
 permite-se
 permitem
+permitia
 permitida
 permitidas
 permitido
@@ -17131,6 +17260,7 @@ pior
 pipocas
 piquetados
 piquete
+pirataria
 pirotecnia
 pirotécnica
 pirotécnicas
@@ -17483,6 +17613,7 @@ potabilidade
 potencia
 potenciada
 potenciadas
+potenciado
 potenciador
 potenciadora
 potenciadoras
@@ -17656,6 +17787,7 @@ preferirem
 preferência
 preferências
 preferível
+prefigura
 prefixo
 pregar
 pregos
@@ -17735,6 +17867,7 @@ prescrever
 prescrita
 prescritas
 prescrito
+prescritor
 prescritos
 prescrição
 prescrições
@@ -17996,6 +18129,7 @@ privilégio
 privilégios
 pro
 proativa
+proativamente
 proativas
 proatividade
 proativo
@@ -18371,6 +18505,7 @@ propício
 propósito
 propósitos
 propôs
+propôs-se
 propõe
 propõe-se
 propõem
@@ -18385,6 +18520,7 @@ prorrogação
 prorrogações
 prorrogáveis
 prorrogável
+prosperidade
 prospetiva
 prospetivo
 prospetivos
@@ -18399,6 +18535,7 @@ prosseguido
 prosseguidos
 prosseguimento
 prosseguindo
+prosseguindo-se
 prosseguir
 prosseguirem
 prosseguirá
@@ -18510,6 +18647,7 @@ prática
 práticas
 prático
 práticos
+práxis
 pré
 pré-aposentação
 pré-aviso
@@ -18603,6 +18741,7 @@ publicas
 publicação
 publicações
 publicidade
+publicidades
 publicita
 publicitada
 publicitadas
@@ -18667,6 +18806,7 @@ pás
 pátio
 pátios
 pão
+pérgolas
 pérgulas
 pés
 pés-direitos
@@ -18675,6 +18815,7 @@ pólo
 pólos
 pólvora
 póquer
+pórtico
 pós
 pós-doutorados
 pós-doutoral
@@ -18693,6 +18834,7 @@ pós-produção
 pós-secundária
 pós-secundário
 pós-secundários
+pós-venda
 póster
 pósteres
 póstumo
@@ -18721,6 +18863,7 @@ quadrangular
 quadrante
 quadrantes
 quadriciclos
+quadrienal
 quadrimestre
 quadriénio
 quadro
@@ -18781,6 +18924,7 @@ quartas-feiras
 quarteirão
 quarteirões
 quartel
+quartel-general
 quartil
 quartis
 quarto
@@ -18837,6 +18981,7 @@ quilómetro
 quilómetros
 quimicamente
 quinhentas
+quinhentista
 quinhentos
 quinquenais
 quinquenal
@@ -18894,6 +19039,7 @@ radiações
 radicadas
 radical
 radicular
+radio
 radioativas
 radioativos
 radiocomunicações
@@ -18905,6 +19051,7 @@ radiologia
 radiológica
 radiológicas
 radiológico
+radioterapia
 raio
 raios
 raiva
@@ -18934,6 +19081,7 @@ rar
 raramente
 raras
 raridade
+raro
 raros
 rasante
 rasgar
@@ -19076,6 +19224,7 @@ rebatível
 rebentação
 rebentos
 reboca
+rebocada
 rebocadas
 rebocado
 rebocador
@@ -19339,6 +19488,7 @@ redações
 rede
 redefinir
 redefinição
+redenominação
 redes
 redesenho
 redige
@@ -19397,6 +19547,7 @@ reengenharia
 reentrada
 reentrantes
 reequilíbrio
+reescalonados
 reescalonamento
 reestruturando
 reestruturar
@@ -19726,6 +19877,7 @@ religioso
 religiosos
 religião
 relocalizado
+relocalizar
 relocalização
 relojoaria
 relojoarias
@@ -19757,6 +19909,7 @@ remetente
 remeter
 remeterá
 remeterão
+remeteu
 remetida
 remetidas
 remetido
@@ -19869,6 +20022,7 @@ repartidas
 repartido
 repartidos
 repartindo
+repartindo-se
 repartir
 repartição
 repartições
@@ -19902,6 +20056,7 @@ repetição
 repetições
 repitam
 replantação
+replicação
 repondo
 repor
 reporta
@@ -19983,6 +20138,7 @@ reprodução
 reproduções
 reprografia
 reprogramada
+reprogramados
 reprogramando
 reprogramar
 reprogramação
@@ -20088,6 +20244,7 @@ residindo
 residir
 residirem
 residissem
+residiu
 residuais
 residual
 residência
@@ -20162,6 +20319,7 @@ respondentes
 responder
 responderem
 responderá
+respondeu
 respondidas
 respondido
 respondidos
@@ -20204,6 +20362,7 @@ ressarcidos
 ressarcimento
 ressarcir
 resseguros
+ressonância
 ressuspensão
 resta
 restabelecer
@@ -20355,6 +20514,9 @@ retroativos
 retrocesso
 retrosarias
 retráteis
+retábulo
+retábulo-mor
+retábulos
 retângulo
 reunida
 reunidas
@@ -20524,7 +20686,9 @@ rodagem
 rodapé
 rodapés
 rodas
+rodeada
 rodeia
+rodoferroviárias
 rodovia
 rodovias
 rodoviária
@@ -20540,6 +20704,7 @@ roleta
 rolhas
 rolo
 romana
+romano
 romarias
 romper
 romântica
@@ -20640,13 +20805,16 @@ sabores
 sabotagem
 sabática
 sabáticas
+sacada
 sacadas
 sacados
 sachas
 sacho
 saco
 sacos
+sacra
 sacrifício
+sacristia
 sacudir
 sadio
 saem
@@ -20782,6 +20950,7 @@ satisfizer
 sativa
 saturação
 satélite
+satélites
 saudade
 saudáveis
 saudável
@@ -20904,6 +21073,7 @@ seguros-caução
 seio
 seis
 seiscentas
+seiscentista
 seiscentos
 seiva
 seja
@@ -21049,6 +21219,7 @@ sequenciais
 sequencial
 sequencialmente
 sequenciação
+sequentes
 sequer
 sequestro
 sequestros
@@ -21076,6 +21247,7 @@ seriar
 seriação
 serie
 seriedade
+seringas
 serra
 serralharia
 serralharias
@@ -21113,6 +21285,7 @@ sessões
 set
 setas
 sete
+setecentista
 setecentos
 setembro
 setenta
@@ -21134,6 +21307,7 @@ sextas-feiras
 sexto
 sexuais
 sexual
+sexualmente
 seção
 seções
 sgrh
@@ -21299,6 +21473,7 @@ sitos
 situ
 situa
 situa-se
+situacional
 situada
 situadas
 situado
@@ -21501,6 +21676,7 @@ solução
 soluções
 solventes
 solver
+solípedes
 solúveis
 solúvel
 som
@@ -21561,6 +21737,7 @@ statement
 status
 stock
 stocks
+storage
 stress
 stresse
 styraciflua
@@ -21739,6 +21916,7 @@ subscritores
 subscritos
 subscrição
 subscrições
+subsector
 subsecção
 subsecções
 subsequente
@@ -21813,6 +21991,7 @@ substratos
 substância
 substâncias
 subsumam
+subsumíveis
 subsídio
 subsídios
 subterrânea
@@ -22015,6 +22194,7 @@ suprimento
 suprimida
 suprimidas
 suprimindo
+suprimindo-se
 suprimir
 suprindo
 suprir
@@ -22223,6 +22403,7 @@ tardar
 tarde
 tardia
 tardias
+tardo
 tardoz
 tarefa
 tarefas
@@ -22385,6 +22566,7 @@ terciária
 terciárias
 terciário
 terem
+teremos
 teria
 teriam
 termais
@@ -22423,6 +22605,7 @@ terraplenos
 terras
 terraço
 terraços
+terreiro
 terreno
 terrenos
 terrestre
@@ -22718,6 +22901,7 @@ trajes
 trajeto
 trajetos
 trajetória
+trajetórias
 tramas
 tramitadas
 tramitado
@@ -22990,6 +23174,7 @@ trimestres
 trincheira
 trincheiras
 trinta
+tripartido
 triplicado
 triplo
 triplos
@@ -23009,6 +23194,7 @@ troca
 trocar
 trocas
 troco
+trocos
 troféu
 troféus
 tronco
@@ -23145,6 +23331,7 @@ ultrapassará
 ultrapassarão
 ultrapasse
 ultrapassem
+ultrapassou
 uma
 umas
 unanimemente
@@ -23165,6 +23352,7 @@ unifamiliar
 unifamiliares
 unifica
 unificada
+unificado
 unificação
 uniforme
 uniformemente
@@ -23603,6 +23791,7 @@ vermelha
 vermelhas
 vermelho
 vermelhos
+vernacular
 vernizes
 versa
 versam
@@ -23703,6 +23892,7 @@ vigia
 vigiada
 vigiadas
 vigiado
+vigiados
 vigiar
 vigias
 vigilante
@@ -23722,6 +23912,7 @@ vigore
 vigorem
 vigoroso
 vigorosos
+vigorou
 vigotas
 vigésimo
 vigência
@@ -23794,6 +23985,7 @@ virtualmente
 virtude
 virtudes
 virá
+virão
 visa
 visa-se
 visada
@@ -23883,6 +24075,7 @@ vivo
 vivos
 vivência
 vivências
+vizinha
 vizinhança
 vizinhanças
 vizinhas
@@ -23914,6 +24107,7 @@ volta-se
 voltada
 voltadas
 voltado
+voltados
 voltando
 voltar
 volte
@@ -24015,6 +24209,7 @@ xenofobia
 xerófitas
 xii
 xiii
+xisto
 xiv
 xix
 xls

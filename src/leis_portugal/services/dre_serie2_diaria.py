@@ -1,14 +1,21 @@
 """Recolha diária de portarias, resoluções, despachos normativos e retificações da 2.ª Série para o acervo.
 
-Lê o sumário de cada número do Diário, porque os sitemaps do DRE não listam tudo, e só grava os atos em que o filtro
-(`atos_com_pessoas`) não encontra ninguém. Os outros ficam em `reports/dre-2serie-com-nomes.jsonl`, só com o caminho no
-DRE, a data e o tipo do que se encontrou: nem o relatório nem as mensagens da recolha dizem nomes, porque são públicos."""
+Lê o sumário de cada número do Diário, porque os sitemaps do DRE não listam tudo, e grava todos os atos, já sem os dados
+de particulares (`atos_com_pessoas`): o ato aparece sempre, e corta-se só a parte que não pode sair. Um registo com cortes
+leva uma nota a dizê-lo. As mensagens da recolha dizem quantas coisas se cortaram e de que tipo, nunca o que eram, porque
+são públicas.
+
+Só fica retido um ato em que a limpeza, depois de repetida, ainda encontra alguma coisa para cortar. Vai para
+`reports/dre-2serie-com-nomes.jsonl`, com o caminho no DRE, a data e o tipo do que falta cortar.
+
+Recolher de novo um destes atos com `collect dre --ref` traz outra vez o texto do Diário, com os nomes."""
 
 from __future__ import annotations
 
 import json
+from collections import Counter
 from collections.abc import Iterable
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -40,6 +47,10 @@ TYPES = frozenset(
     }
 )
 _DAY = "dia "
+CUT_NOTE = (
+    "Dados de particulares cortados pelo leis-portugal: dos nomes ficam as iniciais, e o resto é trocado por reticências. "
+    "O resto do texto é o do Diário da República."
+)
 
 
 @dataclass
@@ -47,6 +58,7 @@ class DailySummary:
     listed: int = 0
     present: int = 0
     saved: list[WriteResult] = field(default_factory=list)
+    cut: int = 0
     held: list[dict[str, str]] = field(default_factory=list)
     failures: list[dict[str, str]] = field(default_factory=list)
     attempted: set[str] = field(default_factory=set)
@@ -73,11 +85,27 @@ def _append_held(root: Path, entry: dict[str, str]) -> None:
     path.write_text(before + separator + json.dumps(entry, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def reasons_to_hold(document: SourceDocument) -> list[str]:
-    """O filtro sobre tudo o que o registo publicaria: título, sumário, texto e os rótulos das relações."""
-    record = document.record
-    labels = [str(relation.get("label") or "") for relation in record.to_dict().get("relationships") or []]
-    return atos_com_pessoas.reasons(record.summary, "\n\n".join([record.title or "", document.body, *labels]))
+def clean_document(document: SourceDocument) -> tuple[SourceDocument, Counter[str], list[str]]:
+    """O documento sem dados de particulares em nada do que o registo publica (título, sumário, texto e rótulos das relações),
+    quantas coisas se cortaram de cada tipo, e o que a limpeza ainda encontra no resultado."""
+    record, cut, left = document.record, Counter(), []
+
+    def clean(text: str | None) -> str | None:
+        if not text:
+            return text
+        result, kinds = atos_com_pessoas.clean(text)
+        cut.update(kinds)
+        left.extend(atos_com_pessoas.leftovers(result))
+        return result
+
+    record.title = clean(record.title)
+    record.short_title = clean(record.short_title)
+    record.summary = clean(record.summary)
+    record.relationships = [replace(relation, label=clean(relation.label)) for relation in record.relationships or []]
+    body = clean(document.body) or ""
+    if cut:
+        record.notes = [*record.notes, CUT_NOTE]
+    return replace(document, body=body), cut, sorted(set(left))
 
 
 class DailySeries2:
@@ -135,17 +163,17 @@ class DailySeries2:
         try:
             try:
                 document = self.source.collect(ref)
-                found = reasons_to_hold(document)
             except NoSourceText as exc:
-                # Só com o PDF, não há texto onde procurar nomes.
+                # Só com o PDF: o registo fica com os metadados e a ligação para o Diário.
                 if exc.document is None:
                     raise
-                document, found = exc.document, ["sem texto para verificar"]
-            if found:
-                entry = {"dre_path": ref, "publicado": str(document.record.publication_date or ""), "motivo": f"filtro: {', '.join(found)}"}
+                document = exc.document
+            document, cut, left = clean_document(document)
+            if left:
+                entry = {"dre_path": ref, "publicado": str(document.record.publication_date or ""), "motivo": f"por limpar: {', '.join(left)}"}
                 _append_held(self.acervo.root, entry)
                 summary.held.append(entry)
-                progress(f"retido: {ref} ({', '.join(found)})")
+                progress(f"retido: {ref} ({', '.join(left)})")
                 return
             result = self.acervo.save(document.record, document.body, policy=PORTUGUESE_POLICY)
         except (LeisPortugalError, KeyError, TypeError, ValueError) as exc:
@@ -154,4 +182,6 @@ class DailySeries2:
             progress(f"falha: {ref} ({type(exc).__name__})")
             return
         summary.saved.append(result)
-        progress(f"{result.action}: {self.acervo.relative(result.path)}")
+        summary.cut += bool(cut)
+        detail = ", ".join(f"{kind}: {total}" for kind, total in sorted(cut.items()))
+        progress(f"{result.action}: {self.acervo.relative(result.path)}" + (f" (cortado: {detail})" if detail else ""))
