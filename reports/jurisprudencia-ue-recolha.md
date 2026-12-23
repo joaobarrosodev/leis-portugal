@@ -71,4 +71,4 @@ Ao todo são 45.212 documentos: 29.448 em português, 13.942 por traduzir (468,2
 ## O que falta
 
 - A limpeza de nomes, contactos e identificadores (`leis-portugal anonimizar`) e a medição do que escapa. Os acórdãos trazem nomes de pessoas singulares, sobretudo os mais antigos. Nada se publica antes disso e do sim do João.
-- A tradução, que o João decidiu a 23/12/2026 não fazer por agora. Quando se fizer, é um passo separado: guarda-se sempre o original, e a tradução fica marcada como automática e não oficial.
+- A tradução, que o João decidiu a 23/12/2026 avançar já, como passo separado: guarda-se sempre o original, e a tradução fica marcada como automática e não oficial.
